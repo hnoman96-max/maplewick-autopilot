@@ -1,0 +1,606 @@
+{
+ "slug": "004-friends-make-you-tall",
+ "title": "The Tallest Kid Has 90 Fake Friends #shorts",
+ "description": "In this town, every real friend makes you one inch taller. Max is the tallest kid in town. On Friday, the Friend Check finds out how many of his 90 friends are real.\n\nHow tall would YOU be? 👀\n\n#inthistown #robloxstory #animation #storytime #shorts",
+ "tags": [
+  "in this town",
+  "roblox story",
+  "3d animation",
+  "animated story",
+  "story time",
+  "shorts",
+  "friends"
+ ],
+ "narrator_voice": "af_heart",
+ "hook_text": "IN THIS TOWN, FRIENDS MAKE YOU TALLER",
+ "counter_icon": "people",
+ "thumbnail": {
+  "text": "FRIDAY = DOOMED",
+  "shot": 1,
+  "note": "giant Max next to tiny Mia, 90 vs 1"
+ },
+ "cast": {
+  "mia": {
+   "shirt": "#8d99ae",
+   "pants": "#2b2d42",
+   "skin": "#f1c27d",
+   "hair": "#4a2c1a",
+   "hair_style": "long",
+   "voice": "af_heart",
+   "scale": 0.72
+  },
+  "leo": {
+   "shirt": "#3a86ff",
+   "pants": "#1d3557",
+   "skin": "#8d5524",
+   "hair": "#111111",
+   "hat": "cap",
+   "hat_color": "#e63946",
+   "scale": 0.92
+  },
+  "kid2": {
+   "shirt": "#2a9d8f",
+   "pants": "#264653",
+   "skin": "#ffdbac",
+   "hair": "#c9a227",
+   "scale": 0.9
+  },
+  "granny": {
+   "shirt": "#b5838d",
+   "pants": "#6d597a",
+   "skin": "#f5d0a9",
+   "hair": "#e5e5e5",
+   "hair_style": "bun",
+   "scale": 0.9
+  },
+  "mom": {
+   "shirt": "#e76f51",
+   "pants": "#264653",
+   "skin": "#f1c27d",
+   "hair": "#6b3e26",
+   "hair_style": "long"
+  },
+  "max": {
+   "shirt": "#ffb703",
+   "pants": "#023047",
+   "skin": "#e0ac69",
+   "hair": "#111111",
+   "hat": "crown",
+   "hat_color": "#ffb703",
+   "scale": 1.45,
+   "voice": "am_michael"
+  },
+  "max_small": {
+   "shirt": "#ffb703",
+   "pants": "#023047",
+   "skin": "#e0ac69",
+   "hair": "#111111",
+   "scale": 0.7,
+   "voice": "am_michael"
+  }
+ },
+ "shots": [
+  {
+   "set": "street",
+   "time": "day",
+   "mood": "mystery",
+   "sfx": [
+    "whoosh"
+   ],
+   "actors": [
+    {
+     "who": "max",
+     "pos": [
+      -1.6,
+      3.2
+     ],
+     "anim": [
+      [
+       "idle",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "smirk"
+      ]
+     ],
+     "face": 20,
+     "counter": [
+      [
+       0,
+       90
+      ]
+     ]
+    },
+    {
+     "who": "mia",
+     "pos": [
+      1.4,
+      2.6
+     ],
+     "anim": [
+      [
+       "idle",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "neutral"
+      ]
+     ],
+     "face": -20,
+     "counter": [
+      [
+       0,
+       1
+      ]
+     ]
+    }
+   ],
+   "camera": {
+    "preset": "wide_push",
+    "focus": "max"
+   },
+   "line": "In this town, friends make you taller. The tallest kid has 90 friends. So why could he lose all 90 by Friday?",
+   "banner": "hook",
+   "id": 1
+  },
+  {
+   "set": "street",
+   "time": "day",
+   "mood": "calm",
+   "sfx": [],
+   "line": "Every real friend makes you one inch taller. I have exactly one friend. Max has ninety. Or that's what he says.",
+   "actors": [
+    {
+     "who": "max",
+     "pos": [
+      -1.2,
+      3.0
+     ],
+     "anim": [
+      [
+       "laugh",
+       0.2,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ],
+     "face": 25,
+     "counter": [
+      [
+       0,
+       90
+      ]
+     ]
+    },
+    {
+     "who": "leo",
+     "pos": [
+      -3.4,
+      3.4
+     ],
+     "anim": [
+      [
+       "laugh",
+       0.2,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ],
+     "face": 40
+    },
+    {
+     "who": "mia",
+     "pos": [
+      1.8,
+      2.6
+     ],
+     "anim": [
+      [
+       "sad",
+       0.4,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "neutral"
+      ],
+      [
+       "expr",
+       0.4,
+       "sad"
+      ]
+     ],
+     "face": -30,
+     "counter": [
+      [
+       0,
+       1
+      ]
+     ]
+    }
+   ],
+   "camera": {
+    "preset": "group"
+   },
+   "id": 2
+  },
+  {
+   "set": "street",
+   "time": "sunset",
+   "mood": "tension",
+   "sfx": [
+    "hit"
+   ],
+   "line": "Then I saw it. Max, behind the school, paying kids coins to pretend to be his friend.",
+   "actors": [
+    {
+     "who": "max",
+     "pos": [
+      1.5,
+      4.0
+     ],
+     "anim": [
+      [
+       "give",
+       0.15,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "neutral"
+      ]
+     ],
+     "face": -90
+    },
+    {
+     "who": "kid2",
+     "pos": [
+      3.2,
+      4.0
+     ],
+     "anim": [
+      [
+       "idle",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "smirk"
+      ]
+     ],
+     "face": 90
+    },
+    {
+     "who": "mia",
+     "pos": [
+      -2.0,
+      2.2
+     ],
+     "anim": [
+      [
+       "shock",
+       0.4,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "neutral"
+      ],
+      [
+       "expr",
+       0.4,
+       "shocked"
+      ]
+     ],
+     "face": 40
+    }
+   ],
+   "camera": {
+    "preset": "over_shoulder",
+    "focus": "max",
+    "other": "mia"
+   },
+   "id": 3
+  },
+  {
+   "set": "street",
+   "time": "sunset",
+   "mood": "tension",
+   "sfx": [],
+   "line": "On Friday, the whole town has the Friend Check. Fake friends don't count. Max was about to shrink in front of everyone.",
+   "banner": "FRIDAY: FRIEND CHECK",
+   "actors": [
+    {
+     "who": "max",
+     "pos": [
+      0,
+      2.8
+     ],
+     "anim": [
+      [
+       "sad",
+       0.2,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "sad"
+      ]
+     ],
+     "counter": [
+      [
+       0,
+       90
+      ]
+     ]
+    }
+   ],
+   "camera": {
+    "preset": "low_hero",
+    "focus": "max"
+   },
+   "id": 4
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "mood": "sad",
+   "sfx": [],
+   "line": "I could have let it happen. Instead, I knocked on his door. And for the first time, we actually talked.",
+   "actors": [
+    {
+     "who": "mia",
+     "pos": [
+      0,
+      5.2
+     ],
+     "anim": [
+      [
+       "walk",
+       0,
+       0.4
+      ],
+      [
+       "talk",
+       0.45,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "neutral"
+      ],
+      [
+       "expr",
+       0.5,
+       "happy"
+      ]
+     ],
+     "to": [
+      0,
+      6.6
+     ],
+     "face_after": 180
+    },
+    {
+     "who": "max",
+     "pos": [
+      0,
+      7.6
+     ],
+     "anim": [
+      [
+       "idle",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "sad"
+      ],
+      [
+       "expr",
+       0.7,
+       "happy"
+      ]
+     ],
+     "face": 0
+    }
+   ],
+   "camera": {
+    "preset": "close",
+    "focus": "mia"
+   },
+   "id": 5
+  },
+  {
+   "set": "street",
+   "time": "day",
+   "mood": "reveal",
+   "sfx": [
+    "hit"
+   ],
+   "line": "Friday. Max shrank. Eighty nine fake friends, gone. Everyone gasped.",
+   "actors": [
+    {
+     "who": "max_small",
+     "pos": [
+      0.8,
+      2.8
+     ],
+     "anim": [
+      [
+       "sad",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "shocked"
+      ]
+     ],
+     "counter": [
+      [
+       0,
+       90
+      ],
+      [
+       0.3,
+       1
+      ]
+     ]
+    },
+    {
+     "who": "leo",
+     "pos": [
+      -2.6,
+      3.4
+     ],
+     "anim": [
+      [
+       "idle",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "shocked"
+      ]
+     ],
+     "face": 60
+    },
+    {
+     "who": "kid2",
+     "pos": [
+      3.2,
+      3.4
+     ],
+     "anim": [
+      [
+       "idle",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "shocked"
+      ]
+     ],
+     "face": -60
+    }
+   ],
+   "camera": {
+    "preset": "group"
+   },
+   "id": 6
+  },
+  {
+   "set": "street",
+   "time": "day",
+   "mood": "triumph",
+   "sfx": [
+    "magic"
+   ],
+   "line": "But one inch stayed. Me. And I grew an inch too. Now we're the two shortest kids in town, and honestly? Best view ever. How tall would you be?",
+   "banner": "HOW TALL WOULD YOU BE?",
+   "banner_at": 0.8,
+   "actors": [
+    {
+     "who": "mia",
+     "pos": [
+      -0.8,
+      2.6
+     ],
+     "anim": [
+      [
+       "cheer",
+       0.3,
+       0.7
+      ],
+      [
+       "idle",
+       0.7,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ],
+     "face": 20,
+     "counter": [
+      [
+       0,
+       1
+      ],
+      [
+       0.25,
+       2
+      ]
+     ]
+    },
+    {
+     "who": "max_small",
+     "pos": [
+      0.8,
+      2.6
+     ],
+     "anim": [
+      [
+       "cheer",
+       0.35,
+       0.75
+      ],
+      [
+       "idle",
+       0.75,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ],
+     "face": -20,
+     "counter": [
+      [
+       0,
+       1
+      ]
+     ]
+    }
+   ],
+   "camera": {
+    "preset": "orbit",
+    "focus": "mia"
+   },
+   "id": 7
+  }
+ ]
+}

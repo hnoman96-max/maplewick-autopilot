@@ -1,0 +1,565 @@
+{
+ "slug": "003-who-would-miss-me",
+ "title": "Only 1 Person Would Miss Me #shorts",
+ "description": "In this town, a number over your head shows how many people would miss you. Mia has 1. Tonight she finds out who.\n\nWho would miss YOU? 👀\n\n#inthistown #robloxstory #animation #storytime #shorts",
+ "tags": [
+  "in this town",
+  "roblox story",
+  "3d animation",
+  "animated story",
+  "story time",
+  "shorts",
+  "friendship"
+ ],
+ "narrator_voice": "af_heart",
+ "hook_text": "IN THIS TOWN, YOU SEE WHO WOULD MISS YOU",
+ "counter_icon": "heart",
+ "thumbnail": {
+  "text": "WHO IS IT?",
+  "shot": 1,
+  "note": "Mia close-up with heart 1, Max with 200 behind"
+ },
+ "cast": {
+  "mia": {
+   "shirt": "#8d99ae",
+   "pants": "#2b2d42",
+   "skin": "#f1c27d",
+   "hair": "#4a2c1a",
+   "hair_style": "long",
+   "voice": "af_heart"
+  },
+  "leo": {
+   "shirt": "#3a86ff",
+   "pants": "#1d3557",
+   "skin": "#8d5524",
+   "hair": "#111111",
+   "hat": "cap",
+   "hat_color": "#e63946",
+   "scale": 0.92
+  },
+  "kid2": {
+   "shirt": "#2a9d8f",
+   "pants": "#264653",
+   "skin": "#ffdbac",
+   "hair": "#c9a227",
+   "scale": 0.9
+  },
+  "granny": {
+   "shirt": "#b5838d",
+   "pants": "#6d597a",
+   "skin": "#f5d0a9",
+   "hair": "#e5e5e5",
+   "hair_style": "bun",
+   "scale": 0.9
+  },
+  "mom": {
+   "shirt": "#e76f51",
+   "pants": "#264653",
+   "skin": "#f1c27d",
+   "hair": "#6b3e26",
+   "hair_style": "long"
+  },
+  "max": {
+   "shirt": "#d62828",
+   "pants": "#1b1b1b",
+   "skin": "#c68642",
+   "hair": "#2b2b2b",
+   "hat": "cap",
+   "hat_color": "#111111",
+   "scale": 1.05,
+   "voice": "am_michael"
+  }
+ },
+ "shots": [
+  {
+   "set": "street",
+   "time": "day",
+   "mood": "mystery",
+   "sfx": [
+    "whoosh"
+   ],
+   "actors": [
+    {
+     "who": "max",
+     "pos": [
+      -3.0,
+      3.0
+     ],
+     "anim": [
+      [
+       "laugh",
+       0.1,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ],
+     "face": 20,
+     "counter": [
+      [
+       0,
+       200
+      ]
+     ]
+    },
+    {
+     "who": "mia",
+     "pos": [
+      0,
+      2.6
+     ],
+     "anim": [
+      [
+       "sad",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "sad"
+      ]
+     ],
+     "counter": [
+      [
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "who": "leo",
+     "pos": [
+      3.0,
+      3.2
+     ],
+     "anim": [
+      [
+       "idle",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ],
+     "face": -20,
+     "counter": [
+      [
+       0,
+       64
+      ]
+     ]
+    }
+   ],
+   "camera": {
+    "preset": "wide_push",
+    "focus": "mia"
+   },
+   "line": "In this town, a number over your head shows who would miss you. I have 1. So why am I about to lose them tonight?",
+   "banner": "hook",
+   "id": 1
+  },
+  {
+   "set": "street",
+   "time": "day",
+   "mood": "calm",
+   "sfx": [],
+   "line": "Max, the kid who teases me every single day, has two hundred. I've had one for three years. I always thought it was my mom.",
+   "actors": [
+    {
+     "who": "max",
+     "pos": [
+      -1.2,
+      2.6
+     ],
+     "anim": [
+      [
+       "point",
+       0.15,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "smirk"
+      ]
+     ],
+     "face": 40,
+     "counter": [
+      [
+       0,
+       200
+      ]
+     ]
+    },
+    {
+     "who": "mia",
+     "pos": [
+      1.4,
+      2.8
+     ],
+     "anim": [
+      [
+       "sad",
+       0.3,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "neutral"
+      ],
+      [
+       "expr",
+       0.3,
+       "sad"
+      ]
+     ],
+     "face": -30,
+     "counter": [
+      [
+       0,
+       1
+      ]
+     ]
+    }
+   ],
+   "camera": {
+    "preset": "over_shoulder",
+    "focus": "max",
+    "other": "mia"
+   },
+   "id": 2
+  },
+  {
+   "set": "interior",
+   "time": "day",
+   "mood": "tension",
+   "sfx": [
+    "hit"
+   ],
+   "line": "Then tonight, my number started flickering. One. Zero. One. Zero. Whoever it was, I was about to lose them.",
+   "actors": [
+    {
+     "who": "mia",
+     "pos": [
+      0,
+      1.2
+     ],
+     "anim": [
+      [
+       "shock",
+       0.2,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "neutral"
+      ],
+      [
+       "expr",
+       0.2,
+       "shocked"
+      ]
+     ],
+     "counter": [
+      [
+       0,
+       1
+      ],
+      [
+       0.4,
+       0
+      ],
+      [
+       0.5,
+       1
+      ],
+      [
+       0.6,
+       0
+      ],
+      [
+       0.7,
+       1
+      ],
+      [
+       0.8,
+       0
+      ],
+      [
+       0.9,
+       1
+      ]
+     ]
+    }
+   ],
+   "camera": {
+    "preset": "close",
+    "focus": "mia"
+   },
+   "id": 3
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "mood": "tension",
+   "sfx": [
+    "whoosh"
+   ],
+   "line": "So I ran. House to house. Down every street. Until I saw a moving truck outside Max's house.",
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      3.0,
+      3.4
+     ]
+    },
+    {
+     "type": "box",
+     "pos": [
+      3.9,
+      3.1
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "who": "mia",
+     "pos": [
+      -5.5,
+      2.2
+     ],
+     "anim": [
+      [
+       "run",
+       0,
+       0.8
+      ],
+      [
+       "shock",
+       0.85,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "sad"
+      ],
+      [
+       "expr",
+       0.8,
+       "shocked"
+      ]
+     ],
+     "to": [
+      1.0,
+      2.2
+     ],
+     "counter": [
+      [
+       0,
+       1
+      ]
+     ]
+    }
+   ],
+   "camera": {
+    "preset": "track",
+    "focus": "mia"
+   },
+   "id": 4
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "mood": "reveal",
+   "sfx": [],
+   "line": "Max was moving away. Tonight. And the number over his head had dropped to one.",
+   "actors": [
+    {
+     "who": "max",
+     "pos": [
+      2.0,
+      3.4
+     ],
+     "anim": [
+      [
+       "sad",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "sad"
+      ]
+     ],
+     "face": -60,
+     "counter": [
+      [
+       0,
+       200
+      ],
+      [
+       0.6,
+       1
+      ]
+     ]
+    },
+    {
+     "who": "mia",
+     "pos": [
+      0,
+      2.4
+     ],
+     "anim": [
+      [
+       "idle",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "shocked"
+      ]
+     ],
+     "face": 60
+    }
+   ],
+   "camera": {
+    "preset": "over_shoulder",
+    "focus": "max",
+    "other": "mia"
+   },
+   "id": 5
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "mood": "reveal",
+   "sfx": [],
+   "speaker": "max",
+   "line": "Two hundred people say they'd miss me. Only one actually would. I only teased you because I didn't know how to say hi.",
+   "actors": [
+    {
+     "who": "max",
+     "pos": [
+      2.0,
+      3.4
+     ],
+     "anim": [
+      [
+       "talk",
+       0.05,
+       0.95
+      ],
+      [
+       "expr",
+       0,
+       "sad"
+      ]
+     ],
+     "face": -60,
+     "counter": [
+      [
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "who": "mia",
+     "pos": [
+      0,
+      2.4
+     ],
+     "anim": [
+      [
+       "idle",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "shocked"
+      ]
+     ],
+     "face": 60
+    }
+   ],
+   "camera": {
+    "preset": "extreme_close",
+    "focus": "max"
+   },
+   "id": 6
+  },
+  {
+   "set": "street",
+   "time": "dawn",
+   "mood": "triumph",
+   "sfx": [
+    "magic"
+   ],
+   "line": "My one was Max. His one was me. Now we video call every night, and my number just went up to two. Who do you think the second one is?",
+   "banner": "WHO IS #2?",
+   "banner_at": 0.82,
+   "actors": [
+    {
+     "who": "mia",
+     "pos": [
+      0,
+      2.6
+     ],
+     "anim": [
+      [
+       "cheer",
+       0.35,
+       0.7
+      ],
+      [
+       "idle",
+       0.7,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ],
+      [
+       "expr",
+       0.82,
+       "smirk"
+      ]
+     ],
+     "counter": [
+      [
+       0,
+       1
+      ],
+      [
+       0.6,
+       2
+      ]
+     ]
+    }
+   ],
+   "camera": {
+    "preset": "low_hero",
+    "focus": "mia"
+   },
+   "id": 7
+  }
+ ]
+}

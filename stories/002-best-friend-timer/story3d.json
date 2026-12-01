@@ -1,0 +1,657 @@
+{
+ "slug": "002-best-friend-timer",
+ "title": "My Best Friend Timer Hit 0 a Year Ago 😳 #shorts",
+ "description": "In this town, a timer over your head counts down to the second you meet your best friend. Mia's hit zero 365 days ago… and the only person there was the grumpiest man in town.\n\nWhat does YOUR timer say? 👀\n\n#inthistown #robloxstory #animation #storytime #shorts",
+ "tags": [
+  "in this town",
+  "roblox story",
+  "3d animation",
+  "animated story",
+  "story time",
+  "shorts",
+  "best friend"
+ ],
+ "narrator_voice": "af_heart",
+ "hook_text": "IN THIS TOWN, A TIMER FINDS YOUR BEST FRIEND",
+ "counter_icon": "clock",
+ "thumbnail": {
+  "text": "WAIT… HIM?!",
+  "shot": 3,
+  "note": "Mia shocked at 0:00 timer, grumpy Mr. Gold behind"
+ },
+ "cast": {
+  "mia": {
+   "shirt": "#8d99ae",
+   "pants": "#2b2d42",
+   "skin": "#f1c27d",
+   "hair": "#4a2c1a",
+   "hair_style": "long",
+   "voice": "af_heart"
+  },
+  "leo": {
+   "shirt": "#3a86ff",
+   "pants": "#1d3557",
+   "skin": "#8d5524",
+   "hair": "#111111",
+   "hat": "cap",
+   "hat_color": "#e63946",
+   "scale": 0.92
+  },
+  "kid2": {
+   "shirt": "#2a9d8f",
+   "pants": "#264653",
+   "skin": "#ffdbac",
+   "hair": "#c9a227",
+   "scale": 0.9
+  },
+  "granny": {
+   "shirt": "#b5838d",
+   "pants": "#6d597a",
+   "skin": "#f5d0a9",
+   "hair": "#e5e5e5",
+   "hair_style": "bun",
+   "scale": 0.9
+  },
+  "mom": {
+   "shirt": "#e76f51",
+   "pants": "#264653",
+   "skin": "#f1c27d",
+   "hair": "#6b3e26",
+   "hair_style": "long"
+  },
+  "gold": {
+   "shirt": "#6c757d",
+   "pants": "#343a40",
+   "skin": "#e0ac69",
+   "hair": "#d9d9d9",
+   "hat": "tophat",
+   "hat_color": "#343a40",
+   "scale": 1.0,
+   "voice": "am_michael"
+  }
+ },
+ "shots": [
+  {
+   "set": "street",
+   "time": "day",
+   "mood": "mystery",
+   "sfx": [
+    "whoosh"
+   ],
+   "actors": [
+    {
+     "who": "mia",
+     "pos": [
+      0,
+      2.6
+     ],
+     "anim": [
+      [
+       "sad",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "sad"
+      ]
+     ],
+     "counter": [
+      [
+       0,
+       "0:00:00"
+      ]
+     ]
+    },
+    {
+     "who": "leo",
+     "pos": [
+      -3.0,
+      3.0
+     ],
+     "anim": [
+      [
+       "idle",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ],
+     "face": -20,
+     "counter": [
+      [
+       0,
+       "2d 4h"
+      ]
+     ]
+    },
+    {
+     "who": "kid2",
+     "pos": [
+      3.0,
+      3.2
+     ],
+     "anim": [
+      [
+       "idle",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ],
+     "face": 20,
+     "counter": [
+      [
+       0,
+       "9h 12m"
+      ]
+     ]
+    }
+   ],
+   "camera": {
+    "preset": "wide_push",
+    "focus": "mia"
+   },
+   "line": "In this town, your timer hits zero when you meet your best friend. Mine hit zero 365 days ago. So why do I lose every friend I make?",
+   "banner": "hook",
+   "id": 1
+  },
+  {
+   "set": "street",
+   "time": "day",
+   "mood": "calm",
+   "sfx": [],
+   "line": "When two timers hit zero at the same second, that's it. Best friends. Forever.",
+   "actors": [
+    {
+     "who": "leo",
+     "pos": [
+      -2.4,
+      2.6
+     ],
+     "anim": [
+      [
+       "walk",
+       0,
+       0.45
+      ],
+      [
+       "cheer",
+       0.55,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ],
+     "to": [
+      -0.9,
+      2.6
+     ],
+     "face_after": -60,
+     "counter": [
+      [
+       0,
+       "0:00:03"
+      ],
+      [
+       0.5,
+       "0:00:00"
+      ]
+     ]
+    },
+    {
+     "who": "kid2",
+     "pos": [
+      2.4,
+      2.6
+     ],
+     "anim": [
+      [
+       "walk",
+       0,
+       0.45
+      ],
+      [
+       "cheer",
+       0.55,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ],
+     "to": [
+      0.9,
+      2.6
+     ],
+     "face_after": 60,
+     "counter": [
+      [
+       0,
+       "0:00:03"
+      ],
+      [
+       0.5,
+       "0:00:00"
+      ]
+     ]
+    }
+   ],
+   "camera": {
+    "preset": "group"
+   },
+   "id": 2
+  },
+  {
+   "set": "street",
+   "time": "sunset",
+   "mood": "mystery",
+   "sfx": [
+    "hit"
+   ],
+   "line": "Mine hit zero at three fifteen on a Tuesday. The only person on the street was Mr. Gray. The grumpiest man in town.",
+   "actors": [
+    {
+     "who": "mia",
+     "pos": [
+      0,
+      2.4
+     ],
+     "anim": [
+      [
+       "shock",
+       0.1,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "shocked"
+      ]
+     ],
+     "face": 30,
+     "counter": [
+      [
+       0,
+       "0:00:01"
+      ],
+      [
+       0.08,
+       "0:00:00"
+      ]
+     ]
+    },
+    {
+     "who": "gold",
+     "pos": [
+      3.2,
+      4.8
+     ],
+     "anim": [
+      [
+       "idle",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "angry"
+      ]
+     ],
+     "face": -150
+    }
+   ],
+   "camera": {
+    "preset": "over_shoulder",
+    "focus": "gold",
+    "other": "mia"
+   },
+   "id": 3
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "mood": "sad",
+   "sfx": [
+    "sad"
+   ],
+   "line": "So I tried to make friends with everyone else. Every single one of them drifted away. Like their timers knew something I didn't.",
+   "actors": [
+    {
+     "who": "mia",
+     "pos": [
+      0,
+      2.2
+     ],
+     "anim": [
+      [
+       "walk",
+       0,
+       0.6
+      ],
+      [
+       "sad",
+       0.65,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "neutral"
+      ],
+      [
+       "expr",
+       0.6,
+       "sad"
+      ]
+     ],
+     "to": [
+      2.5,
+      2.2
+     ],
+     "counter": [
+      [
+       0,
+       "0:00:00"
+      ]
+     ]
+    },
+    {
+     "who": "leo",
+     "pos": [
+      -3.0,
+      3.2
+     ],
+     "anim": [
+      [
+       "walk",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "neutral"
+      ]
+     ],
+     "to": [
+      -7,
+      3.2
+     ]
+    }
+   ],
+   "camera": {
+    "preset": "track",
+    "focus": "mia"
+   },
+   "id": 4
+  },
+  {
+   "set": "street",
+   "time": "dawn",
+   "mood": "tension",
+   "sfx": [
+    "knock"
+   ],
+   "line": "Then one morning, Mr. Gray's lights didn't turn on. Nobody noticed. Except me.",
+   "actors": [
+    {
+     "who": "mia",
+     "pos": [
+      0,
+      4.8
+     ],
+     "anim": [
+      [
+       "walk",
+       0,
+       0.5
+      ],
+      [
+       "idle",
+       0.5,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "neutral"
+      ],
+      [
+       "expr",
+       0.55,
+       "shocked"
+      ]
+     ],
+     "to": [
+      0,
+      6.9
+     ],
+     "face_after": 180
+    }
+   ],
+   "camera": {
+    "preset": "close",
+    "focus": "mia"
+   },
+   "id": 5
+  },
+  {
+   "set": "interior",
+   "time": "day",
+   "mood": "tension",
+   "sfx": [],
+   "line": "He had fallen, and he couldn't get up. I stayed with him until the doctor came.",
+   "actors": [
+    {
+     "who": "gold",
+     "pos": [
+      -1.0,
+      1.6
+     ],
+     "anim": [
+      [
+       "sad",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "sad"
+      ]
+     ],
+     "face": 20
+    },
+    {
+     "who": "mia",
+     "pos": [
+      1.4,
+      1.0
+     ],
+     "anim": [
+      [
+       "fix",
+       0.1,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "sad"
+      ]
+     ],
+     "face": -60
+    }
+   ],
+   "camera": {
+    "preset": "group"
+   },
+   "id": 6
+  },
+  {
+   "set": "interior",
+   "time": "day",
+   "mood": "reveal",
+   "sfx": [],
+   "speaker": "gold",
+   "line": "My timer hit zero at three fifteen on a Tuesday too. I just thought I was too old to have a best friend.",
+   "actors": [
+    {
+     "who": "gold",
+     "pos": [
+      -1.0,
+      1.6
+     ],
+     "anim": [
+      [
+       "talk",
+       0.05,
+       0.95
+      ],
+      [
+       "expr",
+       0,
+       "sad"
+      ]
+     ],
+     "face": 20,
+     "counter": [
+      [
+       0,
+       "0:00:00"
+      ]
+     ]
+    },
+    {
+     "who": "mia",
+     "pos": [
+      1.4,
+      1.0
+     ],
+     "anim": [
+      [
+       "idle",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "shocked"
+      ]
+     ],
+     "face": -60
+    }
+   ],
+   "camera": {
+    "preset": "extreme_close",
+    "focus": "gold"
+   },
+   "id": 7
+  },
+  {
+   "set": "street",
+   "time": "day",
+   "mood": "triumph",
+   "sfx": [
+    "magic"
+   ],
+   "line": "Now every Tuesday at three fifteen, we have tea. My best friend is eighty one years old. What does your timer say?",
+   "banner": "WHAT DOES YOURS SAY?",
+   "banner_at": 0.8,
+   "actors": [
+    {
+     "who": "mia",
+     "pos": [
+      -0.9,
+      2.4
+     ],
+     "anim": [
+      [
+       "walk",
+       0,
+       0.6
+      ],
+      [
+       "cheer",
+       0.65,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ],
+     "to": [
+      0.2,
+      2.4
+     ],
+     "face_after": 0,
+     "counter": [
+      [
+       0,
+       "BFF"
+      ]
+     ]
+    },
+    {
+     "who": "gold",
+     "pos": [
+      0.6,
+      2.6
+     ],
+     "anim": [
+      [
+       "walk",
+       0,
+       0.6
+      ],
+      [
+       "idle",
+       0.6,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ],
+     "to": [
+      1.8,
+      2.6
+     ],
+     "face_after": -20,
+     "counter": [
+      [
+       0,
+       "BFF"
+      ]
+     ]
+    }
+   ],
+   "camera": {
+    "preset": "orbit",
+    "focus": "mia"
+   },
+   "id": 8
+  }
+ ]
+}

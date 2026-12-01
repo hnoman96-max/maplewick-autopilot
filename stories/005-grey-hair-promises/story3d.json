@@ -1,0 +1,468 @@
+{
+ "slug": "005-grey-hair-promises",
+ "title": "My Dad Is 35 and His Hair Is White #shorts",
+ "description": "In this town, every promise you break turns one of your hairs grey. Mia's dad is 35… and his hair is completely white. Tonight she finds out why.\n\nWhat promise would YOU never break? 👀\n\n#inthistown #robloxstory #animation #storytime #shorts",
+ "tags": [
+  "in this town",
+  "roblox story",
+  "3d animation",
+  "animated story",
+  "story time",
+  "shorts",
+  "dad",
+  "promise"
+ ],
+ "narrator_voice": "af_heart",
+ "hook_text": "IN THIS TOWN, BROKEN PROMISES TURN HAIR GREY",
+ "counter_icon": "star",
+ "thumbnail": {
+  "text": "WHAT DID HE PROMISE?",
+  "shot": 1,
+  "note": "young dad with white hair, Mia worried"
+ },
+ "cast": {
+  "mia": {
+   "shirt": "#8d99ae",
+   "pants": "#2b2d42",
+   "skin": "#f1c27d",
+   "hair": "#4a2c1a",
+   "hair_style": "long",
+   "voice": "af_heart"
+  },
+  "leo": {
+   "shirt": "#3a86ff",
+   "pants": "#1d3557",
+   "skin": "#8d5524",
+   "hair": "#111111",
+   "hat": "cap",
+   "hat_color": "#e63946",
+   "scale": 0.92
+  },
+  "kid2": {
+   "shirt": "#2a9d8f",
+   "pants": "#264653",
+   "skin": "#ffdbac",
+   "hair": "#c9a227",
+   "scale": 0.9
+  },
+  "granny": {
+   "shirt": "#b5838d",
+   "pants": "#6d597a",
+   "skin": "#f5d0a9",
+   "hair": "#e5e5e5",
+   "hair_style": "bun",
+   "scale": 0.9
+  },
+  "mom": {
+   "shirt": "#e76f51",
+   "pants": "#264653",
+   "skin": "#f1c27d",
+   "hair": "#6b3e26",
+   "hair_style": "long"
+  },
+  "dad": {
+   "shirt": "#457b9d",
+   "pants": "#1d3557",
+   "skin": "#f1c27d",
+   "hair": "#f1f1f1",
+   "voice": "am_michael",
+   "scale": 1.08
+  }
+ },
+ "shots": [
+  {
+   "set": "street",
+   "time": "day",
+   "mood": "mystery",
+   "sfx": [
+    "whoosh"
+   ],
+   "actors": [
+    {
+     "who": "dad",
+     "pos": [
+      -1.3,
+      3.0
+     ],
+     "anim": [
+      [
+       "idle",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ],
+     "face": 20
+    },
+    {
+     "who": "mia",
+     "pos": [
+      1.2,
+      2.6
+     ],
+     "anim": [
+      [
+       "idle",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "neutral"
+      ],
+      [
+       "expr",
+       0.5,
+       "sad"
+      ]
+     ],
+     "face": -20
+    }
+   ],
+   "camera": {
+    "preset": "wide_push",
+    "focus": "dad"
+   },
+   "line": "In this town, broken promises turn your hair grey. My dad is 35. So why is his hair white, and why does he lose a hair every night?",
+   "banner": "hook",
+   "id": 1
+  },
+  {
+   "set": "street",
+   "time": "day",
+   "mood": "calm",
+   "sfx": [],
+   "line": "Break a promise, and one hair turns grey. Everybody can see it. Most dads have a few. Mine has thousands.",
+   "actors": [
+    {
+     "who": "leo",
+     "pos": [
+      -3.0,
+      3.0
+     ],
+     "anim": [
+      [
+       "idle",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ],
+     "face": 20
+    },
+    {
+     "who": "dad",
+     "pos": [
+      0.4,
+      2.8
+     ],
+     "anim": [
+      [
+       "walk",
+       0,
+       0.6
+      ],
+      [
+       "idle",
+       0.6,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "neutral"
+      ]
+     ],
+     "to": [
+      2.0,
+      2.8
+     ],
+     "face_after": -20
+    }
+   ],
+   "camera": {
+    "preset": "track",
+    "focus": "dad"
+   },
+   "id": 2
+  },
+  {
+   "set": "interior",
+   "time": "day",
+   "mood": "sad",
+   "sfx": [
+    "sad"
+   ],
+   "line": "Kids at school say he's a liar. Every night he promises to rest, and every night he works until three in the morning.",
+   "actors": [
+    {
+     "who": "dad",
+     "pos": [
+      -0.6,
+      1.6
+     ],
+     "anim": [
+      [
+       "fix",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "sad"
+      ]
+     ],
+     "face": 40
+    },
+    {
+     "who": "mia",
+     "pos": [
+      2.2,
+      0.8
+     ],
+     "anim": [
+      [
+       "sad",
+       0.3,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "sad"
+      ]
+     ],
+     "face": -40
+    }
+   ],
+   "camera": {
+    "preset": "group"
+   },
+   "id": 3
+  },
+  {
+   "set": "interior",
+   "time": "day",
+   "mood": "tension",
+   "sfx": [
+    "hit"
+   ],
+   "line": "So one night I followed him. And I found a notebook. Every promise he ever broke was a promise to himself.",
+   "actors": [
+    {
+     "who": "mia",
+     "pos": [
+      0,
+      1.2
+     ],
+     "anim": [
+      [
+       "shock",
+       0.4,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "neutral"
+      ],
+      [
+       "expr",
+       0.45,
+       "shocked"
+      ]
+     ],
+     "face": 0
+    }
+   ],
+   "camera": {
+    "preset": "extreme_close",
+    "focus": "mia"
+   },
+   "id": 4
+  },
+  {
+   "set": "interior",
+   "time": "day",
+   "mood": "reveal",
+   "sfx": [],
+   "line": "Promise to rest. Broken, so I could have new shoes. Promise to buy a car. Broken, so I could go on the school trip.",
+   "actors": [
+    {
+     "who": "mia",
+     "pos": [
+      0.8,
+      1.2
+     ],
+     "anim": [
+      [
+       "sad",
+       0.2,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "sad"
+      ]
+     ],
+     "face": -30
+    },
+    {
+     "who": "dad",
+     "pos": [
+      -1.5,
+      2.2
+     ],
+     "anim": [
+      [
+       "idle",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "neutral"
+      ]
+     ],
+     "face": 30
+    }
+   ],
+   "camera": {
+    "preset": "over_shoulder",
+    "focus": "dad",
+    "other": "mia"
+   },
+   "id": 5
+  },
+  {
+   "set": "interior",
+   "time": "day",
+   "mood": "reveal",
+   "sfx": [],
+   "speaker": "dad",
+   "line": "Every promise I made to you, I kept. That's the only number that matters to me.",
+   "actors": [
+    {
+     "who": "dad",
+     "pos": [
+      -1.5,
+      2.2
+     ],
+     "anim": [
+      [
+       "talk",
+       0.05,
+       0.95
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ],
+     "face": 30
+    },
+    {
+     "who": "mia",
+     "pos": [
+      0.8,
+      1.2
+     ],
+     "anim": [
+      [
+       "idle",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "sad"
+      ]
+     ],
+     "face": -30
+    }
+   ],
+   "camera": {
+    "preset": "extreme_close",
+    "focus": "dad"
+   },
+   "id": 6
+  },
+  {
+   "set": "street",
+   "time": "dawn",
+   "mood": "triumph",
+   "sfx": [
+    "magic"
+   ],
+   "line": "So I made him a promise. Every night at nine, he rests. And this morning, for the first time ever, one of his hairs turned brown again. What promise would you never break?",
+   "banner": "WHAT WOULD YOU PROMISE?",
+   "banner_at": 0.85,
+   "actors": [
+    {
+     "who": "mia",
+     "pos": [
+      -0.8,
+      2.6
+     ],
+     "anim": [
+      [
+       "cheer",
+       0.45,
+       0.8
+      ],
+      [
+       "idle",
+       0.8,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ],
+     "face": 20
+    },
+    {
+     "who": "dad",
+     "pos": [
+      0.9,
+      2.8
+     ],
+     "anim": [
+      [
+       "idle",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ],
+     "face": -20
+    }
+   ],
+   "camera": {
+    "preset": "orbit",
+    "focus": "mia"
+   },
+   "id": 7
+  }
+ ]
+}

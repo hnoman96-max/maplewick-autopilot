@@ -1,0 +1,1374 @@
+{
+ "slug": "001-secret-helper",
+ "title": "I Helped 412 People and Got 0 Coins 😳 #shorts",
+ "description": "In this town, every good deed puts a gold coin over your head. Mia has helped 412 people… and she has ZERO coins. Then the richest man in town steps forward.\n\nWhat would YOUR town's rule be? Best one becomes a video 👀\n\n#inthistown #robloxstory #animation #storytime #shorts",
+ "tags": [
+  "in this town",
+  "roblox story",
+  "3d animation",
+  "animated story",
+  "story time",
+  "shorts"
+ ],
+ "narrator_voice": "af_heart",
+ "hook_text": "IN THIS TOWN, KINDNESS MAKES YOU RICH",
+ "cast": {
+  "mia": {
+   "shirt": "#8d99ae",
+   "pants": "#2b2d42",
+   "skin": "#f1c27d",
+   "hair": "#4a2c1a",
+   "hair_style": "long",
+   "voice": "af_heart"
+  },
+  "leo": {
+   "shirt": "#3a86ff",
+   "pants": "#1d3557",
+   "skin": "#8d5524",
+   "hair": "#111111",
+   "hat": "cap",
+   "hat_color": "#e63946",
+   "scale": 0.92
+  },
+  "granny": {
+   "shirt": "#b5838d",
+   "pants": "#6d597a",
+   "skin": "#f5d0a9",
+   "hair": "#e5e5e5",
+   "hair_style": "bun",
+   "scale": 0.9
+  },
+  "gold": {
+   "shirt": "#e9c46a",
+   "pants": "#264653",
+   "skin": "#e0ac69",
+   "hair": "#1b1b1b",
+   "hat": "tophat",
+   "hat_color": "#1b1b1b",
+   "scale": 1.08,
+   "voice": "am_michael"
+  },
+  "mom": {
+   "shirt": "#e76f51",
+   "pants": "#264653",
+   "skin": "#f1c27d",
+   "hair": "#6b3e26",
+   "hair_style": "long"
+  },
+  "landlord": {
+   "shirt": "#3d405b",
+   "pants": "#1b1b1b",
+   "skin": "#c68642",
+   "hair": "#555555",
+   "hat": "tophat",
+   "hat_color": "#3d405b",
+   "scale": 1.12
+  },
+  "kid2": {
+   "shirt": "#2a9d8f",
+   "pants": "#264653",
+   "skin": "#ffdbac",
+   "hair": "#c9a227",
+   "scale": 0.9
+  },
+  "man2": {
+   "shirt": "#6a994e",
+   "pants": "#3a3a3a",
+   "skin": "#a1665e",
+   "hair": "#2b2b2b",
+   "hat": "cap",
+   "hat_color": "#386641"
+  }
+ },
+ "shots": [
+  {
+   "id": 1,
+   "set": "street",
+   "time": "day",
+   "mood": "mystery",
+   "sfx": [
+    "whoosh"
+   ],
+   "line": "In this town, kindness makes you rich. I've helped four hundred and twelve people. So why do I have zero coins, and three days before we lose our house?",
+   "banner": "hook",
+   "actors": [
+    {
+     "who": "gold",
+     "pos": [
+      -3.2,
+      3.0
+     ],
+     "face": 20,
+     "anim": [
+      [
+       "idle",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "smirk"
+      ]
+     ],
+     "counter": [
+      [
+       0,
+       900
+      ]
+     ]
+    },
+    {
+     "who": "mia",
+     "pos": [
+      0.0,
+      2.6
+     ],
+     "face": 0,
+     "anim": [
+      [
+       "sad",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "sad"
+      ]
+     ],
+     "counter": [
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "who": "leo",
+     "pos": [
+      3.0,
+      3.2
+     ],
+     "face": -20,
+     "anim": [
+      [
+       "idle",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ],
+     "counter": [
+      [
+       0,
+       120
+      ]
+     ]
+    }
+   ],
+   "camera": {
+    "from": [
+     0,
+     -15,
+     7.5
+    ],
+    "to": [
+     0,
+     -7.8,
+     3.3
+    ],
+    "look_from": [
+     0,
+     4,
+     2.2
+    ],
+    "look_to": [
+     0,
+     2.6,
+     2.4
+    ],
+    "lens": 40,
+    "focus": "mia"
+   }
+  },
+  {
+   "id": 2,
+   "set": "street",
+   "time": "day",
+   "mood": "calm",
+   "sfx": [],
+   "line": "Every time you help someone, a gold coin appears over your head. Everyone can see it. Everyone can spend it.",
+   "actors": [
+    {
+     "who": "leo",
+     "pos": [
+      -5.5,
+      2.4
+     ],
+     "to": [
+      1.5,
+      2.4
+     ],
+     "face": -90,
+     "anim": [
+      [
+       "walk",
+       0,
+       0.8
+      ],
+      [
+       "idle",
+       0.8,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ],
+     "counter": [
+      [
+       0,
+       120
+      ],
+      [
+       0.42,
+       121
+      ]
+     ],
+     "coin_pop": 0.42
+    },
+    {
+     "who": "granny",
+     "pos": [
+      -4.2,
+      2.9
+     ],
+     "to": [
+      2.8,
+      2.9
+     ],
+     "face": -90,
+     "anim": [
+      [
+       "walk",
+       0,
+       0.8
+      ],
+      [
+       "idle",
+       0.8,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ]
+    }
+   ],
+   "camera": {
+    "from": [
+     -9,
+     -7,
+     2.6
+    ],
+    "to": [
+     5,
+     -7.5,
+     2.6
+    ],
+    "look_from": [
+     -4.5,
+     2.5,
+     2.2
+    ],
+    "look_to": [
+     2.2,
+     2.5,
+     2.2
+    ],
+    "lens": 38,
+    "focus": "leo"
+   }
+  },
+  {
+   "id": 3,
+   "set": "street",
+   "time": "sunset",
+   "mood": "sad",
+   "sfx": [
+    "sad"
+   ],
+   "line": "But a coin only appears if someone sees you do it. And I always help in secret.",
+   "actors": [
+    {
+     "who": "mia",
+     "pos": [
+      0.0,
+      2.2
+     ],
+     "face": 0,
+     "anim": [
+      [
+       "idle",
+       0,
+       0.45
+      ],
+      [
+       "sad",
+       0.45,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "neutral"
+      ],
+      [
+       "expr",
+       0.45,
+       "sad"
+      ]
+     ],
+     "counter": [
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "who": "gold",
+     "pos": [
+      -3.0,
+      5.0
+     ],
+     "face": 25,
+     "anim": [
+      [
+       "point",
+       0.2,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "smirk"
+      ]
+     ]
+    },
+    {
+     "who": "kid2",
+     "pos": [
+      3.0,
+      5.2
+     ],
+     "face": -25,
+     "anim": [
+      [
+       "laugh",
+       0.25,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ]
+    }
+   ],
+   "camera": {
+    "from": [
+     0.6,
+     -5.6,
+     3.0
+    ],
+    "to": [
+     0.2,
+     -4.6,
+     3.1
+    ],
+    "look_from": [
+     0,
+     2.2,
+     2.8
+    ],
+    "look_to": [
+     0,
+     2.2,
+     2.9
+    ],
+    "lens": 45,
+    "focus": "mia"
+   }
+  },
+  {
+   "id": 4,
+   "set": "street",
+   "time": "night",
+   "mood": "mystery",
+   "sfx": [
+    "whoosh"
+   ],
+   "line": "I fixed bikes at midnight. Left food on doorsteps. I never got caught. And I never got paid.",
+   "props": [
+    {
+     "type": "bike",
+     "pos": [
+      -1.5,
+      3.2
+     ]
+    },
+    {
+     "type": "box",
+     "pos": [
+      3.4,
+      6.2
+     ]
+    }
+   ],
+   "actors": [
+    {
+     "who": "mia",
+     "pos": [
+      -0.6,
+      3.0
+     ],
+     "to": [
+      6.5,
+      2.2
+     ],
+     "face": 90,
+     "anim": [
+      [
+       "fix",
+       0,
+       0.45
+      ],
+      [
+       "run",
+       0.5,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ]
+    }
+   ],
+   "camera": {
+    "from": [
+     -3.5,
+     -6.5,
+     2.2
+    ],
+    "to": [
+     3.0,
+     -6.0,
+     2.4
+    ],
+    "look_from": [
+     -1.0,
+     3.0,
+     1.6
+    ],
+    "look_to": [
+     4.0,
+     2.6,
+     1.9
+    ],
+    "lens": 35,
+    "focus": "mia"
+   }
+  },
+  {
+   "id": 5,
+   "set": "interior",
+   "time": "day",
+   "mood": "tension",
+   "sfx": [
+    "hit"
+   ],
+   "line": "Then the landlord came. Fifty coins by Friday, or we're out.",
+   "banner": "RENT: 50 COINS. FRIDAY.",
+   "actors": [
+    {
+     "who": "landlord",
+     "pos": [
+      -2.0,
+      1.0
+     ],
+     "face": 35,
+     "anim": [
+      [
+       "point",
+       0.05,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "angry"
+      ]
+     ]
+    },
+    {
+     "who": "mom",
+     "pos": [
+      1.0,
+      1.6
+     ],
+     "face": -20,
+     "anim": [
+      [
+       "sad",
+       0.1,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "sad"
+      ]
+     ]
+    },
+    {
+     "who": "mia",
+     "pos": [
+      2.6,
+      0.6
+     ],
+     "face": -35,
+     "anim": [
+      [
+       "shock",
+       0.15,
+       1
+      ],
+      [
+       "expr",
+       0.15,
+       "shocked"
+      ]
+     ]
+    }
+   ],
+   "camera": {
+    "from": [
+     0.0,
+     -8.0,
+     3.4
+    ],
+    "to": [
+     0.0,
+     -6.2,
+     3.0
+    ],
+    "look_from": [
+     0,
+     1,
+     2.2
+    ],
+    "look_to": [
+     0,
+     1,
+     2.3
+    ],
+    "lens": 32,
+    "focus": "landlord"
+   }
+  },
+  {
+   "id": 6,
+   "set": "street",
+   "time": "dawn",
+   "mood": "tension",
+   "sfx": [
+    "knock"
+   ],
+   "line": "Friday morning, there was a knock. I opened the door, and the whole street was standing outside.",
+   "actors": [
+    {
+     "who": "mia",
+     "pos": [
+      0.0,
+      7.3
+     ],
+     "to": [
+      0.0,
+      5.4
+     ],
+     "face": 0,
+     "anim": [
+      [
+       "walk",
+       0.25,
+       0.5
+      ],
+      [
+       "idle",
+       0.5,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "neutral"
+      ],
+      [
+       "expr",
+       0.55,
+       "shocked"
+      ]
+     ],
+     "counter": [
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "who": "granny",
+     "pos": [
+      -3.0,
+      2.2
+     ],
+     "face": 160,
+     "anim": [
+      [
+       "idle",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ]
+    },
+    {
+     "who": "leo",
+     "pos": [
+      -1.0,
+      1.8
+     ],
+     "face": 180,
+     "anim": [
+      [
+       "idle",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ]
+    },
+    {
+     "who": "kid2",
+     "pos": [
+      1.2,
+      2.0
+     ],
+     "face": 185,
+     "anim": [
+      [
+       "idle",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ]
+    },
+    {
+     "who": "man2",
+     "pos": [
+      3.2,
+      2.4
+     ],
+     "face": 200,
+     "anim": [
+      [
+       "idle",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ]
+    }
+   ],
+   "camera": {
+    "from": [
+     0.0,
+     -3.0,
+     2.4
+    ],
+    "to": [
+     0.0,
+     -1.0,
+     4.5
+    ],
+    "look_from": [
+     0,
+     7,
+     2.6
+    ],
+    "look_to": [
+     0,
+     4,
+     1.8
+    ],
+    "lens": 30,
+    "focus": "mia"
+   }
+  },
+  {
+   "id": 7,
+   "set": "street",
+   "time": "dawn",
+   "mood": "triumph",
+   "sfx": [
+    "coins"
+   ],
+   "line": "They had seen me. Every single time. One by one, they gave me a coin. Four hundred and twelve.",
+   "actors": [
+    {
+     "who": "mia",
+     "pos": [
+      0.0,
+      5.4
+     ],
+     "face": 0,
+     "anim": [
+      [
+       "idle",
+       0,
+       0.55
+      ],
+      [
+       "cheer",
+       0.75,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "shocked"
+      ],
+      [
+       "expr",
+       0.5,
+       "happy"
+      ]
+     ],
+     "counter": [
+      [
+       0,
+       0
+      ],
+      [
+       0.25,
+       1
+      ],
+      [
+       0.35,
+       2
+      ],
+      [
+       0.45,
+       3
+      ],
+      [
+       0.55,
+       4
+      ],
+      [
+       0.62,
+       60
+      ],
+      [
+       0.68,
+       180
+      ],
+      [
+       0.74,
+       320
+      ],
+      [
+       0.8,
+       412
+      ]
+     ]
+    },
+    {
+     "who": "granny",
+     "pos": [
+      -3.0,
+      2.2
+     ],
+     "face": 160,
+     "anim": [
+      [
+       "give",
+       0.2,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ]
+    },
+    {
+     "who": "leo",
+     "pos": [
+      -1.0,
+      1.8
+     ],
+     "face": 180,
+     "anim": [
+      [
+       "give",
+       0.3,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ]
+    },
+    {
+     "who": "kid2",
+     "pos": [
+      1.2,
+      2.0
+     ],
+     "face": 185,
+     "anim": [
+      [
+       "give",
+       0.4,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ]
+    },
+    {
+     "who": "man2",
+     "pos": [
+      3.2,
+      2.4
+     ],
+     "face": 200,
+     "anim": [
+      [
+       "give",
+       0.5,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ]
+    }
+   ],
+   "coin_flights": [
+    [
+     "granny",
+     "mia",
+     0.22
+    ],
+    [
+     "leo",
+     "mia",
+     0.32
+    ],
+    [
+     "kid2",
+     "mia",
+     0.42
+    ],
+    [
+     "man2",
+     "mia",
+     0.52
+    ],
+    [
+     "crowd",
+     "mia",
+     0.6
+    ]
+   ],
+   "camera": {
+    "from": [
+     -4.0,
+     -4.5,
+     3.2
+    ],
+    "to": [
+     3.5,
+     -4.5,
+     3.6
+    ],
+    "look_from": [
+     0,
+     4,
+     2.4
+    ],
+    "look_to": [
+     0,
+     4.5,
+     2.8
+    ],
+    "lens": 30,
+    "focus": "mia"
+   }
+  },
+  {
+   "id": 8,
+   "set": "street",
+   "time": "dawn",
+   "mood": "reveal",
+   "sfx": [
+    "hit"
+   ],
+   "line": "Then the richest man in town stepped forward. Nine hundred coins over his head. And he looked right at me.",
+   "actors": [
+    {
+     "who": "gold",
+     "pos": [
+      5.5,
+      1.0
+     ],
+     "to": [
+      2.0,
+      2.6
+     ],
+     "face": 135,
+     "anim": [
+      [
+       "walk",
+       0.0,
+       0.55
+      ],
+      [
+       "idle",
+       0.55,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "neutral"
+      ]
+     ],
+     "counter": [
+      [
+       0,
+       900
+      ]
+     ]
+    },
+    {
+     "who": "mia",
+     "pos": [
+      0.0,
+      5.4
+     ],
+     "face": 20,
+     "anim": [
+      [
+       "idle",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ],
+      [
+       "expr",
+       0.5,
+       "shocked"
+      ]
+     ],
+     "counter": [
+      [
+       0,
+       412
+      ]
+     ]
+    },
+    {
+     "who": "leo",
+     "pos": [
+      -1.2,
+      1.8
+     ],
+     "face": 120,
+     "anim": [
+      [
+       "idle",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "shocked"
+      ]
+     ]
+    },
+    {
+     "who": "granny",
+     "pos": [
+      -3.0,
+      2.2
+     ],
+     "face": 110,
+     "anim": [
+      [
+       "idle",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "shocked"
+      ]
+     ]
+    }
+   ],
+   "camera": {
+    "from": [
+     6.5,
+     -5.5,
+     2.4
+    ],
+    "to": [
+     4.2,
+     -2.5,
+     2.8
+    ],
+    "look_from": [
+     4.5,
+     1.5,
+     2.6
+    ],
+    "look_to": [
+     1.8,
+     3.0,
+     2.7
+    ],
+    "lens": 40,
+    "focus": "gold"
+   }
+  },
+  {
+   "id": 9,
+   "set": "street",
+   "time": "dawn",
+   "mood": "reveal",
+   "sfx": [],
+   "speaker": "gold",
+   "line": "Every one of these coins was for something she did. I just took the credit.",
+   "actors": [
+    {
+     "who": "gold",
+     "pos": [
+      2.0,
+      2.6
+     ],
+     "face": 215,
+     "anim": [
+      [
+       "talk",
+       0.05,
+       0.95
+      ],
+      [
+       "expr",
+       0,
+       "sad"
+      ]
+     ],
+     "counter": [
+      [
+       0,
+       900
+      ]
+     ]
+    },
+    {
+     "who": "mia",
+     "pos": [
+      0.0,
+      5.4
+     ],
+     "face": 35,
+     "anim": [
+      [
+       "idle",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "shocked"
+      ]
+     ]
+    }
+   ],
+   "camera": {
+    "from": [
+     1.45,
+     5.9,
+     3.35
+    ],
+    "to": [
+     1.35,
+     5.45,
+     3.3
+    ],
+    "look_from": [
+     2.0,
+     2.6,
+     2.85
+    ],
+    "look_to": [
+     2.0,
+     2.6,
+     2.9
+    ],
+    "lens": 26,
+    "focus": "gold"
+   }
+  },
+  {
+   "id": 10,
+   "set": "street",
+   "time": "dawn",
+   "mood": "triumph",
+   "sfx": [
+    "magic"
+   ],
+   "line": "Now I'm the richest kid in Maplewick. But I still help in secret. Because somebody is always watching. Should I tell you who?",
+   "banner": "PART 2?",
+   "banner_at": 0.82,
+   "actors": [
+    {
+     "who": "mia",
+     "pos": [
+      0.0,
+      5.4
+     ],
+     "face": 25,
+     "anim": [
+      [
+       "cheer",
+       0.15,
+       0.5
+      ],
+      [
+       "idle",
+       0.5,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ],
+      [
+       "expr",
+       0.72,
+       "smirk"
+      ]
+     ],
+     "counter": [
+      [
+       0,
+       412
+      ],
+      [
+       0.12,
+       600
+      ],
+      [
+       0.18,
+       900
+      ],
+      [
+       0.24,
+       1312
+      ]
+     ]
+    },
+    {
+     "who": "gold",
+     "pos": [
+      2.0,
+      2.6
+     ],
+     "face": 215,
+     "anim": [
+      [
+       "idle",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ],
+     "counter": [
+      [
+       0,
+       900
+      ],
+      [
+       0.12,
+       600
+      ],
+      [
+       0.18,
+       300
+      ],
+      [
+       0.24,
+       0
+      ]
+     ]
+    },
+    {
+     "who": "leo",
+     "pos": [
+      -1.2,
+      1.8
+     ],
+     "face": 160,
+     "anim": [
+      [
+       "cheer",
+       0.2,
+       0.6
+      ],
+      [
+       "idle",
+       0.6,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ]
+    },
+    {
+     "who": "granny",
+     "pos": [
+      -3.0,
+      2.2
+     ],
+     "face": 150,
+     "anim": [
+      [
+       "idle",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ]
+    }
+   ],
+   "coin_flights": [
+    [
+     "gold",
+     "mia",
+     0.05
+    ],
+    [
+     "gold",
+     "mia",
+     0.1
+    ],
+    [
+     "gold",
+     "mia",
+     0.15
+    ]
+   ],
+   "camera": {
+    "from": [
+     0.0,
+     -3.5,
+     3.0
+    ],
+    "to": [
+     0.0,
+     1.6,
+     3.2
+    ],
+    "look_from": [
+     0.8,
+     4.0,
+     2.4
+    ],
+    "look_to": [
+     0.0,
+     5.4,
+     3.1
+    ],
+    "lens": 38,
+    "focus": "mia"
+   }
+  }
+ ],
+ "thumbnail": {
+  "text": "WHO STOLE THEM?",
+  "shot": 1,
+  "note": "Mia sad close-up with 0 counter, Mr. Gold smirking behind with 900"
+ }
+}
