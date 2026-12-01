@@ -57,12 +57,30 @@ def main(story_path):
     from PIL import ImageEnhance
     img = ImageEnhance.Color(img).enhance(1.25)
     img = ImageEnhance.Contrast(img).enhance(1.08)
-    # big text: two lines max, white + yellow, heavy outline, at the top third
     text = th.get("text", "")
+    base = img.copy()
+    draw_text(img, text, 150)
+    os.makedirs(os.path.join(ROOT, "output"), exist_ok=True)
+    tall = os.path.join(ROOT, "output", story["slug"] + "_thumb.png")
+    img.save(tall)
+    # 16:9 version: crop a band centred on the characters' faces, then re-draw the text for that shape
+    ys = [track["heads"][a["who"]][fidx][1] for a in shot["actors"]
+          if a["who"] in track["heads"] and track["heads"][a["who"]][fidx][2] > 0]
+    cy = (sum(ys) / len(ys) * H) if ys else H * 0.45
+    bh = int(W * 9 / 16)
+    top = int(max(0, min(H - bh, cy - bh * 0.12)))  # head tops -> faces sit mid-band
+    wide = base.crop((0, top, W, top + bh)).resize((1280, 720), Image.LANCZOS)
+    draw_text(wide, text, 120, top_frac=0.06)
+    wide.save(os.path.join(ROOT, "output", story["slug"] + "_thumb_wide.jpg"), quality=92)
+    print("OK", tall)
+
+
+def draw_text(img, text, size, top_frac=0.08):
+    """Big two-line thumbnail text: white + yellow last line, heavy outline and soft shadow."""
+    W, H = img.size
     d = ImageDraw.Draw(img)
-    size = 150
     f = overlay.font(size)
-    while d.textlength(max(text.split(" "), key=len), font=f) > W - 80 and size > 80:
+    while d.textlength(max(text.split(" "), key=len), font=f) > W - 80 and size > 60:
         size -= 6
         f = overlay.font(size)
     words, lines, cur = text.split(), [], ""
@@ -74,25 +92,20 @@ def main(story_path):
             lines.append(cur)
             cur = w
     lines.append(cur)
-    y = int(H * 0.08)
+    y = int(H * top_frac)
+    sw = max(8, size // 11)
     shadow = Image.new("RGBA", img.size, (0, 0, 0, 0))
     sd = ImageDraw.Draw(shadow)
     for i, line in enumerate(lines):
         tw = d.textlength(line, font=f)
         sd.text(((W - tw) / 2 + 8, y + i * (size + 20) + 12), line, font=f, fill=(0, 0, 0, 160))
-    img.paste(shadow.filter(ImageFilter.GaussianBlur(6)), (0, 0), shadow.filter(ImageFilter.GaussianBlur(6)))
+    blur = shadow.filter(ImageFilter.GaussianBlur(6))
+    img.paste(blur, (0, 0), blur)
     d = ImageDraw.Draw(img)
     for i, line in enumerate(lines):
         tw = d.textlength(line, font=f)
         col = (255, 214, 10) if i == len(lines) - 1 else (255, 255, 255)
-        d.text(((W - tw) / 2, y + i * (size + 20)), line, font=f, fill=col, stroke_width=14, stroke_fill=(10, 10, 16))
-    os.makedirs(os.path.join(ROOT, "output"), exist_ok=True)
-    tall = os.path.join(ROOT, "output", story["slug"] + "_thumb.png")
-    img.save(tall)
-    # 16:9 version (centre crop around the upper-middle, text re-flowed)
-    wide = img.crop((0, int(H * 0.05), W, int(H * 0.05) + int(W * 9 / 16))).resize((1280, 720), Image.LANCZOS)
-    wide.save(os.path.join(ROOT, "output", story["slug"] + "_thumb_wide.jpg"), quality=92)
-    print("OK", tall)
+        d.text(((W - tw) / 2, y + i * (size + 20)), line, font=f, fill=col, stroke_width=sw, stroke_fill=(10, 10, 16))
 
 
 if __name__ == "__main__":
