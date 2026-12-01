@@ -1,14 +1,15 @@
-"""Upload a rendered Short to YouTube with the official Data API (resumable upload).
+"""Upload a finished Short to YouTube (official Data API, resumable upload) and schedule it.
 
-usage: python3 engine/upload.py stories/<slug>/story.json output/<slug>.mp4 [--dry-run]
+usage:
+  python3 engine/upload.py stories/<slug>/story3d.json output/<slug>.mp4 [--publish-at 2026-12-02T19:00:00Z] [--dry-run]
+  python3 engine/upload.py --next-slot          # print the next free posting slot (UTC) honoring max_per_day
 
-Reads three environment variables (set them in the cloud environment's settings, never in git):
-  YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN
-
-Enforces config.json "max_per_day" using posts.jsonl, so a run can never exceed the daily limit.
+Needs env vars YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN (set in the cloud environment, never in git).
+Safety: never uploads the same slug twice; never schedules more than config.max_per_day on one UTC day.
 """
 import argparse
 import datetime as dt
+import io
 import json
 import os
 import sys
@@ -18,6 +19,7 @@ import requests
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONFIG = json.load(open(os.path.join(ROOT, "config.json")))
 LOG = os.path.join(ROOT, "posts.jsonl")
+API = "https://www.googleapis.com"
 
 
 def posts():
@@ -26,9 +28,24 @@ def posts():
     return [json.loads(l) for l in open(LOG) if l.strip()]
 
 
-def uploaded_today():
-    today = dt.datetime.now(dt.timezone.utc).date().isoformat()
-    return [p for p in posts() if p.get("date", "").startswith(today) and p.get("video_id")]
+def next_slot(now=None):
+    now = now or dt.datetime.now(dt.timezone.utc)
+    taken = {}
+    for p in posts():
+        day = (p.get("publish_at") or p.get("date", ""))[:10]
+        taken[day] = taken.get(day, 0) + 1
+    limit = int(CONFIG.get("max_per_day", 2))
+    for d in range(0, 30):
+        day = (now + dt.timedelta(days=d)).date()
+        if taken.get(day.isoformat(), 0) >= limit:
+            continue
+        used = sorted(p.get("publish_at", "") for p in posts() if (p.get("publish_at") or "")[:10] == day.isoformat())
+        for h in CONFIG.get("slots_utc", [19, 23]):
+            t = dt.datetime(day.year, day.month, day.day, h, 0, tzinfo=dt.timezone.utc)
+            iso = t.strftime("%Y-%m-%dT%H:%M:%SZ")
+            if t > now + dt.timedelta(minutes=20) and iso not in used:
+                return iso
+    return None
 
 
 def access_token():
@@ -36,83 +53,89 @@ def access_token():
     if missing:
         sys.exit(f"NOT CONNECTED: missing environment variables {', '.join(missing)}")
     r = requests.post("https://oauth2.googleapis.com/token", data={
-        "client_id": os.environ["YT_CLIENT_ID"],
-        "client_secret": os.environ["YT_CLIENT_SECRET"],
-        "refresh_token": os.environ["YT_REFRESH_TOKEN"],
-        "grant_type": "refresh_token",
-    }, timeout=30)
+        "client_id": os.environ["YT_CLIENT_ID"], "client_secret": os.environ["YT_CLIENT_SECRET"],
+        "refresh_token": os.environ["YT_REFRESH_TOKEN"], "grant_type": "refresh_token"}, timeout=30)
     if r.status_code != 200:
         sys.exit(f"AUTH FAILED {r.status_code}: {r.text[:300]}")
     return r.json()["access_token"]
 
 
-def upload(story, video_path, dry_run=False):
-    done = uploaded_today()
-    limit = int(CONFIG.get("max_per_day", 4))
-    if len(done) >= limit:
-        sys.exit(f"DAILY LIMIT: {len(done)}/{limit} already uploaded today (UTC). Skipping.")
+def set_thumbnail(tok, video_id, slug):
+    from PIL import Image
+    src = os.path.join(ROOT, "output", slug + "_thumb.png")
+    if not os.path.exists(src):
+        return "no thumbnail file"
+    im = Image.open(src).convert("RGB")
+    buf = io.BytesIO()
+    q = 90
+    while True:
+        buf.seek(0)
+        buf.truncate()
+        im.save(buf, "JPEG", quality=q)
+        if buf.tell() < 1_900_000 or q < 50:
+            break
+        q -= 8
+    r = requests.post(f"{API}/upload/youtube/v3/thumbnails/set?videoId={video_id}",
+                      headers={"Authorization": f"Bearer {tok}", "Content-Type": "image/jpeg"},
+                      data=buf.getvalue(), timeout=120)
+    return "ok" if r.status_code == 200 else f"thumbnail {r.status_code}: {r.text[:200]}"
+
+
+def upload(story, video_path, publish_at=None, dry_run=False):
     if any(p.get("slug") == story["slug"] and p.get("video_id") for p in posts()):
         sys.exit(f"ALREADY UPLOADED: {story['slug']}")
-
-    title = story["title"][:100]
+    publish_at = publish_at or next_slot()
+    if not publish_at:
+        sys.exit("NO FREE SLOT in the next 30 days")
+    day = publish_at[:10]
+    limit = int(CONFIG.get("max_per_day", 2))
+    if sum(1 for p in posts() if (p.get("publish_at") or "")[:10] == day) >= limit:
+        sys.exit(f"DAILY LIMIT: {day} already has {limit} videos scheduled")
     body = {
-        "snippet": {
-            "title": title,
-            "description": story.get("description", "")[:4900],
-            "tags": story.get("tags", [])[:15],
-            "categoryId": str(CONFIG.get("category_id", "24")),
-            "defaultLanguage": "en",
-            "defaultAudioLanguage": "en",
-        },
-        "status": {
-            "privacyStatus": CONFIG.get("privacy", "public"),
-            "selfDeclaredMadeForKids": bool(CONFIG.get("made_for_kids", False)),
-            "embeddable": True,
-        },
+        "snippet": {"title": story["title"][:100], "description": story.get("description", "")[:4900],
+                    "tags": story.get("tags", [])[:15], "categoryId": str(CONFIG.get("category_id", "24")),
+                    "defaultLanguage": "en", "defaultAudioLanguage": "en"},
+        "status": {"privacyStatus": "private", "publishAt": publish_at,
+                   "selfDeclaredMadeForKids": bool(CONFIG.get("made_for_kids", False)),
+                   "containsSyntheticMedia": False, "embeddable": True},
     }
     if dry_run:
         print(json.dumps(body, indent=2))
-        print(f"DRY RUN ok ({len(done)}/{limit} today)")
+        print("DRY RUN ok, would publish at", publish_at)
         return None
-
     tok = access_token()
     size = os.path.getsize(video_path)
-    init = requests.post(
-        "https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
-        headers={"Authorization": f"Bearer {tok}", "Content-Type": "application/json; charset=UTF-8",
-                 "X-Upload-Content-Type": "video/mp4", "X-Upload-Content-Length": str(size)},
-        data=json.dumps(body), timeout=60)
+    init = requests.post(f"{API}/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
+                         headers={"Authorization": f"Bearer {tok}", "Content-Type": "application/json; charset=UTF-8",
+                                  "X-Upload-Content-Type": "video/mp4", "X-Upload-Content-Length": str(size)},
+                         data=json.dumps(body), timeout=60)
     if init.status_code != 200:
         sys.exit(f"UPLOAD INIT FAILED {init.status_code}: {init.text[:500]}")
-    url = init.headers["Location"]
     with open(video_path, "rb") as fh:
-        r = requests.put(url, headers={"Authorization": f"Bearer {tok}", "Content-Type": "video/mp4"},
-                         data=fh, timeout=900)
+        r = requests.put(init.headers["Location"], headers={"Authorization": f"Bearer {tok}",
+                                                            "Content-Type": "video/mp4"}, data=fh, timeout=1800)
     if r.status_code not in (200, 201):
         sys.exit(f"UPLOAD FAILED {r.status_code}: {r.text[:500]}")
     v = r.json()
-    rec = {
-        "date": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
-        "slug": story["slug"],
-        "title": title,
-        "video_id": v["id"],
-        "url": f"https://youtube.com/shorts/{v['id']}",
-        "privacy": v.get("status", {}).get("privacyStatus"),
-        "upload_status": v.get("status", {}).get("uploadStatus"),
-    }
+    thumb = set_thumbnail(tok, v["id"], story["slug"])
+    rec = {"date": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), "slug": story["slug"],
+           "title": body["snippet"]["title"], "video_id": v["id"], "url": f"https://youtube.com/shorts/{v['id']}",
+           "publish_at": publish_at, "privacy": v.get("status", {}).get("privacyStatus"), "thumbnail": thumb}
     with open(LOG, "a") as fh:
         fh.write(json.dumps(rec) + "\n")
     print("UPLOADED " + json.dumps(rec))
-    if rec["privacy"] != CONFIG.get("privacy", "public"):
-        print("NOTE: YouTube set this video to", rec["privacy"],
-              "- the API project is probably still unaudited (uploads are locked to private until it passes).")
     return rec
 
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("story")
-    ap.add_argument("video")
+    ap.add_argument("story", nargs="?")
+    ap.add_argument("video", nargs="?")
+    ap.add_argument("--publish-at")
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--next-slot", action="store_true")
     a = ap.parse_args()
-    upload(json.load(open(a.story)), a.video, a.dry_run)
+    if a.next_slot:
+        print(next_slot())
+    else:
+        upload(json.load(open(a.story)), a.video, a.publish_at, a.dry_run)

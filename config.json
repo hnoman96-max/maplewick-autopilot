@@ -1,8 +1,13 @@
 {
   "channel": "Maplewick Stories",
-  "max_per_day": 4,
+  "max_per_day": 2,
   "privacy": "public",
   "made_for_kids": false,
   "category_id": "24",
-  "voice": "en_US-ryan-high"
+  "slots_utc": [
+    19,
+    23
+  ],
+  "tracker": "https://claude.ai/artifact/AFJSukuDE6beaJWFPGdz7s",
+  "pipeline": "3d"
 }

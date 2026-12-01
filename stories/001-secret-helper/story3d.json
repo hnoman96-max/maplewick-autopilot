@@ -1369,6 +1369,84 @@
  "thumbnail": {
   "text": "WHO STOLE THEM?",
   "shot": 1,
-  "note": "Mia sad close-up with 0 counter, Mr. Gold smirking behind with 900"
+  "frame": 0.95,
+  "actors": [
+   {
+    "who": "mia",
+    "pos": [
+     0.7,
+     2.4
+    ],
+    "face": -12,
+    "anim": [
+     [
+      "sad",
+      0,
+      1
+     ],
+     [
+      "expr",
+      0,
+      "sad"
+     ]
+    ],
+    "counter": [
+     [
+      0,
+      0
+     ]
+    ]
+   },
+   {
+    "who": "gold",
+    "pos": [
+     -1.5,
+     4.6
+    ],
+    "face": 18,
+    "anim": [
+     [
+      "idle",
+      0,
+      1
+     ],
+     [
+      "expr",
+      0,
+      "smirk"
+     ]
+    ],
+    "counter": [
+     [
+      0,
+      900
+     ]
+    ]
+   }
+  ],
+  "camera": {
+   "from": [
+    1.1,
+    -2.6,
+    3.1
+   ],
+   "to": [
+    1.0,
+    -2.5,
+    3.1
+   ],
+   "look_from": [
+    0.0,
+    3.2,
+    2.55
+   ],
+   "look_to": [
+    0.0,
+    3.2,
+    2.55
+   ],
+   "lens": 30,
+   "focus": "none"
+  }
  }
 }

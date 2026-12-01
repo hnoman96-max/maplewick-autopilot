@@ -3,3 +3,5 @@ voices/
 __pycache__/
 *.wav
 .env
+work/
+cache/

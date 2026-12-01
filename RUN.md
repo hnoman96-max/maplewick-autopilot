@@ -1,47 +1,75 @@
-# Autopilot run: one new Short for Maplewick Stories
+# Autopilot run: produce and schedule ONE 3D "In this town" Short
 
-Each scheduled session follows these steps exactly, then stops.
+Each scheduled session runs these steps in order, then stops. A run takes about 5–6 hours
+(the 3D render is CPU-only). Two runs a day produce two videos a day.
+
+Tracker page: see `config.json` → `tracker`. Update it with the `ArtifactData` tool at every
+step marked **[tracker]** (collection `episodes`, doc id = slug; doc `status/autopilot` → append
+to `events`, keep the last 40).
+
+## 0. Guard rails
+- Never upload anything until `APPROVED` exists in the repo root (the owner approved the sample).
+- Never schedule more than `max_per_day` videos on one UTC day (`engine/upload.py` enforces this).
+- Never re-upload a slug that is in `posts.jsonl`.
+- Never put secrets in git, chat, or the tracker.
 
 ## 1. Setup
 ```bash
 bash setup.sh
 ```
 
-## 2. Check the daily limit
-Count the lines in `posts.jsonl` dated today (UTC). If there are already `max_per_day` (see
-`config.json`), report "daily limit reached" and stop.
+## 2. Learn from what's live
+If `posts.jsonl` has uploads and the YouTube keys exist: `python3 engine/stats.py`.
+Update each live episode's `views` in the tracker **[tracker]**. Note which rules, moods and hooks
+have the highest `views_per_hour`; lean the next story toward them.
 
-## 3. Write a NEW story
-- Read `STORY_GUIDE.md` and `~/.claude/youtube/voice.md` (fall back to `VOICE.md` in this repo).
-- Read every `stories/*/story.json` title and premise. **Never repeat a town rule**, and vary the
-  setting, mood and main character.
-- If a past video's `posts.jsonl` entry ends in "Part 2?" and no part 2 exists yet, you MAY write
-  that part 2 instead (at most one in three videos).
-- Score 5 hook lines with `python3 ~/.claude/skills/yt-script/hookscore.py` if it is installed;
-  otherwise pick the hook that best names a weird rule and a personal stake.
-- Save it as `stories/NNN-short-slug/story.json` (NNN = next number).
+## 3. Pick or write the story
+- Use the lowest-numbered `stories/*/story3d.json` that is not in `posts.jsonl` and not rendered.
+- If fewer than 3 unrendered stories remain, write new ones first (keep the backlog at 3+):
+  - Read `STORY_GUIDE.md`, `VOICE.md`, and every existing story's hook and title.
+  - Use `/yt-script`: write 5 hooks in the shape "In this town, <rule>. <number>. So why <stakes>?",
+    score them with `python3 ~/.claude/skills/yt-script/hookscore.py`, keep one that scores 60+.
+  - Use `/yt-package`: 3+ title/thumbnail pairs through `title.py`, keep one that scores 95+.
+  - Structure: hook → rule shown → exception (me) → problem with a deadline → twist → payoff →
+    one-line ending question. 7–10 shots, 140–180 words, at least one line by another character.
+  - Use only supported sets/times/actions/props/camera presets (see `engine3d/build.py`).
+  - `python3 engine/dupcheck.py stories/<slug>/story3d.json` must print `OK unique`.
+- **[tracker]** set the episode to `scripted` (title, hook_score, thumb_text).
 
-## 4. Render and check
+## 4. Voice + preview stills (quality gate 1)
 ```bash
-python3 engine/render.py stories/NNN-slug/story.json --preview
+python3 engine3d/make3d.py stories/<slug>/story3d.json --stage voice
+python3 engine3d/make3d.py stories/<slug>/story3d.json --stage stills
 ```
-Open 2-3 `output/preview_*.png` files and look at them. Fix overlapping characters, captions
-that are cut off, or a story longer than 58 seconds, then render again.
+Look at the 3 stills of EVERY shot. Fix and re-run that shot if: a face is hidden or seen from
+behind when it matters, the camera is inside an object, someone is cut off, the frame is too
+dark, or characters overlap. Total length should be 45–75 s.
 
-## 5. Upload
+## 5. Render (resumable) **[tracker]** status `rendering`, update `progress` every ~30 min
 ```bash
-python3 engine/upload.py stories/NNN-slug/story.json output/NNN-slug.mp4
+python3 engine3d/make3d.py stories/<slug>/story3d.json --stage render   # run in background; re-run if stopped
+python3 engine3d/thumb.py stories/<slug>/story3d.json
+python3 engine3d/make3d.py stories/<slug>/story3d.json --stage final
 ```
-If it prints NOT CONNECTED or AUTH FAILED, do not retry. Commit the story anyway, and report the
-exact message.
 
-## 6. Save history
+## 6. Final QA (quality gate 2)
+- Pull ~12 frames across the MP4 with ffmpeg and look at them: subtitles readable and not
+  overlapping faces, counters correct, no black or broken frames.
+- `ffmpeg -i output/<slug>.mp4 -af ebur128 -f null -` → integrated loudness between -16 and -13 LUFS.
+- Duration matches the narration. If anything fails, fix and re-render only the affected shot.
+**[tracker]** status `ready`, duration.
+
+## 7. Upload and schedule (only if `APPROVED` exists)
 ```bash
-git add stories posts.jsonl && git commit -m "Short NNN: <title>" && git push
+python3 engine/upload.py stories/<slug>/story3d.json output/<slug>.mp4
 ```
-Never commit `output/`, `voices/` or any secret.
+It picks the next free slot (19:00 / 23:00 UTC) and attaches the thumbnail.
+If it prints NOT CONNECTED / AUTH FAILED: leave the episode `ready`, log the message in the
+tracker, and stop. **[tracker]** status `scheduled`, scheduled_for, video_url.
+After the publish time passes, later runs move it to `live`.
 
-## 7. Update the status page
-If the `ArtifactData` tool is available and `STATUS_ARTIFACT` is set in `config.json`, add a row
-to the `posts` collection: `{slug, title, url, privacy, posted_at, status}` (status = "posted",
-"limit", or "failed: <reason>").
+## 8. Save
+```bash
+git add stories posts.jsonl stats.json && git commit -m "Short <slug>" && git push
+```
+Never commit `output/`, `work/`, `voices/`, `cache/`.

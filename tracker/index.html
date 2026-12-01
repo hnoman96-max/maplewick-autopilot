@@ -1,0 +1,195 @@
+<title>Maplewick Studio</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a production tracker for one person running a YouTube Shorts channel
+   IDEA the town itself: episodes travel down Maplewick's main street, house to house, from script to live
+   PICTURE a street-shaped pipeline: five stations (Scripted, Rendering, Ready, Scheduled, Live) with episode cards parked at each
+   COLOUR sky blue ground band, grass green and coin gold as working colours, coral for problems; white below
+   TYPE Fredoka (blocky-friendly display) + Inter
+   LAYOUT laptop: title + figures across the sky band, the street board full width beneath, then schedule | setup in two columns, log last; phone: stacked, board scrolls sideways */
+:root{color-scheme:light dark;
+--sky:light-dark(#2f8ff0,#123a6b);--sky2:light-dark(#7cc0ff,#1c4f8c);
+--bg:light-dark(#ffffff,#0f1726);--card:light-dark(#ffffff,#162236);--line:light-dark(#dfe6ef,#26344d);
+--ink:light-dark(#0f1a2b,#eaf1fb);--mute:light-dark(#5b6b80,#9fb0c6);
+--grass:light-dark(#3f8f3a,#5fbf55);--gold:#f5b700;--goldink:light-dark(#8a5a00,#ffd45c);--coral:light-dark(#d64545,#ff7b7b);
+--road:light-dark(#3a3f4a,#0a0f18)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fredoka,Inter,sans-serif;letter-spacing:-.01em;margin:0}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(22px,3vw,40px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.sky{background:linear-gradient(180deg,var(--sky),var(--sky2));color:#fff;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 28px);padding-bottom:0}
+.top{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px;align-items:end}
+h1{font-size:clamp(34px,5vw,50px);font-weight:700;line-height:1.05}
+.sub{opacity:.92;margin:8px 0 0;max-width:52ch}
+.pill{display:inline-flex;gap:8px;align-items:center;background:rgba(0,0,0,.22);border-radius:999px;padding:6px 14px;font-weight:600;margin-top:14px}
+.dot{width:10px;height:10px;border-radius:50%;background:#ffd45c;box-shadow:0 0 0 3px rgba(255,212,92,.35)}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(7.5em,1fr));gap:10px}
+.fig{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);border-radius:14px;padding:10px 14px}
+.fig b{display:block;font:700 30px/1.1 Fredoka,sans-serif;font-variant-numeric:tabular-nums}
+.fig span{font-size:13px;opacity:.9}
+/* the street */
+.street{margin-top:26px;background:var(--grass);border-radius:18px 18px 0 0;padding:14px 14px 0;overflow-x:auto}
+.lanes{display:grid;grid-template-columns:repeat(5,minmax(200px,1fr));gap:12px;min-width:1040px}
+.station h3{color:#fff;font-size:17px;font-weight:600;display:flex;justify-content:space-between;align-items:center;padding:4px 4px 8px}
+.station h3 i{font-style:normal;background:rgba(0,0,0,.25);border-radius:999px;padding:0 9px;font:600 13px/22px Inter}
+.house{background:rgba(255,255,255,.16);border-radius:12px 12px 0 0;min-height:230px;padding:8px;display:flex;flex-direction:column;gap:8px}
+.ep{background:var(--card);color:var(--ink);border-radius:10px;padding:10px 12px;border:1px solid var(--line)}
+.ep .n{font:600 12px Inter;color:var(--mute)}
+.ep .t{font-weight:600;line-height:1.3;margin:2px 0 6px}
+.ep .meta{display:flex;flex-wrap:wrap;gap:6px;font-size:12px}
+.tag{border-radius:6px;padding:1px 7px;background:color-mix(in srgb,var(--gold) 22%,transparent);color:var(--goldink);font-weight:600;white-space:nowrap}
+.tag.g{background:color-mix(in srgb,var(--grass) 18%,transparent);color:var(--grass)}
+.tag.r{background:color-mix(in srgb,var(--coral) 18%,transparent);color:var(--coral)}
+.bar{height:6px;border-radius:3px;background:var(--line);margin-top:8px;overflow:hidden}
+.bar div{height:100%;background:var(--gold)}
+.ep a{color:var(--sky);font-weight:600;font-size:13px}
+.empty{color:rgba(255,255,255,.85);font-size:13px;padding:6px}
+.road{height:34px;background:var(--road);border-radius:0 0 18px 18px;background-image:repeating-linear-gradient(90deg,transparent 0 40px,#f1c40f 40px 80px,transparent 80px 120px);background-size:120px 4px;background-repeat:repeat-x;background-position:0 15px}
+/* lower sections */
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+h2{font-size:24px;font-weight:600;margin-bottom:12px}
+.slot{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.slot .when{font:600 15px Fredoka,sans-serif;white-space:nowrap;min-width:6.5em}
+.slot .what{color:var(--mute)}
+.slot .what b{color:var(--ink);font-weight:600}
+.check{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;padding:12px 0;border-bottom:1px solid var(--line)}
+.check input{width:22px;height:22px;accent-color:var(--grass);margin:2px 0 0}
+.check b{display:block}
+.check p{margin:4px 0 0;color:var(--mute);font-size:14px}
+.check.done b{text-decoration:line-through;color:var(--mute)}
+.log{list-style:none;margin:0;padding:0}
+.log li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;padding:8px 0;border-bottom:1px solid var(--line)}
+.log time{color:var(--mute);font-size:13px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.note{color:var(--mute);font-size:13px;margin-top:10px}
+.warn{color:var(--coral)}
+@media(max-width:820px){.top{grid-template-columns:1fr}.cols{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:no-preference){.bar div{transition:width .6s}}
+</style>
+
+<section class="band sky">
+ <div class="wrap">
+  <div class="top">
+   <div>
+    <h1>Maplewick Studio</h1>
+    <p class="sub">Every "In this town" Short, from script to live. Claude writes, renders, packages and uploads; this page is where you watch it happen.</p>
+    <div class="pill"><span class="dot" id="sdot"></span><span id="state">Connecting…</span></div>
+   </div>
+   <div class="figs" id="figs">
+    <div class="fig"><b id="f-backlog">–</b><span>scripted</span></div>
+    <div class="fig"><b id="f-ready">–</b><span>ready to post</span></div>
+    <div class="fig"><b id="f-live">–</b><span>live</span></div>
+    <div class="fig"><b id="f-rate">2</b><span>posts a day</span></div>
+   </div>
+  </div>
+  <div class="street">
+   <div class="lanes" id="lanes"></div>
+  </div>
+  <div class="road" aria-hidden="true"></div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap cols">
+  <div>
+   <h2>Posting schedule</h2>
+   <div id="slots"></div>
+   <p class="note" id="slotnote">Times are shown in your time zone. Uploads post at 2 pm and 6 pm US Eastern, when kids are out of school.</p>
+  </div>
+  <div>
+   <h2>What you need to connect</h2>
+   <div id="checks"></div>
+   <p class="note">Tick an item once it's done; the next scheduled run picks it up.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap">
+  <h2>Activity</h2>
+  <ul class="log" id="log"><li><time>–</time><span>Waiting for the first update…</span></li></ul>
+ </div>
+</section>
+
+<script>
+{
+const STATIONS=[["scripted","Scripted"],["rendering","Rendering"],["ready","Ready"],["scheduled","Scheduled"],["live","Live"]];
+const CHECKS=[
+ ["github","Private GitHub repo for the studio","Create an empty private repo named maplewick-autopilot on github.com, then add it to the maplewick-autopilot environment's Repositories in Claude settings."],
+ ["gcp","Google Cloud project with YouTube Data API","console.cloud.google.com → new project → enable \"YouTube Data API v3\" → OAuth consent screen (External, add yourself as test user, then Publish app) → Credentials → OAuth client ID (Desktop app)."],
+ ["token","YouTube sign-in token","Open developers.google.com/oauthplayground, use your own client ID and secret, authorize the youtube.upload and youtube.readonly scopes with the Maplewick Stories account, and copy the refresh token."],
+ ["env","Add the 3 keys to the environment","In Claude: environment menu → maplewick-autopilot → Edit → Environment variables: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN. Never paste them in chat."],
+ ["audit","Request the YouTube API audit","Until Google audits the project, API uploads stay private. Submit the YouTube API Services audit form so videos can go public automatically."],
+ ["kids","Decide \"made for kids\"","Your audience skews 8–15. If you set the channel as made for kids, comments turn off and ad rates drop. Claude uploads as not made for kids unless you say otherwise."],
+ ["approve","Approve the Episode 1 sample","Watch the sample video and tell Claude to go ahead. Nothing is uploaded before this."]];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let eps=[],status={},checks={},db=null;
+
+function fmtLocal(iso){try{return new Date(iso).toLocaleString([], {weekday:"short",hour:"numeric",minute:"2-digit"})}catch(e){return iso}}
+function renderBoard(){
+ const by={};STATIONS.forEach(([k])=>by[k]=[]);
+ eps.forEach(e=>{(by[e.status]||by.scripted).push(e)});
+ $("lanes").innerHTML=STATIONS.map(([k,label])=>{
+  const list=by[k].sort((a,b)=>(a.num||0)-(b.num||0));
+  const cards=list.map(e=>{
+   const score=e.hook_score?`<span class="tag">hook ${esc(e.hook_score)}</span>`:"";
+   const dur=e.duration?`<span class="tag g">${esc(Math.round(e.duration))}s</span>`:"";
+   const fail=e.error?`<span class="tag r">${esc(e.error)}</span>`:"";
+   const bar=k==="rendering"?`<div class="bar"><div style="width:${Math.max(2,Math.min(100,+e.progress||0))}%"></div></div><div class="n" style="margin-top:4px">${esc(Math.round(+e.progress||0))}% rendered</div>`:"";
+   const when=k==="scheduled"&&e.scheduled_for?`<div class="n" style="margin-top:6px">posts ${esc(fmtLocal(e.scheduled_for))}</div>`:"";
+   const link=e.video_url&&/^https:\/\//.test(e.video_url)?`<div style="margin-top:6px"><a href="${esc(e.video_url)}">Watch on YouTube</a>${e.views!=null?` · ${esc(Number(e.views).toLocaleString())} views`:""}</div>`:"";
+   return `<div class="ep"><div class="n">Episode ${esc(e.num)}</div><div class="t">${esc(e.title)}</div><div class="meta">${score}${dur}${fail}</div>${bar}${when}${link}</div>`;
+  }).join("")||`<div class="empty">Nothing here yet</div>`;
+  return `<div class="station"><h3>${label}<i>${list.length}</i></h3><div class="house">${cards}</div></div>`;
+ }).join("");
+ $("f-backlog").textContent=by.scripted.length+by.rendering.length;
+ $("f-ready").textContent=by.ready.length+by.scheduled.length;
+ $("f-live").textContent=by.live.length;
+}
+function renderSlots(){
+ const out=[];const now=new Date();
+ const queue=eps.filter(e=>e.status==="scheduled").sort((a,b)=>String(a.scheduled_for).localeCompare(String(b.scheduled_for)));
+ const ready=eps.filter(e=>["ready","rendering","scripted"].includes(e.status)).sort((a,b)=>(a.num||0)-(b.num||0));
+ let qi=0,ri=0;
+ for(let d=0;d<4&&out.length<6;d++){
+  for(const h of (status.slots_utc||[19,23])){
+   const t=new Date(Date.UTC(now.getUTCFullYear(),now.getUTCMonth(),now.getUTCDate()+d,h,0));
+   if(t<now)continue;
+   let e=queue[qi]&&new Date(queue[qi].scheduled_for)<=t?queue[qi++]:(ready[ri++]||null);
+   out.push([t,e]);if(out.length>=6)break;
+  }
+ }
+ const paused=status.paused||!status.connected;
+ $("slots").innerHTML=out.map(([t,e])=>`<div class="slot"><div class="when">${esc(t.toLocaleString([], {weekday:"short",hour:"numeric",minute:"2-digit"}))}</div><div class="what">${e?`<b>Ep ${esc(e.num)}</b> · ${esc(e.title)}`:"Next new story (Claude writes it)"}</div><div>${paused?'<span class="tag r">waiting on setup</span>':'<span class="tag g">on</span>'}</div></div>`).join("");
+}
+function renderChecks(){
+ $("checks").innerHTML=CHECKS.map(([id,t,p])=>{const done=!!checks[id];return `<label class="check${done?" done":""}"><input type="checkbox" data-id="${id}" ${done?"checked":""}><span><b>${esc(t)}</b><p>${esc(p)}</p></span></label>`}).join("");
+ $("checks").querySelectorAll("input").forEach(i=>i.addEventListener("change",async ev=>{
+  checks[ev.target.dataset.id]=ev.target.checked;renderChecks();
+  if(!db)return;try{await db.doc("setup/checklist").set({items:{...checks},updated_at:new Date().toISOString()})}catch(e){$("slotnote").textContent="Couldn't save that tick; it will reset on reload."}
+ }));
+}
+function renderStatus(){
+ $("state").textContent=status.state||"Autopilot is set up; waiting for your approval and YouTube connection";
+ $("sdot").style.background=status.connected&&!status.paused?"#7ee081":"#ffd45c";
+ $("f-rate").textContent=status.max_per_day_target||2;
+ const ev=(status.events||[]).slice(-40).reverse();
+ if(ev.length)$("log").innerHTML=ev.map(x=>`<li><time>${esc(fmtLocal(x.at))}</time><span>${esc(x.text)}</span></li>`).join("");
+ renderSlots();
+}
+renderBoard();renderChecks();renderStatus();
+(async()=>{
+ const timer=setTimeout(()=>{$("state").textContent="Can't reach the tracker data yet";},10000);
+ try{db=await window.claude?.use?.("db");}catch(e){db=null}
+ if(!db){clearTimeout(timer);$("state").textContent="Live data isn't available in this view";return}
+ db.collection("episodes").onSnapshot(s=>{clearTimeout(timer);eps=s.docs.map(d=>({id:d.id,...d.data()}));renderBoard();renderSlots()},()=>{});
+ db.doc("status/autopilot").onSnapshot(s=>{clearTimeout(timer);status=s.exists?s.data():{};renderStatus()},()=>{});
+ db.doc("setup/checklist").onSnapshot(s=>{checks=s.exists?{...(s.data().items||{})}:{};renderChecks()},()=>{});
+})();
+}
+</script>
