@@ -58,7 +58,7 @@ class Overlay:
             gs.append(cur)
         return gs
 
-    def subtitle(self, img, words, t, speaker=None):
+    def subtitle(self, img, words, t, speaker=None, y_frac=0.705):
         if not words:
             return
         gs = self.groups(words)
@@ -79,7 +79,7 @@ class Overlay:
         if total > self.W - 140:
             k = max(1, len(items) // 2)
             lines = [items[:k], items[k:]]
-        y = int(self.H * 0.705) - (len(lines) - 1) * 50
+        y = int(self.H * y_frac) - (len(lines) - 1) * 50
         layer = Image.new("RGBA", img.size, (0, 0, 0, 0))
         ld = ImageDraw.Draw(layer)
         for line in lines:
@@ -144,8 +144,9 @@ class Overlay:
         w = r * 2 + 12 * s + tw + pad * 2
         h = 64 * s
         x0, y0 = x - w / 2, y - h - 18
-        if y0 < 90 or x0 < -w or x0 > self.W:
+        if y0 < 90 or x < 0 or x > self.W:
             return
+        x0 = max(12, min(self.W - w - 12, x0))  # keep the badge fully on screen
         layer = Image.new("RGBA", img.size, (0, 0, 0, 0))
         ld = ImageDraw.Draw(layer)
         ld.rounded_rectangle([x0, y0, x0 + w, y0 + h], radius=h / 2, fill=(15, 18, 28, 190),

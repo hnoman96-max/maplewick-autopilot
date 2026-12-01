@@ -293,7 +293,9 @@ def composite(story, meta, work, out_mp4, res):
                 ov.banner(img, story["hook_text"], t)
             elif b and b != "hook" and u >= shot.get("banner_at", 0.0):
                 ov.banner(img, b, (u - shot.get("banner_at", 0.0)) * m["dur"])
-            ov.subtitle(img, m["words"], t, speaker=shot.get("speaker"))
+            # in face-filling close-ups the default caption height lands on the mouth: drop to the chest
+            yf = 0.83 if shot.get("camera", {}).get("preset") == "extreme_close" else 0.705
+            ov.subtitle(img, m["words"], t, speaker=shot.get("speaker"), y_frac=yf)
             if i > 0 and f < 6:  # quick dip to soften cuts
                 img = overlay.dip(img, f / 6)
             ff.stdin.write(img.tobytes())
