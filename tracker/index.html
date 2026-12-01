@@ -98,7 +98,7 @@ h2{font-size:24px;font-weight:600;margin-bottom:12px}
   <div>
    <h2>Posting schedule</h2>
    <div id="slots"></div>
-   <p class="note" id="slotnote">Times are shown in your time zone. Uploads post at 2 pm and 6 pm US Eastern, when kids are out of school.</p>
+   <p class="note" id="slotnote">Times are shown in your time zone. One video a day at 2 pm US Eastern for the first 14 days, then two a day (2 pm and 6 pm), so the channel ramps up gradually instead of all at once.</p>
   </div>
   <div>
    <h2>What you need to connect</h2>
@@ -124,7 +124,7 @@ const CHECKS=[
  ["token","YouTube sign-in token","Open developers.google.com/oauthplayground, use your own client ID and secret, authorize the youtube.upload and youtube.readonly scopes with the Maplewick Stories account, and copy the refresh token."],
  ["env","Add the 3 keys to the environment","In Claude: environment menu → maplewick-autopilot → Edit → Environment variables: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN. Never paste them in chat."],
  ["audit","Request the YouTube API audit","Until Google audits the project, API uploads stay private. Submit the YouTube API Services audit form so videos can go public automatically."],
- ["kids","Decide \"made for kids\"","Your audience skews 8–15. If you set the channel as made for kids, comments turn off and ad rates drop. Claude uploads as not made for kids unless you say otherwise."],
+ ["kids","Made for kids: on (already decided)","These are cartoon stories for an 8–15 audience, so every upload is marked made for kids. That keeps the channel compliant with YouTube and US child-privacy law. Comments are off on these videos and ads are non-personalised."],
  ["approve","Approve the Episode 1 sample","Watch the sample video and tell Claude to go ahead. Nothing is uploaded before this."]];
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
