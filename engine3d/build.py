@@ -336,9 +336,9 @@ def build_interior(time, rnd):
     for i in range(-8, 9):
         box("plank", (0.03, 12, 0.01), (i * 1.0, 1, 0.0), mat("plankline", "#6e4628", 0.8), bevel=0, origin="bottom")
     wallm = mat("iwall", "#f2e3c6", 0.9)
-    box("backwall", (16, 0.3, 7), (0, 5.5, 0), wallm, bevel=0, origin="bottom")
-    box("lwall", (0.3, 12, 7), (-7.5, 1, 0), wallm, bevel=0, origin="bottom")
-    box("rwall", (0.3, 12, 7), (7.5, 1, 0), wallm, bevel=0, origin="bottom")
+    box("backwall", (16, 0.3, 12), (0, 5.5, 0), wallm, bevel=0, origin="bottom")
+    box("lwall", (0.3, 12, 12), (-7.5, 1, 0), wallm, bevel=0, origin="bottom")
+    box("rwall", (0.3, 12, 12), (7.5, 1, 0), wallm, bevel=0, origin="bottom")
     box("skirting", (16, 0.35, 0.35), (0, 5.3, 0), mat("skirt", "#fdfcf7", 0.6), bevel=0.02, origin="bottom")
     # window with daylight
     box("iwinframe", (3.4, 0.4, 2.6), (-3.2, 5.35, 2.0), mat("frame", "#fdfcf7", 0.5), bevel=0.04, origin="bottom")
@@ -843,7 +843,8 @@ def build_shot(story, idx, out_dir, nframes, still=False, res=720):
             if speaker == c.id and act == "talk" and mouth is not None and mouth[f]:
                 expr = "talk"
             elif expr not in ("shocked", "laugh") and (f + blink_seed) % 95 < 4:
-                expr = "blink"
+                expr = "blink" if expr in ("neutral", "talk") else (
+                    "blink_" + expr if expr in ("happy", "sad", "angry", "smirk") else expr)
             if act == "laugh":
                 expr = "laugh" if (f // 5) % 2 == 0 else "happy"
             c.set_face(expr, f)

@@ -3,11 +3,15 @@ import os
 
 from PIL import Image, ImageDraw
 
-EXPRS = ["neutral", "happy", "sad", "shocked", "angry", "smirk", "talk", "blink", "laugh"]
+EXPRS = ["neutral", "happy", "sad", "shocked", "angry", "smirk", "talk", "blink", "laugh",
+         "blink_happy", "blink_sad", "blink_angry", "blink_smirk"]
 S = 512
 
 
 def draw(expr):
+    closed = expr.startswith("blink")
+    if closed:  # a blink keeps the expression's brows and mouth, only the lids close
+        expr = expr[6:] if expr.startswith("blink_") else "neutral"
     im = Image.new("RGBA", (S, S), (0, 0, 0, 0))
     d = ImageDraw.Draw(im)
     ink = (25, 22, 30, 255)
@@ -17,7 +21,9 @@ def draw(expr):
     # eyes
     for sx in (-1, 1):
         cx = S // 2 + sx * ex
-        if expr == "blink" or expr == "laugh":
+        if closed:
+            d.arc([cx - 40, ey - 40, cx + 40, ey + 20], 20, 160, fill=ink, width=14)
+        elif expr == "laugh":
             d.arc([cx - 46, ey - 30, cx + 46, ey + 40], 200, 340, fill=ink, width=16)
         elif expr == "shocked":
             d.ellipse([cx - 52, ey - 60, cx + 52, ey + 60], fill=white, outline=ink, width=12)
@@ -44,7 +50,7 @@ def draw(expr):
         d.line([(cx - 50, ey - 95), (cx + 50, ey - 80)], fill=ink, width=14)
     # mouth
     my = 365
-    if expr in ("happy", "blink"):
+    if expr == "happy":
         d.chord([S // 2 - 95, my - 70, S // 2 + 95, my + 70], 0, 180, fill=ink)
         d.chord([S // 2 - 55, my + 15, S // 2 + 55, my + 68], 0, 180, fill=(220, 80, 90, 255))
     elif expr == "laugh":

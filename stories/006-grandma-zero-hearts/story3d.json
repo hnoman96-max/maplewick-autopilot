@@ -1,0 +1,724 @@
+{
+ "slug": "006-grandma-zero-hearts",
+ "title": "My Grandma Has 0 Hearts 😢 #shorts",
+ "description": "In this town, every hug you get puts a heart over your head. Zoe has 900. Her grandma has hugged the whole street for 70 years… and has zero. Nobody noticed. Until Zoe did the math.\n\n#inthistown #maplewick #animation #storytime #shorts\n\nA new Maplewick story every day. Original animated stories, made in 3D.",
+ "tags": [
+  "in this town",
+  "3d animation",
+  "animated story",
+  "story time",
+  "shorts",
+  "maplewick",
+  "cartoon story",
+  "grandma",
+  "hug",
+  "heartwarming"
+ ],
+ "narrator_voice": "af_heart",
+ "hook_text": "IN THIS TOWN, HUGS BECOME HEARTS",
+ "counter_icon": "heart",
+ "thumbnail": {
+  "text": "NOBODY NOTICED",
+  "shot": 4,
+  "note": "Nana alone with 0 hearts, sad, sunset light"
+ },
+ "hook_score": 92,
+ "cast": {
+  "zoe": {
+   "shirt": "#ff8fab",
+   "pants": "#3d405b",
+   "skin": "#c68642",
+   "hair": "#1b1b1b",
+   "hair_style": "long"
+  },
+  "nana": {
+   "shirt": "#7b2cbf",
+   "pants": "#5a189a",
+   "skin": "#f5d0a9",
+   "hair": "#e5e5e5",
+   "hair_style": "bun",
+   "scale": 0.9,
+   "voice": "af_sarah"
+  },
+  "kid2": {
+   "shirt": "#2a9d8f",
+   "pants": "#264653",
+   "skin": "#ffdbac",
+   "hair": "#c9a227",
+   "scale": 0.9
+  },
+  "leo": {
+   "shirt": "#3a86ff",
+   "pants": "#1d3557",
+   "skin": "#8d5524",
+   "hair": "#111111",
+   "hat": "cap",
+   "hat_color": "#e63946",
+   "scale": 0.92
+  },
+  "man2": {
+   "shirt": "#457b9d",
+   "pants": "#1d3557",
+   "skin": "#e0ac69",
+   "hair": "#5c4033",
+   "hat": "cap",
+   "hat_color": "#1d3557"
+  },
+  "mom": {
+   "shirt": "#e76f51",
+   "pants": "#264653",
+   "skin": "#f1c27d",
+   "hair": "#6b3e26",
+   "hair_style": "long"
+  }
+ },
+ "shots": [
+  {
+   "id": 1,
+   "set": "street",
+   "time": "day",
+   "mood": "mystery",
+   "sfx": [
+    "whoosh"
+   ],
+   "banner": "hook",
+   "line": "In this town, your hugs become hearts over your head. I have 900. Grandma has 0. But why did nobody notice before she lost hope?",
+   "actors": [
+    {
+     "who": "kid2",
+     "pos": [
+      -3.0,
+      3.4
+     ],
+     "anim": [
+      [
+       "idle",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ],
+     "face": 15,
+     "counter": [
+      [
+       0,
+       450
+      ]
+     ]
+    },
+    {
+     "who": "zoe",
+     "pos": [
+      -0.4,
+      2.8
+     ],
+     "anim": [
+      [
+       "idle",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "neutral"
+      ],
+      [
+       "expr",
+       0.55,
+       "sad"
+      ]
+     ],
+     "face": 10,
+     "counter": [
+      [
+       0,
+       900
+      ]
+     ]
+    },
+    {
+     "who": "nana",
+     "pos": [
+      2.2,
+      3.3
+     ],
+     "anim": [
+      [
+       "idle",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ],
+      [
+       "expr",
+       0.7,
+       "sad"
+      ]
+     ],
+     "face": -20,
+     "counter": [
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "camera": {
+    "preset": "wide_push",
+    "focus": "zoe"
+   }
+  },
+  {
+   "id": 2,
+   "set": "park",
+   "time": "day",
+   "mood": "calm",
+   "sfx": [],
+   "line": "Every time someone hugs you, a heart pops up. Kids collect hundreds. From moms, dads, and best friends.",
+   "actors": [
+    {
+     "who": "leo",
+     "pos": [
+      -2.4,
+      3.0
+     ],
+     "anim": [
+      [
+       "cheer",
+       0.2,
+       0.7
+      ],
+      [
+       "idle",
+       0.7,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ],
+     "face": 20,
+     "counter": [
+      [
+       0,
+       310
+      ],
+      [
+       0.35,
+       311
+      ]
+     ]
+    },
+    {
+     "who": "mom",
+     "pos": [
+      -0.6,
+      3.2
+     ],
+     "anim": [
+      [
+       "give",
+       0.2,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ],
+     "face": 40
+    },
+    {
+     "who": "kid2",
+     "pos": [
+      1.8,
+      2.8
+     ],
+     "anim": [
+      [
+       "wave",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ],
+     "face": -20,
+     "counter": [
+      [
+       0,
+       450
+      ],
+      [
+       0.6,
+       451
+      ]
+     ]
+    }
+   ],
+   "camera": {
+    "preset": "group"
+   }
+  },
+  {
+   "id": 3,
+   "set": "shops",
+   "time": "day",
+   "mood": "calm",
+   "sfx": [],
+   "line": "Nana hugs everyone. The mailman. The lunch lady. Me, nine times a day, every day since I moved in with her.",
+   "actors": [
+    {
+     "who": "man2",
+     "pos": [
+      -2.6,
+      3.0
+     ],
+     "anim": [
+      [
+       "idle",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ],
+     "face": 40,
+     "counter": [
+      [
+       0,
+       120
+      ],
+      [
+       0.3,
+       121
+      ]
+     ]
+    },
+    {
+     "who": "nana",
+     "pos": [
+      -0.2,
+      2.8
+     ],
+     "to": [
+      1.6,
+      2.8
+     ],
+     "anim": [
+      [
+       "give",
+       0,
+       0.3
+      ],
+      [
+       "walk",
+       0.3,
+       0.8
+      ],
+      [
+       "wave",
+       0.8,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ],
+     "face_after": -20,
+     "counter": [
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "camera": {
+    "preset": "track",
+    "focus": "nana"
+   }
+  },
+  {
+   "id": 4,
+   "set": "interior",
+   "time": "sunset",
+   "mood": "sad",
+   "sfx": [
+    "sad"
+   ],
+   "line": "But in seventy years, nobody had ever hugged her back. Everyone thinks grandmas give the hugs. Nana stopped hoping anyone would.",
+   "actors": [
+    {
+     "who": "nana",
+     "pos": [
+      0,
+      1.4
+     ],
+     "anim": [
+      [
+       "sad",
+       0.1,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "sad"
+      ]
+     ],
+     "face": 10,
+     "counter": [
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "camera": {
+    "preset": "close",
+    "focus": "nana",
+    "lens": 40
+   }
+  },
+  {
+   "id": 5,
+   "set": "interior",
+   "time": "night",
+   "mood": "tension",
+   "sfx": [
+    "hit"
+   ],
+   "line": "Then I did the math. Nine hugs a day. One hundred days. Every single one of my nine hundred hearts came from her.",
+   "actors": [
+    {
+     "who": "zoe",
+     "pos": [
+      0,
+      1.2
+     ],
+     "anim": [
+      [
+       "idle",
+       0,
+       0.45
+      ],
+      [
+       "shock",
+       0.45,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "neutral"
+      ],
+      [
+       "expr",
+       0.45,
+       "shocked"
+      ]
+     ],
+     "face": 0,
+     "counter": [
+      [
+       0,
+       900
+      ]
+     ]
+    }
+   ],
+   "camera": {
+    "preset": "extreme_close",
+    "focus": "zoe"
+   }
+  },
+  {
+   "id": 6,
+   "set": "interior",
+   "time": "night",
+   "mood": "reveal",
+   "sfx": [
+    "magic"
+   ],
+   "line": "So I hugged her. A tiny heart appeared over her head. Her first one ever.",
+   "actors": [
+    {
+     "who": "zoe",
+     "pos": [
+      0.45,
+      1.3
+     ],
+     "anim": [
+      [
+       "give",
+       0.1,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ],
+     "face": -80
+    },
+    {
+     "who": "nana",
+     "pos": [
+      -0.55,
+      1.45
+     ],
+     "anim": [
+      [
+       "idle",
+       0,
+       0.5
+      ],
+      [
+       "give",
+       0.5,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "sad"
+      ],
+      [
+       "expr",
+       0.55,
+       "happy"
+      ]
+     ],
+     "face": 75,
+     "counter": [
+      [
+       0,
+       0
+      ],
+      [
+       0.5,
+       1
+      ]
+     ]
+    }
+   ],
+   "camera": {
+    "preset": "close",
+    "focus": "zoe",
+    "lens": 30
+   }
+  },
+  {
+   "id": 7,
+   "set": "interior",
+   "time": "night",
+   "mood": "reveal",
+   "sfx": [],
+   "speaker": "nana",
+   "line": "Seventy years, sweetheart. I thought nobody would ever notice.",
+   "actors": [
+    {
+     "who": "nana",
+     "pos": [
+      -0.65,
+      1.5
+     ],
+     "anim": [
+      [
+       "talk",
+       0.05,
+       0.95
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ],
+     "face": 40,
+     "counter": [
+      [
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "who": "zoe",
+     "pos": [
+      0.9,
+      1.0
+     ],
+     "anim": [
+      [
+       "idle",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ],
+     "face": -60
+    }
+   ],
+   "camera": {
+    "preset": "extreme_close",
+    "focus": "nana"
+   }
+  },
+  {
+   "id": 8,
+   "set": "street",
+   "time": "sunset",
+   "mood": "triumph",
+   "sfx": [
+    "magic"
+   ],
+   "banner": "WHEN DID YOU LAST HUG YOURS?",
+   "banner_at": 0.82,
+   "line": "By Sunday, the whole street lined up outside our door. Nana has three hundred hearts now. When did you last hug yours?",
+   "actors": [
+    {
+     "who": "nana",
+     "pos": [
+      0,
+      2.8
+     ],
+     "anim": [
+      [
+       "cheer",
+       0.35,
+       0.7
+      ],
+      [
+       "idle",
+       0.7,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ],
+     "face": 0,
+     "counter": [
+      [
+       0,
+       1
+      ],
+      [
+       0.15,
+       47
+      ],
+      [
+       0.4,
+       180
+      ],
+      [
+       0.6,
+       300
+      ]
+     ]
+    },
+    {
+     "who": "zoe",
+     "pos": [
+      1.7,
+      2.6
+     ],
+     "anim": [
+      [
+       "idle",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ],
+     "face": -25,
+     "counter": [
+      [
+       0,
+       900
+      ]
+     ]
+    },
+    {
+     "who": "leo",
+     "pos": [
+      -1.8,
+      3.4
+     ],
+     "anim": [
+      [
+       "wave",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ],
+     "face": 25
+    },
+    {
+     "who": "kid2",
+     "pos": [
+      -3.3,
+      4.2
+     ],
+     "anim": [
+      [
+       "cheer",
+       0.2,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ],
+     "face": 25
+    }
+   ],
+   "camera": {
+    "preset": "orbit",
+    "focus": "nana"
+   }
+  }
+ ]
+}

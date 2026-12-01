@@ -1,0 +1,627 @@
+{
+ "slug": "007-rich-kid-stars",
+ "title": "The Rich Kid Has 3,000 Stars 😳 #shorts",
+ "description": "In this town, the stars over your head show how many people wish they were you. Max has 3,000. Ava has zero. So why does the richest kid in school want her life?\n\n#inthistown #maplewick #animation #storytime #shorts\n\nA new Maplewick story every day. Original animated stories, made in 3D.",
+ "tags": [
+  "in this town",
+  "3d animation",
+  "animated story",
+  "story time",
+  "shorts",
+  "maplewick",
+  "cartoon story",
+  "rich kid",
+  "school",
+  "family dinner"
+ ],
+ "narrator_voice": "af_heart",
+ "hook_text": "IN THIS TOWN, STARS SHOW WHO ENVIES YOU",
+ "counter_icon": "star",
+ "thumbnail": {
+  "text": "HE WANTS MINE?",
+  "shot": 4,
+  "note": "rich kid Max begging Ava, his 3,000 stars vs her 0"
+ },
+ "hook_score": 92,
+ "cast": {
+  "ava": {
+   "shirt": "#06d6a0",
+   "pants": "#073b4c",
+   "skin": "#f1c27d",
+   "hair": "#8b4513",
+   "hair_style": "long"
+  },
+  "max": {
+   "shirt": "#ffd166",
+   "pants": "#ffffff",
+   "skin": "#ffdbac",
+   "hair": "#e9c46a",
+   "hat": "cap",
+   "hat_color": "#f4a261",
+   "scale": 0.95,
+   "voice": "am_puck"
+  },
+  "leo": {
+   "shirt": "#3a86ff",
+   "pants": "#1d3557",
+   "skin": "#8d5524",
+   "hair": "#111111",
+   "hat": "cap",
+   "hat_color": "#e63946",
+   "scale": 0.92
+  },
+  "kid2": {
+   "shirt": "#9b5de5",
+   "pants": "#264653",
+   "skin": "#ffdbac",
+   "hair": "#c9a227",
+   "scale": 0.9
+  },
+  "mom": {
+   "shirt": "#e76f51",
+   "pants": "#264653",
+   "skin": "#f1c27d",
+   "hair": "#6b3e26",
+   "hair_style": "long"
+  }
+ },
+ "shots": [
+  {
+   "id": 1,
+   "set": "school",
+   "time": "day",
+   "mood": "mystery",
+   "sfx": [
+    "whoosh"
+   ],
+   "banner": "hook",
+   "line": "In this town, your stars show who envies you. Rich kid: 3,000. Me: 0. But why would he lose it all before Monday?",
+   "actors": [
+    {
+     "who": "max",
+     "pos": [
+      -1.4,
+      3.0
+     ],
+     "anim": [
+      [
+       "idle",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "smirk"
+      ]
+     ],
+     "face": 15,
+     "counter": [
+      [
+       0,
+       3000
+      ]
+     ]
+    },
+    {
+     "who": "ava",
+     "pos": [
+      1.3,
+      2.7
+     ],
+     "anim": [
+      [
+       "idle",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "neutral"
+      ],
+      [
+       "expr",
+       0.5,
+       "sad"
+      ]
+     ],
+     "face": -15,
+     "counter": [
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "camera": {
+    "preset": "wide_push",
+    "focus": "ava"
+   }
+  },
+  {
+   "id": 2,
+   "set": "school",
+   "time": "day",
+   "mood": "calm",
+   "sfx": [],
+   "line": "Max has a pool, a new bike every week, and three thousand people who wish they were him.",
+   "actors": [
+    {
+     "who": "max",
+     "pos": [
+      0,
+      3.0
+     ],
+     "to": [
+      1.8,
+      3.0
+     ],
+     "anim": [
+      [
+       "walk",
+       0,
+       0.6
+      ],
+      [
+       "idle",
+       0.6,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ],
+     "face_after": -10,
+     "counter": [
+      [
+       0,
+       3000
+      ],
+      [
+       0.5,
+       3001
+      ]
+     ]
+    },
+    {
+     "who": "leo",
+     "pos": [
+      -2.0,
+      3.4
+     ],
+     "anim": [
+      [
+       "cheer",
+       0.1,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ],
+     "face": 40
+    },
+    {
+     "who": "kid2",
+     "pos": [
+      3.6,
+      3.6
+     ],
+     "anim": [
+      [
+       "wave",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ],
+     "face": -40
+    }
+   ],
+   "camera": {
+    "preset": "track",
+    "focus": "max"
+   }
+  },
+  {
+   "id": 3,
+   "set": "street",
+   "time": "sunset",
+   "mood": "sad",
+   "sfx": [
+    "sad"
+   ],
+   "line": "Nobody wants to be me. We live in the smallest house on Maple Street, and Mom works two jobs.",
+   "actors": [
+    {
+     "who": "ava",
+     "pos": [
+      0,
+      2.6
+     ],
+     "anim": [
+      [
+       "sad",
+       0.2,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "sad"
+      ]
+     ],
+     "face": 5,
+     "counter": [
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "camera": {
+    "preset": "close",
+    "focus": "ava",
+    "lens": 36
+   }
+  },
+  {
+   "id": 4,
+   "set": "shops",
+   "time": "day",
+   "mood": "tension",
+   "sfx": [
+    "hit"
+   ],
+   "speaker": "max",
+   "line": "I'll give you my bike. My pool. Everything. Just let me eat dinner at your house.",
+   "actors": [
+    {
+     "who": "max",
+     "pos": [
+      -0.3,
+      3.0
+     ],
+     "anim": [
+      [
+       "talk",
+       0.05,
+       0.95
+      ],
+      [
+       "expr",
+       0,
+       "sad"
+      ]
+     ],
+     "face": -20,
+     "counter": [
+      [
+       0,
+       3000
+      ]
+     ]
+    },
+    {
+     "who": "ava",
+     "pos": [
+      1.5,
+      2.4
+     ],
+     "anim": [
+      [
+       "idle",
+       0,
+       0.5
+      ],
+      [
+       "shock",
+       0.5,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "neutral"
+      ],
+      [
+       "expr",
+       0.5,
+       "shocked"
+      ]
+     ],
+     "face": -45,
+     "counter": [
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "camera": {
+    "preset": "close",
+    "focus": "max",
+    "lens": 32
+   }
+  },
+  {
+   "id": 5,
+   "set": "interior",
+   "time": "night",
+   "mood": "calm",
+   "sfx": [],
+   "line": "I didn't take anything. I just said, come over. Mom made spaghetti. My little brother told terrible jokes. Max laughed until he cried.",
+   "actors": [
+    {
+     "who": "mom",
+     "pos": [
+      -1.8,
+      1.9
+     ],
+     "anim": [
+      [
+       "laugh",
+       0.3,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ],
+     "face": 30
+    },
+    {
+     "who": "leo",
+     "pos": [
+      -0.3,
+      1.3
+     ],
+     "anim": [
+      [
+       "talk",
+       0,
+       0.5
+      ],
+      [
+       "laugh",
+       0.5,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ],
+     "face": 10
+    },
+    {
+     "who": "max",
+     "pos": [
+      1.3,
+      1.5
+     ],
+     "anim": [
+      [
+       "idle",
+       0,
+       0.6
+      ],
+      [
+       "laugh",
+       0.6,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "neutral"
+      ],
+      [
+       "expr",
+       0.6,
+       "happy"
+      ]
+     ],
+     "face": -40,
+     "counter": [
+      [
+       0,
+       3000
+      ]
+     ]
+    },
+    {
+     "who": "ava",
+     "pos": [
+      2.6,
+      1.0
+     ],
+     "anim": [
+      [
+       "idle",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ],
+     "face": -50,
+     "counter": [
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "camera": {
+    "preset": "group"
+   }
+  },
+  {
+   "id": 6,
+   "set": "interior",
+   "time": "night",
+   "mood": "sad",
+   "sfx": [],
+   "line": "Then he told me why. His parents haven't eaten dinner with him in a whole year.",
+   "actors": [
+    {
+     "who": "max",
+     "pos": [
+      0,
+      1.3
+     ],
+     "anim": [
+      [
+       "idle",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "sad"
+      ]
+     ],
+     "face": 5,
+     "counter": [
+      [
+       0,
+       3000
+      ]
+     ]
+    }
+   ],
+   "camera": {
+    "preset": "extreme_close",
+    "focus": "max"
+   }
+  },
+  {
+   "id": 7,
+   "set": "school",
+   "time": "day",
+   "mood": "reveal",
+   "sfx": [
+    "magic"
+   ],
+   "banner": "WHAT WOULD YOU TRADE IT ALL FOR?",
+   "banner_at": 0.8,
+   "line": "On Monday, Max told the whole school the truth. His stars dropped to zero. And above my head, one star. His. What would you trade it all for?",
+   "actors": [
+    {
+     "who": "max",
+     "pos": [
+      -1.2,
+      3.0
+     ],
+     "anim": [
+      [
+       "idle",
+       0,
+       0.5
+      ],
+      [
+       "wave",
+       0.5,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "neutral"
+      ],
+      [
+       "expr",
+       0.45,
+       "happy"
+      ]
+     ],
+     "face": 25,
+     "counter": [
+      [
+       0,
+       3000
+      ],
+      [
+       0.2,
+       1200
+      ],
+      [
+       0.32,
+       0
+      ]
+     ]
+    },
+    {
+     "who": "ava",
+     "pos": [
+      1.2,
+      2.8
+     ],
+     "anim": [
+      [
+       "idle",
+       0,
+       0.45
+      ],
+      [
+       "cheer",
+       0.45,
+       0.75
+      ],
+      [
+       "idle",
+       0.75,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "neutral"
+      ],
+      [
+       "expr",
+       0.42,
+       "happy"
+      ]
+     ],
+     "face": -25,
+     "counter": [
+      [
+       0,
+       0
+      ],
+      [
+       0.42,
+       1
+      ]
+     ]
+    }
+   ],
+   "camera": {
+    "preset": "orbit",
+    "focus": "ava"
+   }
+  }
+ ]
+}
