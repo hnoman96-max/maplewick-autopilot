@@ -120,7 +120,7 @@ h2{font-size:24px;font-weight:600;margin-bottom:12px}
 const STATIONS=[["scripted","Scripted"],["rendering","Rendering"],["ready","Ready"],["scheduled","Scheduled"],["live","Live"]];
 const CHECKS=[
  ["github","Private GitHub repo for the studio","Create an empty private repo named maplewick-autopilot on github.com, then add it to the maplewick-autopilot environment's Repositories in Claude settings."],
- ["gcp","Google Cloud project with YouTube Data API","console.cloud.google.com → new project → enable \"YouTube Data API v3\" → OAuth consent screen (External, add yourself as test user, then Publish app) → Credentials → OAuth client ID (Desktop app)."],
+ ["gcp","Google Cloud project with YouTube Data API","console.cloud.google.com → new project → enable \"YouTube Data API v3\" → OAuth consent screen (External, add yourself as test user, then Publish app) → Credentials → OAuth client ID (Web application, redirect URI https://developers.google.com/oauthplayground)."],
  ["token","YouTube sign-in token","Open developers.google.com/oauthplayground, use your own client ID and secret, authorize the youtube.upload and youtube.readonly scopes with the Maplewick Stories account, and copy the refresh token."],
  ["env","Add the 3 keys to the environment","In Claude: environment menu → maplewick-autopilot → Edit → Environment variables: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN. Never paste them in chat."],
  ["audit","Request the YouTube API audit","Until Google audits the project, API uploads stay private. Submit the YouTube API Services audit form so videos can go public automatically."],
