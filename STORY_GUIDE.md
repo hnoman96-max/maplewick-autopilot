@@ -4,15 +4,16 @@
 - Line one states a strange town rule: "In this town, every lie puts a brick in your backpack."
 - Then the narrator is the exception: "Except me." / "Mine was different."
 - A problem with a deadline or a cost, then a clever twist, then a moral or a cliffhanger.
-- First-person narrator, short sentences, 30-55 seconds, ending with "Should I make part 2?" or a
-  question that invites comments.
+- First-person narrator, short sentences, 30-55 seconds, ending with a cliffhanger or a question
+  that leaves the viewer thinking (never ask them to comment, like or subscribe).
 - Proven rule families: money/levels/counters over heads; physical consequences (lies → bricks,
   rudeness → shrink); everyone-has-X-except-me; town divided in two; one strange law
   (finders keepers, no one sleeps, one tree); time limits (24 hours to…).
 
 ## Hard rules
-- Original characters and town only. Never use the words Roblox, Robux, or a real game's name
-  in the video itself, and no real usernames. `#robloxstory` in the description is fine.
+- Original characters and town only. Never use the words Roblox, Robux, or any real game's name
+  anywhere: not in the video, title, description, tags or hashtags (that is misleading metadata).
+- Videos are uploaded as made for kids: no comment requests, no "subscribe" begging, no links.
 - Kid-safe: no romance, no gore, no bullying presented as good, no dangerous stunts kids could
   copy, no fake giveaways, no "free Robux".
 - Never repeat a rule already in `stories/`. Change setting, mood and main character every time.
@@ -64,3 +65,12 @@
 - Main character usually at x 0.5 with `camera: close` for emotional beats.
 - `walk`/`run` move from `x` to `to_x` over the scene.
 - Use `above` counters to make the town rule visible. That is the whole visual hook.
+
+## 3D engine vocabulary (story3d.json)
+- sets: street, interior (living room), park, school, shops, classroom
+- time: day, sunset, dawn, night
+- actions: idle, walk, run, sad, point, laugh, fix (kneel/work), shock, give, cheer, talk, wave
+- expressions: neutral, happy, sad, shocked, angry, smirk (talk/blink/laugh are automatic)
+- camera presets: wide_push, close, extreme_close, track, low_hero, orbit, over_shoulder (+other), group
+- props: bike, box;  counter_icon: coin, clock, heart, star, people
+- Rotate sets: never use the same set + time for two episodes in a row.

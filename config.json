@@ -2,12 +2,17 @@
   "channel": "Maplewick Stories",
   "max_per_day": 2,
   "privacy": "public",
-  "made_for_kids": false,
+  "made_for_kids": true,
   "category_id": "24",
   "slots_utc": [
     19,
     23
   ],
   "tracker": "https://claude.ai/artifact/AFJSukuDE6beaJWFPGdz7s",
-  "pipeline": "3d"
+  "pipeline": "3d",
+  "ramp": {
+    "start": "2026-12-02",
+    "days": 14,
+    "per_day": 1
+  }
 }

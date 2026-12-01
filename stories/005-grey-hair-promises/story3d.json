@@ -1,16 +1,17 @@
 {
  "slug": "005-grey-hair-promises",
  "title": "My Dad Is 35 and His Hair Is White #shorts",
- "description": "In this town, every promise you break turns one of your hairs grey. Mia's dad is 35… and his hair is completely white. Tonight she finds out why.\n\nWhat promise would YOU never break? 👀\n\n#inthistown #robloxstory #animation #storytime #shorts",
+ "description": "In this town, every promise you break turns one of your hairs grey. Mia's dad is 35… and his hair is completely white. Tonight she finds out why.\n\n#inthistown #maplewick #animation #storytime #shorts\n\nA new Maplewick story every day. Original animated stories, made in 3D.",
  "tags": [
   "in this town",
-  "roblox story",
   "3d animation",
   "animated story",
   "story time",
   "shorts",
   "dad",
-  "promise"
+  "promise",
+  "maplewick",
+  "cartoon story"
  ],
  "narrator_voice": "af_heart",
  "hook_text": "IN THIS TOWN, BROKEN PROMISES TURN HAIR GREY",
@@ -71,7 +72,7 @@
  },
  "shots": [
   {
-   "set": "street",
+   "set": "shops",
    "time": "day",
    "mood": "mystery",
    "sfx": [
@@ -133,7 +134,7 @@
    "id": 1
   },
   {
-   "set": "street",
+   "set": "shops",
    "time": "day",
    "mood": "calm",
    "sfx": [],

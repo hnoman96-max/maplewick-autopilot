@@ -28,19 +28,29 @@ def posts():
     return [json.loads(l) for l in open(LOG) if l.strip()]
 
 
+def limit_for(day_iso):
+    """Daily cap, with a slow ramp for the first weeks so the channel never jumps in volume."""
+    ramp = CONFIG.get("ramp")
+    if ramp:
+        start = dt.date.fromisoformat(ramp["start"])
+        if dt.date.fromisoformat(day_iso) < start + dt.timedelta(days=int(ramp["days"])):
+            return int(ramp["per_day"])
+    return int(CONFIG.get("max_per_day", 2))
+
+
 def next_slot(now=None):
     now = now or dt.datetime.now(dt.timezone.utc)
     taken = {}
     for p in posts():
         day = (p.get("publish_at") or p.get("date", ""))[:10]
         taken[day] = taken.get(day, 0) + 1
-    limit = int(CONFIG.get("max_per_day", 2))
     for d in range(0, 30):
         day = (now + dt.timedelta(days=d)).date()
+        limit = limit_for(day.isoformat())
         if taken.get(day.isoformat(), 0) >= limit:
             continue
         used = sorted(p.get("publish_at", "") for p in posts() if (p.get("publish_at") or "")[:10] == day.isoformat())
-        for h in CONFIG.get("slots_utc", [19, 23]):
+        for h in CONFIG.get("slots_utc", [19, 23])[:limit]:
             t = dt.datetime(day.year, day.month, day.day, h, 0, tzinfo=dt.timezone.utc)
             iso = t.strftime("%Y-%m-%dT%H:%M:%SZ")
             if t > now + dt.timedelta(minutes=20) and iso not in used:
@@ -88,7 +98,7 @@ def upload(story, video_path, publish_at=None, dry_run=False):
     if not publish_at:
         sys.exit("NO FREE SLOT in the next 30 days")
     day = publish_at[:10]
-    limit = int(CONFIG.get("max_per_day", 2))
+    limit = limit_for(day)
     if sum(1 for p in posts() if (p.get("publish_at") or "")[:10] == day) >= limit:
         sys.exit(f"DAILY LIMIT: {day} already has {limit} videos scheduled")
     body = {
