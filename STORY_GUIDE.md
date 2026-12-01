@@ -95,7 +95,11 @@
 ## 3D engine vocabulary (story3d.json)
 - sets: street, interior (living room), park, school, shops, classroom
 - time: day, sunset, dawn, night
-- actions: idle, walk, run, sad, point, laugh, fix (kneel/work), shock, give, cheer, talk, wave
+- actions: idle, walk, run, sad, point, laugh, fix (kneel/work), shock, give (also reads as a hug when two
+  characters face each other ~1 m apart), cheer, talk, wave, sit_floor (fallen / sitting on the ground)
+- Framing lessons: never use the `sad` action in an extreme_close (the head drops and hides the face; use
+  `idle` + expr sad). `over_shoulder` can hide the focus character behind `other`; for a speaker's key line
+  prefer `close` with lens 30-34. Listeners automatically turn their heads toward the speaker.
 - expressions: neutral, happy, sad, shocked, angry, smirk (talk/blink/laugh are automatic)
 - camera presets: wide_push, close, extreme_close, track, low_hero, orbit, over_shoulder (+other), group
 - props: bike, box;  counter_icon: coin, clock, heart, star, people
