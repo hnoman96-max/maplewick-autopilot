@@ -55,7 +55,10 @@ dark, or characters overlap. Total length should be 45–75 s.
 
 ## 5. Render (resumable) **[tracker]** status `rendering`, update `progress` every ~30 min
 ```bash
-python3 engine3d/make3d.py stories/<slug>/story3d.json --stage render   # run in background; re-run if stopped
+# Background commands are stopped after 2 hours, so render in batches of 2 shots per command
+# (each batch ~30-60 min). Already-rendered frames are skipped, so re-running is always safe.
+python3 engine3d/make3d.py stories/<slug>/story3d.json --stage render --shots 1,2
+python3 engine3d/make3d.py stories/<slug>/story3d.json --stage render --shots 3,4   # ...and so on to the last shot
 python3 engine3d/thumb.py stories/<slug>/story3d.json
 python3 engine3d/make3d.py stories/<slug>/story3d.json --stage final
 ```
