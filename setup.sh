@@ -14,4 +14,10 @@ mkdir -p voices
 for f in kokoro-v1.0.onnx voices-v1.0.bin; do
   [ -s "voices/$f" ] || curl -sSfL -o "voices/$f" "https://huggingface.co/fastrtc/kokoro-onnx/resolve/main/$f"
 done
+# YouTube writing skills (hook scorer, title/thumbnail linter)
+if [ ! -f "$HOME/.claude/skills/yt-script/hookscore.py" ]; then
+  tmp=$(mktemp -d) && git clone -q --depth 1 https://github.com/jakeschincariol/youtube-agent-skill "$tmp/yas" \
+    && mkdir -p "$HOME/.claude/skills" && cp -r "$tmp"/yas/skills/yt-* "$HOME/.claude/skills/"
+fi
+mkdir -p "$HOME/.claude/youtube" && cp -n VOICE.md "$HOME/.claude/youtube/voice.md" 2>/dev/null || true
 echo "setup ok"

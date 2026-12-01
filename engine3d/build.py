@@ -568,6 +568,11 @@ def pose(c, action, t, f, base_loc, face_deg, travel=None):
         torso = (-8 * ease, 0, 0)
         head = (-8 * ease, 0, 0)
         hips_z = 1.0 + 0.05 * math.exp(-t * 6) * math.sin(t * 30)
+    elif action == "wave":
+        armR = (0, 0, 0)
+        armR = (-10, 150 + 18 * math.sin(w * 2.2 * t), 0)
+        armL = (3, 0, 3)
+        head = (-3, 0, 5 * math.sin(w * 0.6 * t))
     elif action == "give":
         ease = min(1.0, t / 0.4)
         armR = (-80 * ease, 0, -6)
@@ -728,10 +733,19 @@ def build_shot(story, idx, out_dir, nframes, still=False, res=720):
     faces.ensure(face_dir)
 
     time = shot.get("time", "day")
-    if shot["set"] == "interior":
+    if shot["set"] in ("interior", "classroom"):
         setup_world("day")
         sc.world.node_tree.nodes["Background"].inputs["Strength"].default_value = 0.4
-        build_interior(time, rnd)
+        if shot["set"] == "interior":
+            build_interior(time, rnd)
+        else:
+            import sets2
+            sets2.build("classroom", time, rnd, sys.modules[__name__])
+    elif shot["set"] in ("park", "school", "shops"):
+        import sets2
+        setup_world(time)
+        sun(time)
+        sets2.build(shot["set"], time, rnd, sys.modules[__name__])
     else:
         setup_world(time)
         sun(time)
@@ -821,6 +835,17 @@ def build_shot(story, idx, out_dir, nframes, still=False, res=720):
     con.target = tgt
     con.track_axis = "TRACK_NEGATIVE_Z"
     con.up_axis = "UP_Y"
+    # soft fill light riding with the camera so faces always read (strong at night, subtle by day)
+    bpy.ops.object.light_add(type="POINT", location=(0, 0, 0))
+    fill = bpy.context.object
+    fill.data.energy = {"night": 1100, "sunset": 450, "dawn": 400}.get(time, 250)
+    if shot["set"] in ("interior", "classroom"):
+        fill.data.energy = 300
+    fill.data.color = (1.0, 0.95, 0.88)
+    fill.data.shadow_soft_size = 1.5
+    fill.data.use_shadow = False
+    fill.parent = cam
+    fill.location = (0.6, 0.8, 0)
     focus_char = chars.get(cam_cfg.get("focus"), (None,))[0]
     if focus_char:
         cam_data.dof.use_dof = True
@@ -885,7 +910,7 @@ def build_shot(story, idx, out_dir, nframes, still=False, res=720):
         except Exception:
             pass
     exposure = {"day": 0.0, "sunset": 0.25, "dawn": 0.45, "night": 0.9}.get(time, 0.0)
-    if shot["set"] == "interior":
+    if shot["set"] in ("interior", "classroom"):
         exposure = 0.35
     sc.view_settings.exposure = exposure + shot.get("exposure", 0.0)
     r.image_settings.file_format = "PNG"
