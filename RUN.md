@@ -14,8 +14,11 @@ to `events`, keep the last 40).
 - Never put secrets in git, chat, or the tracker.
 
 ## 1. Setup
+The repo is github.com/hnoman96-max/maplewick-autopilot. If it is not already in the session:
+call `add_repo` (owner hnoman96-max, repo maplewick-autopilot, access push), clone it to
+/home/user/maplewick-autopilot, then:
 ```bash
-bash setup.sh
+cd /home/user/maplewick-autopilot && bash setup.sh
 ```
 
 ## 2. Learn from what's live
@@ -24,7 +27,10 @@ Update each live episode's `views` in the tracker **[tracker]**. Note which rule
 have the highest `views_per_hour`; lean the next story toward them.
 
 ## 3. Pick or write the story
-- Use the lowest-numbered `stories/*/story3d.json` that is not in `posts.jsonl` and not rendered.
+- Use the lowest-numbered `stories/*/story3d.json` that is not in `posts.jsonl` and has no
+  `RESERVED` or `CLAIMED` file. Immediately create `stories/<slug>/CLAIMED` (with the date) and push,
+  so two runs never pick the same story. If a CLAIMED story is older than 24 h and not uploaded,
+  the earlier run died: you may take it over.
 - If fewer than 3 unrendered stories remain, write new ones first (keep the backlog at 3+):
   - Read `STORY_GUIDE.md`, `VOICE.md`, and every existing story's hook and title.
   - Use `/yt-script`: write 5 hooks in the shape "In this town, <rule>. <number>. So why <stakes>?",
