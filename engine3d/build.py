@@ -509,12 +509,38 @@ class Char:
         self.cur_face = expr
 
 
+def voice_envelope(out_dir, idx, nframes):
+    """Per-frame mouth-open flags from the shot's voice audio (real lip sync)."""
+    try:
+        import numpy as np
+        import soundfile as sf
+        work = os.path.dirname(os.path.abspath(out_dir))
+        meta = json.load(open(os.path.join(work, "voice.json")))
+        m = meta[shot_idx] if isinstance(meta, list) else meta["shots"][shot_idx]
+        v, sr = sf.read(m["wav"], dtype="float32")
+        if v.ndim > 1:
+            v = v.mean(axis=1)
+        hop = sr / FPS
+        rms = np.array([np.sqrt(np.mean(v[int(i * hop):int((i + 1) * hop)] ** 2) + 1e-12)
+                        if int(i * hop) < len(v) else 0.0 for i in range(nframes)])
+        thr = max(0.012, 0.22 * np.percentile(rms, 95))
+        open_ = rms > thr
+        out = open_.copy()
+        for i in range(1, nframes - 1):  # vary shapes: close briefly mid-word so it chatters naturally
+            if open_[i] and open_[i - 1] and open_[i + 1] and rms[i] < rms[i - 1] and rms[i] < rms[i + 1]:
+                out[i] = False
+        return [bool(x) for x in out]
+    except Exception as ex:
+        print("lip sync fallback:", ex)
+        return [(f // 4) % 2 == 0 for f in range(nframes)]
+
+
 def key_rot(o, f, x=0.0, y=0.0, z=0.0):
     o.rotation_euler = (x * D2R, y * D2R, z * D2R)
     o.keyframe_insert("rotation_euler", frame=f)
 
 
-def pose(c, action, t, f, base_loc, face_deg, travel=None):
+def pose(c, action, t, f, base_loc, face_deg, travel=None, head_yaw=0.0):
     """Set and keyframe the full pose for action at shot-local time t (s), frame f."""
     w = 2 * math.pi
     legL = legR = armL = armR = (0, 0, 0)
@@ -584,6 +610,13 @@ def pose(c, action, t, f, base_loc, face_deg, travel=None):
         legL, legR = (-12 * b, 0, 0), (12 * b, 0, 0)
         armL, armR = (0, -150 - 15 * b, 0), (0, 150 + 15 * b, 0)
         head = (-10, 0, 0)
+    elif action == "sit_floor":  # fallen / sitting on the ground, legs out front
+        br = math.sin(w * 0.3 * t)
+        hips_z = 0.42
+        legL, legR = (-88, 0, 4), (-84, 0, -6)
+        torso = (-6 + br, 0, 0)
+        armL, armR = (-18, 0, 18), (-30 + 3 * br, 0, -10)
+        head = (14 + 2 * br, 0, 0)
     elif action == "talk":
         n = math.sin(w * 2.6 * t)
         head = (3 * n, 2 * math.sin(w * 0.7 * t), 0)
@@ -601,7 +634,7 @@ def pose(c, action, t, f, base_loc, face_deg, travel=None):
     key_rot(c.armL, f, armL[0], -armL[1], armL[2])
     key_rot(c.armR, f, armR[0], armR[1], armR[2])
     key_rot(c.torso, f, *torso)
-    key_rot(c.neck, f, *head)
+    key_rot(c.neck, f, head[0], head[1], head[2] + head_yaw)
 
 
 def smooth(t):
@@ -761,6 +794,11 @@ def build_shot(story, idx, out_dir, nframes, still=False, res=720):
 
     track = {"fps": FPS, "frames": nframes, "heads": {}, "w": None, "h": None}
     speaker = shot.get("speaker")
+    mouth = voice_envelope(out_dir, idx, nframes) if speaker else None
+    spk_pos = None
+    if speaker and speaker in chars:
+        sa = chars[speaker][1]
+        spk_pos = Vector(((sa.get("to") or sa["pos"])[0], (sa.get("to") or sa["pos"])[1], 0))
     for c, a in chars.values():
         p0 = Vector((a["pos"][0], a["pos"][1], 0))
         p1 = Vector((a["to"][0], a["to"][1], 0)) if "to" in a else p0
@@ -790,12 +828,19 @@ def build_shot(story, idx, out_dir, nframes, still=False, res=720):
             else:
                 loc = p0
                 face = a.get("face", 0)
-            pose(c, act, t, f, loc, face)
+            yaw = 0.0
+            if spk_pos is not None and c.id != speaker and act in ("idle", "sad", "point", "shock", "give"):
+                d = spk_pos - loc
+                if d.length > 0.3:
+                    want = math.degrees(math.atan2(d.x, -d.y))
+                    off = (want - face + 180) % 360 - 180
+                    yaw = max(-40.0, min(40.0, off)) * smooth(t / 0.6)
+            pose(c, act, t, f, loc, face, head_yaw=yaw)
             expr = "neutral"
             for _, s0, e in exprs:
                 if u >= s0:
                     expr = e
-            if speaker == c.id and act == "talk" and (f // 4) % 2 == 0:
+            if speaker == c.id and act == "talk" and mouth is not None and mouth[f]:
                 expr = "talk"
             elif expr not in ("shocked", "laugh") and (f + blink_seed) % 95 < 4:
                 expr = "blink"
@@ -851,11 +896,17 @@ def build_shot(story, idx, out_dir, nframes, still=False, res=720):
         cam_data.dof.use_dof = True
         cam_data.dof.focus_object = focus_char.head
         cam_data.dof.aperture_fstop = 2.2
+    ph = [rnd.uniform(0, 6.28) for _ in range(6)]
+    def drift(t, i, amp):  # slow organic "handheld" sway, a few cm
+        return amp * (0.6 * math.sin(0.9 * t + ph[i]) + 0.4 * math.sin(2.3 * t + ph[i + 3]))
+    hh = cam_cfg.get("handheld", 1.0)
     for f in range(nframes):
         u = smooth(f / max(1, nframes - 1))
-        cam.location = Vector(cam_cfg["from"]).lerp(Vector(cam_cfg["to"]), u)
+        t = f / FPS
+        jit = Vector((drift(t, 0, 0.035), drift(t, 1, 0.025), drift(t, 2, 0.03))) * hh
+        cam.location = Vector(cam_cfg["from"]).lerp(Vector(cam_cfg["to"]), u) + jit
         cam.keyframe_insert("location", frame=f)
-        tgt.location = Vector(cam_cfg["look_from"]).lerp(Vector(cam_cfg["look_to"]), u)
+        tgt.location = Vector(cam_cfg["look_from"]).lerp(Vector(cam_cfg["look_to"]), u) + jit * 0.4
         tgt.keyframe_insert("location", frame=f)
 
     # resolve coin endpoints now that animation exists
