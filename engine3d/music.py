@@ -28,6 +28,8 @@ MOODS = {
     "reveal":  dict(root=57, minor=True,  prog=[0, 5, 1, 4], ost=PIZZ, density=1.0, vel=82),
     "triumph": dict(root=60, minor=False, prog=[0, 4, 5, 3], ost=HARP, density=0.9, vel=80),
 }
+MELODY = {"calm", "sad", "triumph", "reveal"}
+FLUTE, MUSICBOX = 73, 10
 MAJ = [0, 2, 4, 5, 7, 9, 11]
 MIN = [0, 2, 3, 5, 7, 8, 10]
 
@@ -52,6 +54,11 @@ def compose(sections, stingers, total, out_wav, seed=1):
     bar = beat * 4
     import random
     rnd = random.Random(seed)
+    # pick this episode's motif: scale-degree offsets from the chord root, in beats
+    shapes = [[(0, 1), (2, 1), (4, 1.5), (2, 0.5)], [(4, 1), (2, 1), (0, 1), (1, 1)],
+              [(0, 1.5), (1, 0.5), (2, 1), (4, 1)], [(2, 1), (4, 1), (5, 1), (4, 1)],
+              [(4, 2), (2, 1), (0, 1)], [(0, 1), (4, 1), (2, 2)]]
+    motif = shapes[sum(int(x["dur"] * 10) for x in sections) % len(shapes)]
     for s in sections:
         m = MOODS[s["mood"]]
         t = s["start"]
@@ -71,8 +78,20 @@ def compose(sections, stingers, total, out_wav, seed=1):
             while k * step < ln - 0.01:
                 if rnd.random() < m["density"]:
                     n = [ch3[0], ch3[2], ch3[1] + 12, ch3[2]][k % 4] + (12 if m["ost"] == HARP else 0)
-                    note(2 if m["ost"] != PIANO else 3, n, t + k * step, step * 0.9, m["vel"] - 10)
+                    och = {PIANO: 3, HARP: 8}.get(m["ost"], 2)
+                    note(och, n, t + k * step, step * 0.9, m["vel"] - 10)
                 k += 1
+            # melody (ch10): a per-episode 4-note motif over the chord, varied every other bar
+            if s["mood"] in MELODY:
+                sc = MIN if m["minor"] else MAJ
+                base = m["root"] + 12
+                deg0 = m["prog"][i % 4]
+                for j, (off, dur) in enumerate(motif):
+                    if j * beat >= ln - 0.05:
+                        break
+                    d = deg0 + off + (1 if (i % 2 and j == len(motif) - 1) else 0)
+                    n = base + sc[d % 7] + 12 * (d // 7)
+                    note(10, n, t + j * beat, min(dur * beat, ln - j * beat) * 0.95, m["vel"] - 4)
             # tension: timpani pulse on beats 1 and 3
             if s["mood"] in ("tension", "reveal"):
                 for b in (0, 2):
@@ -98,21 +117,19 @@ def compose(sections, stingers, total, out_wav, seed=1):
             for j in range(12):
                 note(0, 57 + j, when + j * 0.12, 0.2, 60 + j * 4)
 
-    progs = {0: STRINGS, 1: BASS, 2: PIZZ, 3: PIANO, 4: TIMPANI, 5: CELESTA, 6: BRASS, 7: CHOIR}
-    if any(MOODS[s["mood"]]["ost"] == HARP for s in sections):
-        progs[2] = PIZZ
+    lead = PIANO if any(s["mood"] == "sad" for s in sections) else MUSICBOX
+    progs = {0: STRINGS, 1: BASS, 2: PIZZ, 3: PIANO, 4: TIMPANI, 5: CELESTA, 6: BRASS, 7: CHOIR,
+             8: HARP, 10: lead}
+    pan = {0: 64, 1: 64, 2: 40, 3: 74, 4: 64, 5: 84, 6: 56, 7: 64, 8: 88, 10: 70}
+    vol = {10: 84, 0: 92}
     track = mido.MidiTrack()
     mid.tracks.append(track)
     track.append(mido.MetaMessage("set_tempo", tempo=mido.bpm2tempo(BPM)))
     for ch, p in progs.items():
         track.append(mido.Message("program_change", channel=ch, program=p, time=0))
         track.append(mido.Message("control_change", channel=ch, control=91, value=70, time=0))  # reverb
-        track.append(mido.Message("control_change", channel=ch, control=7, value=100, time=0))
-    # harp for triumph sections uses channel 8
-    for s in sections:
-        if s["mood"] == "triumph":
-            track.append(mido.Message("program_change", channel=8, program=HARP, time=0))
-            break
+        track.append(mido.Message("control_change", channel=ch, control=7, value=vol.get(ch, 100), time=0))
+        track.append(mido.Message("control_change", channel=ch, control=10, value=pan.get(ch, 64), time=0))
     events.sort(key=lambda e: (e[0], e[2] == "on"))
     last = 0
     for tick, ch, kind, n, vel in events:

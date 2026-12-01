@@ -221,7 +221,12 @@ def build_audio(story, meta, work):
     sf.write(fpath, (fx + amb)[: int(total * ASR)], ASR)
     mix = os.path.join(work, "mix.wav")
     # duck the music under the voice, then loudness-normalise for YouTube (-14 LUFS)
-    filt = ("[1:a]volume=0.42[m];[0:a]asplit=2[v][vk];"
+    # voice chain: rumble cut, de-mud, presence lift, de-ess, gentle levelling, a touch of room
+    vchain = ("highpass=f=85,equalizer=f=280:t=q:w=1.2:g=-2.5,equalizer=f=3200:t=q:w=1.0:g=2.5,"
+              "equalizer=f=9000:t=h:w=0.7:g=1.5,deesser=i=0.35,"
+              "acompressor=threshold=0.12:ratio=2.5:attack=8:release=160:makeup=1.4,"
+              "aecho=0.85:0.6:28|47:0.07|0.04")
+    filt = ("[1:a]volume=0.42,highpass=f=40[m];[0:a]" + vchain + ",asplit=2[v][vk];"
             "[m][vk]sidechaincompress=threshold=0.03:ratio=8:attack=20:release=350[md];"
             "[2:a]volume=1.0[fx];"
             "[v][md][fx]amix=inputs=3:duration=first:normalize=0,"
@@ -229,6 +234,18 @@ def build_audio(story, meta, work):
             "loudnorm=I=-14:TP=-1.5:LRA=9[out]")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", vpath, "-i", mus_path, "-i", fpath,
                     "-filter_complex", filt, "-map", "[out]", "-ar", "48000", "-ac", "2", mix], check=True)
+    # second pass: measure, then trim to exactly -14 LUFS with a true-peak limiter
+    import re
+    r = subprocess.run(["ffmpeg", "-nostats", "-i", mix, "-af", "ebur128", "-f", "null", "-"],
+                       capture_output=True, text=True).stderr
+    m = re.findall(r"I:\s+(-?[\d.]+) LUFS", r)
+    if m:
+        gain = max(-6.0, min(6.0, -14.0 - float(m[-1])))
+        tmp = mix + ".tmp.wav"
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", mix, "-af",
+                        f"volume={gain:.2f}dB,alimiter=limit=0.84:attack=3:release=60:level=disabled",
+                        "-ar", "48000", tmp], check=True)
+        os.replace(tmp, mix)
     return mix
 
 
