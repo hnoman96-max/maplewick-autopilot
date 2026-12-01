@@ -1,0 +1,71 @@
+{
+  "slug": "001-secret-helper",
+  "title": "In This Town, Kindness Makes You Rich… Except Me 🪙 #shorts",
+  "description": "In this town, every time you help someone, a coin appears above your head. So why is the kindest kid on the street the only one who's broke?\n\nWhat would YOUR town's rule be? Best one becomes a video 👀\n\n#inthistown #robloxstory #animation #story #shorts",
+  "tags": ["in this town", "roblox story", "animated story", "story time", "shorts", "kindness"],
+  "mood": "upbeat",
+  "hook_text": "In this town, kindness makes you rich",
+  "cast": {
+    "mc":     {"shirt": "#8a8f98", "pants": "#2f3a4f", "skin": "#f1c27d", "hair": "#3b2a1a"},
+    "rich":   {"shirt": "#f2c230", "pants": "#4a3b8f", "skin": "#e0ac69", "hair": "#111111", "hat": "tophat", "hat_color": "#222222"},
+    "granny": {"shirt": "#c77dff", "pants": "#6b4f9e", "skin": "#f5d0a9", "hair": "#e8e8e8", "size": 0.9},
+    "kid":    {"shirt": "#4ea8de", "pants": "#1d3557", "skin": "#8d5524", "hair": "#1a1a1a", "hat": "cap", "hat_color": "#e63946", "size": 0.85},
+    "mom":    {"shirt": "#e76f51", "pants": "#264653", "skin": "#f1c27d", "hair": "#6b3e26"},
+    "landlord": {"shirt": "#3a3a3a", "pants": "#1a1a1a", "skin": "#c68642", "hair": "#555555", "hat": "tophat", "hat_color": "#111111", "size": 1.1}
+  },
+  "scenes": [
+    {"text": "In this town, kindness makes you rich. So why am I the only broke kid on my street, with three days to pay rent?",
+     "setting": "street", "time": "day", "camera": "zoom_in", "sfx": "whoosh",
+     "actors": [
+       {"who": "rich", "x": 0.2, "action": "idle", "mood": "smirk", "scale": 0.8, "above": {"icon": "coin", "text": "900"}},
+       {"who": "mc", "x": 0.5, "action": "sad", "mood": "sad", "above": {"icon": "coin", "text": "0"}},
+       {"who": "kid", "x": 0.8, "action": "idle", "mood": "happy", "scale": 0.8, "above": {"icon": "coin", "text": "120"}}
+     ]},
+    {"text": "Every time you help someone, a coin appears above your head. Everyone can see it. Everyone can spend it.",
+     "setting": "street", "time": "day", "camera": "pan_right", "sfx": "ding",
+     "actors": [
+       {"who": "kid", "x": 0.25, "to_x": 0.55, "action": "walk", "mood": "happy", "above": {"icon": "coin", "text": "+1"}},
+       {"who": "granny", "x": 0.32, "to_x": 0.62, "action": "walk", "mood": "happy"}
+     ]},
+    {"text": "But coins only appear if someone sees you help. And I always help in secret.",
+     "setting": "street", "time": "sunset", "camera": "close", "sfx": "sad",
+     "actors": [
+       {"who": "mc", "x": 0.5, "action": "idle", "mood": "neutral", "above": {"icon": "coin", "text": "0"}},
+       {"who": "rich", "x": 0.15, "action": "point", "mood": "happy", "scale": 0.8},
+       {"who": "kid", "x": 0.85, "action": "point", "mood": "happy", "scale": 0.75, "flip": true}
+     ]},
+    {"text": "I've fixed bikes. Fed neighbors. Found lost dogs. Nobody has ever seen me do it.",
+     "setting": "street", "time": "night", "camera": "pan_left", "sfx": "pop",
+     "actors": [
+       {"who": "mc", "x": 0.8, "to_x": 0.25, "action": "run", "mood": "happy"}
+     ],
+     "props": [{"type": "heart", "x": 0.3, "y": 0.5, "size": 34}, {"type": "star", "x": 0.7, "y": 0.6, "size": 30}]},
+    {"text": "And now we owe fifty coins. By Friday.",
+     "setting": "house", "time": "day", "camera": "zoom_in", "sfx": "boom", "on_screen": "Rent: 50 coins. 3 days.",
+     "actors": [
+       {"who": "landlord", "x": 0.25, "action": "point", "mood": "angry"},
+       {"who": "mom", "x": 0.62, "action": "sad", "mood": "sad"},
+       {"who": "mc", "x": 0.82, "action": "sad", "mood": "shocked", "scale": 0.85}
+     ]},
+    {"text": "Then on Friday, the whole street showed up. Turns out, they had noticed. Every single time.",
+     "setting": "street", "time": "day", "camera": "zoom_out", "sfx": "gasp",
+     "actors": [
+       {"who": "granny", "x": 0.15, "action": "give", "mood": "happy", "scale": 0.85},
+       {"who": "kid", "x": 0.33, "action": "give", "mood": "happy", "scale": 0.85},
+       {"who": "rich", "x": 0.52, "action": "give", "mood": "happy", "scale": 0.85},
+       {"who": "mc", "x": 0.78, "action": "idle", "mood": "shocked", "flip": true}
+     ]},
+    {"text": "Four hundred and twelve coins. One for every time I thought nobody was watching.",
+     "setting": "street", "time": "day", "camera": "close", "sfx": "ding",
+     "actors": [
+       {"who": "mc", "x": 0.5, "action": "cheer", "mood": "happy", "above": {"icon": "coin", "text": "412"}}
+     ],
+     "props": [{"type": "rain", "icon": "coin", "count": 30}]},
+    {"text": "But the landlord just saw something he shouldn't have. Should I make part two?",
+     "setting": "street", "time": "sunset", "camera": "zoom_in", "sfx": "gasp", "on_screen": "Part 2?",
+     "actors": [
+       {"who": "landlord", "x": 0.3, "action": "idle", "mood": "smirk"},
+       {"who": "mc", "x": 0.7, "action": "idle", "mood": "shocked", "flip": true, "above": {"icon": "coin", "text": "412"}}
+     ]}
+  ]
+}
