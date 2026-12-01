@@ -162,7 +162,7 @@
     "preset": "wide_push",
     "focus": "mia"
    },
-   "line": "In this town, your timer hits zero when you meet your best friend. Mine hit zero 365 days ago. So why do I lose every friend I make?",
+   "line": "In this town, your timer finds your best friend. Mine hit 0 at 3:15, 365 days ago. But why could I lose them before Friday?",
    "banner": "hook",
    "id": 1
   },
@@ -409,7 +409,7 @@
    "sfx": [
     "knock"
    ],
-   "line": "Then one morning, Mr. Gray's lights didn't turn on. Nobody noticed. Except me.",
+   "line": "Then on Thursday, Mr. Gray's lights didn't turn on. Nobody noticed. Except me.",
    "actors": [
     {
      "who": "mia",
@@ -654,5 +654,6 @@
    },
    "id": 8
   }
- ]
+ ],
+ "hook_score": 90
 }

@@ -90,7 +90,7 @@
    "sfx": [
     "whoosh"
    ],
-   "line": "In this town, kindness makes you rich. I've helped four hundred and twelve people. So why do I have zero coins, and three days before we lose our house?",
+   "line": "In this town, your kindness makes you rich. I've helped 412 people. But why am I broke, 3 days before we lose our house?",
    "banner": "hook",
    "actors": [
     {
@@ -1449,5 +1449,6 @@
    "lens": 30,
    "focus": "none"
   }
- }
+ },
+ "hook_score": 95
 }

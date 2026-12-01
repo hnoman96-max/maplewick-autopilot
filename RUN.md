@@ -34,8 +34,10 @@ have the highest `views_per_hour`; lean the next story toward them.
 - If fewer than 3 unrendered stories remain, write new ones first (keep the backlog at 3+):
   - Read `STORY_GUIDE.md`, `VOICE.md`, and every existing story's hook and title.
   - Use `/yt-script`: write 5 hooks in the shape "In this town, <rule>. <number>. So why <stakes>?",
-    score them with `python3 ~/.claude/skills/yt-script/hookscore.py`, keep one that scores 60+.
-  - Use `/yt-package`: 3+ title/thumbnail pairs through `title.py`, keep one that scores 95+.
+    score them with `python3 ~/.claude/skills/yt-script/hookscore.py`; write 10+ and keep one that scores 90+ and sounds natural (see STORY_GUIDE "The bar").
+  - Use `/yt-package`: 3+ title/thumbnail pairs through `title.py`, keep one that scores 100.
+  - Read `stats.json` (if present): favor the rule families, moods and endings with the highest views_per_hour.
+  - Follow "US audience" in STORY_GUIDE.md (American English, US settings and seasonal dates).
   - Structure: hook → rule shown → exception (me) → problem with a deadline → twist → payoff →
     one-line ending question. 7–10 shots, 140–180 words, at least one line by another character.
   - Use only supported sets/times/actions/props/camera presets (see `engine3d/build.py`).

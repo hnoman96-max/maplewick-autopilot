@@ -10,6 +10,32 @@
   rudeness → shrink); everyone-has-X-except-me; town divided in two; one strange law
   (finders keepers, no one sleeps, one tree); time limits (24 hours to…).
 
+## The bar (non-negotiable)
+- **Hook score 90+** with `hookscore.py`, AND it must sound natural read aloud. Shape that scores 90+:
+  "In this town, <your/you rule>. <number> <number>. But why <stakes word> ... before <deadline>?"
+  (9–24 words; "you/your" twice, once in the first 6 words; 2–3 concrete numbers or a day/name;
+  3 loss words such as lose/broke/never/before; 3 gap words such as but/why/before; end with "?").
+  Write at least 10 candidates, keep the best one at 90 or above, and make sure the story delivers
+  every number and deadline it promises.
+- **Title + thumbnail pair scores 100** with `title.py` (a number in the title, under 40 characters if possible,
+  thumbnail text 2–3 words that does NOT repeat the title and hints at the twist without giving it away).
+- **Retention beats** (no one scrolls):
+  - 0–1 s: the rule is visible (counter/timer over heads) and the banner shows the rule.
+  - First line under 9 seconds. A new fact, reveal or camera change every 4–6 seconds.
+  - 60–70% in: the twist (the thing the viewer could not predict, set up by an earlier detail).
+  - Payoff that pays EVERY number from the hook (412 → 412 coins).
+  - Last line opens a new question that loops back toward the first frame (rewatch loop).
+  - 45–70 seconds total.
+- **The twist test:** write the ending first. If a 10-year-old could guess it from the hook, rewrite.
+
+## US audience (primary market)
+- American English only: mom (not mum), gray, color, neighbor, favorite; school words like grade,
+  recess, cafeteria, school bus, summer vacation, allowance, dollars, Thanksgiving, Halloween.
+- Settings feel American suburban: yellow school bus, mailboxes, front yards, cul-de-sacs.
+- Seasonal episodes land on US dates (Halloween, Thanksgiving, Christmas, summer break, back to school).
+- Titles use the words a US kid would type or say ("best friend", "rich", "mom", "dad", "school").
+- Narration voice: American (Kokoro af_heart / am_michael). Uploads are tagged en-US.
+
 ## Hard rules
 - Original characters and town only. Never use the words Roblox, Robux, or any real game's name
   anywhere: not in the video, title, description, tags or hashtags (that is misleading metadata).

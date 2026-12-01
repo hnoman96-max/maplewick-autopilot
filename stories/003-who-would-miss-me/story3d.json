@@ -162,7 +162,7 @@
     "preset": "wide_push",
     "focus": "mia"
    },
-   "line": "In this town, a number over your head shows who would miss you. I have 1. So why am I about to lose them tonight?",
+   "line": "In this town, you see who would miss you. The bully has 200. I have 1. But why could I lose them before midnight?",
    "banner": "hook",
    "id": 1
   },
@@ -562,5 +562,6 @@
    },
    "id": 7
   }
- ]
+ ],
+ "hook_score": 92
 }

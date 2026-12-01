@@ -146,7 +146,7 @@
     "preset": "wide_push",
     "focus": "max"
    },
-   "line": "In this town, friends make you taller. The tallest kid has 90 friends. So why could he lose all 90 by Friday?",
+   "line": "In this town, your friends make you taller. The tallest kid has 90. But why will he lose all 90 before Friday?",
    "banner": "hook",
    "id": 1
   },
@@ -603,5 +603,6 @@
    },
    "id": 7
   }
- ]
+ ],
+ "hook_score": 92
 }

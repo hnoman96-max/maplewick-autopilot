@@ -104,7 +104,7 @@ def upload(story, video_path, publish_at=None, dry_run=False):
     body = {
         "snippet": {"title": story["title"][:100], "description": story.get("description", "")[:4900],
                     "tags": story.get("tags", [])[:15], "categoryId": str(CONFIG.get("category_id", "24")),
-                    "defaultLanguage": "en", "defaultAudioLanguage": "en"},
+                    "defaultLanguage": "en-US", "defaultAudioLanguage": "en-US"},
         "status": {"privacyStatus": "private", "publishAt": publish_at,
                    "selfDeclaredMadeForKids": bool(CONFIG.get("made_for_kids", False)),
                    "containsSyntheticMedia": False, "embeddable": True},

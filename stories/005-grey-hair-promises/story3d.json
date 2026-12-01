@@ -1,7 +1,7 @@
 {
- "slug": "005-grey-hair-promises",
+ "slug": "005-gray-hair-promises",
  "title": "My Dad Is 35 and His Hair Is White #shorts",
- "description": "In this town, every promise you break turns one of your hairs grey. Mia's dad is 35… and his hair is completely white. Tonight she finds out why.\n\n#inthistown #maplewick #animation #storytime #shorts\n\nA new Maplewick story every day. Original animated stories, made in 3D.",
+ "description": "In this town, every promise you break turns one of your hairs gray. Mia's dad is 35… and his hair is completely white. Tonight she finds out why.\n\n#inthistown #maplewick #animation #storytime #shorts\n\nA new Maplewick story every day. Original animated stories, made in 3D.",
  "tags": [
   "in this town",
   "3d animation",
@@ -14,7 +14,7 @@
   "cartoon story"
  ],
  "narrator_voice": "af_heart",
- "hook_text": "IN THIS TOWN, BROKEN PROMISES TURN HAIR GREY",
+ "hook_text": "IN THIS TOWN, BROKEN PROMISES TURN HAIR GRAY",
  "counter_icon": "star",
  "thumbnail": {
   "text": "WHAT DID HE PROMISE?",
@@ -129,7 +129,7 @@
     "preset": "wide_push",
     "focus": "dad"
    },
-   "line": "In this town, broken promises turn your hair grey. My dad is 35. So why is his hair white, and why does he lose a hair every night?",
+   "line": "In this town, your hair goes gray when you break promises. Dad is 35. 900 are gray. But why did he never tell me before?",
    "banner": "hook",
    "id": 1
   },
@@ -138,7 +138,7 @@
    "time": "day",
    "mood": "calm",
    "sfx": [],
-   "line": "Break a promise, and one hair turns grey. Everybody can see it. Most dads have a few. Mine has thousands.",
+   "line": "Break a promise, and one hair turns gray. Everybody can see it. Most dads have a few. Mine has nine hundred.",
    "actors": [
     {
      "who": "leo",
@@ -465,5 +465,6 @@
    },
    "id": 7
   }
- ]
+ ],
+ "hook_score": 90
 }
