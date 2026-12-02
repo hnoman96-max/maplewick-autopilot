@@ -204,7 +204,7 @@ def _cloud(B, m, root, nframes, f0, rnd, i):
     if m.get("rain"):
         rm = B.mat("raindrop", "#4ea8de", 0.2, emit="#4ea8de", emit_strength=0.6)
         for j in range(10):
-            d = B.box(f"rain{i}_{j}", (0.05, 0.05, 0.28), (rnd.uniform(-0.8, 0.8), rnd.uniform(-0.3, 0.3), -0.6),
+            d = B.box(f"rain{i}_{j}", (0.05, 0.05, 0.2), (rnd.uniform(-0.8, 0.8), rnd.uniform(-0.3, 0.3), -0.6),
                       rm, 0.0, root)
             d["drop"] = rnd.uniform(0, 1)
             parts.append(d)
@@ -219,7 +219,7 @@ def _rain(parts, nframes):
         x, y = d.location.x, d.location.y
         for f in range(nframes):
             u = (f / 14.0 + ph) % 1.0
-            d.location = (x, y, -0.5 - u * 2.0)
+            d.location = (x, y, -0.45 - u * 0.75)
             d.keyframe_insert("location", frame=f)
 
 

@@ -369,8 +369,9 @@
         }
       ],
       "camera": {
-        "preset": "group",
-        "lens": 34
+        "preset": "close",
+        "focus": "leo",
+        "lens": 30
       },
       "id": 4
     },
@@ -480,7 +481,8 @@
       ],
       "camera": {
         "preset": "group",
-        "lens": 30
+        "lens": 38,
+        "focus": "leob"
       },
       "id": 5
     },
@@ -553,9 +555,9 @@
         }
       ],
       "camera": {
-        "preset": "over_shoulder",
-        "focus": "mia",
-        "other": "leob"
+        "preset": "group",
+        "lens": 36,
+        "focus": "mia"
       },
       "id": 6
     },
