@@ -13,7 +13,7 @@
   "ramp": {
     "start": "2026-12-02",
     "days": 14,
-    "per_day": 1
+    "per_day": 2
   },
   "research": {
     "competitors": [],
@@ -27,5 +27,5 @@
     ],
     "region": "US"
   },
-  "hold_uploads": true
+  "hold_uploads": false
 }
