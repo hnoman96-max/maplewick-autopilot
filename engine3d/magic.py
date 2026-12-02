@@ -94,7 +94,7 @@ def build(B, shot, chars, nframes, sc):
                     flip = -1 if host.root.matrix_world.translation.x > 0.3 else 1
                     pos = hw + Vector((0.9 * flip, 0, 0.9))
                 elif kind == "cloud":
-                    pos = hw + Vector((0, 0, 1.3 + 0.08 * math.sin(f * 0.15)))
+                    pos = hw + Vector((0, 0, 1.0 + 0.5 * s + 0.08 * math.sin(f * 0.15)))
                 else:
                     pos = hw + Vector((0, 0, -0.35))
             else:
