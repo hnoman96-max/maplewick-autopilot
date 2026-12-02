@@ -502,7 +502,11 @@ class Char:
 
     def head_world(self):
         return self.head.matrix_world @ Vector((0, 0, 0.75 + (0.55 if self.has_tall_hat() else
-                                                          0.35 if self.has_bun() else 0)))
+                                                          0.35 if self.has_bun() else
+                                                          0.3 if self.has_crown() else 0)))
+
+    def has_crown(self):
+        return any(o.name.endswith("_crband") for o in self.head.children)
 
     def has_bun(self):
         return any(o.name.endswith("_bun") for o in self.head.children)
