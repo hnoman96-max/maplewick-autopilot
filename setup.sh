@@ -14,10 +14,27 @@ mkdir -p voices
 for f in kokoro-v1.0.onnx voices-v1.0.bin; do
   [ -s "voices/$f" ] || curl -sSfL -o "voices/$f" "https://huggingface.co/fastrtc/kokoro-onnx/resolve/main/$f"
 done
-# YouTube writing skills (hook scorer, title/thumbnail linter)
-if [ ! -f "$HOME/.claude/skills/yt-script/hookscore.py" ]; then
-  tmp=$(mktemp -d) && git clone -q --depth 1 https://github.com/jakeschincariol/youtube-agent-skill "$tmp/yas" \
-    && mkdir -p "$HOME/.claude/skills" && cp -r "$tmp"/yas/skills/yt-* "$HOME/.claude/skills/"
-fi
+# Third-party YouTube skills, each pinned to a commit that was read in full before adoption.
+# To update: read the new commit's diff, then change the hash here. Never install from a moving branch.
+#   yt-*             hook scorer + title/thumbnail linter (RUN.md step 3, engine/qc.py)
+#   ultimate-youtube research, competitors, analytics, SEO lint (engine/research.py, engine/qc.py)
+# Not installed on purpose: forks that duplicate yt-* (kevin-kang-tido, nessalazne, utillayer; one
+# rescores hooks differently), Blotato publishing (paid), ultimate-youtube's yt_publish.py
+# (engine/upload.py is the only uploader).
+install_skill() {  # repo commit src_subdir dest_marker
+  pin="$HOME/.claude/skills/.pin-${1//\//_}"
+  [ -f "$HOME/.claude/skills/$4" ] && [ "$(cat "$pin" 2>/dev/null)" = "$2" ] && return 0
+  tmp=$(mktemp -d)
+  git clone -q "https://github.com/$1" "$tmp/r" && git -C "$tmp/r" checkout -q "$2"
+  mkdir -p "$HOME/.claude/skills"
+  for d in "$tmp/r/$3"/*; do rm -rf "$HOME/.claude/skills/$(basename "$d")"; cp -r "$d" "$HOME/.claude/skills/"; done
+  echo "$2" > "$pin"
+  rm -rf "$tmp"
+}
+install_skill jakeschincariol/youtube-agent-skill a2feb21 skills yt-script/hookscore.py
+install_skill ksriramreddy/ultimate-youtube-skill e5f1bf8 skills ultimate-youtube/SKILL.md
+pip install -q "google-api-python-client>=2.100" "google-auth>=2.23" "google-auth-oauthlib>=1.2" \
+  "youtube-transcript-api>=1.0" tzdata
+python3 engine/ytbridge.py
 mkdir -p "$HOME/.claude/youtube" && cp -n VOICE.md "$HOME/.claude/youtube/voice.md" 2>/dev/null || true
 echo "setup ok"
