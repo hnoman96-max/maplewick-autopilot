@@ -287,8 +287,8 @@
         {
           "who": "sam",
           "pos": [
-            0.6,
-            1.6
+            -0.1,
+            2.7
           ],
           "anim": [
             [
@@ -302,13 +302,13 @@
               "neutral"
             ]
           ],
-          "face": 180
+          "face": 70
         },
         {
           "who": "max",
           "pos": [
-            1.8,
-            1.6
+            2.5,
+            2.7
           ],
           "anim": [
             [
@@ -322,7 +322,7 @@
               "neutral"
             ]
           ],
-          "face": 180
+          "face": -70
         },
         {
           "who": "mom",
@@ -364,7 +364,8 @@
       ],
       "camera": {
         "preset": "group",
-        "lens": 30
+        "lens": 32,
+        "focus": "mom"
       },
       "id": 4
     },
@@ -590,8 +591,8 @@
         {
           "who": "sam",
           "pos": [
-            0.2,
-            1.9
+            -0.1,
+            2.7
           ],
           "anim": [
             [
@@ -610,13 +611,13 @@
               "happy"
             ]
           ],
-          "face": 150
+          "face": 70
         },
         {
           "who": "max",
           "pos": [
-            2.2,
-            1.9
+            2.5,
+            2.7
           ],
           "anim": [
             [
@@ -635,7 +636,7 @@
               "happy"
             ]
           ],
-          "face": -150
+          "face": -70
         }
       ],
       "magic": [
@@ -661,7 +662,8 @@
         }
       ],
       "camera": {
-        "preset": "orbit",
+        "preset": "group",
+        "lens": 32,
         "focus": "mom"
       },
       "id": 7

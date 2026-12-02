@@ -222,8 +222,8 @@
         {
           "type": "monster",
           "pos": [
-            1.5,
-            4.0
+            1.0,
+            4.6
           ],
           "appear": 0.66,
           "size": 0.9,
@@ -233,8 +233,8 @@
         {
           "type": "burst",
           "pos": [
-            1.5,
-            4.0
+            1.0,
+            4.6
           ],
           "appear": 0.66,
           "color": "#c77dff"
@@ -475,9 +475,28 @@
         }
       ],
       "camera": {
-        "preset": "over_shoulder",
-        "focus": "zoe",
-        "other": "zoe"
+        "from": [
+          1.7,
+          -1.6,
+          1.5
+        ],
+        "to": [
+          1.3,
+          -0.9,
+          1.6
+        ],
+        "look_from": [
+          -0.2,
+          4.6,
+          3.0
+        ],
+        "look_to": [
+          -0.3,
+          4.6,
+          3.3
+        ],
+        "lens": 28,
+        "focus": "zoe"
       },
       "id": 5
     },

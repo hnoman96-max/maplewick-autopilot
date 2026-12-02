@@ -46,6 +46,19 @@ def sentences(text):
     return [p for p in parts if p]
 
 
+def pitch_shift(audio, sr, semis):
+    """Lift a speaker's pitch (kids voiced by adult models) with rubberband, keeping length."""
+    import tempfile
+    with tempfile.TemporaryDirectory() as td:
+        src, dst = os.path.join(td, "a.wav"), os.path.join(td, "b.wav")
+        sf.write(src, audio, sr)
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-af",
+                        f"rubberband=pitch={2 ** (semis / 12):.4f}:formant=shifted:transients=smooth", dst],
+                       check=True)
+        out, _ = sf.read(dst, dtype="float32")
+    return out if out.ndim == 1 else out.mean(axis=1)
+
+
 def voice_stage(story, work):
     os.makedirs(work, exist_ok=True)
     meta_path = os.path.join(work, "voice.json")
@@ -59,6 +72,9 @@ def voice_stage(story, work):
         for sent in sentences(shot["line"]):
             audio, sr = kokoro().create(sent, voice=voice, speed=speed, lang="en-us")
             audio = np.asarray(audio, dtype=np.float32)
+            semis = story["cast"][who].get("pitch", 0) if who else 0
+            if semis:
+                audio = pitch_shift(audio, sr, semis)
             # trim leading/trailing silence for tight timing
             nz = np.where(np.abs(audio) > 0.01)[0]
             if len(nz):

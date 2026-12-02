@@ -91,7 +91,8 @@ def build(B, shot, chars, nframes, sc):
                 sc.frame_set(f)
                 hw = host.head_world()
                 if kind == "bubble":
-                    pos = hw + Vector((0.9, 0, 0.9))
+                    flip = -1 if host.root.matrix_world.translation.x > 0.3 else 1
+                    pos = hw + Vector((0.9 * flip, 0, 0.9))
                 elif kind == "cloud":
                     pos = hw + Vector((0, 0, 1.3 + 0.08 * math.sin(f * 0.15)))
                 else:
@@ -108,7 +109,8 @@ def build(B, shot, chars, nframes, sc):
             root.location = pos
             root.keyframe_insert("location", frame=f)
             sk = max(0.001, s * k)
-            root.scale = (sk, sk, sk)
+            fx = -1 if (kind == "bubble" and host is not None and host.root.matrix_world.translation.x > 0.3) else 1
+            root.scale = (sk * fx, sk, sk)
             root.keyframe_insert("scale", frame=f)
             if kind == "monster":
                 if p1 != p0 and mv0 <= t <= mv1 and "face" not in m:

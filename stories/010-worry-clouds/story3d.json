@@ -36,14 +36,18 @@
       "hair": "#111111",
       "hat": "cap",
       "hat_color": "#e63946",
-      "scale": 0.88
+      "scale": 0.88,
+      "voice": "am_puck",
+      "pitch": 3
     },
     "leob": {
       "shirt": "#3a86ff",
       "pants": "#1d3557",
       "skin": "#8d5524",
       "hair": "#111111",
-      "scale": 0.88
+      "scale": 0.88,
+      "voice": "am_puck",
+      "pitch": 3
     },
     "kid2": {
       "shirt": "#06d6a0",
