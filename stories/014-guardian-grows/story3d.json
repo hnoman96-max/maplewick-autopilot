@@ -1,0 +1,688 @@
+{
+  "slug": "014-guardian-grows",
+  "title": "My Guardian Was 1 Foot Tall \ud83d\ude33 #shorts",
+  "description": "In this town, every kid gets a guardian, and it grows with you. Leo's is 3 meters tall. Ava's stayed 1 foot tall for three years. Then on Friday, a new kid got cornered, and everyone froze.\n\n#inthistown #maplewick #animation #storytime #shorts\n\nA new Maplewick story every day. Original animated stories, made in 3D.",
+  "tags": [
+    "in this town",
+    "3d animation",
+    "animated story",
+    "story time",
+    "shorts",
+    "maplewick",
+    "cartoon story",
+    "guardian",
+    "courage",
+    "shy",
+    "bully",
+    "wholesome",
+    "plot twist"
+  ],
+  "narrator_voice": "af_heart",
+  "hook_text": "IN THIS TOWN, YOUR GUARDIAN GROWS WITH YOU",
+  "hook_score": 92,
+  "cast": {
+    "ava": {
+      "shirt": "#9b5de5",
+      "pants": "#22223b",
+      "skin": "#ffdbac",
+      "hair": "#e09f3e",
+      "hair_style": "long",
+      "scale": 0.82
+    },
+    "leo": {
+      "shirt": "#3a86ff",
+      "pants": "#1d3557",
+      "skin": "#8d5524",
+      "hair": "#111111",
+      "hat": "cap",
+      "hat_color": "#e63946",
+      "scale": 0.8
+    },
+    "sam": {
+      "shirt": "#2a9d8f",
+      "pants": "#264653",
+      "skin": "#e0ac69",
+      "hair": "#3e2723",
+      "scale": 0.78
+    },
+    "bully": {
+      "shirt": "#f77f00",
+      "pants": "#1d3557",
+      "skin": "#e0ac69",
+      "hair": "#3e2723",
+      "voice": "am_puck",
+      "pitch": 3,
+      "scale": 1.1
+    },
+    "kid2": {
+      "shirt": "#06d6a0",
+      "pants": "#264653",
+      "skin": "#ffdbac",
+      "hair": "#c9a227",
+      "scale": 0.86
+    }
+  },
+  "thumbnail": {
+    "text": "EVERYONE FROZE",
+    "shot": 1,
+    "frame": 0.95
+  },
+  "shots": [
+    {
+      "set": "park",
+      "time": "day",
+      "mood": "mystery",
+      "sfx": [
+        "whoosh"
+      ],
+      "actors": [
+        {
+          "who": "ava",
+          "pos": [
+            -0.8,
+            2.4
+          ],
+          "anim": [
+            [
+              "idle",
+              0,
+              1
+            ],
+            [
+              "expr",
+              0,
+              "sad"
+            ]
+          ],
+          "face": 20
+        },
+        {
+          "who": "leo",
+          "pos": [
+            1.7,
+            3.2
+          ],
+          "anim": [
+            [
+              "wave",
+              0,
+              0.4
+            ],
+            [
+              "idle",
+              0.4,
+              1
+            ],
+            [
+              "expr",
+              0,
+              "happy"
+            ]
+          ],
+          "face": -25
+        }
+      ],
+      "magic": [
+        {
+          "type": "monster",
+          "pos": [
+            -0.1,
+            2.1
+          ],
+          "size": 0.32,
+          "mood": "happy",
+          "face": -20,
+          "color": "#9b5de5"
+        },
+        {
+          "type": "monster",
+          "pos": [
+            2.6,
+            4.6
+          ],
+          "size": 1.9,
+          "mood": "happy",
+          "face": -20,
+          "color": "#f4a261",
+          "horn": "#ffffff",
+          "belly": "#ffe8d6"
+        }
+      ],
+      "camera": {
+        "preset": "wide_push",
+        "focus": "ava"
+      },
+      "id": 1,
+      "line": "In this town, your guardian grows with you. Leo's is 3 meters. Mine was 1 foot. But why did it never grow before Friday?",
+      "banner": "hook"
+    },
+    {
+      "set": "school",
+      "time": "day",
+      "mood": "sad",
+      "sfx": [],
+      "line": "Every kid gets a guardian at seven. Leo's is huge, because Leo is brave. Mine stayed one foot tall for three whole years.",
+      "actors": [
+        {
+          "who": "ava",
+          "pos": [
+            -0.3,
+            2.5
+          ],
+          "anim": [
+            [
+              "idle",
+              0,
+              0.5
+            ],
+            [
+              "sad",
+              0.5,
+              1
+            ],
+            [
+              "expr",
+              0,
+              "neutral"
+            ],
+            [
+              "expr",
+              0.5,
+              "sad"
+            ]
+          ],
+          "face": 10
+        }
+      ],
+      "magic": [
+        {
+          "type": "monster",
+          "pos": [
+            0.6,
+            2.2
+          ],
+          "size": 0.32,
+          "mood_at": [
+            [
+              0,
+              "happy"
+            ],
+            [
+              0.5,
+              "scared"
+            ]
+          ],
+          "face": -30,
+          "color": "#9b5de5"
+        }
+      ],
+      "camera": {
+        "preset": "close",
+        "focus": "ava",
+        "lens": 30
+      },
+      "id": 2
+    },
+    {
+      "set": "classroom",
+      "time": "day",
+      "mood": "sad",
+      "sfx": [],
+      "line": "Because I never raised my hand. Never said no. Never tried out for anything. I just hoped nobody would notice me.",
+      "actors": [
+        {
+          "who": "ava",
+          "pos": [
+            0,
+            2.2
+          ],
+          "anim": [
+            [
+              "sad",
+              0,
+              1
+            ],
+            [
+              "expr",
+              0,
+              "sad"
+            ]
+          ],
+          "face": 0
+        },
+        {
+          "who": "kid2",
+          "pos": [
+            -1.8,
+            3.2
+          ],
+          "anim": [
+            [
+              "idle",
+              0,
+              1
+            ],
+            [
+              "expr",
+              0,
+              "happy"
+            ]
+          ],
+          "face": 25
+        },
+        {
+          "who": "leo",
+          "pos": [
+            1.8,
+            3.2
+          ],
+          "anim": [
+            [
+              "idle",
+              0,
+              1
+            ],
+            [
+              "expr",
+              0,
+              "happy"
+            ]
+          ],
+          "face": -25
+        }
+      ],
+      "magic": [
+        {
+          "type": "monster",
+          "pos": [
+            0.7,
+            1.9
+          ],
+          "size": 0.3,
+          "mood": "scared",
+          "face": -15,
+          "color": "#9b5de5"
+        }
+      ],
+      "camera": {
+        "preset": "close",
+        "focus": "ava",
+        "lens": 30
+      },
+      "id": 3
+    },
+    {
+      "set": "school",
+      "time": "day",
+      "mood": "tension",
+      "sfx": [
+        "hit"
+      ],
+      "line": "Then on Friday, a new kid named Sam got cornered by Max, and Max's giant guardian.",
+      "actors": [
+        {
+          "who": "bully",
+          "pos": [
+            -0.7,
+            3.4
+          ],
+          "anim": [
+            [
+              "point",
+              0.2,
+              1
+            ],
+            [
+              "expr",
+              0,
+              "angry"
+            ]
+          ],
+          "face": 45
+        },
+        {
+          "who": "sam",
+          "pos": [
+            1.0,
+            2.8
+          ],
+          "anim": [
+            [
+              "idle",
+              0,
+              0.3
+            ],
+            [
+              "shock",
+              0.3,
+              1
+            ],
+            [
+              "expr",
+              0,
+              "shocked"
+            ]
+          ],
+          "face": -50
+        }
+      ],
+      "magic": [
+        {
+          "type": "monster",
+          "pos": [
+            -2.2,
+            4.8
+          ],
+          "size": 2.1,
+          "mood": "grumpy",
+          "face": 35,
+          "color": "#2a9d8f",
+          "belly": "#b7e4c7",
+          "horn": "#e63946",
+          "appear": 0.25
+        },
+        {
+          "type": "burst",
+          "pos": [
+            -2.2,
+            4.8
+          ],
+          "appear": 0.25,
+          "color": "#2a9d8f"
+        }
+      ],
+      "camera": {
+        "preset": "group",
+        "lens": 28
+      },
+      "id": 4
+    },
+    {
+      "set": "school",
+      "time": "day",
+      "mood": "tension",
+      "sfx": [
+        "whoosh"
+      ],
+      "line": "Everyone froze. Even Leo. My legs were shaking. But I stepped in front of Sam anyway.",
+      "actors": [
+        {
+          "who": "ava",
+          "pos": [
+            2.6,
+            2.4
+          ],
+          "anim": [
+            [
+              "walk",
+              0.3,
+              0.85
+            ],
+            [
+              "idle",
+              0.85,
+              1
+            ],
+            [
+              "expr",
+              0,
+              "shocked"
+            ],
+            [
+              "expr",
+              0.6,
+              "angry"
+            ]
+          ],
+          "face": 0,
+          "to": [
+            0.5,
+            2.8
+          ]
+        },
+        {
+          "who": "sam",
+          "pos": [
+            1.3,
+            3.1
+          ],
+          "anim": [
+            [
+              "shock",
+              0,
+              1
+            ],
+            [
+              "expr",
+              0,
+              "shocked"
+            ]
+          ],
+          "face": -40
+        }
+      ],
+      "magic": [
+        {
+          "type": "monster",
+          "pos": [
+            3.2,
+            2.2
+          ],
+          "to": [
+            1.2,
+            2.5
+          ],
+          "move": [
+            0.32,
+            0.88
+          ],
+          "size": 0.32,
+          "mood": "scared",
+          "color": "#9b5de5"
+        }
+      ],
+      "camera": {
+        "preset": "track",
+        "focus": "ava"
+      },
+      "id": 5
+    },
+    {
+      "set": "school",
+      "time": "day",
+      "mood": "reveal",
+      "sfx": [
+        "magic"
+      ],
+      "speaker": "ava",
+      "line": "Leave him alone.",
+      "actors": [
+        {
+          "who": "ava",
+          "pos": [
+            0.5,
+            2.8
+          ],
+          "anim": [
+            [
+              "point",
+              0.1,
+              1
+            ],
+            [
+              "expr",
+              0,
+              "angry"
+            ]
+          ],
+          "face": -120
+        },
+        {
+          "who": "bully",
+          "pos": [
+            -1.4,
+            3.6
+          ],
+          "anim": [
+            [
+              "idle",
+              0,
+              0.5
+            ],
+            [
+              "shock",
+              0.5,
+              1
+            ],
+            [
+              "expr",
+              0,
+              "angry"
+            ],
+            [
+              "expr",
+              0.5,
+              "shocked"
+            ]
+          ],
+          "face": 55
+        }
+      ],
+      "magic": [
+        {
+          "type": "monster",
+          "pos": [
+            1.7,
+            3.6
+          ],
+          "grow": [
+            [
+              0,
+              0.32
+            ],
+            [
+              0.35,
+              0.32
+            ],
+            [
+              0.75,
+              2.3
+            ]
+          ],
+          "mood_at": [
+            [
+              0,
+              "scared"
+            ],
+            [
+              0.45,
+              "grumpy"
+            ]
+          ],
+          "face": -110,
+          "color": "#9b5de5"
+        },
+        {
+          "type": "burst",
+          "pos": [
+            1.7,
+            3.6
+          ],
+          "appear": 0.38,
+          "color": "#c77dff"
+        }
+      ],
+      "camera": {
+        "preset": "group",
+        "lens": 26
+      },
+      "id": 6
+    },
+    {
+      "set": "park",
+      "time": "sunset",
+      "mood": "triumph",
+      "sfx": [
+        "magic"
+      ],
+      "banner": "HOW BIG IS YOURS?",
+      "banner_at": 0.76,
+      "line": "Turns out guardians don't grow when you're brave. They grow when you're scared, and you do it anyway. So how big would your guardian be?",
+      "actors": [
+        {
+          "who": "ava",
+          "pos": [
+            -0.8,
+            2.6
+          ],
+          "anim": [
+            [
+              "idle",
+              0,
+              0.3
+            ],
+            [
+              "cheer",
+              0.3,
+              0.7
+            ],
+            [
+              "idle",
+              0.7,
+              1
+            ],
+            [
+              "expr",
+              0,
+              "happy"
+            ]
+          ],
+          "face": 20
+        },
+        {
+          "who": "sam",
+          "pos": [
+            0.6,
+            2.4
+          ],
+          "anim": [
+            [
+              "wave",
+              0.2,
+              0.7
+            ],
+            [
+              "idle",
+              0.7,
+              1
+            ],
+            [
+              "expr",
+              0,
+              "happy"
+            ]
+          ],
+          "face": -20
+        }
+      ],
+      "magic": [
+        {
+          "type": "monster",
+          "pos": [
+            0.2,
+            4.8
+          ],
+          "size": 2.2,
+          "mood": "happy",
+          "face": -5,
+          "color": "#9b5de5"
+        }
+      ],
+      "camera": {
+        "preset": "orbit",
+        "focus": "ava"
+      },
+      "id": 7
+    }
+  ]
+}
