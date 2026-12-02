@@ -14,5 +14,18 @@
     "start": "2026-12-02",
     "days": 14,
     "per_day": 1
-  }
+  },
+  "research": {
+    "competitors": [],
+    "trend_seeds": [
+      "animated story shorts",
+      "3d animation story"
+    ],
+    "suggest_seeds": [
+      "in this town",
+      "animated story"
+    ],
+    "region": "US"
+  },
+  "hold_uploads": true
 }

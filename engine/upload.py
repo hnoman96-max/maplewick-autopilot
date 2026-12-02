@@ -1,11 +1,14 @@
 """Upload a finished Short to YouTube (official Data API, resumable upload) and schedule it.
 
 usage:
-  python3 engine/upload.py stories/<slug>/story3d.json output/<slug>.mp4 [--publish-at 2026-12-02T19:00:00Z] [--dry-run]
+  python3 engine/upload.py stories/<slug>/story3d.json output/<slug>.mp4 [--publish-at 2026-12-02T19:00:00Z] [--dry-run] [--hold]
   python3 engine/upload.py --next-slot          # print the next free posting slot (UTC) honoring max_per_day
 
 Needs env vars YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN (set in the cloud environment, never in git).
 Safety: never uploads the same slug twice; never schedules more than config.max_per_day on one UTC day.
+Hold (--hold, or "hold_uploads": true in config.json): upload PRIVATE with no publishAt, so the video
+never goes public by itself. The owner reviews it in YouTube Studio; after approval set hold_uploads to
+false (later uploads are scheduled again) and publish or schedule the held video in Studio.
 """
 import argparse
 import datetime as dt
@@ -91,27 +94,32 @@ def set_thumbnail(tok, video_id, slug):
     return "ok" if r.status_code == 200 else f"thumbnail {r.status_code}: {r.text[:200]}"
 
 
-def upload(story, video_path, publish_at=None, dry_run=False):
+def upload(story, video_path, publish_at=None, dry_run=False, hold=False):
     if any(p.get("slug") == story["slug"] and p.get("video_id") for p in posts()):
         sys.exit(f"ALREADY UPLOADED: {story['slug']}")
-    publish_at = publish_at or next_slot()
-    if not publish_at:
-        sys.exit("NO FREE SLOT in the next 30 days")
-    day = publish_at[:10]
-    limit = limit_for(day)
-    if sum(1 for p in posts() if (p.get("publish_at") or "")[:10] == day) >= limit:
-        sys.exit(f"DAILY LIMIT: {day} already has {limit} videos scheduled")
+    if hold:
+        publish_at = None
+    else:
+        publish_at = publish_at or next_slot()
+        if not publish_at:
+            sys.exit("NO FREE SLOT in the next 30 days")
+        day = publish_at[:10]
+        limit = limit_for(day)
+        if sum(1 for p in posts() if (p.get("publish_at") or "")[:10] == day) >= limit:
+            sys.exit(f"DAILY LIMIT: {day} already has {limit} videos scheduled")
+    status = {"privacyStatus": "private", "selfDeclaredMadeForKids": bool(CONFIG.get("made_for_kids", False)),
+              "containsSyntheticMedia": False, "embeddable": True}
+    if publish_at:
+        status["publishAt"] = publish_at
     body = {
         "snippet": {"title": story["title"][:100], "description": story.get("description", "")[:4900],
                     "tags": story.get("tags", [])[:15], "categoryId": str(CONFIG.get("category_id", "24")),
                     "defaultLanguage": "en-US", "defaultAudioLanguage": "en-US"},
-        "status": {"privacyStatus": "private", "publishAt": publish_at,
-                   "selfDeclaredMadeForKids": bool(CONFIG.get("made_for_kids", False)),
-                   "containsSyntheticMedia": False, "embeddable": True},
+        "status": status,
     }
     if dry_run:
         print(json.dumps(body, indent=2))
-        print("DRY RUN ok, would publish at", publish_at)
+        print("DRY RUN ok, " + (f"would publish at {publish_at}" if publish_at else "HELD: private, no publish time"))
         return None
     tok = access_token()
     size = os.path.getsize(video_path)
@@ -131,6 +139,8 @@ def upload(story, video_path, publish_at=None, dry_run=False):
     rec = {"date": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), "slug": story["slug"],
            "title": body["snippet"]["title"], "video_id": v["id"], "url": f"https://youtube.com/shorts/{v['id']}",
            "publish_at": publish_at, "privacy": v.get("status", {}).get("privacyStatus"), "thumbnail": thumb}
+    if hold:
+        rec["held"] = True
     with open(LOG, "a") as fh:
         fh.write(json.dumps(rec) + "\n")
     print("UPLOADED " + json.dumps(rec))
@@ -144,8 +154,9 @@ if __name__ == "__main__":
     ap.add_argument("--publish-at")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--next-slot", action="store_true")
+    ap.add_argument("--hold", action="store_true", help="private, no publish time (also config hold_uploads)")
     a = ap.parse_args()
     if a.next_slot:
         print(next_slot())
     else:
-        upload(json.load(open(a.story)), a.video, a.publish_at, a.dry_run)
+        upload(json.load(open(a.story)), a.video, a.publish_at, a.dry_run, a.hold or bool(CONFIG.get("hold_uploads")))
