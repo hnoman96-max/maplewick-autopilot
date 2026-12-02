@@ -27,7 +27,8 @@
       "skin": "#ffdbac",
       "hair": "#e09f3e",
       "hair_style": "long",
-      "scale": 0.82
+      "scale": 0.82,
+      "voice": "af_heart"
     },
     "leo": {
       "shirt": "#3a86ff",
