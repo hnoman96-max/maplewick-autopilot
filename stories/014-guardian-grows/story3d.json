@@ -100,8 +100,8 @@
         {
           "who": "leo",
           "pos": [
-            1.7,
-            3.2
+            1.1,
+            3.0
           ],
           "anim": [
             [
@@ -138,8 +138,8 @@
         {
           "type": "monster",
           "pos": [
-            2.6,
-            4.6
+            1.5,
+            4.9
           ],
           "size": 1.9,
           "mood": "happy",
@@ -553,8 +553,8 @@
         {
           "type": "monster",
           "pos": [
-            1.7,
-            3.6
+            1.9,
+            3.9
           ],
           "grow": [
             [
@@ -580,14 +580,14 @@
               "grumpy"
             ]
           ],
-          "face": -110,
+          "face": -55,
           "color": "#9b5de5"
         },
         {
           "type": "burst",
           "pos": [
-            1.7,
-            3.6
+            1.9,
+            3.9
           ],
           "appear": 0.38,
           "color": "#c77dff"
@@ -595,7 +595,7 @@
       ],
       "camera": {
         "preset": "group",
-        "lens": 26
+        "lens": 24
       },
       "id": 6
     },
