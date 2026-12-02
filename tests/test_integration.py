@@ -61,14 +61,23 @@ class QC(unittest.TestCase):
 
 class Research(unittest.TestCase):
     def test_skips_without_credentials(self):
-        with tempfile.TemporaryDirectory() as home:
-            p = run("engine/research.py", env={**CLEAN_ENV, "YT_SKILL_HOME": home})
-        self.assertEqual(p.returncode, 0, p.stderr)
-        status = json.loads(p.stdout.strip().splitlines()[-1])["status"]
-        self.assertIn(status["analytics"], ("skipped",))
-        self.assertIn(status["trends"], ("skipped",))
-        brief = open(os.path.join(ROOT, "research", "latest.md")).read()
-        self.assertIn("SKIPPED", brief)
+        path = os.path.join(ROOT, "research", "latest.md")
+        saved = open(path).read() if os.path.exists(path) else None
+        try:
+            with tempfile.TemporaryDirectory() as home:
+                p = run("engine/research.py", env={**CLEAN_ENV, "YT_SKILL_HOME": home})
+            self.assertEqual(p.returncode, 0, p.stderr)
+            status = json.loads(p.stdout.strip().splitlines()[-1])["status"]
+            self.assertIn(status["analytics"], ("skipped",))
+            self.assertIn(status["trends"], ("skipped",))
+            with open(path) as fh:
+                self.assertIn("SKIPPED", fh.read())
+        finally:  # leave the committed brief as it was
+            if saved is None:
+                os.remove(path)
+            else:
+                with open(path, "w") as fh:
+                    fh.write(saved)
 
     def test_read_token_refuses_without_env(self):
         with tempfile.TemporaryDirectory() as home:
