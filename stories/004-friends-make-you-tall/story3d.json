@@ -92,7 +92,7 @@
     {
      "who": "max",
      "pos": [
-      -1.6,
+      -0.9,
       3.2
      ],
      "anim": [
@@ -107,7 +107,7 @@
        "smirk"
       ]
      ],
-     "face": 20,
+     "face": 25,
      "counter": [
       [
        0,
@@ -118,8 +118,8 @@
     {
      "who": "mia",
      "pos": [
-      1.4,
-      2.6
+      0.9,
+      2.9
      ],
      "anim": [
       [
@@ -133,7 +133,7 @@
        "neutral"
       ]
      ],
-     "face": -20,
+     "face": -25,
      "counter": [
       [
        0,
@@ -252,7 +252,7 @@
     {
      "who": "max",
      "pos": [
-      1.5,
+      0.6,
       4.0
      ],
      "anim": [
@@ -267,12 +267,12 @@
        "neutral"
       ]
      ],
-     "face": -90
+     "face": 90
     },
     {
      "who": "kid2",
      "pos": [
-      3.2,
+      2.7,
       4.0
      ],
      "anim": [
@@ -287,13 +287,13 @@
        "smirk"
       ]
      ],
-     "face": 90
+     "face": -90
     },
     {
      "who": "mia",
      "pos": [
       -2.0,
-      2.2
+      2.6
      ],
      "anim": [
       [
@@ -312,13 +312,11 @@
        "shocked"
       ]
      ],
-     "face": 40
+     "face": 45
     }
    ],
    "camera": {
-    "preset": "over_shoulder",
-    "focus": "max",
-    "other": "mia"
+    "preset": "group"
    },
    "id": 3
   },
@@ -372,7 +370,7 @@
     {
      "who": "mia",
      "pos": [
-      0,
+      1.1,
       5.2
      ],
      "anim": [
@@ -398,10 +396,10 @@
       ]
      ],
      "to": [
-      0,
+      0.9,
       6.6
      ],
-     "face_after": 180
+     "face_after": -138
     },
     {
      "who": "max",
@@ -431,7 +429,8 @@
    ],
    "camera": {
     "preset": "close",
-    "focus": "mia"
+    "focus": "max",
+    "lens": 34
    },
    "id": 5
   },
