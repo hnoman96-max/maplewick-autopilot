@@ -492,7 +492,11 @@ class Char:
         self.scale = s
 
     def head_world(self):
-        return self.head.matrix_world @ Vector((0, 0, 0.75 + (0.55 if self.has_tall_hat() else 0)))
+        return self.head.matrix_world @ Vector((0, 0, 0.75 + (0.55 if self.has_tall_hat() else
+                                                          0.35 if self.has_bun() else 0)))
+
+    def has_bun(self):
+        return any(o.name.endswith("_bun") for o in self.head.children)
 
     def has_tall_hat(self):
         return any(o.name.endswith("_ttop") for o in self.head.children)
