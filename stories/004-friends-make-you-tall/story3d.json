@@ -18,7 +18,66 @@
  "thumbnail": {
   "text": "FRIDAY = DOOMED",
   "shot": 1,
-  "note": "giant Max next to tiny Mia, 90 vs 1"
+  "note": "giant Max next to tiny Mia, 90 vs 1",
+  "frame": 0.95,
+  "actors": [
+   {
+    "who": "max",
+    "pos": [
+     -0.6,
+     3.1
+    ],
+    "anim": [
+     [
+      "idle",
+      0,
+      1
+     ],
+     [
+      "expr",
+      0,
+      "smirk"
+     ]
+    ],
+    "face": 20,
+    "counter": [
+     [
+      0,
+      90
+     ]
+    ]
+   },
+   {
+    "who": "mia",
+    "pos": [
+     0.7,
+     2.7
+    ],
+    "anim": [
+     [
+      "idle",
+      0,
+      1
+     ],
+     [
+      "expr",
+      0,
+      "sad"
+     ]
+    ],
+    "face": -25,
+    "counter": [
+     [
+      0,
+      1
+     ]
+    ]
+   }
+  ],
+  "camera": {
+   "preset": "group",
+   "lens": 28
+  }
  },
  "cast": {
   "mia": {
