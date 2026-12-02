@@ -471,6 +471,15 @@ class Char:
             if hat == "cap":
                 box(cid + "_cap", (1.04, 0.96, 0.3), (0, 0.02, 0.52), hm, 0.1, self.head)
                 box(cid + "_brim", (0.9, 0.55, 0.07), (0, -0.62, 0.42), hm, 0.03, self.head)
+            elif hat == "crown":
+                gold = mat("crowngold", look.get("hat_color", "#ffc300"), 0.25, 0.9)
+                box(cid + "_crband", (0.9, 0.84, 0.18), (0, 0, 0.57), gold, 0.02, self.head)
+                for sx in (-1, 1):
+                    for sy in (-1, 1):
+                        box(cid + "_crpt%d%d" % (sx + 1, sy + 1), (0.16, 0.16, 0.22),
+                            (sx * 0.37, sy * 0.34, 0.75), gold, 0.03, self.head)
+                box(cid + "_crgem", (0.14, 0.05, 0.12), (0, -0.43, 0.57), mat("gem", "#e63946", 0.2), 0.02,
+                    self.head)
             elif hat == "tophat":
                 box(cid + "_tbrim", (1.4, 1.3, 0.08), (0, 0, 0.5), hm, 0.03, self.head)
                 box(cid + "_ttop", (0.85, 0.8, 0.8), (0, 0, 0.92), hm, 0.05, self.head)
