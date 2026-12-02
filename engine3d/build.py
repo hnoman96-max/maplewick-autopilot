@@ -954,6 +954,10 @@ def build_shot(story, idx, out_dir, nframes, still=False, res=720):
         o.hide_render = True
         o.keyframe_insert("hide_render", frame=min(nframes, f0 + 30))
 
+    if shot.get("magic"):
+        import magic
+        magic.build(sys.modules[__name__], shot, chars, nframes, sc)
+
     # render settings
     r = sc.render
     r.engine = "BLENDER_EEVEE"
