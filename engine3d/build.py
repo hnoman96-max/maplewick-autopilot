@@ -401,6 +401,10 @@ def build_props(props):
             box("bf2", (0.08, 0.08, 0.8), (x - 0.2, y, 0.85), frame, bevel=0.02, rot=(0, 0.3, 0))
             box("seat", (0.4, 0.18, 0.08), (x - 0.35, y, 1.3), dark, bevel=0.03)
             box("bars", (0.08, 0.7, 0.06), (x + 0.65, y, 1.35), dark, bevel=0.02)
+        elif p["type"] == "bowl":  # soup bowl on the interior table (top at z 0.72)
+            z = p.get("z", 0.72)
+            cyl("bowl", 0.26, 0.16, (x, y, z + 0.08), mat("bowl", "#f1faee", 0.35))
+            cyl("soup", 0.22, 0.02, (x, y, z + 0.15), mat("soup", "#e9a03b", 0.4))
         elif p["type"] == "box":
             box("parcel", (0.8, 0.6, 0.55), (x, y, 0), mat("cardboard", "#c89f6a", 0.9), bevel=0.03,
                 origin="bottom")

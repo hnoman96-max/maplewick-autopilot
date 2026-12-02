@@ -1,0 +1,670 @@
+{
+  "slug": "011-lie-blocks",
+  "title": "Max: 7 Lies. Mom: 0. Until Now \ud83e\uddf1 #shorts",
+  "description": "In this town, every lie you tell stacks a block on your head. Max has 7. Mom has never had a single one. Then on Sunday there was only enough soup for two bowls, and Mom said four words.\n\n#inthistown #maplewick #animation #storytime #shorts\n\nA new Maplewick story every day. Original animated stories, made in 3D.",
+  "tags": [
+    "in this town",
+    "3d animation",
+    "animated story",
+    "story time",
+    "shorts",
+    "maplewick",
+    "cartoon story",
+    "lies",
+    "honesty",
+    "mom",
+    "family",
+    "wholesome",
+    "plot twist"
+  ],
+  "narrator_voice": "af_heart",
+  "hook_text": "IN THIS TOWN, YOUR LIES STACK UP",
+  "hook_score": 91,
+  "cast": {
+    "sam": {
+      "shirt": "#2a9d8f",
+      "pants": "#264653",
+      "skin": "#e0ac69",
+      "hair": "#3e2723",
+      "scale": 0.82
+    },
+    "max": {
+      "shirt": "#f77f00",
+      "pants": "#1d3557",
+      "skin": "#e0ac69",
+      "hair": "#3e2723",
+      "scale": 0.9
+    },
+    "mom": {
+      "shirt": "#e76f51",
+      "pants": "#264653",
+      "skin": "#e0ac69",
+      "hair": "#3e2723",
+      "hair_style": "long",
+      "voice": "af_sarah"
+    }
+  },
+  "thumbnail": {
+    "text": "4 WORDS",
+    "shot": 5,
+    "frame": 0.95
+  },
+  "shots": [
+    {
+      "set": "interior",
+      "time": "day",
+      "mood": "mystery",
+      "sfx": [
+        "whoosh"
+      ],
+      "actors": [
+        {
+          "who": "max",
+          "pos": [
+            -1.2,
+            3.2
+          ],
+          "anim": [
+            [
+              "laugh",
+              0,
+              1
+            ],
+            [
+              "expr",
+              0,
+              "smirk"
+            ]
+          ],
+          "face": 25
+        },
+        {
+          "who": "mom",
+          "pos": [
+            1.1,
+            3.4
+          ],
+          "anim": [
+            [
+              "idle",
+              0,
+              1
+            ],
+            [
+              "expr",
+              0,
+              "happy"
+            ]
+          ],
+          "face": -25
+        },
+        {
+          "who": "sam",
+          "pos": [
+            0,
+            2.2
+          ],
+          "anim": [
+            [
+              "idle",
+              0,
+              1
+            ],
+            [
+              "expr",
+              0,
+              "neutral"
+            ]
+          ],
+          "face": 0
+        }
+      ],
+      "magic": [
+        {
+          "type": "blocks",
+          "attach": "max",
+          "count": [
+            [
+              0,
+              7
+            ]
+          ]
+        }
+      ],
+      "camera": {
+        "preset": "wide_push",
+        "focus": "sam"
+      },
+      "id": 1,
+      "line": "In this town, your lies stack on your head. Max has 7. Mom never had 1. But why did she get one before Sunday dinner?",
+      "banner": "hook"
+    },
+    {
+      "set": "interior",
+      "time": "day",
+      "mood": "calm",
+      "sfx": [
+        "hit"
+      ],
+      "line": "My brother Max lies about everything. I brushed my teeth. Block. The dog ate my homework. Block. He can't even fit through doors anymore.",
+      "actors": [
+        {
+          "who": "max",
+          "pos": [
+            0,
+            2.6
+          ],
+          "anim": [
+            [
+              "talk",
+              0,
+              0.5
+            ],
+            [
+              "laugh",
+              0.5,
+              1
+            ],
+            [
+              "expr",
+              0,
+              "smirk"
+            ]
+          ],
+          "face": 0
+        }
+      ],
+      "magic": [
+        {
+          "type": "blocks",
+          "attach": "max",
+          "count": [
+            [
+              0,
+              5
+            ],
+            [
+              0.22,
+              6
+            ],
+            [
+              0.48,
+              7
+            ]
+          ]
+        }
+      ],
+      "camera": {
+        "preset": "close",
+        "focus": "max",
+        "lens": 26
+      },
+      "id": 2
+    },
+    {
+      "set": "interior",
+      "time": "day",
+      "mood": "calm",
+      "sfx": [],
+      "line": "Mom had zero. Not one lie, ever. Everyone in Maplewick said she was the most honest person they knew.",
+      "actors": [
+        {
+          "who": "mom",
+          "pos": [
+            0.2,
+            2.8
+          ],
+          "anim": [
+            [
+              "wave",
+              0,
+              0.4
+            ],
+            [
+              "idle",
+              0.4,
+              1
+            ],
+            [
+              "expr",
+              0,
+              "happy"
+            ]
+          ],
+          "face": -10
+        },
+        {
+          "who": "sam",
+          "pos": [
+            -1.3,
+            2.4
+          ],
+          "anim": [
+            [
+              "idle",
+              0,
+              1
+            ],
+            [
+              "expr",
+              0,
+              "happy"
+            ]
+          ],
+          "face": 35
+        }
+      ],
+      "camera": {
+        "preset": "close",
+        "focus": "mom",
+        "lens": 30
+      },
+      "id": 3
+    },
+    {
+      "set": "interior",
+      "time": "night",
+      "mood": "sad",
+      "sfx": [],
+      "line": "Then on Sunday, there was only enough soup for two bowls. Mom set them down in front of us, and smiled.",
+      "props": [
+        {
+          "type": "bowl",
+          "pos": [
+            0.6,
+            2.6
+          ]
+        },
+        {
+          "type": "bowl",
+          "pos": [
+            1.8,
+            2.6
+          ]
+        }
+      ],
+      "actors": [
+        {
+          "who": "sam",
+          "pos": [
+            0.6,
+            1.6
+          ],
+          "anim": [
+            [
+              "idle",
+              0,
+              1
+            ],
+            [
+              "expr",
+              0,
+              "neutral"
+            ]
+          ],
+          "face": 180
+        },
+        {
+          "who": "max",
+          "pos": [
+            1.8,
+            1.6
+          ],
+          "anim": [
+            [
+              "idle",
+              0,
+              1
+            ],
+            [
+              "expr",
+              0,
+              "neutral"
+            ]
+          ],
+          "face": 180
+        },
+        {
+          "who": "mom",
+          "pos": [
+            1.2,
+            3.7
+          ],
+          "anim": [
+            [
+              "give",
+              0,
+              0.5
+            ],
+            [
+              "idle",
+              0.5,
+              1
+            ],
+            [
+              "expr",
+              0,
+              "happy"
+            ]
+          ],
+          "face": 0
+        }
+      ],
+      "magic": [
+        {
+          "type": "blocks",
+          "attach": "max",
+          "count": [
+            [
+              0,
+              7
+            ]
+          ]
+        }
+      ],
+      "camera": {
+        "preset": "group",
+        "lens": 30
+      },
+      "id": 4
+    },
+    {
+      "set": "interior",
+      "time": "night",
+      "mood": "tension",
+      "sfx": [
+        "hit"
+      ],
+      "speaker": "mom",
+      "line": "Eat up, kids. I already ate.",
+      "actors": [
+        {
+          "who": "mom",
+          "pos": [
+            0.2,
+            2.9
+          ],
+          "anim": [
+            [
+              "talk",
+              0.05,
+              0.6
+            ],
+            [
+              "idle",
+              0.6,
+              1
+            ],
+            [
+              "expr",
+              0,
+              "happy"
+            ],
+            [
+              "expr",
+              0.75,
+              "sad"
+            ]
+          ],
+          "face": -15
+        },
+        {
+          "who": "sam",
+          "pos": [
+            -1.2,
+            2.4
+          ],
+          "anim": [
+            [
+              "idle",
+              0,
+              0.7
+            ],
+            [
+              "shock",
+              0.7,
+              1
+            ],
+            [
+              "expr",
+              0,
+              "neutral"
+            ],
+            [
+              "expr",
+              0.7,
+              "shocked"
+            ]
+          ],
+          "face": 40
+        }
+      ],
+      "magic": [
+        {
+          "type": "blocks",
+          "attach": "mom",
+          "count": [
+            [
+              0.62,
+              1
+            ]
+          ]
+        }
+      ],
+      "camera": {
+        "preset": "close",
+        "focus": "mom",
+        "lens": 32
+      },
+      "id": 5
+    },
+    {
+      "set": "interior",
+      "time": "night",
+      "mood": "sad",
+      "sfx": [],
+      "line": "A block. The first lie of her whole life. And she told it so we wouldn't go to bed hungry.",
+      "actors": [
+        {
+          "who": "sam",
+          "pos": [
+            0,
+            2.4
+          ],
+          "anim": [
+            [
+              "sad",
+              0,
+              1
+            ],
+            [
+              "expr",
+              0,
+              "sad"
+            ]
+          ],
+          "face": 0
+        },
+        {
+          "who": "mom",
+          "pos": [
+            1.6,
+            3.6
+          ],
+          "anim": [
+            [
+              "idle",
+              0,
+              1
+            ],
+            [
+              "expr",
+              0,
+              "sad"
+            ]
+          ],
+          "face": -35
+        }
+      ],
+      "magic": [
+        {
+          "type": "blocks",
+          "attach": "mom",
+          "count": [
+            [
+              0,
+              1
+            ]
+          ]
+        }
+      ],
+      "camera": {
+        "preset": "close",
+        "focus": "sam",
+        "lens": 30
+      },
+      "id": 6
+    },
+    {
+      "set": "interior",
+      "time": "night",
+      "mood": "triumph",
+      "sfx": [
+        "magic"
+      ],
+      "banner": "WOULD YOU HAVE NOTICED?",
+      "banner_at": 0.78,
+      "line": "So I slid my bowl to her. Max did too. Three spoons, two bowls. And her block fell right off. Would you have noticed?",
+      "props": [
+        {
+          "type": "bowl",
+          "pos": [
+            0.6,
+            2.6
+          ]
+        },
+        {
+          "type": "bowl",
+          "pos": [
+            1.8,
+            2.6
+          ]
+        }
+      ],
+      "actors": [
+        {
+          "who": "mom",
+          "pos": [
+            1.2,
+            3.7
+          ],
+          "anim": [
+            [
+              "idle",
+              0,
+              0.4
+            ],
+            [
+              "cheer",
+              0.45,
+              0.75
+            ],
+            [
+              "idle",
+              0.75,
+              1
+            ],
+            [
+              "expr",
+              0,
+              "sad"
+            ],
+            [
+              "expr",
+              0.45,
+              "happy"
+            ]
+          ],
+          "face": 0
+        },
+        {
+          "who": "sam",
+          "pos": [
+            0.2,
+            1.9
+          ],
+          "anim": [
+            [
+              "give",
+              0.05,
+              0.3
+            ],
+            [
+              "idle",
+              0.3,
+              1
+            ],
+            [
+              "expr",
+              0,
+              "happy"
+            ]
+          ],
+          "face": 150
+        },
+        {
+          "who": "max",
+          "pos": [
+            2.2,
+            1.9
+          ],
+          "anim": [
+            [
+              "give",
+              0.15,
+              0.4
+            ],
+            [
+              "idle",
+              0.4,
+              1
+            ],
+            [
+              "expr",
+              0,
+              "happy"
+            ]
+          ],
+          "face": -150
+        }
+      ],
+      "magic": [
+        {
+          "type": "blocks",
+          "attach": "mom",
+          "count": [
+            [
+              0,
+              1
+            ]
+          ],
+          "vanish": 0.45
+        },
+        {
+          "type": "burst",
+          "pos": [
+            1.2,
+            3.7
+          ],
+          "appear": 0.45,
+          "color": "#ffd60a"
+        }
+      ],
+      "camera": {
+        "preset": "orbit",
+        "focus": "mom"
+      },
+      "id": 7
+    }
+  ]
+}
