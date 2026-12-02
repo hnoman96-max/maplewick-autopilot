@@ -1,728 +1,787 @@
 {
- "slug": "008-lunch-lady-4000",
- "title": "New Kid: 0. Lunch Lady: 4,000 😳 #shorts",
- "description": "In this town, a number over your head shows how many people remember you. Nia is the new kid with 0. Ms. June, the lunch lady, has 4,000. Then Nia finds out Friday is Ms. June's last day, and she hasn't told anyone.\n\n#inthistown #maplewick #animation #storytime #shorts\n\nA new Maplewick story every day. Original animated stories, made in 3D.",
- "tags": [
-  "in this town",
-  "3d animation",
-  "animated story",
-  "story time",
-  "shorts",
-  "maplewick",
-  "cartoon story",
-  "new kid",
-  "lunch lady",
-  "school",
-  "wholesome"
- ],
- "narrator_voice": "af_heart",
- "hook_text": "IN THIS TOWN, YOUR NUMBER SHOWS WHO REMEMBERS YOU",
- "counter_icon": "people",
- "hook_score": 91,
- "thumbnail": {
-  "text": "DON'T TELL THEM",
-  "shot": 4,
-  "note": "Ms. June whispering to the principal, Nia shocked in front"
- },
- "cast": {
-  "nia": {
-   "shirt": "#06d6a0",
-   "pants": "#073b4c",
-   "skin": "#8d5524",
-   "hair": "#1b1b1b",
-   "hair_style": "long",
-   "scale": 0.85
-  },
-  "june": {
-   "shirt": "#e63946",
-   "pants": "#1d3557",
-   "skin": "#f1c27d",
-   "hair": "#9e9e9e",
-   "hat": "cap",
-   "hat_color": "#f1faee",
-   "voice": "af_sarah"
-  },
-  "man2": {
-   "shirt": "#457b9d",
-   "pants": "#1d3557",
-   "skin": "#e0ac69",
-   "hair": "#5c4033"
-  },
-  "leo": {
-   "shirt": "#3a86ff",
-   "pants": "#1d3557",
-   "skin": "#8d5524",
-   "hair": "#111111",
-   "hat": "cap",
-   "hat_color": "#e63946",
-   "scale": 0.88
-  },
-  "kid2": {
-   "shirt": "#ffd166",
-   "pants": "#264653",
-   "skin": "#ffdbac",
-   "hair": "#c9a227",
-   "scale": 0.86
-  },
-  "mom": {
-   "shirt": "#e76f51",
-   "pants": "#264653",
-   "skin": "#f1c27d",
-   "hair": "#6b3e26",
-   "hair_style": "long"
-  }
- },
- "shots": [
-  {
-   "id": 1,
-   "set": "school",
-   "time": "day",
-   "mood": "mystery",
-   "sfx": [
-    "whoosh"
-   ],
-   "banner": "hook",
-   "line": "In this town, your number shows who remembers you. New kid: 0. Lunch lady: 4,000. But why did she never tell anyone before Friday?",
-   "actors": [
-    {
-     "who": "nia",
-     "pos": [
-      -0.7,
-      2.8
-     ],
-     "anim": [
-      [
-       "idle",
-       0,
-       1
-      ],
-      [
-       "expr",
-       0,
-       "neutral"
-      ],
-      [
-       "expr",
-       0.5,
-       "sad"
-      ]
-     ],
-     "face": 20,
-     "counter": [
-      [
-       0,
-       0
-      ]
-     ]
-    },
-    {
-     "who": "june",
-     "pos": [
-      0.8,
-      3.0
-     ],
-     "anim": [
-      [
-       "wave",
-       0,
-       0.4
-      ],
-      [
-       "idle",
-       0.4,
-       1
-      ],
-      [
-       "expr",
-       0,
-       "happy"
-      ]
-     ],
-     "face": -20,
-     "counter": [
-      [
-       0,
-       4000
-      ]
-     ]
+  "slug": "008-lunch-lady-4000",
+  "title": "New Kid: 0. Lunch Lady: 4,000 \ud83d\ude33 #shorts",
+  "description": "In this town, a number over your head shows how many people remember you. Nia is the new kid with 0. Ms. June, the lunch lady, has 4,000. Then Nia finds out Friday is Ms. June's last day, and she hasn't told anyone.\n\n#inthistown #maplewick #animation #storytime #shorts\n\nA new Maplewick story every day. Original animated stories, made in 3D.",
+  "tags": [
+    "in this town",
+    "3d animation",
+    "animated story",
+    "story time",
+    "shorts",
+    "maplewick",
+    "cartoon story",
+    "new kid",
+    "lunch lady",
+    "school",
+    "wholesome"
+  ],
+  "narrator_voice": "af_heart",
+  "hook_text": "IN THIS TOWN, YOUR NUMBER SHOWS WHO REMEMBERS YOU",
+  "counter_icon": "people",
+  "hook_score": 91,
+  "thumbnail": {
+    "text": "DON'T TELL THEM",
+    "shot": 1,
+    "note": "smiling lunch lady 4,000 next to shocked new kid 0",
+    "frame": 0.95,
+    "actors": [
+      {
+        "who": "june",
+        "pos": [
+          0.6,
+          3.0
+        ],
+        "anim": [
+          [
+            "idle",
+            0,
+            1
+          ],
+          [
+            "expr",
+            0,
+            "happy"
+          ]
+        ],
+        "face": -20,
+        "counter": [
+          [
+            0,
+            4000
+          ]
+        ]
+      },
+      {
+        "who": "nia",
+        "pos": [
+          -0.7,
+          2.7
+        ],
+        "anim": [
+          [
+            "idle",
+            0,
+            1
+          ],
+          [
+            "expr",
+            0,
+            "shocked"
+          ]
+        ],
+        "face": 25,
+        "counter": [
+          [
+            0,
+            0
+          ]
+        ]
+      }
+    ],
+    "camera": {
+      "preset": "group",
+      "lens": 34
     }
-   ],
-   "camera": {
-    "preset": "wide_push",
-    "focus": "nia"
-   }
   },
-  {
-   "id": 2,
-   "set": "street",
-   "time": "day",
-   "mood": "sad",
-   "sfx": [],
-   "line": "I was the new kid. Nobody knew my name. Kids walked right past me like I was invisible.",
-   "actors": [
-    {
-     "who": "nia",
-     "pos": [
-      0,
-      2.6
-     ],
-     "anim": [
-      [
-       "idle",
-       0,
-       0.3
-      ],
-      [
-       "sad",
-       0.3,
-       1
-      ],
-      [
-       "expr",
-       0,
-       "neutral"
-      ],
-      [
-       "expr",
-       0.3,
-       "sad"
-      ]
-     ],
-     "face": 0,
-     "counter": [
-      [
-       0,
-       0
-      ]
-     ]
+  "cast": {
+    "nia": {
+      "shirt": "#06d6a0",
+      "pants": "#073b4c",
+      "skin": "#8d5524",
+      "hair": "#1b1b1b",
+      "hair_style": "long",
+      "scale": 0.85
     },
-    {
-     "who": "leo",
-     "pos": [
-      2.6,
-      4.4
-     ],
-     "to": [
-      -2.8,
-      4.4
-     ],
-     "anim": [
-      [
-       "walk",
-       0,
-       1
-      ],
-      [
-       "expr",
-       0,
-       "happy"
-      ]
-     ],
-     "counter": [
-      [
-       0,
-       212
-      ]
-     ]
+    "june": {
+      "shirt": "#e63946",
+      "pants": "#1d3557",
+      "skin": "#f1c27d",
+      "hair": "#9e9e9e",
+      "hat": "cap",
+      "hat_color": "#f1faee",
+      "voice": "af_sarah"
     },
-    {
-     "who": "kid2",
-     "pos": [
-      3.4,
-      5.0
-     ],
-     "to": [
-      -2.2,
-      5.0
-     ],
-     "anim": [
-      [
-       "walk",
-       0.1,
-       1
-      ],
-      [
-       "expr",
-       0,
-       "happy"
-      ]
-     ],
-     "counter": [
-      [
-       0,
-       187
-      ]
-     ]
+    "man2": {
+      "shirt": "#457b9d",
+      "pants": "#1d3557",
+      "skin": "#e0ac69",
+      "hair": "#5c4033"
+    },
+    "leo": {
+      "shirt": "#3a86ff",
+      "pants": "#1d3557",
+      "skin": "#8d5524",
+      "hair": "#111111",
+      "hat": "cap",
+      "hat_color": "#e63946",
+      "scale": 0.88
+    },
+    "kid2": {
+      "shirt": "#ffd166",
+      "pants": "#264653",
+      "skin": "#ffdbac",
+      "hair": "#c9a227",
+      "scale": 0.86
+    },
+    "mom": {
+      "shirt": "#e76f51",
+      "pants": "#264653",
+      "skin": "#f1c27d",
+      "hair": "#6b3e26",
+      "hair_style": "long"
     }
-   ],
-   "camera": {
-    "preset": "close",
-    "focus": "nia",
-    "lens": 30
-   }
   },
-  {
-   "id": 3,
-   "set": "school",
-   "time": "day",
-   "mood": "calm",
-   "sfx": [],
-   "speaker": "june",
-   "line": "Morning, Nia! Extra corn today, just how you like it?",
-   "actors": [
+  "shots": [
     {
-     "who": "june",
-     "pos": [
-      -0.4,
-      3.2
-     ],
-     "anim": [
-      [
-       "talk",
-       0.05,
-       0.95
+      "id": 1,
+      "set": "school",
+      "time": "day",
+      "mood": "mystery",
+      "sfx": [
+        "whoosh"
       ],
-      [
-       "expr",
-       0,
-       "happy"
-      ]
-     ],
-     "face": 25,
-     "counter": [
-      [
-       0,
-       4000
-      ]
-     ]
+      "banner": "hook",
+      "line": "In this town, your number shows who remembers you. New kid: 0. Lunch lady: 4,000. But why did she never tell anyone before Friday?",
+      "actors": [
+        {
+          "who": "nia",
+          "pos": [
+            -0.7,
+            2.8
+          ],
+          "anim": [
+            [
+              "idle",
+              0,
+              1
+            ],
+            [
+              "expr",
+              0,
+              "neutral"
+            ],
+            [
+              "expr",
+              0.5,
+              "sad"
+            ]
+          ],
+          "face": 20,
+          "counter": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "who": "june",
+          "pos": [
+            0.8,
+            3.0
+          ],
+          "anim": [
+            [
+              "wave",
+              0,
+              0.4
+            ],
+            [
+              "idle",
+              0.4,
+              1
+            ],
+            [
+              "expr",
+              0,
+              "happy"
+            ]
+          ],
+          "face": -20,
+          "counter": [
+            [
+              0,
+              4000
+            ]
+          ]
+        }
+      ],
+      "camera": {
+        "preset": "wide_push",
+        "focus": "nia"
+      }
     },
     {
-     "who": "nia",
-     "pos": [
-      0.9,
-      2.2
-     ],
-     "anim": [
-      [
-       "idle",
-       0,
-       1
+      "id": 2,
+      "set": "street",
+      "time": "day",
+      "mood": "sad",
+      "sfx": [],
+      "line": "I was the new kid. Nobody knew my name. Kids walked right past me like I was invisible.",
+      "actors": [
+        {
+          "who": "nia",
+          "pos": [
+            0,
+            2.6
+          ],
+          "anim": [
+            [
+              "idle",
+              0,
+              0.3
+            ],
+            [
+              "sad",
+              0.3,
+              1
+            ],
+            [
+              "expr",
+              0,
+              "neutral"
+            ],
+            [
+              "expr",
+              0.3,
+              "sad"
+            ]
+          ],
+          "face": 0,
+          "counter": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "who": "leo",
+          "pos": [
+            2.6,
+            4.4
+          ],
+          "to": [
+            -2.8,
+            4.4
+          ],
+          "anim": [
+            [
+              "walk",
+              0,
+              1
+            ],
+            [
+              "expr",
+              0,
+              "happy"
+            ]
+          ],
+          "counter": [
+            [
+              0,
+              212
+            ]
+          ]
+        },
+        {
+          "who": "kid2",
+          "pos": [
+            3.4,
+            5.0
+          ],
+          "to": [
+            -2.2,
+            5.0
+          ],
+          "anim": [
+            [
+              "walk",
+              0.1,
+              1
+            ],
+            [
+              "expr",
+              0,
+              "happy"
+            ]
+          ],
+          "counter": [
+            [
+              0,
+              187
+            ]
+          ]
+        }
       ],
-      [
-       "expr",
-       0,
-       "shocked"
+      "camera": {
+        "preset": "close",
+        "focus": "nia",
+        "lens": 30
+      }
+    },
+    {
+      "id": 3,
+      "set": "school",
+      "time": "day",
+      "mood": "calm",
+      "sfx": [],
+      "speaker": "june",
+      "line": "Morning, Nia! Extra corn today, just how you like it?",
+      "actors": [
+        {
+          "who": "june",
+          "pos": [
+            -0.4,
+            3.2
+          ],
+          "anim": [
+            [
+              "talk",
+              0.05,
+              0.95
+            ],
+            [
+              "expr",
+              0,
+              "happy"
+            ]
+          ],
+          "face": 25,
+          "counter": [
+            [
+              0,
+              4000
+            ]
+          ]
+        },
+        {
+          "who": "nia",
+          "pos": [
+            0.9,
+            2.2
+          ],
+          "anim": [
+            [
+              "idle",
+              0,
+              1
+            ],
+            [
+              "expr",
+              0,
+              "shocked"
+            ],
+            [
+              "expr",
+              0.5,
+              "happy"
+            ]
+          ],
+          "face": -127
+        }
       ],
-      [
-       "expr",
-       0.5,
-       "happy"
-      ]
-     ],
-     "face": -127
+      "camera": {
+        "preset": "close",
+        "focus": "june",
+        "lens": 32
+      }
+    },
+    {
+      "id": 4,
+      "set": "school",
+      "time": "sunset",
+      "mood": "tension",
+      "sfx": [
+        "hit"
+      ],
+      "line": "Then I heard her tell the principal. Friday is my last day. Please don't tell the kids.",
+      "actors": [
+        {
+          "who": "june",
+          "pos": [
+            0.5,
+            4.0
+          ],
+          "anim": [
+            [
+              "idle",
+              0,
+              1
+            ],
+            [
+              "expr",
+              0,
+              "sad"
+            ]
+          ],
+          "face": -70,
+          "counter": [
+            [
+              0,
+              4000
+            ]
+          ]
+        },
+        {
+          "who": "man2",
+          "pos": [
+            -0.9,
+            4.0
+          ],
+          "anim": [
+            [
+              "idle",
+              0,
+              1
+            ],
+            [
+              "expr",
+              0,
+              "sad"
+            ]
+          ],
+          "face": 70
+        },
+        {
+          "who": "nia",
+          "pos": [
+            2.0,
+            2.4
+          ],
+          "anim": [
+            [
+              "idle",
+              0,
+              0.4
+            ],
+            [
+              "shock",
+              0.4,
+              1
+            ],
+            [
+              "expr",
+              0,
+              "neutral"
+            ],
+            [
+              "expr",
+              0.4,
+              "shocked"
+            ]
+          ],
+          "face": -35
+        }
+      ],
+      "camera": {
+        "preset": "group"
+      }
+    },
+    {
+      "id": 5,
+      "set": "classroom",
+      "time": "day",
+      "mood": "tension",
+      "sfx": [],
+      "line": "So I did something new kids never do. I learned all ninety names in my grade, and talked to every single one.",
+      "actors": [
+        {
+          "who": "nia",
+          "pos": [
+            0,
+            2.0
+          ],
+          "anim": [
+            [
+              "talk",
+              0.05,
+              0.6
+            ],
+            [
+              "point",
+              0.6,
+              1
+            ],
+            [
+              "expr",
+              0,
+              "happy"
+            ]
+          ],
+          "face": 0
+        },
+        {
+          "who": "leo",
+          "pos": [
+            -1.9,
+            3.2
+          ],
+          "anim": [
+            [
+              "idle",
+              0,
+              1
+            ],
+            [
+              "expr",
+              0,
+              "shocked"
+            ],
+            [
+              "expr",
+              0.5,
+              "happy"
+            ]
+          ],
+          "face": 30
+        },
+        {
+          "who": "kid2",
+          "pos": [
+            1.9,
+            3.2
+          ],
+          "anim": [
+            [
+              "idle",
+              0,
+              0.6
+            ],
+            [
+              "wave",
+              0.6,
+              1
+            ],
+            [
+              "expr",
+              0,
+              "happy"
+            ]
+          ],
+          "face": -30
+        }
+      ],
+      "camera": {
+        "preset": "close",
+        "focus": "nia",
+        "lens": 30
+      }
+    },
+    {
+      "id": 6,
+      "set": "school",
+      "time": "day",
+      "mood": "reveal",
+      "sfx": [
+        "magic"
+      ],
+      "line": "Friday. Ninety kids lined up at the cafeteria door. Then their parents. Then their grandparents. All hers.",
+      "actors": [
+        {
+          "who": "june",
+          "pos": [
+            0,
+            3.6
+          ],
+          "anim": [
+            [
+              "shock",
+              0.05,
+              0.5
+            ],
+            [
+              "cheer",
+              0.5,
+              1
+            ],
+            [
+              "expr",
+              0,
+              "shocked"
+            ],
+            [
+              "expr",
+              0.5,
+              "happy"
+            ]
+          ],
+          "face": 0,
+          "counter": [
+            [
+              0,
+              4000
+            ]
+          ]
+        },
+        {
+          "who": "leo",
+          "pos": [
+            -2.0,
+            2.6
+          ],
+          "anim": [
+            [
+              "cheer",
+              0.2,
+              1
+            ],
+            [
+              "expr",
+              0,
+              "happy"
+            ]
+          ],
+          "face": 40
+        },
+        {
+          "who": "kid2",
+          "pos": [
+            2.0,
+            2.6
+          ],
+          "anim": [
+            [
+              "wave",
+              0,
+              1
+            ],
+            [
+              "expr",
+              0,
+              "happy"
+            ]
+          ],
+          "face": -40
+        },
+        {
+          "who": "mom",
+          "pos": [
+            -3.2,
+            3.6
+          ],
+          "anim": [
+            [
+              "wave",
+              0.3,
+              1
+            ],
+            [
+              "expr",
+              0,
+              "happy"
+            ]
+          ],
+          "face": 30
+        },
+        {
+          "who": "man2",
+          "pos": [
+            3.2,
+            3.8
+          ],
+          "anim": [
+            [
+              "cheer",
+              0.4,
+              1
+            ],
+            [
+              "expr",
+              0,
+              "happy"
+            ]
+          ],
+          "face": -30
+        }
+      ],
+      "camera": {
+        "preset": "group"
+      }
+    },
+    {
+      "id": 7,
+      "set": "school",
+      "time": "sunset",
+      "mood": "triumph",
+      "sfx": [
+        "magic"
+      ],
+      "banner": "WHO REMEMBERS YOUR NAME?",
+      "banner_at": 0.78,
+      "line": "Her number didn't change. Mine did. Zero to ninety. Who would remember your name?",
+      "actors": [
+        {
+          "who": "nia",
+          "pos": [
+            -0.7,
+            2.7
+          ],
+          "anim": [
+            [
+              "idle",
+              0,
+              0.3
+            ],
+            [
+              "cheer",
+              0.3,
+              0.7
+            ],
+            [
+              "idle",
+              0.7,
+              1
+            ],
+            [
+              "expr",
+              0,
+              "happy"
+            ]
+          ],
+          "face": 20,
+          "counter": [
+            [
+              0,
+              0
+            ],
+            [
+              0.28,
+              90
+            ]
+          ]
+        },
+        {
+          "who": "june",
+          "pos": [
+            0.8,
+            2.9
+          ],
+          "anim": [
+            [
+              "idle",
+              0,
+              1
+            ],
+            [
+              "expr",
+              0,
+              "happy"
+            ]
+          ],
+          "face": -20,
+          "counter": [
+            [
+              0,
+              4000
+            ]
+          ]
+        }
+      ],
+      "camera": {
+        "preset": "orbit",
+        "focus": "nia"
+      }
     }
-   ],
-   "camera": {
-    "preset": "close",
-    "focus": "june",
-    "lens": 32
-   }
-  },
-  {
-   "id": 4,
-   "set": "school",
-   "time": "sunset",
-   "mood": "tension",
-   "sfx": [
-    "hit"
-   ],
-   "line": "Then I heard her tell the principal. Friday is my last day. Please don't tell the kids.",
-   "actors": [
-    {
-     "who": "june",
-     "pos": [
-      0.5,
-      4.0
-     ],
-     "anim": [
-      [
-       "idle",
-       0,
-       1
-      ],
-      [
-       "expr",
-       0,
-       "sad"
-      ]
-     ],
-     "face": -70,
-     "counter": [
-      [
-       0,
-       4000
-      ]
-     ]
-    },
-    {
-     "who": "man2",
-     "pos": [
-      -0.9,
-      4.0
-     ],
-     "anim": [
-      [
-       "idle",
-       0,
-       1
-      ],
-      [
-       "expr",
-       0,
-       "sad"
-      ]
-     ],
-     "face": 70
-    },
-    {
-     "who": "nia",
-     "pos": [
-      2.0,
-      2.4
-     ],
-     "anim": [
-      [
-       "idle",
-       0,
-       0.4
-      ],
-      [
-       "shock",
-       0.4,
-       1
-      ],
-      [
-       "expr",
-       0,
-       "neutral"
-      ],
-      [
-       "expr",
-       0.4,
-       "shocked"
-      ]
-     ],
-     "face": -35
-    }
-   ],
-   "camera": {
-    "preset": "group"
-   }
-  },
-  {
-   "id": 5,
-   "set": "classroom",
-   "time": "day",
-   "mood": "tension",
-   "sfx": [],
-   "line": "So I did something new kids never do. I learned all ninety names in my grade, and talked to every single one.",
-   "actors": [
-    {
-     "who": "nia",
-     "pos": [
-      0,
-      2.0
-     ],
-     "anim": [
-      [
-       "talk",
-       0.05,
-       0.6
-      ],
-      [
-       "point",
-       0.6,
-       1
-      ],
-      [
-       "expr",
-       0,
-       "happy"
-      ]
-     ],
-     "face": 0
-    },
-    {
-     "who": "leo",
-     "pos": [
-      -1.9,
-      3.2
-     ],
-     "anim": [
-      [
-       "idle",
-       0,
-       1
-      ],
-      [
-       "expr",
-       0,
-       "shocked"
-      ],
-      [
-       "expr",
-       0.5,
-       "happy"
-      ]
-     ],
-     "face": 30
-    },
-    {
-     "who": "kid2",
-     "pos": [
-      1.9,
-      3.2
-     ],
-     "anim": [
-      [
-       "idle",
-       0,
-       0.6
-      ],
-      [
-       "wave",
-       0.6,
-       1
-      ],
-      [
-       "expr",
-       0,
-       "happy"
-      ]
-     ],
-     "face": -30
-    }
-   ],
-   "camera": {
-    "preset": "close",
-    "focus": "nia",
-    "lens": 30
-   }
-  },
-  {
-   "id": 6,
-   "set": "school",
-   "time": "day",
-   "mood": "reveal",
-   "sfx": [
-    "magic"
-   ],
-   "line": "Friday. Ninety kids lined up at the cafeteria door. Then their parents. Then their grandparents. All hers.",
-   "actors": [
-    {
-     "who": "june",
-     "pos": [
-      0,
-      3.6
-     ],
-     "anim": [
-      [
-       "shock",
-       0.05,
-       0.5
-      ],
-      [
-       "cheer",
-       0.5,
-       1
-      ],
-      [
-       "expr",
-       0,
-       "shocked"
-      ],
-      [
-       "expr",
-       0.5,
-       "happy"
-      ]
-     ],
-     "face": 0,
-     "counter": [
-      [
-       0,
-       4000
-      ]
-     ]
-    },
-    {
-     "who": "leo",
-     "pos": [
-      -2.0,
-      2.6
-     ],
-     "anim": [
-      [
-       "cheer",
-       0.2,
-       1
-      ],
-      [
-       "expr",
-       0,
-       "happy"
-      ]
-     ],
-     "face": 40
-    },
-    {
-     "who": "kid2",
-     "pos": [
-      2.0,
-      2.6
-     ],
-     "anim": [
-      [
-       "wave",
-       0,
-       1
-      ],
-      [
-       "expr",
-       0,
-       "happy"
-      ]
-     ],
-     "face": -40
-    },
-    {
-     "who": "mom",
-     "pos": [
-      -3.2,
-      3.6
-     ],
-     "anim": [
-      [
-       "wave",
-       0.3,
-       1
-      ],
-      [
-       "expr",
-       0,
-       "happy"
-      ]
-     ],
-     "face": 30
-    },
-    {
-     "who": "man2",
-     "pos": [
-      3.2,
-      3.8
-     ],
-     "anim": [
-      [
-       "cheer",
-       0.4,
-       1
-      ],
-      [
-       "expr",
-       0,
-       "happy"
-      ]
-     ],
-     "face": -30
-    }
-   ],
-   "camera": {
-    "preset": "group"
-   }
-  },
-  {
-   "id": 7,
-   "set": "school",
-   "time": "sunset",
-   "mood": "triumph",
-   "sfx": [
-    "magic"
-   ],
-   "banner": "WHO REMEMBERS YOUR NAME?",
-   "banner_at": 0.78,
-   "line": "Her number didn't change. Mine did. Zero to ninety. Who would remember your name?",
-   "actors": [
-    {
-     "who": "nia",
-     "pos": [
-      -0.7,
-      2.7
-     ],
-     "anim": [
-      [
-       "idle",
-       0,
-       0.3
-      ],
-      [
-       "cheer",
-       0.3,
-       0.7
-      ],
-      [
-       "idle",
-       0.7,
-       1
-      ],
-      [
-       "expr",
-       0,
-       "happy"
-      ]
-     ],
-     "face": 20,
-     "counter": [
-      [
-       0,
-       0
-      ],
-      [
-       0.28,
-       90
-      ]
-     ]
-    },
-    {
-     "who": "june",
-     "pos": [
-      0.8,
-      2.9
-     ],
-     "anim": [
-      [
-       "idle",
-       0,
-       1
-      ],
-      [
-       "expr",
-       0,
-       "happy"
-      ]
-     ],
-     "face": -20,
-     "counter": [
-      [
-       0,
-       4000
-      ]
-     ]
-    }
-   ],
-   "camera": {
-    "preset": "orbit",
-    "focus": "nia"
-   }
-  }
- ]
+  ]
 }
