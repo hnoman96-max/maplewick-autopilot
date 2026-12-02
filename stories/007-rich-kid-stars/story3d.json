@@ -19,8 +19,67 @@
  "counter_icon": "star",
  "thumbnail": {
   "text": "HE WANTS MINE?",
-  "shot": 4,
-  "note": "rich kid Max begging Ava, his 3,000 stars vs her 0"
+  "shot": 1,
+  "frame": 0.95,
+  "note": "rich kid Max smirking with 3,000 stars beside shocked Ava with 0",
+  "actors": [
+   {
+    "who": "max",
+    "pos": [
+     -0.7,
+     3.0
+    ],
+    "anim": [
+     [
+      "idle",
+      0,
+      1
+     ],
+     [
+      "expr",
+      0,
+      "smirk"
+     ]
+    ],
+    "face": 25,
+    "counter": [
+     [
+      0,
+      3000
+     ]
+    ]
+   },
+   {
+    "who": "ava",
+    "pos": [
+     0.7,
+     2.8
+    ],
+    "anim": [
+     [
+      "shock",
+      0.1,
+      1
+     ],
+     [
+      "expr",
+      0,
+      "shocked"
+     ]
+    ],
+    "face": -25,
+    "counter": [
+     [
+      0,
+      0
+     ]
+    ]
+   }
+  ],
+  "camera": {
+   "preset": "group",
+   "lens": 38
+  }
  },
  "hook_score": 92,
  "cast": {
