@@ -136,6 +136,21 @@ def caption_img(text):
     return _CAP[text]
 
 
+TARGET_LUMA = 0.22
+
+
+def auto_gamma(src, frames, max_gamma=2.2):
+    """Gamma (>1 brightens) that brings the shot's mean luma up to TARGET_LUMA; 1.0 if bright enough."""
+    lums = []
+    for f in frames[:: max(1, len(frames) // 6)]:
+        a = np.asarray(Image.open(os.path.join(src, f)).convert("RGB").resize((320, 180)), np.float32) / 255
+        lums.append(float((a @ np.array([0.299, 0.587, 0.114], np.float32)).mean()))
+    lum = float(np.mean(lums)) if lums else 1.0
+    if lum >= TARGET_LUMA:
+        return 1.0
+    return min(max_gamma, np.log(lum) / np.log(TARGET_LUMA)) if lum > 1e-3 else max_gamma
+
+
 def interp_3d(work, sid, nout, allow_missing=False):
     """15 fps PNGs -> 30 fps motion-interpolated mp4 (cached)."""
     src = os.path.join(work, "3d", sid)
@@ -150,6 +165,10 @@ def interp_3d(work, sid, nout, allow_missing=False):
             return None
         sys.exit(f"MISSING 3D frames for {sid}: render it first")
     vf = "minterpolate=fps=30:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1"
+    g = auto_gamma(src, frames)
+    if g > 1.01:  # auto-exposure: lift dark dusk/night renders so the scene stays readable on any screen
+        e = f"255*pow(val/255\\,{1 / g:.4f})"
+        vf = f"lutrgb=r='{e}':g='{e}':b='{e}'," + vf
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", "15", "-i", os.path.join(src, "f_%04d.png"),
                     "-vf", vf, "-c:v", "libx264", "-preset", "veryfast", "-crf", "12", "-pix_fmt", "yuv420p", out],
                    check=True)
@@ -194,7 +213,7 @@ def run(slug, preview=None, allow_missing=False):
     ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
                            "-r", str(FPS), "-i", "-", "-i", mix, "-t", f"{total:.3f}", "-vf", grade,
                            "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p", "-profile:v", "high",
-                           "-r", str(FPS), "-c:a", "aac", "-b:a", "256k", "-movflags", "+faststart", out],
+                           "-r", str(FPS), "-af", "alimiter=limit=0.83:level=false", "-c:a", "aac", "-b:a", "256k", "-movflags", "+faststart", out],
                           stdin=subprocess.PIPE)
     burn = CONFIG.get("burn_captions", True)
     chap_n = 0

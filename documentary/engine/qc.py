@@ -230,7 +230,8 @@ def final_gate(doc, research, timing, R, video):
         (R.ok if peak is not None and peak <= -0.5 else R.warn)(g, f"true peak {peak} dBFS")
         sil = detect(video, ["-vn", "-af", "silencedetect=n=-45dB:d=3"], "silence_duration")
         (R.fail if sil else R.ok)(g, f"silent stretches over 3 s: {len(sil)}")
-    black = detect(video, ["-an", "-vf", "blackdetect=d=2:pic_th=0.97"], "black_duration")
+    # pix_th 0.04: only truly black pixels count, so designed dark slides with text are not flagged
+    black = detect(video, ["-an", "-vf", "blackdetect=d=2:pic_th=0.97:pix_th=0.04"], "black_duration")
     (R.fail if black else R.ok)(g, f"black stretches over 2 s: {len(black)}")
     # slideshow / frozen-frame detector and duplicate-shot detector on 2 fps thumbnails
     frames = list(sampled_frames(video))
@@ -248,6 +249,15 @@ def final_gate(doc, research, timing, R, video):
         if k < len(frames) and not t.get("chapter_card"):
             f = frames[k]
             mids[t["id"]] = (f - f.mean()) / (f.std() + 1e-3)
+    kinds = {s["id"]: s["kind"] for s in doc["shots"]}
+    for t in timing["shots"]:  # a 3D scene nobody can see is as bad as a black frame
+        k = int((t["start"] + t["dur"] / 2) / 0.5)
+        if kinds.get(t["id"]) == "3d" and k < len(frames):
+            lum = float(frames[k].mean())
+            if lum < 28:
+                R.fail(g, f"{t['id']} is too dark to read (mean luma {lum:.0f}/255)")
+            elif lum < 40:
+                R.warn(g, f"{t['id']} is dark (mean luma {lum:.0f}/255)")
     ids = list(mids)
     for i in range(len(ids)):
         for j in range(i + 1, len(ids)):
