@@ -1188,6 +1188,10 @@ def build(doc, shot, out_dir, nframes, still=False, samples=2):
                 loc = pd["p0"].lerp(pd["p1"], k)
                 d = pd["p1"] - pd["p0"]
                 p.key(f, loc, face_toward(d), "run" if 0 < k < 1 else "stand", t, pd["ph"])
+            elif mode == "walk" and pd.get("p1") is not None:  # named character walking to a mark
+                k = smooth(u / 0.95)
+                d = pd["p1"] - pd["p0"]
+                p.key(f, pd["p0"].lerp(pd["p1"], k), face_toward(d), "walk" if k < 1 else "stand", t, pd["ph"])
             elif mode in ("walk",):
                 loc = pd["p0"] + Vector((pd["dirx"] * pd["spd"] * t, 0, 0))
                 p.key(f, loc, 90 * pd["dirx"], "walk", t, pd["ph"])

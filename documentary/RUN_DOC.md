@@ -38,10 +38,14 @@ python3 documentary/engine/produce.py <slug> --from narrate --to stills
 Look at every still in `work/doc-<slug>/stills/`. Fix cameras and re-run `render3d.py <slug> --stills --shots sNN`.
 
 ## 5. Render (resumable; safe to re-run after any interruption)
-Background commands are stopped after 2 hours, so start the render detached:
+In a cloud session the container is recycled a few minutes after the session goes idle, which kills a
+detached (`nohup`) render. Run the render as a **tracked background command** (Bash `run_in_background`,
+timeout 2 h) so the session stays alive, and re-run it each time it is stopped; finished frames are kept:
 ```bash
-setsid nohup python3 documentary/engine/render3d.py <slug> --samples 2 > work/doc-<slug>/render.log 2>&1 &
+python3 documentary/engine/render3d.py <slug> --samples 2 >> work/doc-<slug>/render.log 2>&1
 ```
+Before the full render, smoke-test every 3D shot with one still each (catches scene bugs in minutes, not hours):
+`python3 documentary/engine/scene3d.py documentary/projects/<slug>/doc.json <shot> /tmp/smoke/<shot> 1 --still --samples 1`
 Progress: `work/doc-<slug>/3d/progress.json`.
 
 ## 6. Finish and check
