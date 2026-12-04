@@ -2,6 +2,7 @@
 
 usage:
   python3 engine/upload.py stories/<slug>/story3d.json output/<slug>.mp4 [--publish-at 2026-12-02T19:00:00Z] [--dry-run] [--hold]
+  python3 engine/upload.py --schedule <slug> [--publish-at ...]   # schedule an already-uploaded held video
   python3 engine/upload.py --next-slot          # print the next free posting slot (UTC) honoring max_per_day
 
 Needs env vars YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN (set in the cloud environment, never in git).
@@ -147,6 +148,36 @@ def upload(story, video_path, publish_at=None, dry_run=False, hold=False):
     return rec
 
 
+def schedule_existing(slug, publish_at=None):
+    """Give an already-uploaded (held) video a publish time, and record it in posts.jsonl."""
+    rows = posts()
+    rec = next((p for p in rows if p.get("slug") == slug and p.get("video_id")), None)
+    if not rec:
+        sys.exit(f"NOT UPLOADED: {slug}")
+    publish_at = publish_at or next_slot()
+    if not publish_at:
+        sys.exit("NO FREE SLOT in the next 30 days")
+    day = publish_at[:10]
+    if sum(1 for p in rows if (p.get("publish_at") or "")[:10] == day) >= limit_for(day):
+        sys.exit(f"DAILY LIMIT: {day} is full")
+    tok = access_token()
+    status = {"privacyStatus": "private", "publishAt": publish_at,
+              "selfDeclaredMadeForKids": bool(CONFIG.get("made_for_kids", False)),
+              "containsSyntheticMedia": False, "embeddable": True}
+    r = requests.put(f"{API}/youtube/v3/videos?part=status",
+                     headers={"Authorization": f"Bearer {tok}", "Content-Type": "application/json"},
+                     data=json.dumps({"id": rec["video_id"], "status": status}), timeout=60)
+    if r.status_code != 200:
+        sys.exit(f"SCHEDULE FAILED {r.status_code}: {r.text[:500]}")
+    rec["publish_at"] = publish_at
+    rec.pop("held", None)
+    with open(LOG, "w") as fh:
+        for p in rows:
+            fh.write(json.dumps(p) + "\n")
+    print("SCHEDULED " + json.dumps(rec))
+    return rec
+
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("story", nargs="?")
@@ -155,8 +186,11 @@ if __name__ == "__main__":
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--next-slot", action="store_true")
     ap.add_argument("--hold", action="store_true", help="private, no publish time (also config hold_uploads)")
+    ap.add_argument("--schedule", metavar="SLUG", help="give an already-uploaded held video a publish time")
     a = ap.parse_args()
-    if a.next_slot:
+    if a.schedule:
+        schedule_existing(a.schedule, a.publish_at)
+    elif a.next_slot:
         print(next_slot())
     else:
         upload(json.load(open(a.story)), a.video, a.publish_at, a.dry_run, a.hold or bool(CONFIG.get("hold_uploads")))
