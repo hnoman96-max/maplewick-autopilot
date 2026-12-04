@@ -1,0 +1,571 @@
+{
+ "slug": "016-lights-next-door",
+ "style": "thriller",
+ "title": "Her House Was Empty 30 Days \ud83d\ude33 #shorts",
+ "description": "Mrs. Park left town for 30 days and gave me her key. Her house should have been dark. But on Night 3, at 9 PM, her lights came on.\n\nMaplewick Stories: original animated mystery stories, made in 3D.",
+ "tags": [
+  "mystery story",
+  "mystery story for kids",
+  "animated story",
+  "3d animation",
+  "story time",
+  "shorts",
+  "plot twist",
+  "suspense",
+  "wholesome",
+  "maplewick",
+  "neighbor",
+  "puppy"
+ ],
+ "narrator_voice": "af_heart",
+ "hook_text": "30 DAYS",
+ "cast": {
+  "zoe": {
+   "shirt": "#f4a261",
+   "pants": "#22223b",
+   "skin": "#8d5524",
+   "hair": "#1b1b1b",
+   "hair_style": "long",
+   "scale": 0.8
+  },
+  "park": {
+   "shirt": "#6d597a",
+   "pants": "#3d405b",
+   "skin": "#f1c27d",
+   "hair": "#cfcfcf",
+   "hair_style": "bun",
+   "scale": 0.95,
+   "voice": "af_sarah"
+  }
+ },
+ "shots": [
+  {
+   "set": "street",
+   "time": "night",
+   "mood": "creep",
+   "card": {
+    "text": "NIGHT 3",
+    "sub": "9:14 PM",
+    "at": 0.1,
+    "dur": 2.4
+   },
+   "line": "If your neighbor leaves for 30 days, never go inside. But why did Mrs. Park's lights turn on Night 3? Would you stop before her door?",
+   "actors": [
+    {
+     "who": "zoe",
+     "pos": [
+      8.6,
+      3.0
+     ],
+     "anim": [
+      [
+       "idle",
+       0,
+       0.4
+      ],
+      [
+       "shock",
+       0.4,
+       0.55
+      ],
+      [
+       "idle",
+       0.55,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "shocked"
+      ]
+     ],
+     "face": 10
+    }
+   ],
+   "camera": {
+    "preset": "close",
+    "focus": "zoe",
+    "handheld": 1.4
+   },
+   "id": 1
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "mood": "creep",
+   "sfx": [
+    "steps@0.25"
+   ],
+   "flashlight": [
+    "zoe"
+   ],
+   "line": "She gave me her key to water the plants. The house should be dark. But every night at 9, one light turned on. Then off. Then on.",
+   "actors": [
+    {
+     "who": "zoe",
+     "pos": [
+      10.2,
+      0.8
+     ],
+     "anim": [
+      [
+       "sneak",
+       0,
+       0.9
+      ],
+      [
+       "flash",
+       0.9,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "neutral"
+      ]
+     ],
+     "face": 0,
+     "to": [
+      9.2,
+      6.6
+     ],
+     "face_after": 180
+    }
+   ],
+   "camera": {
+    "from": [
+     13.4,
+     -2.6,
+     1.4
+    ],
+    "to": [
+     12.4,
+     -0.6,
+     1.6
+    ],
+    "look_from": [
+     9.6,
+     2.8,
+     1.9
+    ],
+    "look_to": [
+     9.0,
+     7.4,
+     2.4
+    ],
+    "lens": 26,
+    "focus": "zoe",
+    "handheld": 1.6
+   },
+   "id": 2
+  },
+  {
+   "set": "interior",
+   "time": "night",
+   "mood": "dread",
+   "sfx": [
+    "creak@0.05",
+    "scratch@0.55",
+    "heartbeat@0.72"
+   ],
+   "flashlight": [
+    "zoe"
+   ],
+   "card": {
+    "text": "9:16 PM",
+    "at": 0.0,
+    "dur": 1.6
+   },
+   "line": "Night 3, I used the key. The door creaked. And from somewhere inside... scratching.",
+   "actors": [
+    {
+     "who": "zoe",
+     "pos": [
+      -5.2,
+      0.6
+     ],
+     "anim": [
+      [
+       "sneak",
+       0,
+       0.8
+      ],
+      [
+       "flash",
+       0.8,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "shocked"
+      ]
+     ],
+     "face": 0,
+     "to": [
+      -1.6,
+      2.0
+     ],
+     "face_after": 110
+    }
+   ],
+   "camera": {
+    "from": [
+     1.6,
+     -3.6,
+     1.5
+    ],
+    "to": [
+     0.8,
+     -2.6,
+     1.6
+    ],
+    "look_from": [
+     -4.2,
+     1.2,
+     1.9
+    ],
+    "look_to": [
+     -1.4,
+     2.4,
+     2.0
+    ],
+    "lens": 28,
+    "focus": "zoe",
+    "handheld": 1.6
+   },
+   "id": 3
+  },
+  {
+   "set": "interior",
+   "time": "night",
+   "mood": "dread",
+   "sfx": [
+    "sting@0.32"
+   ],
+   "flashlight": [
+    "zoe"
+   ],
+   "line": "My flashlight found it. Two eyes. Under the couch. Staring right at me.",
+   "actors": [
+    {
+     "who": "zoe",
+     "pos": [
+      -1.6,
+      0.6
+     ],
+     "anim": [
+      [
+       "flash",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "shocked"
+      ]
+     ],
+     "face": 115
+    }
+   ],
+   "magic": [
+    {
+     "type": "eyes",
+     "pos": [
+      2.6,
+      3.4
+     ],
+     "z": -0.05,
+     "size": 1.0,
+     "appear": 0.3
+    }
+   ],
+   "camera": {
+    "from": [
+     -0.4,
+     -2.8,
+     0.9
+    ],
+    "to": [
+     0.0,
+     -2.0,
+     0.8
+    ],
+    "look_from": [
+     2.2,
+     3.2,
+     0.5
+    ],
+    "look_to": [
+     2.5,
+     3.4,
+     0.4
+    ],
+    "lens": 32,
+    "focus": "zoe",
+    "handheld": 1.5
+   },
+   "id": 4
+  },
+  {
+   "set": "interior",
+   "time": "night",
+   "mood": "warm",
+   "sfx": [
+    "bark@0.5"
+   ],
+   "flashlight": [
+    "zoe"
+   ],
+   "line": "Then it sneezed. A puppy. Skinny, muddy, and shaking. It crawled in through the dog door, and kept bumping the lamp looking for food.",
+   "actors": [
+    {
+     "who": "zoe",
+     "pos": [
+      -0.8,
+      1.6
+     ],
+     "anim": [
+      [
+       "flash",
+       0,
+       0.5
+      ],
+      [
+       "sit_floor",
+       0.5,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "shocked"
+      ],
+      [
+       "expr",
+       0.45,
+       "happy"
+      ]
+     ],
+     "face": 60
+    }
+   ],
+   "magic": [
+    {
+     "type": "dog",
+     "pos": [
+      2.6,
+      3.4
+     ],
+     "to": [
+      0.6,
+      1.4
+     ],
+     "move": [
+      0.15,
+      0.5
+     ],
+     "size": 0.55,
+     "color": "#d4a373",
+     "act": [
+      [
+       0,
+       "wag"
+      ],
+      [
+       0.5,
+       "bark"
+      ],
+      [
+       0.62,
+       "wag"
+      ]
+     ],
+     "face_after": -110
+    }
+   ],
+   "camera": {
+    "from": [
+     0.6,
+     -3.4,
+     1.5
+    ],
+    "to": [
+     0.2,
+     -2.6,
+     1.4
+    ],
+    "look_from": [
+     0.6,
+     2.2,
+     1.0
+    ],
+    "look_to": [
+     0.0,
+     1.8,
+     1.0
+    ],
+    "lens": 30,
+    "focus": "zoe",
+    "handheld": 1.2
+   },
+   "id": 5
+  },
+  {
+   "set": "street",
+   "time": "day",
+   "mood": "warm",
+   "speaker": "park",
+   "line": "You fed him every night, Zoe? Then he's not my dog. He's ours.",
+   "actors": [
+    {
+     "who": "park",
+     "pos": [
+      9.9,
+      3.0
+     ],
+     "anim": [
+      [
+       "talk",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ],
+     "face": -30
+    },
+    {
+     "who": "zoe",
+     "pos": [
+      8.1,
+      2.7
+     ],
+     "anim": [
+      [
+       "idle",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ],
+     "face": 30
+    }
+   ],
+   "magic": [
+    {
+     "type": "dog",
+     "pos": [
+      9.0,
+      2.2
+     ],
+     "size": 0.55,
+     "color": "#d4a373",
+     "face": -10,
+     "act": [
+      [
+       0,
+       "wag"
+      ]
+     ]
+    }
+   ],
+   "camera": {
+    "preset": "close",
+    "focus": "park",
+    "handheld": 1.0
+   },
+   "id": 6
+  },
+  {
+   "set": "street",
+   "time": "sunset",
+   "mood": "warm",
+   "sfx": [
+    "bark@0.3"
+   ],
+   "line": "Now he lives with her, and sleeps at my house on weekends. He still turns the lamp on at 9. Would you have gone inside?",
+   "actors": [
+    {
+     "who": "zoe",
+     "pos": [
+      6.0,
+      2.2
+     ],
+     "anim": [
+      [
+       "run",
+       0,
+       0.7
+      ],
+      [
+       "cheer",
+       0.7,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ],
+     "face": 0,
+     "to": [
+      9.4,
+      2.6
+     ],
+     "face_after": -10
+    }
+   ],
+   "magic": [
+    {
+     "type": "dog",
+     "pos": [
+      7.0,
+      1.8
+     ],
+     "to": [
+      10.6,
+      2.2
+     ],
+     "move": [
+      0,
+      0.7
+     ],
+     "size": 0.55,
+     "color": "#d4a373",
+     "act": [
+      [
+       0,
+       "wag"
+      ],
+      [
+       0.75,
+       "bark"
+      ]
+     ],
+     "face_after": -20
+    }
+   ],
+   "camera": {
+    "preset": "track",
+    "focus": "zoe",
+    "handheld": 1.0
+   },
+   "id": 7
+  }
+ ],
+ "thumbnail": {
+  "text": "SOMEONE'S INSIDE?",
+  "shot": 4,
+  "frame": 0.95
+ }
+}

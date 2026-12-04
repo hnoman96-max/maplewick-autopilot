@@ -1,0 +1,529 @@
+{
+ "slug": "015-porch-boxes",
+ "style": "thriller",
+ "title": "7 Boxes on My Porch. No Name \ud83d\ude33 #shorts",
+ "description": "A box showed up on my porch every morning for 7 days. No name, no stamp, just a tiny train piece inside. On Day 8, I hid behind the bush to see who was leaving them.\n\nMaplewick Stories: original animated mystery stories, made in 3D.",
+ "tags": [
+  "mystery story",
+  "mystery story for kids",
+  "animated story",
+  "3d animation",
+  "story time",
+  "shorts",
+  "plot twist",
+  "suspense",
+  "wholesome",
+  "maplewick",
+  "mystery box",
+  "neighbor"
+ ],
+ "narrator_voice": "af_heart",
+ "hook_text": "7 BOXES",
+ "cast": {
+  "noah": {
+   "shirt": "#457b9d",
+   "pants": "#1d3557",
+   "skin": "#e0ac69",
+   "hair": "#3e2723",
+   "scale": 0.8,
+   "voice": "am_puck",
+   "pitch": 3
+  },
+  "hale": {
+   "shirt": "#7f5539",
+   "pants": "#3d405b",
+   "skin": "#f1c27d",
+   "hair": "#d9d9d9",
+   "scale": 1.0,
+   "voice": "am_michael"
+  },
+  "mom": {
+   "shirt": "#e76f51",
+   "pants": "#264653",
+   "skin": "#e0ac69",
+   "hair": "#3e2723",
+   "hair_style": "bun",
+   "scale": 1.0,
+   "voice": "af_sarah"
+  }
+ },
+ "shots": [
+  {
+   "set": "street",
+   "time": "dawn",
+   "mood": "creep",
+   "sfx": [
+    "thud@0.08"
+   ],
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      -0.9,
+      7.1
+     ]
+    }
+   ],
+   "card": {
+    "text": "DAY 1",
+    "sub": "6:00 AM",
+    "at": 0.1,
+    "dur": 2.4
+   },
+   "line": "If a box hits your porch 7 days in a row, never open it before you know who. But why did I wait until Day 8?",
+   "actors": [
+    {
+     "who": "noah",
+     "pos": [
+      0.3,
+      6.4
+     ],
+     "anim": [
+      [
+       "idle",
+       0,
+       0.35
+      ],
+      [
+       "shock",
+       0.35,
+       0.5
+      ],
+      [
+       "idle",
+       0.5,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "shocked"
+      ]
+     ],
+     "face": -10
+    }
+   ],
+   "camera": {
+    "preset": "close",
+    "focus": "noah",
+    "handheld": 1.4
+   },
+   "id": 1
+  },
+  {
+   "set": "interior",
+   "time": "dawn",
+   "mood": "creep",
+   "sfx": [
+    "thud@0.5"
+   ],
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      1.0,
+      2.0
+     ]
+    }
+   ],
+   "card": {
+    "text": "DAY 4",
+    "sub": "6:00 AM",
+    "at": 0.05,
+    "dur": 2.0
+   },
+   "line": "No name. No stamp. Inside, a tiny train car. Then a track. Then a station. Every morning at 6.",
+   "actors": [
+    {
+     "who": "noah",
+     "pos": [
+      -0.4,
+      2.4
+     ],
+     "anim": [
+      [
+       "idle",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "shocked"
+      ],
+      [
+       "expr",
+       0.5,
+       "neutral"
+      ]
+     ],
+     "face": 15
+    }
+   ],
+   "camera": {
+    "preset": "wide_push",
+    "focus": "noah",
+    "handheld": 1.2
+   },
+   "id": 2
+  },
+  {
+   "set": "interior",
+   "time": "night",
+   "mood": "mystery",
+   "speaker": "mom",
+   "line": "It's a mix-up, Noah. Nobody sends a gift for 7 days and never says who.",
+   "actors": [
+    {
+     "who": "mom",
+     "pos": [
+      0.6,
+      2.8
+     ],
+     "anim": [
+      [
+       "talk",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "neutral"
+      ]
+     ],
+     "face": -30
+    },
+    {
+     "who": "noah",
+     "pos": [
+      -1.0,
+      2.4
+     ],
+     "anim": [
+      [
+       "idle",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "sad"
+      ]
+     ],
+     "face": 30
+    }
+   ],
+   "camera": {
+    "preset": "close",
+    "focus": "mom",
+    "handheld": 1.1
+   },
+   "id": 3
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "mood": "dread",
+   "sfx": [
+    "steps@0.3",
+    "heartbeat@0.62"
+   ],
+   "card": {
+    "text": "DAY 8",
+    "sub": "5:58 AM",
+    "at": 0.0,
+    "dur": 2.0
+   },
+   "line": "Day 8. I hid behind the bush at 5 AM. Then footsteps on the path. Slow ones. Someone was carrying a box, straight to my door.",
+   "actors": [
+    {
+     "who": "noah",
+     "pos": [
+      -3.0,
+      5.2
+     ],
+     "anim": [
+      [
+       "idle",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "shocked"
+      ]
+     ],
+     "face": 70
+    },
+    {
+     "who": "hale",
+     "pos": [
+      0.6,
+      0.6
+     ],
+     "anim": [
+      [
+       "walk",
+       0.15,
+       0.85
+      ],
+      [
+       "give",
+       0.85,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "neutral"
+      ]
+     ],
+     "face": 0,
+     "to": [
+      0.3,
+      6.6
+     ],
+     "face_after": 180
+    }
+   ],
+   "camera": {
+    "from": [
+     -5.4,
+     3.0,
+     1.6
+    ],
+    "to": [
+     -5.0,
+     3.6,
+     1.6
+    ],
+    "look_from": [
+     -0.5,
+     4.0,
+     1.8
+    ],
+    "look_to": [
+     0,
+     5.0,
+     2.0
+    ],
+    "lens": 26,
+    "focus": "noah",
+    "handheld": 1.7
+   },
+   "id": 4
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "mood": "reveal",
+   "sfx": [
+    "sting@0.04"
+   ],
+   "line": "It was Mr. Hale. The old man across the street. The one nobody talks to. The one I wave at every single morning.",
+   "actors": [
+    {
+     "who": "hale",
+     "pos": [
+      0.6,
+      5.6
+     ],
+     "anim": [
+      [
+       "shock",
+       0,
+       0.3
+      ],
+      [
+       "idle",
+       0.3,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "shocked"
+      ],
+      [
+       "expr",
+       0.5,
+       "neutral"
+      ]
+     ],
+     "face": -55
+    },
+    {
+     "who": "noah",
+     "pos": [
+      -1.4,
+      5.0
+     ],
+     "anim": [
+      [
+       "shock",
+       0,
+       0.3
+      ],
+      [
+       "idle",
+       0.3,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "shocked"
+      ]
+     ],
+     "face": 55
+    }
+   ],
+   "camera": {
+    "preset": "group",
+    "focus": "hale",
+    "handheld": 1.3
+   },
+   "id": 5
+  },
+  {
+   "set": "street",
+   "time": "dawn",
+   "mood": "sad",
+   "speaker": "hale",
+   "line": "I'm moving away, son. My train set needed a new home. You're the only one who ever waved back.",
+   "actors": [
+    {
+     "who": "hale",
+     "pos": [
+      0.4,
+      5.4
+     ],
+     "anim": [
+      [
+       "talk",
+       0,
+       0.7
+      ],
+      [
+       "give",
+       0.7,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "sad"
+      ]
+     ],
+     "face": -40
+    },
+    {
+     "who": "noah",
+     "pos": [
+      -1.3,
+      4.9
+     ],
+     "anim": [
+      [
+       "idle",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "sad"
+      ],
+      [
+       "expr",
+       0.8,
+       "happy"
+      ]
+     ],
+     "face": 45
+    }
+   ],
+   "camera": {
+    "preset": "close",
+    "focus": "hale",
+    "handheld": 1.0
+   },
+   "id": 6
+  },
+  {
+   "set": "interior",
+   "time": "day",
+   "mood": "warm",
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      1.6,
+      2.4
+     ]
+    },
+    {
+     "type": "box",
+     "pos": [
+      2.5,
+      2.9
+     ]
+    },
+    {
+     "type": "box",
+     "pos": [
+      -1.9,
+      2.8
+     ]
+    }
+   ],
+   "line": "Box 8 was the engine. Now the whole train runs. And every morning, I still wave at his empty window. Would you have opened box 1?",
+   "actors": [
+    {
+     "who": "noah",
+     "pos": [
+      0,
+      2.2
+     ],
+     "anim": [
+      [
+       "cheer",
+       0.1,
+       0.45
+      ],
+      [
+       "wave",
+       0.55,
+       0.9
+      ],
+      [
+       "idle",
+       0.9,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ],
+     "face": 5
+    }
+   ],
+   "camera": {
+    "preset": "orbit",
+    "focus": "noah",
+    "handheld": 1.0
+   },
+   "id": 7
+  }
+ ],
+ "thumbnail": {
+  "text": "WHO LEFT THEM?",
+  "shot": 5,
+  "frame": 0.3
+ }
+}

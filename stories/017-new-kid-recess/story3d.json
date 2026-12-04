@@ -1,0 +1,478 @@
+{
+ "slug": "017-new-kid-recess",
+ "style": "thriller",
+ "title": "Sam Vanished at 10:15 Daily \ud83d\ude33 #shorts",
+ "description": "Every recess at 10:15, the new kid Sam vanished behind the school, where nobody is allowed to go. On Day 5, I followed him.\n\nMaplewick Stories: original animated mystery stories, made in 3D.",
+ "tags": [
+  "mystery story",
+  "mystery story for kids",
+  "animated story",
+  "3d animation",
+  "story time",
+  "shorts",
+  "plot twist",
+  "suspense",
+  "wholesome",
+  "maplewick",
+  "new kid",
+  "school story"
+ ],
+ "narrator_voice": "af_heart",
+ "hook_text": "10:15",
+ "cast": {
+  "lily": {
+   "shirt": "#e63946",
+   "pants": "#22223b",
+   "skin": "#f1c27d",
+   "hair": "#8d5524",
+   "hair_style": "long",
+   "scale": 0.8
+  },
+  "sam": {
+   "shirt": "#2a9d8f",
+   "pants": "#1d3557",
+   "skin": "#c68642",
+   "hair": "#1b1b1b",
+   "scale": 0.8,
+   "voice": "am_puck",
+   "pitch": 3
+  },
+  "rosie": {
+   "shirt": "#ffafcc",
+   "pants": "#22223b",
+   "skin": "#c68642",
+   "hair": "#1b1b1b",
+   "hair_style": "bun",
+   "scale": 0.55
+  },
+  "kid2": {
+   "shirt": "#ffb703",
+   "pants": "#1d3557",
+   "skin": "#ffdbac",
+   "hair": "#c9a227",
+   "scale": 0.8
+  },
+  "kid3": {
+   "shirt": "#8338ec",
+   "pants": "#22223b",
+   "skin": "#ffdbac",
+   "hair": "#5a3825",
+   "hair_style": "long",
+   "scale": 0.8
+  }
+ },
+ "shots": [
+  {
+   "set": "classroom",
+   "time": "day",
+   "mood": "creep",
+   "card": {
+    "text": "DAY 1",
+    "sub": "10:15 AM",
+    "at": 0.1,
+    "dur": 2.4
+   },
+   "line": "If you saw Sam vanish at 10:15 for 5 days, would you follow him before Friday? Nobody did. Why did he never stop?",
+   "actors": [
+    {
+     "who": "sam",
+     "pos": [
+      0,
+      2.2
+     ],
+     "anim": [
+      [
+       "sad",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "sad"
+      ]
+     ],
+     "face": 0
+    },
+    {
+     "who": "lily",
+     "pos": [
+      -1.9,
+      3.2
+     ],
+     "anim": [
+      [
+       "idle",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "neutral"
+      ]
+     ],
+     "face": 30
+    }
+   ],
+   "camera": {
+    "preset": "close",
+    "focus": "sam",
+    "handheld": 1.3
+   },
+   "id": 1
+  },
+  {
+   "set": "school",
+   "time": "day",
+   "mood": "creep",
+   "line": "Every recess, Sam grabbed his snack and walked behind the school. Alone. Where no one is allowed to go.",
+   "actors": [
+    {
+     "who": "lily",
+     "pos": [
+      -1.2,
+      2.4
+     ],
+     "anim": [
+      [
+       "idle",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "neutral"
+      ]
+     ],
+     "face": 40
+    },
+    {
+     "who": "sam",
+     "pos": [
+      0.8,
+      2.8
+     ],
+     "anim": [
+      [
+       "walk",
+       0.1,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "neutral"
+      ]
+     ],
+     "face": 0,
+     "to": [
+      6.0,
+      6.4
+     ]
+    }
+   ],
+   "camera": {
+    "preset": "wide_push",
+    "focus": "lily",
+    "handheld": 1.2
+   },
+   "id": 2
+  },
+  {
+   "set": "school",
+   "time": "day",
+   "mood": "dread",
+   "sfx": [
+    "steps@0.1",
+    "heartbeat@0.6"
+   ],
+   "card": {
+    "text": "DAY 5",
+    "sub": "10:16 AM",
+    "at": 0,
+    "dur": 2.0
+   },
+   "line": "Day 5, I followed him. Past the gym. Past the fence. Then I heard him whispering to someone.",
+   "actors": [
+    {
+     "who": "lily",
+     "pos": [
+      -2.4,
+      2.0
+     ],
+     "anim": [
+      [
+       "sneak",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "neutral"
+      ],
+      [
+       "expr",
+       0.75,
+       "shocked"
+      ]
+     ],
+     "face": 0,
+     "to": [
+      2.6,
+      3.4
+     ]
+    }
+   ],
+   "camera": {
+    "preset": "track",
+    "focus": "lily",
+    "handheld": 1.6
+   },
+   "id": 3
+  },
+  {
+   "set": "park",
+   "time": "day",
+   "mood": "reveal",
+   "sfx": [
+    "sting@0.05"
+   ],
+   "line": "His little sister, Rosie. Kindergarten. Too scared of the loud playground. So every recess, Sam gave her his snack, and sat with her.",
+   "actors": [
+    {
+     "who": "rosie",
+     "pos": [
+      0.5,
+      2.6
+     ],
+     "anim": [
+      [
+       "sit_floor",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ],
+     "face": -20
+    },
+    {
+     "who": "sam",
+     "pos": [
+      -0.7,
+      2.9
+     ],
+     "anim": [
+      [
+       "give",
+       0.1,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ],
+     "face": 50
+    }
+   ],
+   "camera": {
+    "preset": "group",
+    "focus": "sam",
+    "handheld": 1.1
+   },
+   "id": 4
+  },
+  {
+   "set": "park",
+   "time": "day",
+   "mood": "sad",
+   "speaker": "sam",
+   "line": "Please don't tell anyone. She cries when people stare.",
+   "actors": [
+    {
+     "who": "sam",
+     "pos": [
+      -0.4,
+      2.8
+     ],
+     "anim": [
+      [
+       "talk",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "sad"
+      ]
+     ],
+     "face": 25
+    },
+    {
+     "who": "lily",
+     "pos": [
+      1.3,
+      2.5
+     ],
+     "anim": [
+      [
+       "idle",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "sad"
+      ]
+     ],
+     "face": -35
+    }
+   ],
+   "camera": {
+    "preset": "close",
+    "focus": "sam",
+    "handheld": 1.0
+   },
+   "id": 5
+  },
+  {
+   "set": "park",
+   "time": "sunset",
+   "mood": "warm",
+   "line": "So I didn't tell. I just came too. The next day, 3 more kids came. Now nobody sits alone. Would you have followed him?",
+   "actors": [
+    {
+     "who": "rosie",
+     "pos": [
+      0,
+      2.4
+     ],
+     "anim": [
+      [
+       "sit_floor",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ],
+     "face": 0
+    },
+    {
+     "who": "sam",
+     "pos": [
+      -1.4,
+      2.8
+     ],
+     "anim": [
+      [
+       "sit_floor",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ],
+     "face": 20
+    },
+    {
+     "who": "lily",
+     "pos": [
+      1.4,
+      2.8
+     ],
+     "anim": [
+      [
+       "sit_floor",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ],
+     "face": -20
+    },
+    {
+     "who": "kid2",
+     "pos": [
+      -2.8,
+      3.6
+     ],
+     "anim": [
+      [
+       "wave",
+       0.4,
+       0.8
+      ],
+      [
+       "idle",
+       0.8,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ],
+     "face": 15
+    },
+    {
+     "who": "kid3",
+     "pos": [
+      2.8,
+      3.6
+     ],
+     "anim": [
+      [
+       "cheer",
+       0.45,
+       0.85
+      ],
+      [
+       "idle",
+       0.85,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ],
+     "face": -15
+    }
+   ],
+   "camera": {
+    "preset": "orbit",
+    "focus": "rosie",
+    "handheld": 1.0
+   },
+   "id": 6
+  }
+ ],
+ "thumbnail": {
+  "text": "I FOLLOWED HIM",
+  "shot": 3,
+  "frame": 0.9
+ }
+}

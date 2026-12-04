@@ -184,3 +184,76 @@ class Overlay:
         if a < 1:
             layer.putalpha(layer.getchannel("A").point(lambda v: int(v * a)))
         img.paste(layer, (0, 0), layer)
+
+    # ---------------------------------------------------------- thriller style
+    def subtitle_thriller(self, img, words, t, y_frac=0.72):
+        """Quiet, cinematic captions: white, 2-3 words, the spoken word in red, a soft fade instead of a pop."""
+        if not words:
+            return
+        gs = self.groups(words)
+        g = None
+        for grp in gs:
+            if grp[0][1] - 0.05 <= t <= grp[-1][2] + 0.2:
+                g = grp
+        if g is None:
+            return
+        d = ImageDraw.Draw(img)
+        size = 76
+        f = font(size)
+        space = d.textlength(" ", font=f) + 18
+        items = [(w[0].upper().strip('"'), w[1], w[2]) for w in g]
+        lines = [items]
+        total = sum(d.textlength(s, font=f) for s, _, _ in items) + space * (len(items) - 1)
+        if total > self.W - 160:
+            k = max(1, len(items) // 2)
+            lines = [items[:k], items[k:]]
+        y = int(self.H * y_frac) - (len(lines) - 1) * 46
+        layer = Image.new("RGBA", img.size, (0, 0, 0, 0))
+        ld = ImageDraw.Draw(layer)
+        for line in lines:
+            lw = sum(d.textlength(s, font=f) for s, _, _ in line) + space * (len(line) - 1)
+            x = (self.W - lw) / 2
+            for s, t0, t1 in line:
+                ww = d.textlength(s, font=f)
+                if t < t0 - 0.04:
+                    x += ww + space
+                    continue
+                a = int(255 * min(1.0, (t - t0 + 0.04) / 0.12))
+                active = t0 <= t < t1 or (s == items[-1][0] and t0 <= t)
+                col = (255, 64, 64, a) if active else (245, 245, 245, a)
+                dy = (1 - a / 255) * 10
+                ld.text((x + 3, y + 5 + dy), s, font=f, fill=(0, 0, 0, int(a * 0.55)))
+                ld.text((x, y + dy), s, font=f, fill=col, stroke_width=6, stroke_fill=(8, 8, 12, a))
+                x += ww + space
+            y += 92
+        img.paste(layer, (0, 0), layer)
+
+    def card(self, img, text, sub, t, dur):
+        """Time stamp card ("NIGHT 3 / 3:07 AM") typed on at the top of the frame, then faded away."""
+        if t < 0 or t > dur:
+            return
+        a = min(1.0, t / 0.2, (dur - t) / 0.35)
+        if a <= 0:
+            return
+        layer = Image.new("RGBA", img.size, (0, 0, 0, 0))
+        ld = ImageDraw.Draw(layer)
+        n = max(0, min(len(text), int(t / 0.06)))
+        shown = text[:n]
+        f = font(96)
+        spacing = 10
+        tw = sum(ld.textlength(ch, font=f) + spacing for ch in shown) - spacing if shown else 0
+        x = (self.W - tw) / 2
+        y = 210
+        for ch in shown:
+            ld.text((x + 4, y + 6), ch, font=f, fill=(0, 0, 0, int(140 * a)))
+            ld.text((x, y), ch, font=f, fill=(250, 250, 250, int(255 * a)), stroke_width=5, stroke_fill=(5, 5, 8, int(255 * a)))
+            x += ld.textlength(ch, font=f) + spacing
+        if n < len(text) or (int(t * 2.5) % 2 == 0):
+            ld.rectangle([x + 6, y + 14, x + 18, y + 100], fill=(255, 64, 64, int(255 * a)))
+        if sub and t > len(text) * 0.06 + 0.1:
+            fs = font(56)
+            sw = ld.textlength(sub, font=fs)
+            sa = min(1.0, (t - len(text) * 0.06 - 0.1) / 0.25) * a
+            ld.text(((self.W - sw) / 2, y + 120), sub, font=fs, fill=(255, 64, 64, int(255 * sa)),
+                    stroke_width=4, stroke_fill=(5, 5, 8, int(255 * sa)))
+        img.paste(layer, (0, 0), layer)

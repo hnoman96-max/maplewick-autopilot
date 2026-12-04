@@ -1,0 +1,591 @@
+{
+ "slug": "018-ninth-door",
+ "style": "thriller",
+ "title": "9th Door: Locked 40 Years \ud83d\ude33 #shorts",
+ "description": "Grandpa's house has 9 doors. I was allowed to open 8. At midnight I found the key to the 9th, and there was light under the door.\n\nMaplewick Stories: original animated mystery stories, made in 3D.",
+ "tags": [
+  "mystery story",
+  "mystery story for kids",
+  "animated story",
+  "3d animation",
+  "story time",
+  "shorts",
+  "plot twist",
+  "suspense",
+  "wholesome",
+  "maplewick",
+  "grandpa",
+  "locked door"
+ ],
+ "narrator_voice": "af_heart",
+ "hook_text": "DOOR 9",
+ "cast": {
+  "ella": {
+   "shirt": "#3a86ff",
+   "pants": "#22223b",
+   "skin": "#ffdbac",
+   "hair": "#c9a227",
+   "hair_style": "long",
+   "scale": 0.8
+  },
+  "grandpa": {
+   "shirt": "#6b705c",
+   "pants": "#3d405b",
+   "skin": "#f1c27d",
+   "hair": "#e5e5e5",
+   "scale": 1.0,
+   "voice": "am_michael"
+  }
+ },
+ "shots": [
+  {
+   "set": "interior",
+   "time": "night",
+   "mood": "creep",
+   "magic": [
+    {
+     "type": "door",
+     "pos": [
+      0.3,
+      5.05
+     ],
+     "color": "#4e342e",
+     "light": "#ffd27a"
+    }
+   ],
+   "card": {
+    "text": "DOOR 9",
+    "sub": "11:42 PM",
+    "at": 0.1,
+    "dur": 2.4
+   },
+   "line": "If your Grandpa has 9 doors, you open 8, never the 9th. But why lock a door for 40 years before you lose the key?",
+   "actors": [
+    {
+     "who": "ella",
+     "pos": [
+      -1.5,
+      2.6
+     ],
+     "anim": [
+      [
+       "idle",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "shocked"
+      ]
+     ],
+     "face": 25
+    }
+   ],
+   "camera": {
+    "from": [
+     -0.2,
+     -3.6,
+     2.4
+    ],
+    "to": [
+     -0.6,
+     -2.0,
+     2.4
+    ],
+    "look_from": [
+     -0.9,
+     3.4,
+     2.3
+    ],
+    "look_to": [
+     -0.9,
+     3.4,
+     2.5
+    ],
+    "lens": 30,
+    "focus": "ella",
+    "handheld": 1.4
+   },
+   "id": 1
+  },
+  {
+   "set": "interior",
+   "time": "day",
+   "mood": "creep",
+   "speaker": "grandpa",
+   "magic": [
+    {
+     "type": "door",
+     "pos": [
+      0.3,
+      5.05
+     ],
+     "color": "#4e342e",
+     "light": "#ffd27a"
+    }
+   ],
+   "line": "Any door but that one, Ella. Promise me.",
+   "actors": [
+    {
+     "who": "grandpa",
+     "pos": [
+      1.3,
+      2.6
+     ],
+     "anim": [
+      [
+       "point",
+       0.1,
+       0.6
+      ],
+      [
+       "talk",
+       0.6,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "neutral"
+      ]
+     ],
+     "face": -30
+    },
+    {
+     "who": "ella",
+     "pos": [
+      -1.0,
+      2.3
+     ],
+     "anim": [
+      [
+       "idle",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "sad"
+      ]
+     ],
+     "face": 30
+    }
+   ],
+   "camera": {
+    "preset": "close",
+    "focus": "grandpa",
+    "handheld": 1.0
+   },
+   "id": 2
+  },
+  {
+   "set": "interior",
+   "time": "night",
+   "mood": "dread",
+   "sfx": [
+    "steps@0.05",
+    "heartbeat@0.6"
+   ],
+   "flashlight": [
+    "ella"
+   ],
+   "magic": [
+    {
+     "type": "door",
+     "pos": [
+      0.3,
+      5.05
+     ],
+     "color": "#4e342e",
+     "light": "#ffd27a"
+    }
+   ],
+   "card": {
+    "text": "12:00 AM",
+    "at": 0.0,
+    "dur": 1.6
+   },
+   "line": "At midnight, I found the key in his old coat. And under the door, a thin line of light. Someone had left it on.",
+   "actors": [
+    {
+     "who": "ella",
+     "pos": [
+      4.0,
+      0.4
+     ],
+     "anim": [
+      [
+       "sneak",
+       0,
+       0.85
+      ],
+      [
+       "flash",
+       0.85,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "shocked"
+      ]
+     ],
+     "face": 0,
+     "to": [
+      0.8,
+      3.2
+     ],
+     "face_after": 175
+    }
+   ],
+   "camera": {
+    "from": [
+     -3.6,
+     -2.6,
+     1.4
+    ],
+    "to": [
+     -2.8,
+     -1.6,
+     1.5
+    ],
+    "look_from": [
+     2.4,
+     1.6,
+     1.9
+    ],
+    "look_to": [
+     0.6,
+     4.0,
+     2.0
+    ],
+    "lens": 26,
+    "focus": "ella",
+    "handheld": 1.6
+   },
+   "id": 3
+  },
+  {
+   "set": "interior",
+   "time": "night",
+   "mood": "dread",
+   "sfx": [
+    "creak@0.25",
+    "sting@0.7"
+   ],
+   "flashlight": [
+    "ella"
+   ],
+   "magic": [
+    {
+     "type": "door",
+     "pos": [
+      0.3,
+      5.05
+     ],
+     "color": "#4e342e",
+     "light": "#ffd27a",
+     "open": [
+      0.3,
+      0.7
+     ]
+    }
+   ],
+   "line": "I turned the key. The door creaked open. And inside were boxes. Dozens of them. Each one with a name.",
+   "actors": [
+    {
+     "who": "ella",
+     "pos": [
+      0.9,
+      3.0
+     ],
+     "anim": [
+      [
+       "flash",
+       0,
+       0.65
+      ],
+      [
+       "shock",
+       0.65,
+       0.8
+      ],
+      [
+       "idle",
+       0.8,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "shocked"
+      ]
+     ],
+     "face": 175
+    }
+   ],
+   "camera": {
+    "from": [
+     -2.6,
+     -1.4,
+     1.3
+    ],
+    "to": [
+     -2.0,
+     -0.4,
+     1.4
+    ],
+    "look_from": [
+     0.4,
+     4.6,
+     2.2
+    ],
+    "look_to": [
+     0.4,
+     4.8,
+     2.3
+    ],
+    "lens": 28,
+    "focus": "ella",
+    "handheld": 1.5
+   },
+   "id": 4
+  },
+  {
+   "set": "interior",
+   "time": "night",
+   "mood": "reveal",
+   "magic": [
+    {
+     "type": "door",
+     "pos": [
+      0.3,
+      5.05
+     ],
+     "color": "#4e342e",
+     "light": "#ffd27a",
+     "open": [
+      0,
+      0.01
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      -1.6,
+      3.6
+     ]
+    },
+    {
+     "type": "box",
+     "pos": [
+      -0.8,
+      4.3
+     ]
+    },
+    {
+     "type": "box",
+     "pos": [
+      1.6,
+      3.8
+     ]
+    },
+    {
+     "type": "box",
+     "pos": [
+      2.3,
+      4.4
+     ]
+    }
+   ],
+   "line": "Mom's. Uncle Ray's. Cousin Ben's. And the newest one said Ella. Age 10.",
+   "actors": [
+    {
+     "who": "ella",
+     "pos": [
+      0.4,
+      2.4
+     ],
+     "anim": [
+      [
+       "idle",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "shocked"
+      ]
+     ],
+     "face": 0
+    }
+   ],
+   "camera": {
+    "preset": "close",
+    "focus": "ella",
+    "handheld": 1.2
+   },
+   "id": 5
+  },
+  {
+   "set": "interior",
+   "time": "night",
+   "mood": "warm",
+   "speaker": "grandpa",
+   "magic": [
+    {
+     "type": "door",
+     "pos": [
+      0.3,
+      5.05
+     ],
+     "color": "#4e342e",
+     "light": "#ffd27a",
+     "open": [
+      0,
+      0.01
+     ]
+    }
+   ],
+   "line": "One for every kid in this family, on their 10th birthday. You're 3 days early.",
+   "actors": [
+    {
+     "who": "grandpa",
+     "pos": [
+      -1.6,
+      1.8
+     ],
+     "anim": [
+      [
+       "talk",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ],
+     "face": 35
+    },
+    {
+     "who": "ella",
+     "pos": [
+      0.3,
+      2.4
+     ],
+     "anim": [
+      [
+       "idle",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "shocked"
+      ],
+      [
+       "expr",
+       0.6,
+       "happy"
+      ]
+     ],
+     "face": -40
+    }
+   ],
+   "camera": {
+    "preset": "close",
+    "focus": "grandpa",
+    "handheld": 1.0
+   },
+   "id": 6
+  },
+  {
+   "set": "interior",
+   "time": "day",
+   "mood": "warm",
+   "line": "Inside was a music box he built himself. It plays the song Grandma sang to Mom. 40 years, and he never missed one. Would you have opened the door?",
+   "actors": [
+    {
+     "who": "ella",
+     "pos": [
+      -0.6,
+      2.4
+     ],
+     "anim": [
+      [
+       "cheer",
+       0.1,
+       0.5
+      ],
+      [
+       "idle",
+       0.5,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ],
+     "face": 15
+    },
+    {
+     "who": "grandpa",
+     "pos": [
+      1.2,
+      2.8
+     ],
+     "anim": [
+      [
+       "laugh",
+       0.1,
+       0.5
+      ],
+      [
+       "idle",
+       0.5,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ],
+     "face": -25
+    }
+   ],
+   "magic": [
+    {
+     "type": "burst",
+     "pos": [
+      -0.6,
+      2.4
+     ],
+     "appear": 0.12,
+     "color": "#ffd166"
+    }
+   ],
+   "camera": {
+    "preset": "orbit",
+    "focus": "ella",
+    "handheld": 1.0
+   },
+   "id": 7
+  }
+ ],
+ "thumbnail": {
+  "text": "NEVER OPEN IT",
+  "shot": 4,
+  "frame": 0.6
+ }
+}

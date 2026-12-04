@@ -27,8 +27,13 @@ MOODS = {
     "sad":     dict(root=55, minor=True,  prog=[0, 3, 5, 4], ost=PIANO, density=0.35, vel=52),
     "reveal":  dict(root=57, minor=True,  prog=[0, 5, 1, 4], ost=PIZZ, density=1.0, vel=82),
     "triumph": dict(root=60, minor=False, prog=[0, 4, 5, 3], ost=HARP, density=0.9, vel=80),
+    # suspense palette
+    "warm":    dict(root=60, minor=False, prog=[0, 5, 3, 4], ost=PIANO, density=0.55, vel=60),
+    "dread":   dict(root=50, minor=True, prog=[0, 0, 5, 5], vel=66),
+    "creep":   dict(root=57, minor=True, prog=[0, 5, 0, 1], vel=58),
 }
-MELODY = {"calm", "sad", "triumph", "reveal"}
+MELODY = {"calm", "sad", "triumph", "reveal", "warm"}
+TREM, BOWED = 44, 92
 FLUTE, MUSICBOX = 73, 10
 MAJ = [0, 2, 4, 5, 7, 9, 11]
 MIN = [0, 2, 3, 5, 7, 8, 10]
@@ -64,6 +69,29 @@ def compose(sections, stingers, total, out_wav, seed=1):
         t = s["start"]
         end = s["start"] + s["dur"]
         i = 0
+        if s["mood"] in ("dread", "creep"):
+            while t < end - 0.05:
+                ln = min(bar, end - t)
+                r = m["root"] + [0, 0, -4, -3][i % 4] * (1 if s["mood"] == "dread" else 0)
+                note(12, r - 12, t, ln, m["vel"])                      # bowed drone
+                note(1, r - 24, t, ln, m["vel"] - 6)                    # sub bass
+                if s["mood"] == "dread":
+                    for n in (r, r + 1, r + 7):                          # cluster with a minor 2nd
+                        note(0, n, t, ln, m["vel"] - 18)
+                    for b in (0, 2):                                     # slow heartbeat, lub-dub
+                        if b * beat < ln:
+                            note(4, r - 24, t + b * beat, 0.25, m["vel"] + 30)
+                            note(4, r - 24, t + b * beat + 0.24, 0.25, m["vel"] + 12)
+                else:
+                    note(11, r + 24, t, ln, m["vel"] - 16)               # high tremolo strings
+                    note(11, r + 27, t, ln, m["vel"] - 22)
+                    for _ in range(3):                                   # lonely music-box notes
+                        k = rnd.randint(0, 7)
+                        n = r + 24 + MIN[rnd.randint(0, 6)]
+                        note(10, n, t + k * beat / 2, beat * 1.5, m["vel"] - 8)
+                t += ln
+                i += 1
+            continue
         while t < end - 0.05:
             ln = min(bar, end - t)
             ch3 = chord(m["root"], m["minor"], m["prog"][i % 4])
@@ -113,13 +141,24 @@ def compose(sections, stingers, total, out_wav, seed=1):
             note(4, 33, when, 1.2, 120)
             for n in (45, 52, 57, 60):
                 note(7, n, when, 1.4, 100)
+        elif kind == "sting":
+            note(4, 33, when, 1.4, 127)
+            for n in (57, 58, 63):
+                note(7, n, when, 1.6, 105)
+            for n in (81, 82):
+                note(11, n, when, 1.4, 100)
+        elif kind == "heartbeat":
+            for j in range(4):
+                note(4, 31, when + j * 0.8, 0.25, 118)
+                note(4, 31, when + j * 0.8 + 0.22, 0.25, 96)
         elif kind == "riser":
             for j in range(12):
                 note(0, 57 + j, when + j * 0.12, 0.2, 60 + j * 4)
 
-    lead = PIANO if any(s["mood"] == "sad" for s in sections) else MUSICBOX
+    lead = PIANO if any(s["mood"] in ("sad", "warm") for s in sections) and \
+        not any(s["mood"] == "creep" for s in sections) else MUSICBOX
     progs = {0: STRINGS, 1: BASS, 2: PIZZ, 3: PIANO, 4: TIMPANI, 5: CELESTA, 6: BRASS, 7: CHOIR,
-             8: HARP, 10: lead}
+             8: HARP, 10: lead, 11: TREM, 12: BOWED}
     pan = {0: 64, 1: 64, 2: 40, 3: 74, 4: 64, 5: 84, 6: 56, 7: 64, 8: 88, 10: 70}
     vol = {10: 84, 0: 92}
     track = mido.MidiTrack()

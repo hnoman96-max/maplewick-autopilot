@@ -220,6 +220,64 @@ def sun(time):
     f.rotation_euler = Euler((60 * D2R, 0, (cfg[3] + 180) * D2R), "XYZ")
 
 
+def thriller_world(sc, shot, time):
+    """Suspense look: dimmer sky, low-lying fog that catches light beams, cold moon rim light."""
+    nt = sc.world.node_tree
+    bg = nt.nodes.get("Background")
+    bg.inputs["Strength"].default_value *= 0.55 if time == "night" else 0.8
+    for n in nt.nodes:  # no speckled stars: under fog they read as noise, a clean gradient reads as night
+        if n.bl_idname == "ShaderNodeMixRGB" and n.blend_type == "ADD":
+            n.inputs["Fac"].default_value = 0.0
+    indoor = shot["set"] in ("interior", "classroom")
+    fog = shot.get("fog", 0.012 if indoor else 0.010 if time == "night" else 0.006)
+    if fog > 0:
+        vol = nt.nodes.new("ShaderNodeVolumeScatter")
+        vol.inputs["Density"].default_value = fog
+        vol.inputs["Anisotropy"].default_value = 0.45
+        vol.inputs["Color"].default_value = (0.75, 0.82, 1.0, 1)
+        out = nt.nodes.get("World Output")
+        nt.links.new(vol.outputs[0], out.inputs["Volume"])
+        e = sc.eevee
+        for k, v in (("volumetric_end", 45.0), ("volumetric_tile_size", "8"), ("volumetric_samples", 64), ("volumetric_shadow_samples", 16),
+                     ("volumetric_light_clamp", 0.0)):
+            try:
+                setattr(e, k, v)
+            except Exception:
+                pass
+    if shot["set"] not in ("interior", "classroom"):
+        # cold back light from high behind the scene: silhouettes and rim on the actors
+        bpy.ops.object.light_add(type="SUN", location=(0, 0, 20))
+        rim = bpy.context.object
+        rim.data.color = hexrgb("#8fb0ff")[:3]
+        rim.data.energy = 2.2 if time == "night" else 1.2
+        rim.data.angle = 2 * D2R
+        rim.rotation_euler = Euler((-55 * D2R, 0, 15 * D2R), "XYZ")
+    else:
+        # a single warm practical (lamp) instead of flat room light
+        point_light((3.5, 2.5, 4.2), "#ffb26b", shot.get("lamp", 250 if time == "night" else 600), 0.4)
+        if time == "night":  # the room's own lamp and bounce were sized for daytime: dim them
+            for o in bpy.context.scene.objects:
+                if o.type == "LIGHT" and o.data.type == "POINT" and o.data.energy == 120:
+                    o.data.energy = 25
+
+
+def flashlight(c, energy=1400):
+    """Torch in the right hand: a small body, a glowing lens and a spot light shining down the arm."""
+    body = box(c.id + "_torch", (0.16, 0.16, 0.5), (0, 0, -1.2), mat("torch", "#2b2d42", 0.4, 0.6), 0.04, c.armR)
+    lens = box(c.id + "_lens", (0.2, 0.2, 0.04), (0, 0, -1.46), mat("lens", "#fff4d6", 0.2, emit="#fff1c9",
+                                                                     emit_strength=12.0), 0.02, c.armR)
+    bpy.ops.object.light_add(type="SPOT", location=(0, 0, 0))
+    sp = bpy.context.object
+    sp.data.energy = energy
+    sp.data.color = hexrgb("#fff0d2")[:3]
+    sp.data.spot_size = 34 * D2R
+    sp.data.spot_blend = 0.35
+    sp.data.shadow_soft_size = 0.05
+    sp.parent = c.armR
+    sp.location = (0, 0, -1.5)
+    return body, lens, sp
+
+
 def point_light(loc, color, energy, radius=0.3):
     bpy.ops.object.light_add(type="POINT", location=loc)
     l = bpy.context.object
@@ -342,13 +400,18 @@ def build_interior(time, rnd):
     box("skirting", (16, 0.35, 0.35), (0, 5.3, 0), mat("skirt", "#fdfcf7", 0.6), bevel=0.02, origin="bottom")
     # window with daylight
     box("iwinframe", (3.4, 0.4, 2.6), (-3.2, 5.35, 2.0), mat("frame", "#fdfcf7", 0.5), bevel=0.04, origin="bottom")
-    box("iwin", (3.0, 0.45, 2.2), (-3.2, 5.3, 2.2), mat("iglass", "#cfe8ff", 0.1, emit="#e9f4ff",
-                                                         emit_strength=2.5), bevel=0, origin="bottom")
+    night = time == "night"
+    box("iwin", (3.0, 0.45, 2.2), (-3.2, 5.3, 2.2), mat("iglass" + time, "#1b2a4a" if night else "#cfe8ff", 0.1,
+                                                         emit="#3a5a9a" if night else "#e9f4ff",
+                                                         emit_strength=0.8 if night else 2.5), bevel=0, origin="bottom")
+    for k in range(2):  # window bars
+        box("iwbar", (0.08, 0.5, 2.2) if k == 0 else (3.0, 0.5, 0.08), (-3.2, 5.27, 2.2 if k == 0 else 3.3),
+            mat("frame", "#fdfcf7", 0.5), bevel=0.0, origin="bottom")
     bpy.ops.object.light_add(type="AREA", location=(-3.2, 4.6, 3.2))
     a = bpy.context.object
     a.data.size = 3.0
-    a.data.energy = 450
-    a.data.color = hexrgb("#fff1dd")[:3]
+    a.data.energy = 160 if night else 450
+    a.data.color = hexrgb("#9db8ff" if night else "#fff1dd")[:3]
     a.rotation_euler = Euler((-75 * D2R, 0, 0), "XYZ")
     # couch
     cm = mat("couch", "#4a5899", 0.85)
@@ -383,8 +446,8 @@ def build_interior(time, rnd):
     bpy.ops.object.light_add(type="AREA", location=(0, -2, 6.5))
     b = bpy.context.object
     b.data.size = 10
-    b.data.energy = 220
-    b.data.color = hexrgb("#ffe4c4")[:3]
+    b.data.energy = 50 if night else 220
+    b.data.color = hexrgb("#8fa6d8" if night else "#ffe4c4")[:3]
 
 
 def build_props(props):
@@ -569,7 +632,22 @@ def pose(c, action, t, f, base_loc, face_deg, travel=None, head_yaw=0.0):
     torso = (0, 0, 0)
     head = (0, 0, 0)
     loc = list(base_loc)
-    if action in ("walk", "run"):
+    if action == "sneak":
+        ph = math.sin(w * 0.75 * t)
+        legL, legR = (20 * ph, 0, 0), (-20 * ph, 0, 0)
+        armL = (-10 * ph - 15, 0, 6)
+        armR = (-72 + 6 * math.sin(w * 0.4 * t), 0, -6)
+        hips_z = 0.9 + abs(math.cos(w * 0.75 * t)) * 0.03
+        torso = (12, 0, 2 * ph)
+        head = (-6, 6 * math.sin(w * 0.3 * t), 0)
+    elif action == "flash":
+        sw = math.sin(w * 0.22 * t)
+        armR = (-78, 0, -10 + 14 * sw)
+        armL = (-8, 0, 5)
+        torso = (3, 0, 6 * sw)
+        head = (-2, 0, 10 * sw)
+        hips_z = 0.97
+    elif action in ("walk", "run"):
         speed = 1.6 if action == "walk" else 2.8
         amp = 32 if action == "walk" else 48
         ph = math.sin(w * speed * 0.5 * t)
@@ -804,6 +882,9 @@ def build_shot(story, idx, out_dir, nframes, still=False, res=720):
         setup_world(time)
         sun(time)
         build_street(time, rnd)
+    thriller = story.get("style") == "thriller"
+    if thriller:
+        thriller_world(sc, shot, time)
     build_props(shot.get("props"))
     merge_static()
 
@@ -813,6 +894,9 @@ def build_shot(story, idx, out_dir, nframes, still=False, res=720):
         c = Char(a["who"], cast[a["who"]], face_dir)
         chars[a["who"]] = (c, a)
 
+    for who in shot.get("flashlight", []):
+        if who in chars:
+            flashlight(chars[who][0], shot.get("flashlight_energy", 1400))
     track = {"fps": FPS, "frames": nframes, "heads": {}, "w": None, "h": None}
     speaker = shot.get("speaker")
     mouth = voice_envelope(out_dir, idx, nframes) if speaker else None
@@ -825,7 +909,7 @@ def build_shot(story, idx, out_dir, nframes, still=False, res=720):
         p1 = Vector((a["to"][0], a["to"][1], 0)) if "to" in a else p0
         anims = [x for x in a["anim"] if x[0] != "expr"]
         exprs = sorted([x for x in a["anim"] if x[0] == "expr"], key=lambda x: x[1])
-        move = [x for x in anims if x[0] in ("walk", "run")]
+        move = [x for x in anims if x[0] in ("walk", "run", "sneak")]
         m0, m1 = (move[0][1], move[0][2]) if move else (0, 1)
         if p1 != p0:
             d = p1 - p0
@@ -843,7 +927,7 @@ def build_shot(story, idx, out_dir, nframes, still=False, res=720):
                 k = (u - m0) / max(1e-3, m1 - m0) if move else u
                 k = max(0.0, min(1.0, k))
                 loc = p0.lerp(p1, k)
-                face = walk_face if 0 < k < 1 or act in ("walk", "run") else a.get("face", walk_face)
+                face = walk_face if 0 < k < 1 or act in ("walk", "run", "sneak") else a.get("face", walk_face)
                 if k >= 1 and "face_after" in a:
                     face = a["face_after"]
             else:
@@ -908,6 +992,9 @@ def build_shot(story, idx, out_dir, nframes, still=False, res=720):
     fill.data.energy = {"night": 1100, "sunset": 450, "dawn": 400}.get(time, 250)
     if shot["set"] in ("interior", "classroom"):
         fill.data.energy = 300
+    if thriller:
+        fill.data.energy *= 0.55
+        fill.data.color = (0.85, 0.9, 1.0)
     fill.data.color = (1.0, 0.95, 0.88)
     fill.data.shadow_soft_size = 1.5
     fill.data.use_shadow = False
@@ -989,6 +1076,8 @@ def build_shot(story, idx, out_dir, nframes, still=False, res=720):
     exposure = {"day": 0.0, "sunset": 0.25, "dawn": 0.45, "night": 0.9}.get(time, 0.0)
     if shot["set"] in ("interior", "classroom"):
         exposure = 0.35
+    if thriller:
+        exposure -= 0.35
     sc.view_settings.exposure = exposure + shot.get("exposure", 0.0)
     r.image_settings.file_format = "PNG"
     os.makedirs(out_dir, exist_ok=True)

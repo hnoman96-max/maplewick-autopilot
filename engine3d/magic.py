@@ -13,6 +13,11 @@ cloud:   "rain" true for falling streaks, "dark" true for a storm cloud
 blocks:  "count" [[t, n], ...] - n blocks stacked on the head at time t (max 8)
 bubble:  "icon" "monster"|"cake"|"heart"|"star" - a thought bubble holding a small icon
 burst:   a ring of sparkles at "appear"
+dog:     "color", "face"; "act" [[t, "wag"|"dig"|"sit"|"bark"]] (default wag); trots while moving
+owl:     "color"; "act" [[t, "perch"|"flap"|"peck"]]; "face"
+eyes:    two glowing eyes in the dark ("color"), blinking; good in bushes, windows, under beds
+door:    a free-standing door in its frame ("color", "face"); "open" [t0, t1] swings it open,
+         "light" "#hex" spills light out from behind it once open
 """
 import math
 import random
@@ -69,12 +74,13 @@ def build(B, shot, chars, nframes, sc):
         root = B.empty(f"magic{i}")
         host = chars[m["attach"]][0] if m.get("attach") in chars else None
         maker = {"monster": _monster, "cloud": _cloud, "blocks": _blocks, "bubble": _bubble,
-                 "burst": _burst}[kind]
+                 "burst": _burst, "dog": _dog, "owl": _owl, "eyes": _eyes, "door": _door}[kind]
         parts = maker(B, m, root, nframes, f0, rnd, i)
         for o in parts:
             _vis(o, nframes, f0, f1 + 12 if f1 is not None else None)
-        p0 = Vector((*m.get("pos", (0, 3)), 0))
-        p1 = Vector((*m["to"], 0)) if "to" in m else p0
+        z0 = m.get("z", 0.0)
+        p0 = Vector((*m.get("pos", (0, 3)), z0))
+        p1 = Vector((*m["to"], m.get("z_to", z0))) if "to" in m else p0
         mv0, mv1 = m.get("move", (0, 1))
         size = m.get("size", 1.0)
         face = m.get("face", 0)
@@ -84,7 +90,7 @@ def build(B, shot, chars, nframes, sc):
             if f < f0:
                 k = 0.0
             else:
-                k = _pop((f - f0) / 12.0) if kind != "burst" else 1.0
+                k = _pop((f - f0) / 12.0) if kind not in ("burst", "door", "eyes") else 1.0
             if f1 is not None and f >= f1:
                 k *= max(0.0, 1 - (f - f1) / 12.0)
             if host is not None:
@@ -101,9 +107,15 @@ def build(B, shot, chars, nframes, sc):
                 u = min(1, max(0, (t - mv0) / max(1e-6, mv1 - mv0)))
                 u = u * u * (3 - 2 * u)
                 pos = p0.lerp(p1, u)
+                moving = p1 != p0 and mv0 < t < mv1
                 if kind == "monster":
-                    moving = p1 != p0 and mv0 < t < mv1
                     pos = pos + Vector((0, 0, abs(math.sin(f * (0.45 if moving else 0.12))) * (0.35 if moving else 0.08)))
+                elif kind == "dog":
+                    act = _act(m, t, "wag")
+                    hop = 0.12 if moving else (0.25 if act == "bark" and (f // 6) % 2 == 0 else 0.0)
+                    pos = pos + Vector((0, 0, abs(math.sin(f * 0.6)) * hop if moving else hop))
+                elif kind == "owl":
+                    pos = pos + Vector((0, 0, 0.15 * abs(math.sin(f * 0.5)) if _act(m, t, "perch") == "flap" else 0))
                 elif kind in ("bubble",):
                     pos = pos + Vector((0, 0, 0.1 * math.sin(f * 0.12)))
             root.location = pos
@@ -112,11 +124,16 @@ def build(B, shot, chars, nframes, sc):
             fx = -1 if (kind == "bubble" and host is not None and host.root.matrix_world.translation.x > 0.3) else 1
             root.scale = (sk * fx, sk, sk)
             root.keyframe_insert("scale", frame=f)
-            if kind == "monster":
-                if p1 != p0 and mv0 <= t <= mv1 and "face" not in m:
+            if kind in ("monster", "dog", "owl", "door", "eyes"):
+                if kind in ("monster", "dog") and p1 != p0 and mv0 <= t <= mv1 and "face" not in m:
                     d = p1 - p0
                     face = math.degrees(math.atan2(d.x, -d.y))
-                wob = math.sin(f * 0.2) * 3
+                wob = math.sin(f * 0.2) * 3 if kind == "monster" else 0
+                if kind in ("dog",) and p1 != p0 and mv0 <= t <= mv1 and "face" not in m:
+                    d = p1 - p0
+                    face = math.degrees(math.atan2(d.x, -d.y))
+                elif kind == "dog" and t > mv1 and "face_after" in m:
+                    face = m["face_after"]
                 root.rotation_euler = (0, 0, (face + wob) * D2R)
                 root.keyframe_insert("rotation_euler", frame=f)
         if kind == "monster":
@@ -125,6 +142,14 @@ def build(B, shot, chars, nframes, sc):
             _blocks_count(m, parts, nframes, f0)
         if kind == "cloud" and m.get("rain"):
             _rain(parts, nframes)
+        if kind == "dog":
+            _dog_anim(m, parts, nframes)
+        if kind == "owl":
+            _owl_anim(m, parts, nframes)
+        if kind == "eyes":
+            _eyes_blink(parts, nframes, rnd)
+        if kind == "door":
+            _door_anim(m, parts, nframes)
 
 
 # ---------------------------------------------------------------- monster
@@ -319,3 +344,197 @@ def _burst(B, m, root, nframes, f0, rnd, i):
         o.hide_render = True
         o.keyframe_insert("hide_render", frame=min(nframes, f0 + 20))
     return []
+
+
+# ---------------------------------------------------------------- helpers for acting props
+
+def _act(m, t, default):
+    a = default
+    for t0, name in sorted(m.get("act") or [], key=lambda k: k[0]):
+        if t >= t0:
+            a = name
+    return a
+
+
+def _tag(o, **kw):
+    for k, v in kw.items():
+        o[k] = v
+    return o
+
+
+# ---------------------------------------------------------------- dog
+
+def _dog(B, m, root, nframes, f0, rnd, i):
+    col = m.get("color", "#c68642")
+    fur = B.mat(f"dog{i}", col, 0.8)
+    dark = B.mat(f"dogd{i}", m.get("ears", "#6b3e1f"), 0.8)
+    ink = B.mat("dogink", "#141414", 0.3)
+    white = B.mat("dogwhite", "#ffffff", 0.3)
+    parts = [B.box(f"d{i}_body", (0.75, 1.5, 0.7), (0, 0.15, 0.85), fur, 0.18, root, segs=3)]
+    head = B.empty(f"d{i}_headpivot", (0, -0.55, 1.15), root)
+    parts.append(_tag(B.box(f"d{i}_head", (0.75, 0.7, 0.7), (0, -0.25, 0.25), fur, 0.18, head, segs=3)))
+    parts.append(B.box(f"d{i}_snout", (0.42, 0.38, 0.3), (0, -0.7, 0.12), fur, 0.1, head))
+    parts.append(B.box(f"d{i}_nose", (0.16, 0.08, 0.12), (0, -0.9, 0.22), ink, 0.04, head))
+    for sx in (-1, 1):
+        parts.append(B.box(f"d{i}_ear", (0.18, 0.2, 0.42), (sx * 0.38, -0.15, 0.3), dark, 0.06, head,
+                           rot=(0, sx * 0.25, 0)))
+        parts.append(B.box(f"d{i}_eye", (0.13, 0.05, 0.15), (sx * 0.17, -0.61, 0.38), white, 0.03, head))
+        parts.append(B.box(f"d{i}_pup", (0.08, 0.04, 0.1), (sx * 0.17, -0.64, 0.37), ink, 0.02, head))
+    legs = []
+    for sx in (-1, 1):
+        for sy in (-1, 1):
+            piv = B.empty(f"d{i}_legp", (sx * 0.24, 0.15 + sy * 0.52, 0.6), root)
+            parts.append(B.box(f"d{i}_leg", (0.2, 0.2, 0.6), (0, 0, -0.3), fur, 0.06, piv))
+            legs.append(_tag(piv, leg=sx * sy))
+    tail = B.empty(f"d{i}_tailp", (0, 0.88, 1.05), root)
+    parts.append(B.box(f"d{i}_tail", (0.12, 0.12, 0.55), (0, 0, 0.25), fur, 0.05, tail))
+    m["_rig"] = (head, legs, tail)
+    return parts
+
+
+def _dog_anim(m, parts, nframes):
+    head, legs, tail = m["_rig"]
+    p0 = m.get("pos", (0, 3))
+    p1 = m.get("to", p0)
+    mv0, mv1 = m.get("move", (0, 1))
+    for f in range(nframes):
+        t = f / max(1, nframes - 1)
+        act = _act(m, t, "wag")
+        moving = tuple(p1) != tuple(p0) and mv0 < t < mv1
+        wag = 1.0 if act in ("wag", "bark") or moving else 0.35
+        tail.rotation_euler = (-0.5, math.sin(f * 1.1) * 0.6 * wag, 0)
+        tail.keyframe_insert("rotation_euler", frame=f)
+        hx = 0.0
+        if act == "dig":
+            hx = 0.55 + 0.15 * math.sin(f * 0.9)
+        elif act == "sit":
+            hx = -0.1
+        elif act == "bark":
+            hx = -0.25 if (f // 6) % 2 == 0 else 0.05
+        head.rotation_euler = (hx, 0, math.sin(f * 0.07) * 0.15)
+        head.keyframe_insert("rotation_euler", frame=f)
+        for lg in legs:
+            if moving:
+                a = math.sin(f * 0.6) * 0.6 * lg["leg"]
+            elif act == "dig" and lg.location.y < 0.15:
+                a = 0.9 * math.sin(f * 0.9 + (lg.location.x > 0) * math.pi) - 0.4
+            else:
+                a = 0.0
+            lg.rotation_euler = (a, 0, 0)
+            lg.keyframe_insert("rotation_euler", frame=f)
+
+
+# ---------------------------------------------------------------- owl
+
+def _owl(B, m, root, nframes, f0, rnd, i):
+    col = m.get("color", "#8d6e53")
+    fb = B.mat(f"owl{i}", col, 0.85)
+    belly = B.mat(f"owlb{i}", m.get("belly", "#e9d8a6"), 0.85)
+    eye = B.mat("owleye", "#ffd23f", 0.3, emit="#ffd23f", emit_strength=1.5)
+    ink = B.mat("owlink", "#141414", 0.3)
+    beak = B.mat("owlbeak", "#f4a261", 0.5)
+    parts = [B.box(f"o{i}_body", (0.9, 0.75, 1.05), (0, 0, 0.6), fb, 0.3, root, segs=4),
+             B.box(f"o{i}_belly", (0.6, 0.1, 0.65), (0, -0.37, 0.5), belly, 0.2, root, segs=3),
+             B.box(f"o{i}_beak", (0.14, 0.14, 0.18), (0, -0.42, 0.78), beak, 0.04, root)]
+    for sx in (-1, 1):
+        parts.append(B.box(f"o{i}_eye", (0.28, 0.06, 0.28), (sx * 0.2, -0.39, 0.92), eye, 0.1, root, segs=3))
+        parts.append(B.box(f"o{i}_pup", (0.12, 0.05, 0.14), (sx * 0.2, -0.43, 0.92), ink, 0.04, root))
+        parts.append(B.box(f"o{i}_tuft", (0.14, 0.14, 0.3), (sx * 0.3, 0, 1.18), fb, 0.05, root, rot=(0, sx * -0.4, 0)))
+        piv = B.empty(f"o{i}_wingp", (sx * 0.46, 0.05, 0.85), root)
+        parts.append(B.box(f"o{i}_wing", (0.12, 0.55, 0.7), (0, 0, -0.32), fb, 0.06, piv))
+        piv["wing"] = sx
+        m.setdefault("_wings", []).append(piv)
+    for sx in (-1, 1):
+        parts.append(B.box(f"o{i}_foot", (0.18, 0.25, 0.08), (sx * 0.2, -0.1, 0.04), beak, 0.03, root))
+    return parts
+
+
+def _owl_anim(m, parts, nframes):
+    for piv in m.get("_wings", []):
+        for f in range(nframes):
+            t = f / max(1, nframes - 1)
+            a = _act(m, t, "perch")
+            ang = (0.9 + 0.7 * math.sin(f * 0.9)) if a == "flap" else 0.05 * math.sin(f * 0.1)
+            piv.rotation_euler = (0, piv["wing"] * -ang, 0)
+            piv.keyframe_insert("rotation_euler", frame=f)
+    body = next(o for o in parts if o.name.endswith("_body") or "_body" in o.name)
+    root = body.parent
+    for f in range(nframes):
+        t = f / max(1, nframes - 1)
+        a = _act(m, t, "perch")
+        tilt = 0.35 * max(0, math.sin(f * 0.8)) if a == "peck" else 0.06 * math.sin(f * 0.05)
+        root.rotation_euler.x = tilt
+        root.keyframe_insert("rotation_euler", frame=f)
+
+
+# ---------------------------------------------------------------- glowing eyes in the dark
+
+def _eyes(B, m, root, nframes, f0, rnd, i):
+    em = B.mat(f"glow{i}", m.get("color", "#ffe066"), 0.2, emit=m.get("color", "#ffe066"), emit_strength=9.0)
+    parts = []
+    for sx in (-1, 1):
+        parts.append(B.box(f"ge{i}", (0.2, 0.05, 0.13), (sx * 0.22, 0, 0.5), em, 0.05, root, segs=3))
+    return parts
+
+
+def _eyes_blink(parts, nframes, rnd):
+    for f in range(0, nframes, 2):
+        closed = (f + 17) % 70 < 4
+        for o in parts:
+            o.scale = (1, 1, 0.1 if closed else 1)
+            o.keyframe_insert("scale", frame=f)
+
+
+# ---------------------------------------------------------------- door that creaks open
+
+def _door(B, m, root, nframes, f0, rnd, i):
+    wood = B.mat(f"door{i}", m.get("color", "#5d4037"), 0.7)
+    frame = B.mat("doorframe", m.get("frame", "#3e2723"), 0.7)
+    knob = B.mat("knob", "#d4af37", 0.25, 0.9)
+    parts = [B.box(f"df{i}_l", (0.25, 0.4, 4.6), (-1.25, 0, 2.3), frame, 0.03, root),
+             B.box(f"df{i}_r", (0.25, 0.4, 4.6), (1.25, 0, 2.3), frame, 0.03, root),
+             B.box(f"df{i}_t", (2.75, 0.4, 0.25), (0, 0, 4.6), frame, 0.03, root),
+             B.box(f"df{i}_back", (2.3, 0.1, 4.4), (0, 0.6, 2.2), B.mat("doordark", "#05060a", 1.0), 0.0, root)]
+    hinge = B.empty(f"d{i}_hinge", (-1.12, -0.02, 0), root)
+    parts.append(B.box(f"dd{i}", (2.24, 0.16, 4.35), (1.12, 0, 2.2), wood, 0.04, hinge))
+    for z in (1.2, 3.1):
+        parts.append(B.box(f"ddp{i}", (1.6, 0.05, 1.3), (1.12, -0.1, z), B.mat(f"doorp{i}", m.get("panel", "#6d4c41"), 0.7),
+                           0.03, hinge))
+    parts.append(B.box(f"ddk{i}", (0.14, 0.18, 0.14), (1.95, -0.16, 2.1), knob, 0.05, hinge, segs=3))
+    m["_hinge"] = hinge
+    if m.get("light"):
+        import bpy
+        bpy.ops.object.light_add(type="AREA", location=(0, 1.2, 2.2))
+        L = bpy.context.object
+        L.data.energy = 0.0
+        L.data.size = 2.0
+        L.data.color = B.hexrgb(m["light"])[:3]
+        L.rotation_euler = (math.pi / 2, 0, 0)
+        L.parent = root
+        m["_light"] = L
+        glow = B.box(f"dglow{i}", (2.2, 0.05, 4.3), (0, 0.55, 2.2),
+                     B.mat(f"dglowm{i}", m["light"], 0.5, emit=m["light"], emit_strength=3.0), 0.0, root)
+        m["_glow"] = glow
+        parts.append(glow)
+    return parts
+
+
+def _door_anim(m, parts, nframes):
+    hinge = m["_hinge"]
+    t0, t1 = m.get("open", (2, 3))
+    L = m.get("_light")
+    glow = m.get("_glow")
+    for f in range(nframes):
+        t = f / max(1, nframes - 1)
+        u = min(1, max(0, (t - t0) / max(1e-6, t1 - t0)))
+        u = u * u * (3 - 2 * u)
+        hinge.rotation_euler = (0, 0, -1.75 * u * m.get("swing", 1.0))
+        hinge.keyframe_insert("rotation_euler", frame=f)
+        if L is not None:
+            L.data.energy = 1800 * u
+            L.data.keyframe_insert("energy", frame=f)
+    if glow is not None:
+        glow.hide_render = True
+        glow.keyframe_insert("hide_render", frame=0)
+        glow.hide_render = False
+        glow.keyframe_insert("hide_render", frame=max(1, int(t0 * nframes) + 2))

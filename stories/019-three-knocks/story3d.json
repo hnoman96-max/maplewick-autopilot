@@ -1,0 +1,659 @@
+{
+ "slug": "019-three-knocks",
+ "style": "thriller",
+ "title": "3 Knocks at 3:07 Every Night \ud83d\ude33 #shorts",
+ "description": "Every night at 3:07, three knocks hit my window. Dad said it was the wind. On Night 7, I went outside with a flashlight, and two eyes were staring back from the roof.\n\n#mystery #storytime #animation #shorts #plottwist\n\nMaplewick Stories: original animated mystery stories, made in 3D.",
+ "tags": [
+  "mystery story",
+  "mystery story for kids",
+  "animated story",
+  "3d animation",
+  "story time",
+  "shorts",
+  "plot twist",
+  "owl",
+  "night",
+  "suspense",
+  "wholesome",
+  "maplewick"
+ ],
+ "narrator_voice": "af_heart",
+ "hook_text": "3 KNOCKS AT 3:07",
+ "cast": {
+  "mia": {
+   "shirt": "#c1121f",
+   "pants": "#1d3557",
+   "skin": "#f1c27d",
+   "hair": "#2b1d14",
+   "hair_style": "long",
+   "scale": 0.82,
+   "voice": "af_heart"
+  },
+  "dad": {
+   "shirt": "#386641",
+   "pants": "#22223b",
+   "skin": "#f1c27d",
+   "hair": "#2b1d14",
+   "scale": 1.05,
+   "voice": "am_michael"
+  }
+ },
+ "shots": [
+  {
+   "set": "interior",
+   "time": "night",
+   "mood": "creep",
+   "sfx": [
+    "knock@0.12",
+    "knock@0.55"
+   ],
+   "card": {
+    "text": "NIGHT 1",
+    "sub": "3:07 AM",
+    "at": 0.1,
+    "dur": 2.6
+   },
+   "line": "If you hear 3 knocks at 3:07, never open your window. But why did I open it before Night 7? Would you?",
+   "actors": [
+    {
+     "who": "mia",
+     "pos": [
+      -1.6,
+      3.0
+     ],
+     "face": 25,
+     "anim": [
+      [
+       "idle",
+       0,
+       0.5
+      ],
+      [
+       "shock",
+       0.5,
+       0.62
+      ],
+      [
+       "idle",
+       0.62,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "shocked"
+      ]
+     ]
+    }
+   ],
+   "camera": {
+    "from": [
+     0.6,
+     -3.6,
+     2.6
+    ],
+    "to": [
+     -0.4,
+     -1.8,
+     2.5
+    ],
+    "look_from": [
+     -1.8,
+     3.4,
+     2.2
+    ],
+    "look_to": [
+     -1.8,
+     3.2,
+     2.4
+    ],
+    "lens": 34,
+    "focus": "mia",
+    "handheld": 1.4
+   },
+   "id": 1
+  },
+  {
+   "set": "interior",
+   "time": "night",
+   "mood": "dread",
+   "sfx": [
+    "knock@0.08",
+    "heartbeat@0.45"
+   ],
+   "flashlight": [
+    "mia"
+   ],
+   "card": {
+    "text": "NIGHT 4",
+    "sub": "3:07 AM",
+    "at": 0.0,
+    "dur": 2.2
+   },
+   "line": "Every night. Same minute. Three knocks. I told Dad. He checked outside. Nothing. Not even a footprint.",
+   "actors": [
+    {
+     "who": "mia",
+     "pos": [
+      1.5,
+      0.8
+     ],
+     "to": [
+      -1.6,
+      3.4
+     ],
+     "anim": [
+      [
+       "sneak",
+       0,
+       0.85
+      ],
+      [
+       "flash",
+       0.85,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "shocked"
+      ]
+     ],
+     "face_after": 160
+    }
+   ],
+   "camera": {
+    "from": [
+     3.6,
+     -3.5,
+     1.4
+    ],
+    "to": [
+     2.6,
+     -2.4,
+     1.6
+    ],
+    "look_from": [
+     1.0,
+     1.5,
+     2.0
+    ],
+    "look_to": [
+     -1.5,
+     3.8,
+     2.4
+    ],
+    "lens": 28,
+    "focus": "mia",
+    "handheld": 1.6
+   },
+   "id": 2
+  },
+  {
+   "set": "interior",
+   "time": "night",
+   "mood": "creep",
+   "speaker": "dad",
+   "line": "It's just the wind, Mia. Wind doesn't knock three times. Go to sleep.",
+   "actors": [
+    {
+     "who": "dad",
+     "pos": [
+      0.4,
+      2.6
+     ],
+     "face": -25,
+     "anim": [
+      [
+       "talk",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "neutral"
+      ]
+     ]
+    },
+    {
+     "who": "mia",
+     "pos": [
+      -1.2,
+      2.2
+     ],
+     "face": 30,
+     "anim": [
+      [
+       "idle",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "sad"
+      ]
+     ]
+    }
+   ],
+   "camera": {
+    "preset": "group",
+    "focus": "dad",
+    "handheld": 1.2
+   },
+   "id": 3
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "mood": "dread",
+   "sfx": [
+    "steps@0.05",
+    "sting@0.78"
+   ],
+   "flashlight": [
+    "mia"
+   ],
+   "card": {
+    "text": "NIGHT 7",
+    "sub": "3:06 AM",
+    "at": 0.0,
+    "dur": 2.2
+   },
+   "line": "Night 7. I didn't wait. I took Dad's flashlight and went outside. And on the roof, above my window, two eyes stared back.",
+   "actors": [
+    {
+     "who": "mia",
+     "pos": [
+      -0.4,
+      1.2
+     ],
+     "to": [
+      -0.9,
+      4.4
+     ],
+     "anim": [
+      [
+       "sneak",
+       0,
+       0.7
+      ],
+      [
+       "flash",
+       0.7,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "neutral"
+      ],
+      [
+       "expr",
+       0.78,
+       "shocked"
+      ]
+     ],
+     "face_after": 190
+    }
+   ],
+   "magic": [
+    {
+     "type": "eyes",
+     "pos": [
+      -2.1,
+      7.6
+     ],
+     "size": 1.2,
+     "appear": 0.74,
+     "z": 4.4
+    }
+   ],
+   "camera": {
+    "from": [
+     -3.6,
+     -2.6,
+     1.1
+    ],
+    "to": [
+     -2.6,
+     -0.6,
+     1.3
+    ],
+    "look_from": [
+     -0.6,
+     3.0,
+     1.8
+    ],
+    "look_to": [
+     -1.2,
+     7.0,
+     3.6
+    ],
+    "lens": 26,
+    "focus": "mia",
+    "handheld": 1.8
+   },
+   "id": 4
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "mood": "creep",
+   "sfx": [
+    "hoot@0.15",
+    "knock@0.5"
+   ],
+   "flashlight": [
+    "mia"
+   ],
+   "line": "An owl. And she wasn't trying to scare me. She tapped my window, then flew to the gutter. Tap, then the gutter. Like she was showing me.",
+   "actors": [
+    {
+     "who": "mia",
+     "pos": [
+      0.2,
+      5.0
+     ],
+     "face": -125,
+     "anim": [
+      [
+       "flash",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "shocked"
+      ],
+      [
+       "expr",
+       0.5,
+       "neutral"
+      ]
+     ]
+    }
+   ],
+   "magic": [
+    {
+     "type": "owl",
+     "pos": [
+      -2.16,
+      7.75
+     ],
+     "size": 0.85,
+     "face": 10,
+     "act": [
+      [
+       0,
+       "perch"
+      ],
+      [
+       0.4,
+       "flap"
+      ],
+      [
+       0.6,
+       "peck"
+      ],
+      [
+       0.8,
+       "flap"
+      ]
+     ],
+     "z": 1.38
+    }
+   ],
+   "camera": {
+    "from": [
+     -5.2,
+     2.6,
+     1.5
+    ],
+    "to": [
+     -4.6,
+     3.6,
+     1.5
+    ],
+    "look_from": [
+     -1.4,
+     7.4,
+     2.1
+    ],
+    "look_to": [
+     -1.7,
+     7.7,
+     2.1
+    ],
+    "lens": 30,
+    "focus": "mia",
+    "handheld": 1.3
+   },
+   "id": 5
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "mood": "sad",
+   "sfx": [
+    "hoot@0.6"
+   ],
+   "flashlight": [
+    "mia"
+   ],
+   "line": "I woke Dad. Stuck in the leaves of the gutter was a baby owl. Seven nights stuck. Seven knocks for help.",
+   "actors": [
+    {
+     "who": "dad",
+     "pos": [
+      -1.4,
+      5.6
+     ],
+     "face": 10,
+     "anim": [
+      [
+       "give",
+       0.3,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "sad"
+      ]
+     ]
+    },
+    {
+     "who": "mia",
+     "pos": [
+      0.6,
+      4.8
+     ],
+     "face": -50,
+     "anim": [
+      [
+       "flash",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "sad"
+      ]
+     ]
+    }
+   ],
+   "magic": [
+    {
+     "type": "owl",
+     "pos": [
+      -0.9,
+      4.9
+     ],
+     "size": 0.38,
+     "face": -10,
+     "appear": 0.35,
+     "color": "#a1887f",
+     "act": [
+      [
+       0,
+       "flap"
+      ]
+     ]
+    },
+    {
+     "type": "owl",
+     "pos": [
+      -3.8,
+      7.2
+     ],
+     "size": 1.0,
+     "face": 25,
+     "act": [
+      [
+       0,
+       "perch"
+      ]
+     ]
+    }
+   ],
+   "camera": {
+    "preset": "group",
+    "focus": "dad",
+    "handheld": 1.2
+   },
+   "id": 6
+  },
+  {
+   "set": "street",
+   "time": "night",
+   "mood": "warm",
+   "sfx": [
+    "thud@0.72"
+   ],
+   "line": "Dad set it free, and the knocking stopped. But last night at 3:07, one soft tap. Just one. I think she was saying thank you.",
+   "actors": [
+    {
+     "who": "mia",
+     "pos": [
+      0.2,
+      3.2
+     ],
+     "face": -5,
+     "anim": [
+      [
+       "wave",
+       0.15,
+       0.6
+      ],
+      [
+       "idle",
+       0.6,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ]
+    },
+    {
+     "who": "dad",
+     "pos": [
+      1.9,
+      3.6
+     ],
+     "face": -20,
+     "anim": [
+      [
+       "idle",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ]
+    }
+   ],
+   "magic": [
+    {
+     "type": "owl",
+     "pos": [
+      -2.4,
+      1.85
+     ],
+     "to": [
+      -2.4,
+      7.4
+     ],
+     "move": [
+      0.55,
+      0.9
+     ],
+     "size": 0.9,
+     "face": 20,
+     "act": [
+      [
+       0,
+       "perch"
+      ],
+      [
+       0.5,
+       "flap"
+      ]
+     ],
+     "z": 1.0,
+     "z_to": 4.6
+    },
+    {
+     "type": "owl",
+     "pos": [
+      -1.75,
+      1.85
+     ],
+     "to": [
+      -1.75,
+      7.3
+     ],
+     "move": [
+      0.6,
+      0.95
+     ],
+     "size": 0.4,
+     "face": 30,
+     "color": "#a1887f",
+     "act": [
+      [
+       0,
+       "perch"
+      ],
+      [
+       0.55,
+       "flap"
+      ]
+     ],
+     "z": 1.0,
+     "z_to": 4.6
+    }
+   ],
+   "camera": {
+    "preset": "orbit",
+    "focus": "mia",
+    "handheld": 1.0
+   },
+   "id": 7
+  }
+ ],
+ "thumbnail": {
+  "text": "WHO'S KNOCKING?",
+  "shot": 4,
+  "frame": 0.95
+ }
+}

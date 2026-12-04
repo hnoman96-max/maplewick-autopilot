@@ -1,0 +1,612 @@
+{
+ "slug": "020-dog-digging",
+ "style": "thriller",
+ "title": "My Dog Dug 1 Spot for 6 Days \ud83d\ude33 #shorts",
+ "description": "Biscuit dug the same spot in the yard for 6 days, and Dad said never to dig there before I turned 11. On Night 6, I took a flashlight outside.\n\nMaplewick Stories: original animated mystery stories, made in 3D.",
+ "tags": [
+  "mystery story",
+  "mystery story for kids",
+  "animated story",
+  "3d animation",
+  "story time",
+  "shorts",
+  "plot twist",
+  "suspense",
+  "wholesome",
+  "maplewick",
+  "dog story",
+  "time capsule"
+ ],
+ "narrator_voice": "af_heart",
+ "hook_text": "6 DAYS",
+ "cast": {
+  "ben": {
+   "shirt": "#e76f51",
+   "pants": "#1d3557",
+   "skin": "#ffdbac",
+   "hair": "#a0522d",
+   "scale": 0.8,
+   "voice": "am_puck",
+   "pitch": 3
+  },
+  "dad": {
+   "shirt": "#264653",
+   "pants": "#22223b",
+   "skin": "#ffdbac",
+   "hair": "#a0522d",
+   "scale": 1.05,
+   "voice": "am_michael"
+  }
+ },
+ "shots": [
+  {
+   "set": "park",
+   "time": "sunset",
+   "mood": "creep",
+   "sfx": [
+    "dig@0.15"
+   ],
+   "card": {
+    "text": "DAY 1",
+    "sub": "4:30 PM",
+    "at": 0.1,
+    "dur": 2.4
+   },
+   "line": "If your dog digs the same spot for 6 days, you stop him. But why did Dad say never dig there before you turn 11?",
+   "actors": [
+    {
+     "who": "ben",
+     "pos": [
+      -0.9,
+      2.4
+     ],
+     "anim": [
+      [
+       "idle",
+       0,
+       0.5
+      ],
+      [
+       "point",
+       0.5,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "shocked"
+      ]
+     ],
+     "face": 25
+    }
+   ],
+   "magic": [
+    {
+     "type": "dog",
+     "size": 0.65,
+     "color": "#c68642",
+     "pos": [
+      0.9,
+      2.8
+     ],
+     "face": 150,
+     "act": [
+      [
+       0,
+       "dig"
+      ]
+     ]
+    }
+   ],
+   "camera": {
+    "preset": "close",
+    "focus": "ben",
+    "handheld": 1.4
+   },
+   "id": 1
+  },
+  {
+   "set": "park",
+   "time": "sunset",
+   "mood": "creep",
+   "speaker": "dad",
+   "line": "Not there, Ben. Never there. Not before you turn 11.",
+   "actors": [
+    {
+     "who": "dad",
+     "pos": [
+      0.8,
+      2.9
+     ],
+     "anim": [
+      [
+       "point",
+       0,
+       0.5
+      ],
+      [
+       "talk",
+       0.5,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "angry"
+      ]
+     ],
+     "face": -30
+    },
+    {
+     "who": "ben",
+     "pos": [
+      -1.0,
+      2.5
+     ],
+     "anim": [
+      [
+       "idle",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "sad"
+      ]
+     ],
+     "face": 30
+    }
+   ],
+   "magic": [
+    {
+     "type": "dog",
+     "size": 0.65,
+     "color": "#c68642",
+     "pos": [
+      2.4,
+      3.6
+     ],
+     "face": -40,
+     "act": [
+      [
+       0,
+       "sit"
+      ]
+     ]
+    }
+   ],
+   "camera": {
+    "preset": "close",
+    "focus": "dad",
+    "handheld": 1.0
+   },
+   "id": 2
+  },
+  {
+   "set": "park",
+   "time": "night",
+   "mood": "dread",
+   "sfx": [
+    "dig@0.05",
+    "heartbeat@0.6"
+   ],
+   "flashlight": [
+    "ben"
+   ],
+   "card": {
+    "text": "DAY 6",
+    "sub": "10:41 PM",
+    "at": 0.0,
+    "dur": 2.2
+   },
+   "line": "Day 6. That night I heard digging again. In the dark. I grabbed a flashlight and went out.",
+   "actors": [
+    {
+     "who": "ben",
+     "pos": [
+      -3.4,
+      0.8
+     ],
+     "anim": [
+      [
+       "sneak",
+       0,
+       0.9
+      ],
+      [
+       "flash",
+       0.9,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "shocked"
+      ]
+     ],
+     "face": 0,
+     "to": [
+      -0.8,
+      2.0
+     ],
+     "face_after": 110
+    }
+   ],
+   "magic": [
+    {
+     "type": "dog",
+     "size": 0.65,
+     "color": "#c68642",
+     "pos": [
+      1.2,
+      2.8
+     ],
+     "face": 150,
+     "act": [
+      [
+       0,
+       "dig"
+      ]
+     ]
+    }
+   ],
+   "camera": {
+    "from": [
+     -5.4,
+     -2.6,
+     1.4
+    ],
+    "to": [
+     -4.4,
+     -1.4,
+     1.5
+    ],
+    "look_from": [
+     -2.6,
+     1.6,
+     1.8
+    ],
+    "look_to": [
+     0.4,
+     2.6,
+     1.2
+    ],
+    "lens": 28,
+    "focus": "ben",
+    "handheld": 1.6
+   },
+   "id": 3
+  },
+  {
+   "set": "park",
+   "time": "night",
+   "mood": "dread",
+   "sfx": [
+    "sting@0.35"
+   ],
+   "flashlight": [
+    "ben"
+   ],
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      0.8,
+      2.6
+     ]
+    }
+   ],
+   "line": "Biscuit had found something. A metal box. Rusty. With my dad's name scratched on top.",
+   "actors": [
+    {
+     "who": "ben",
+     "pos": [
+      -0.8,
+      1.8
+     ],
+     "anim": [
+      [
+       "flash",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "shocked"
+      ]
+     ],
+     "face": 112
+    }
+   ],
+   "magic": [
+    {
+     "type": "dog",
+     "size": 0.65,
+     "color": "#c68642",
+     "pos": [
+      1.8,
+      3.2
+     ],
+     "face": -60,
+     "act": [
+      [
+       0,
+       "sit"
+      ]
+     ]
+    }
+   ],
+   "camera": {
+    "from": [
+     -2.4,
+     -2.6,
+     1.6
+    ],
+    "to": [
+     -1.9,
+     -1.8,
+     1.5
+    ],
+    "look_from": [
+     0.4,
+     2.6,
+     0.9
+    ],
+    "look_to": [
+     0.7,
+     2.6,
+     0.8
+    ],
+    "lens": 30,
+    "focus": "ben",
+    "handheld": 1.4
+   },
+   "id": 4
+  },
+  {
+   "set": "park",
+   "time": "night",
+   "mood": "mystery",
+   "flashlight": [
+    "ben"
+   ],
+   "props": [
+    {
+     "type": "box",
+     "pos": [
+      0.6,
+      2.4
+     ]
+    }
+   ],
+   "line": "Inside, a dog collar. An old photo. And a letter. To the kid who finds this before 11. Just like I did.",
+   "actors": [
+    {
+     "who": "ben",
+     "pos": [
+      -0.6,
+      2.0
+     ],
+     "anim": [
+      [
+       "sit_floor",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "shocked"
+      ],
+      [
+       "expr",
+       0.6,
+       "sad"
+      ]
+     ],
+     "face": 40
+    }
+   ],
+   "magic": [
+    {
+     "type": "dog",
+     "size": 0.65,
+     "color": "#c68642",
+     "pos": [
+      1.7,
+      2.9
+     ],
+     "face": -50,
+     "act": [
+      [
+       0,
+       "wag"
+      ]
+     ]
+    }
+   ],
+   "camera": {
+    "preset": "close",
+    "focus": "ben",
+    "handheld": 1.2
+   },
+   "id": 5
+  },
+  {
+   "set": "park",
+   "time": "night",
+   "mood": "warm",
+   "speaker": "dad",
+   "flashlight": [
+    "dad"
+   ],
+   "line": "I buried it when I was 11. With my dog's collar. His name was Biscuit too.",
+   "actors": [
+    {
+     "who": "dad",
+     "pos": [
+      0.7,
+      3.0
+     ],
+     "anim": [
+      [
+       "talk",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ],
+     "face": -35
+    },
+    {
+     "who": "ben",
+     "pos": [
+      -1.1,
+      2.4
+     ],
+     "anim": [
+      [
+       "idle",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "shocked"
+      ],
+      [
+       "expr",
+       0.7,
+       "happy"
+      ]
+     ],
+     "face": 35
+    }
+   ],
+   "magic": [
+    {
+     "type": "dog",
+     "size": 0.65,
+     "color": "#c68642",
+     "pos": [
+      -0.2,
+      1.8
+     ],
+     "face": 0,
+     "act": [
+      [
+       0,
+       "wag"
+      ]
+     ]
+    }
+   ],
+   "camera": {
+    "preset": "close",
+    "focus": "dad",
+    "handheld": 1.0
+   },
+   "id": 6
+  },
+  {
+   "set": "park",
+   "time": "day",
+   "mood": "warm",
+   "sfx": [
+    "bark@0.4"
+   ],
+   "line": "Now there's a new box down there. Biscuit's collar, and a letter for my own kid one day. Would you have stopped digging?",
+   "actors": [
+    {
+     "who": "ben",
+     "pos": [
+      -0.9,
+      2.5
+     ],
+     "anim": [
+      [
+       "cheer",
+       0.15,
+       0.55
+      ],
+      [
+       "idle",
+       0.55,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ],
+     "face": 20
+    },
+    {
+     "who": "dad",
+     "pos": [
+      1.0,
+      2.9
+     ],
+     "anim": [
+      [
+       "idle",
+       0,
+       1
+      ],
+      [
+       "expr",
+       0,
+       "happy"
+      ]
+     ],
+     "face": -25
+    }
+   ],
+   "magic": [
+    {
+     "type": "dog",
+     "size": 0.65,
+     "color": "#c68642",
+     "pos": [
+      0.1,
+      1.9
+     ],
+     "face": 0,
+     "act": [
+      [
+       0,
+       "wag"
+      ],
+      [
+       0.4,
+       "bark"
+      ],
+      [
+       0.6,
+       "wag"
+      ]
+     ]
+    }
+   ],
+   "camera": {
+    "preset": "orbit",
+    "focus": "ben",
+    "handheld": 1.0
+   },
+   "id": 7
+  }
+ ],
+ "thumbnail": {
+  "text": "WHAT'S DOWN THERE?",
+  "shot": 4,
+  "frame": 0.6
+ }
+}

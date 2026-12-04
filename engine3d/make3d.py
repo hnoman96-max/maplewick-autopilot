@@ -38,7 +38,7 @@ def kokoro():
     return _K
 
 
-SPEED = {"sad": 0.92, "mystery": 0.97, "tension": 1.02, "reveal": 0.95, "triumph": 1.0, "calm": 1.0}
+SPEED = {"dread": 0.93, "creep": 0.94, "warm": 0.96, "sad": 0.92, "mystery": 0.97, "tension": 1.02, "reveal": 0.95, "triumph": 1.0, "calm": 1.0}
 
 
 def sentences(text):
@@ -157,6 +157,59 @@ def sfx(kind, rng):
             s = int(at * ASR)
             out[s:s + n] += hit.astype(np.float32) * 0.45
         return out
+    if kind == "creak":  # slow door hinge: rubbing friction with a wandering pitch
+        n = int(1.5 * ASR)
+        t = np.arange(n) / ASR
+        f0 = 140 + 70 * np.sin(2 * np.pi * 0.6 * t) + 40 * np.sin(2 * np.pi * 2.3 * t)
+        ph = 2 * np.pi * np.cumsum(f0) / ASR
+        saw = (ph / np.pi % 2 - 1)
+        grit = (rng.random(n) < 0.04 + 0.03 * np.sin(2 * np.pi * 7 * t)).astype(np.float32)
+        o = (saw * 0.5 + np.sin(ph * 2) * 0.3) * (0.6 + 0.4 * grit) * np.sin(np.pi * t / t[-1]) ** 0.7
+        return (o * 0.11).astype(np.float32)
+    if kind == "steps":  # four soft footsteps on a wooden floor
+        out = np.zeros(int(2.4 * ASR), np.float32)
+        for at in (0.0, 0.6, 1.2, 1.8):
+            m = int(0.16 * ASR)
+            t = np.arange(m) / ASR
+            hit = (np.sin(2 * np.pi * 75 * t) * 0.9 + rng.standard_normal(m) * 0.2) * np.exp(-t * 30)
+            out[int(at * ASR):int(at * ASR) + m] += hit.astype(np.float32) * 0.32
+        return out
+    if kind == "scratch":  # something scratching behind a door
+        n = int(1.6 * ASR)
+        x = rng.standard_normal(n).astype(np.float32)
+        x = x - np.concatenate([[0], x[:-1]]) * 0.9
+        t = np.arange(n) / ASR
+        gate = (np.sin(2 * np.pi * 5.5 * t) > 0.2).astype(np.float32) * np.sin(np.pi * t / t[-1])
+        return (x * gate * 0.05).astype(np.float32)
+    if kind == "hoot":  # owl: hoo... hoo-hoo
+        out = np.zeros(int(1.8 * ASR), np.float32)
+        for at, d in ((0.0, 0.45), (0.75, 0.22), (1.05, 0.4)):
+            m = int(d * ASR)
+            t = np.arange(m) / ASR
+            out[int(at * ASR):int(at * ASR) + m] += (np.sin(2 * np.pi * (390 - 30 * t / d) * t) *
+                                                     np.sin(np.pi * t / t[-1]) * 0.14).astype(np.float32)
+        return out
+    if kind == "bark":  # two small puppy yips
+        out = np.zeros(int(0.9 * ASR), np.float32)
+        for at in (0.0, 0.32):
+            m = int(0.14 * ASR)
+            t = np.arange(m) / ASR
+            f = 900 - 2500 * t
+            y = np.sin(2 * np.pi * np.cumsum(f) / ASR) + 0.3 * rng.standard_normal(m)
+            out[int(at * ASR):int(at * ASR) + m] += (y * np.exp(-t * 14) * 0.18).astype(np.float32)
+        return out
+    if kind == "dig":  # paws scraping dirt
+        n = int(1.8 * ASR)
+        x = rng.standard_normal(n).astype(np.float32)
+        k = np.ones(30, np.float32) / 30
+        x = np.convolve(x, k, mode="same") * 4
+        t = np.arange(n) / ASR
+        gate = np.clip(np.sin(2 * np.pi * 3.2 * t), 0, 1) ** 2
+        return (x * gate * 0.06).astype(np.float32)
+    if kind == "thud":
+        n = int(0.6 * ASR)
+        t = np.arange(n) / ASR
+        return ((np.sin(2 * np.pi * 55 * t) + rng.standard_normal(n) * 0.15) * np.exp(-t * 12) * 0.5).astype(np.float32)
     if kind == "sad":
         n = int(1.6 * ASR)
         t = np.arange(n) / ASR
@@ -212,13 +265,18 @@ def build_audio(story, meta, work):
         amb[s:s + len(a)] += a[: n - s]
         sections.append({"start": t0, "dur": m["dur"], "mood": shot.get("mood", "calm")})
         for k in shot.get("sfx", []):
-            if k in ("hit", "magic", "riser"):
-                stingers.append((t0 + 0.05, k))
+            at = 0.05 / max(m["dur"], 0.1)
+            if "@" in k:  # "creak@0.4": at 40% of the shot
+                k, at = k.split("@")[0], float(k.split("@")[1])
+            when = t0 + at * m["dur"]
+            if k in ("hit", "magic", "riser", "sting", "heartbeat"):
+                stingers.append((when, k))
             elif k == "coins":
                 pass
             else:
                 e = sfx(k, rng)
-                fx[s:s + len(e)] += e[: n - s]
+                ss = int(when * ASR)
+                fx[ss:ss + len(e)] += e[: max(0, n - ss)]
         for a_ in shot.get("actors", []):
             if "coin_pop" in a_:
                 stingers.append((t0 + a_["coin_pop"] * m["dur"], "coin"))
@@ -265,6 +323,15 @@ def build_audio(story, meta, work):
     return mix
 
 
+GRADES = {
+    None: "vignette=PI/5,eq=saturation=1.08:contrast=1.03",
+    # suspense: cooler shadows, a little less colour, deeper blacks, heavy vignette, moving film grain
+    "thriller": ("eq=saturation=0.86:contrast=1.10:brightness=-0.015,"
+                 "colorbalance=bs=0.07:bm=0.03:rh=0.03:gs=-0.01,"
+                 "vignette=PI/3.8,noise=alls=6:allf=t+u"),
+}
+
+
 def composite(story, meta, work, out_mp4, res):
     import overlay
     mix = build_audio(story, meta, work)
@@ -272,7 +339,7 @@ def composite(story, meta, work, out_mp4, res):
     ff = subprocess.Popen([
         "ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
         "-r", str(FPS), "-i", "-", "-i", mix,
-        "-vf", "vignette=PI/5,eq=saturation=1.08:contrast=1.03",
+        "-vf", GRADES.get(story.get("style"), GRADES[None]),
         "-c:v", "libx264", "-preset", "slow", "-crf", "17", "-pix_fmt", "yuv420p", "-profile:v", "high",
         "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", out_mp4], stdin=subprocess.PIPE)
     ov = overlay.Overlay(W, H)
@@ -311,9 +378,17 @@ def composite(story, meta, work, out_mp4, res):
                 ov.banner(img, b, (u - shot.get("banner_at", 0.0)) * m["dur"])
             # in face-filling close-ups the default caption height lands on the mouth: drop to the chest
             yf = 0.83 if shot.get("camera", {}).get("preset") == "extreme_close" else 0.705
-            ov.subtitle(img, m["words"], t, speaker=shot.get("speaker"), y_frac=yf)
-            if i > 0 and f < 6:  # quick dip to soften cuts
-                img = overlay.dip(img, f / 6)
+            if story.get("style") == "thriller":
+                cd = shot.get("card")
+                if cd:
+                    ov.card(img, cd["text"], cd.get("sub"), t - cd.get("at", 0.0), cd.get("dur", 2.4))
+                ov.subtitle_thriller(img, m["words"], t, y_frac=max(yf, 0.72))
+                if i > 0 and f < 8:  # slower dip through black between scenes
+                    img = overlay.dip(img, (f / 8) ** 1.5)
+            else:
+                ov.subtitle(img, m["words"], t, speaker=shot.get("speaker"), y_frac=yf)
+                if i > 0 and f < 6:  # quick dip to soften cuts
+                    img = overlay.dip(img, f / 6)
             ff.stdin.write(img.tobytes())
         t_global += m["dur"]
         print("composited shot", i + 1, flush=True)
