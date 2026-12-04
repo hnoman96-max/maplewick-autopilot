@@ -1,0 +1,18 @@
+{
+  "enabled": false,
+  "note": "Recurring documentary production stays OFF until the owner approves the sample (set enabled=true and create documentary/APPROVED).",
+  "privacy": "private",
+  "hold_uploads": true,
+  "made_for_kids": false,
+  "category_id": "27",
+  "contains_synthetic_media": true,
+  "max_per_week": 2,
+  "slots_utc": [17],
+  "publish_weekdays": [5],
+  "duration_min_s": 480,
+  "duration_max_s": 900,
+  "narrator_voice": "af_bella",
+  "loudness_lufs": -14,
+  "burn_captions": true,
+  "niches": ["animated historical documentary", "forgotten historical events", "war stories", "survival stories", "historical mysteries"]
+}

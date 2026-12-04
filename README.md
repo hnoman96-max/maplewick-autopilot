@@ -25,3 +25,16 @@ Internal production tool for the YouTube channel **Maplewick Stories**
 
 OAuth scopes: `youtube.upload`, `youtube.readonly`. Only the channel owner signs in. Credentials are
 kept in private environment settings, never in this repository.
+
+## Documentary pipeline (long-form, separate from Shorts)
+
+`documentary/` produces 8–15 minute animated history documentaries (1920×1080, 30 fps): verified research
+with two or more sources per fact, Blender 3D dramatizations labelled on screen, animated maps, timelines
+and charts, Kokoro narration, procedural orchestral music and sound effects, burned-in and SRT/VTT captions,
+thumbnail, chapters and a sourced description. Quality gates in `documentary/engine/qc.py` block upload.
+
+* How to run: `documentary/RUN_DOC.md` (agent: `.claude/agents/documentary-producer.md`).
+* Uploads: `engine/upload.py --profile documentary` (not made for kids, category 27, synthetic media
+  disclosed, held private). The Shorts default is unchanged.
+* Recurring production is **off** until the owner creates `documentary/APPROVED` and sets `"enabled": true`.
+* Why the five reviewed repositories were (mostly) not installed: `docs/VENDOR_REVIEW.md`.

@@ -1,0 +1,1990 @@
+{
+ "slug": "001-molasses-flood",
+ "title": "The Wave That Drowned Boston in Molasses",
+ "narrator_voice": "af_bella",
+ "narrator_speed": 0.92,
+ "world": "boston1919",
+ "hook": "In 1919, a steel tank in Boston burst and sent a wave of molasses about 25 feet high through a crowded neighborhood. Twenty-one people died. This is what happened, why a sticky liquid was so deadly, and how the disaster changed the way America builds.",
+ "title_options": [
+  "The Wave That Drowned Boston in Molasses",
+  "Boston's Deadly Molasses Flood of 1919, Explained",
+  "Why a Wave of Molasses Killed 21 People in Boston"
+ ],
+ "thumb_text": [
+  "A WAVE OF",
+  "MOLASSES"
+ ],
+ "thumb_sub": "BOSTON \u00b7 1919",
+ "thumb_shot": "s20",
+ "thumb_at": 0.55,
+ "tags": [
+  "Great Molasses Flood",
+  "Boston history",
+  "1919",
+  "molasses disaster",
+  "North End",
+  "history documentary",
+  "forgotten history",
+  "engineering disasters",
+  "Boston",
+  "industrial disaster"
+ ],
+ "hook_claims": [
+  "C01",
+  "C06",
+  "C08"
+ ],
+ "chapters": [
+  {
+   "id": "open",
+   "title": "Cold Open"
+  },
+  {
+   "id": "tank",
+   "title": "A Tank on Commercial Street"
+  },
+  {
+   "id": "warm",
+   "title": "A Warm Day in January"
+  },
+  {
+   "id": "wave",
+   "title": "12:30 p.m."
+  },
+  {
+   "id": "rescue",
+   "title": "The Rescue"
+  },
+  {
+   "id": "science",
+   "title": "Why It Was So Deadly"
+  },
+  {
+   "id": "blame",
+   "title": "Who Was to Blame?"
+  },
+  {
+   "id": "legacy",
+   "title": "What Changed"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "ch": "open",
+   "kind": "3d",
+   "set": "waterfront",
+   "state": "painted",
+   "time": "noon",
+   "mood": "mystery",
+   "line": "It was just after noon in Boston, on a strangely warm winter day: January fifteenth, 1919.",
+   "claims": [
+    "C01",
+    "C09"
+   ],
+   "cam": {
+    "from": [
+     -52,
+     -4,
+     15
+    ],
+    "to": [
+     -38,
+     -3,
+     12
+    ],
+    "look_from": [
+     0,
+     10,
+     6
+    ],
+    "look_to": [
+     0,
+     18,
+     8
+    ],
+    "lens": 32
+   },
+   "actors": [
+    {
+     "crowd": 26,
+     "area": [
+      -55,
+      45,
+      -7,
+      7
+     ],
+     "mode": "walk"
+    },
+    {
+     "carts": 2
+    }
+   ],
+   "sfx": [
+    "harbor",
+    "city"
+   ]
+  },
+  {
+   "id": "s02",
+   "ch": "open",
+   "kind": "3d",
+   "set": "waterfront",
+   "state": "painted",
+   "time": "noon",
+   "mood": "mystery",
+   "line": "On the waterfront stood a steel tank five stories tall, holding about two point three million gallons of molasses.",
+   "claims": [
+    "C02",
+    "C03"
+   ],
+   "cam": {
+    "from": [
+     -10,
+     -4,
+     1.6
+    ],
+    "to": [
+     -7,
+     -1,
+     1.8
+    ],
+    "look_from": [
+     0,
+     24,
+     8
+    ],
+    "look_to": [
+     0,
+     24,
+     14
+    ],
+    "lens": 20
+   },
+   "actors": [
+    {
+     "crowd": 6,
+     "area": [
+      -20,
+      10,
+      -5,
+      5
+     ],
+     "mode": "walk"
+    }
+   ],
+   "sfx": [
+    "harbor",
+    "groan"
+   ]
+  },
+  {
+   "id": "s03",
+   "ch": "open",
+   "kind": "3d",
+   "set": "waterfront",
+   "state": "burst",
+   "time": "noon",
+   "mood": "tension",
+   "line": "Then it split open.",
+   "claims": [
+    "C01"
+   ],
+   "min_dur": 4.5,
+   "burst_at": 0.25,
+   "cam": {
+    "from": [
+     -26,
+     -8,
+     3
+    ],
+    "to": [
+     -24,
+     -9,
+     3.2
+    ],
+    "look_from": [
+     0,
+     22,
+     7
+    ],
+    "look_to": [
+     0,
+     22,
+     6
+    ],
+    "lens": 26,
+    "shake": 1.0
+   },
+   "actors": [
+    {
+     "crowd": 8,
+     "area": [
+      -25,
+      20,
+      -6,
+      6
+     ],
+     "mode": "flee"
+    }
+   ],
+   "sfx": [
+    "rivets",
+    "tear",
+    "roar"
+   ],
+   "tau_max": 0.09
+  },
+  {
+   "id": "s04",
+   "ch": "open",
+   "kind": "3d",
+   "set": "waterfront",
+   "state": "flood",
+   "time": "noon",
+   "mood": "tension",
+   "line": "A brown wave, estimated at twenty-five feet high, poured into the streets. It knocked a firehouse off its foundation and bent the steel of an elevated railway.",
+   "claims": [
+    "C06",
+    "C15",
+    "C14"
+   ],
+   "flood_t": [
+    0.04,
+    0.36
+   ],
+   "cam": {
+    "from": [
+     44,
+     -5.5,
+     3.5
+    ],
+    "to": [
+     38,
+     -5.8,
+     3.8
+    ],
+    "look_from": [
+     0,
+     12,
+     4
+    ],
+    "look_to": [
+     -8,
+     8,
+     3
+    ],
+    "lens": 24,
+    "shake": 0.6
+   },
+   "actors": [
+    {
+     "crowd": 10,
+     "area": [
+      -10,
+      40,
+      -7,
+      5
+     ],
+     "mode": "flee"
+    }
+   ],
+   "sfx": [
+    "roar",
+    "crash"
+   ]
+  },
+  {
+   "id": "s05",
+   "ch": "open",
+   "kind": "3d",
+   "set": "waterfront",
+   "state": "after",
+   "time": "afternoon",
+   "mood": "sad",
+   "line": "Twenty-one people died. About a hundred and fifty were hurt.",
+   "claims": [
+    "C08"
+   ],
+   "cam": {
+    "from": [
+     0,
+     -6,
+     40
+    ],
+    "to": [
+     0,
+     -20,
+     55
+    ],
+    "look_from": [
+     0,
+     14,
+     0
+    ],
+    "look_to": [
+     0,
+     12,
+     0
+    ],
+    "lens": 30
+   },
+   "actors": [
+    {
+     "rescuers": 12,
+     "area": [
+      -30,
+      30,
+      -6,
+      14
+     ]
+    }
+   ],
+   "sfx": [
+    "wind"
+   ]
+  },
+  {
+   "id": "s06",
+   "ch": "open",
+   "kind": "title",
+   "mood": "reveal",
+   "line": "This is the story of the Great Molasses Flood. How a tank that people could see was leaking became one of the strangest disasters in American history, and why its owners blamed it on a bomb.",
+   "claims": [
+    "C12",
+    "C23"
+   ],
+   "title": "THE GREAT MOLASSES FLOOD",
+   "subtitle": "Boston \u00b7 January 15, 1919",
+   "sfx": [
+    "boom"
+   ]
+  },
+  {
+   "id": "s07",
+   "ch": "open",
+   "kind": "card",
+   "hold": 5.0,
+   "mood": "calm",
+   "text": [
+    "3D scenes in this film are dramatizations.",
+    "Archival photos, maps and on-screen sources show the historical record.",
+    "No dialogue has been invented."
+   ]
+  },
+  {
+   "id": "s08",
+   "ch": "tank",
+   "kind": "map",
+   "mood": "calm",
+   "line": "In 1919, Boston's North End was one of the most densely populated neighborhoods in the country. Its streets ran right down to the harbor.",
+   "claims": [
+    "C31"
+   ],
+   "map": "zoom_boston",
+   "sfx": [
+    "paper"
+   ]
+  },
+  {
+   "id": "s09",
+   "ch": "tank",
+   "kind": "3d",
+   "set": "waterfront",
+   "state": "painted",
+   "time": "noon",
+   "mood": "calm",
+   "line": "Freight trains, horse-drawn wagons and an elevated railway shared the waterfront with the people who lived and worked there.",
+   "claims": [
+    "C31"
+   ],
+   "cam": {
+    "from": [
+     -30,
+     -6,
+     1.7
+    ],
+    "to": [
+     -14,
+     -5,
+     1.7
+    ],
+    "look_from": [
+     -10,
+     4,
+     3
+    ],
+    "look_to": [
+     6,
+     3,
+     4
+    ],
+    "lens": 28
+   },
+   "actors": [
+    {
+     "crowd": 20,
+     "area": [
+      -40,
+      20,
+      -7,
+      6
+     ],
+     "mode": "walk"
+    },
+    {
+     "carts": 3
+    },
+    {
+     "train": true
+    }
+   ],
+   "sfx": [
+    "city",
+    "train"
+   ]
+  },
+  {
+   "id": "s10",
+   "ch": "tank",
+   "kind": "3d",
+   "set": "waterfront",
+   "state": "new",
+   "time": "noon",
+   "mood": "calm",
+   "line": "In 1915, a company called Purity Distilling built a huge steel tank on Commercial Street, right in the middle of it all.",
+   "claims": [
+    "C04"
+   ],
+   "cam": {
+    "from": [
+     40,
+     60,
+     34
+    ],
+    "to": [
+     26,
+     52,
+     28
+    ],
+    "look_from": [
+     0,
+     20,
+     6
+    ],
+    "look_to": [
+     0,
+     22,
+     7
+    ],
+    "lens": 30
+   },
+   "actors": [
+    {
+     "crowd": 14,
+     "area": [
+      -40,
+      40,
+      -7,
+      6
+     ],
+     "mode": "walk"
+    }
+   ],
+   "sfx": [
+    "harbor",
+    "gulls"
+   ]
+  },
+  {
+   "id": "s11",
+   "ch": "tank",
+   "kind": "timeline",
+   "mood": "mystery",
+   "line": "The molasses inside was not for baking. Most of it was fermented into industrial alcohol, an ingredient in munitions, and the world was at war. Some of it went into rum, which was still legal. For now.",
+   "claims": [
+    "C05",
+    "C34",
+    "C29"
+   ],
+   "events": [
+    [
+     "1914",
+     "World War I begins in Europe"
+    ],
+    [
+     "1915",
+     "Molasses tank built in Boston"
+    ],
+    [
+     "1917",
+     "United States enters the war"
+    ],
+    [
+     "Nov 1918",
+     "Fighting ends"
+    ],
+    [
+     "Jan 1919",
+     "The flood"
+    ]
+   ],
+   "highlight": 1,
+   "sfx": [
+    "tick"
+   ]
+  },
+  {
+   "id": "s12",
+   "ch": "tank",
+   "kind": "3d",
+   "set": "office",
+   "time": "day",
+   "mood": "mystery",
+   "line": "The man in charge of building it was Arthur Jell, a company treasurer. He had no training as an engineer or an architect.",
+   "claims": [
+    "C10"
+   ],
+   "portrayal": "Arthur Jell (dramatized portrayal, likeness not known)",
+   "cam": {
+    "from": [
+     2.6,
+     -3.2,
+     1.5
+    ],
+    "to": [
+     1.6,
+     -2.4,
+     1.45
+    ],
+    "look_from": [
+     0,
+     0,
+     1.1
+    ],
+    "look_to": [
+     0,
+     0.2,
+     1.2
+    ],
+    "lens": 40
+   },
+   "actors": [
+    {
+     "who": "jell",
+     "pos": [
+      0,
+      0.6
+     ],
+     "face": 0,
+     "anim": "write"
+    }
+   ],
+   "sfx": [
+    "room",
+    "clock"
+   ]
+  },
+  {
+   "id": "s13",
+   "ch": "tank",
+   "kind": "3d",
+   "set": "waterfront",
+   "state": "test",
+   "time": "afternoon",
+   "mood": "mystery",
+   "line": "The usual way to test a new tank was to fill it with water and look for leaks. This one was tested with only about six inches of water before it went into service.",
+   "claims": [
+    "C11"
+   ],
+   "xray": true,
+   "cam": {
+    "from": [
+     -36,
+     0,
+     10
+    ],
+    "to": [
+     -31,
+     4,
+     9
+    ],
+    "look_from": [
+     -4,
+     22,
+     1
+    ],
+    "look_to": [
+     -2,
+     23,
+     0.5
+    ],
+    "lens": 30
+   },
+   "actors": [
+    {
+     "who": "jell",
+     "pos": [
+      -12,
+      13.2
+     ],
+     "face": 127,
+     "anim": "idle"
+    },
+    {
+     "who": "worker1",
+     "pos": [
+      -10.5,
+      14.6
+     ],
+     "face": 127,
+     "anim": "idle"
+    }
+   ],
+   "sfx": [
+    "water",
+    "harbor"
+   ],
+   "portrayal": "Arthur Jell (dramatized portrayal, likeness not known)"
+  },
+  {
+   "id": "s14",
+   "ch": "tank",
+   "kind": "3d",
+   "set": "waterfront",
+   "state": "leaking",
+   "time": "afternoon",
+   "mood": "tension",
+   "line": "It leaked from the start. Brown streaks ran down its seams, and neighbors complained.",
+   "claims": [
+    "C12"
+   ],
+   "cam": {
+    "from": [
+     -15,
+     3.5,
+     1.6
+    ],
+    "to": [
+     -13,
+     4.2,
+     2.4
+    ],
+    "look_from": [
+     -4.5,
+     11.8,
+     4
+    ],
+    "look_to": [
+     -4.5,
+     11.8,
+     6
+    ],
+    "lens": 35
+   },
+   "actors": [
+    {
+     "who": "neighbor1",
+     "pos": [
+      -7.2,
+      9.4
+     ],
+     "face": 150,
+     "anim": "point"
+    },
+    {
+     "who": "neighbor2",
+     "pos": [
+      -8.6,
+      8.6
+     ],
+     "face": 140,
+     "anim": "idle"
+    }
+   ],
+   "sfx": [
+    "drip",
+    "harbor"
+   ]
+  },
+  {
+   "id": "s15",
+   "ch": "tank",
+   "kind": "3d",
+   "set": "waterfront",
+   "state": "painting",
+   "time": "afternoon",
+   "mood": "mystery",
+   "line": "The company's answer was to paint the tank brown, the same color as the leaks.",
+   "claims": [
+    "C12"
+   ],
+   "cam": {
+    "from": [
+     16,
+     6,
+     3
+    ],
+    "to": [
+     12,
+     7,
+     4.5
+    ],
+    "look_from": [
+     4,
+     11.6,
+     5
+    ],
+    "look_to": [
+     3,
+     11.4,
+     6
+    ],
+    "lens": 35
+   },
+   "actors": [
+    {
+     "who": "painter",
+     "pos": [
+      4.5,
+      10.4
+     ],
+     "face": 198,
+     "anim": "paint",
+     "z": 4.0
+    }
+   ],
+   "sfx": [
+    "brush",
+    "harbor"
+   ]
+  },
+  {
+   "id": "s15b",
+   "ch": "tank",
+   "kind": "3d",
+   "set": "waterfront",
+   "state": "painted",
+   "time": "sunset",
+   "mood": "mystery",
+   "line": "So the tank stayed in service, painted brown, emptied and refilled, for about four years. Across the street, families went about their lives in its shadow.",
+   "claims": [
+    "C04",
+    "C12"
+   ],
+   "cam": {
+    "from": [
+     -48,
+     -6,
+     3
+    ],
+    "to": [
+     -40,
+     -5.5,
+     3.5
+    ],
+    "look_from": [
+     0,
+     24,
+     8
+    ],
+    "look_to": [
+     0,
+     24,
+     10
+    ],
+    "lens": 35
+   },
+   "actors": [
+    {
+     "crowd": 12,
+     "area": [
+      -40,
+      20,
+      -7,
+      4
+     ],
+     "mode": "walk"
+    }
+   ],
+   "sfx": [
+    "harbor",
+    "city"
+   ]
+  },
+  {
+   "id": "s16",
+   "ch": "warm",
+   "kind": "chart",
+   "chart": "temperature",
+   "mood": "mystery",
+   "line": "In mid-January of 1919, Boston had been bitterly cold, around two degrees Fahrenheit. By the fifteenth, it had climbed above forty.",
+   "claims": [
+    "C09"
+   ],
+   "sfx": [
+    "tick"
+   ]
+  },
+  {
+   "id": "s17",
+   "ch": "warm",
+   "kind": "3d",
+   "set": "waterfront",
+   "state": "painted",
+   "time": "dawn",
+   "mood": "mystery",
+   "line": "In the days before, a fresh shipment of warmer molasses was pumped into the tank, on top of the colder molasses already inside. The researchers who studied the flood a century later suggested that the warm and cold layers inside may have played a part.",
+   "claims": [
+    "C13",
+    "C36"
+   ],
+   "cam": {
+    "from": [
+     48,
+     30,
+     10
+    ],
+    "to": [
+     40,
+     34,
+     9
+    ],
+    "look_from": [
+     20,
+     34,
+     4
+    ],
+    "look_to": [
+     8,
+     30,
+     6
+    ],
+    "lens": 30
+   },
+   "actors": [
+    {
+     "tanker": true
+    }
+   ],
+   "sfx": [
+    "harbor",
+    "pump"
+   ]
+  },
+  {
+   "id": "s18",
+   "ch": "warm",
+   "kind": "3d",
+   "set": "waterfront",
+   "state": "painted",
+   "time": "noon",
+   "mood": "calm",
+   "line": "January fifteenth felt almost like spring. People unbuttoned their coats and ate lunch outside.",
+   "claims": [
+    "C09"
+   ],
+   "dramatized_detail": true,
+   "cam": {
+    "from": [
+     12,
+     -5.5,
+     1.5
+    ],
+    "to": [
+     6,
+     -5.2,
+     1.5
+    ],
+    "look_from": [
+     0,
+     -2,
+     1.2
+    ],
+    "look_to": [
+     -4,
+     -1,
+     1.4
+    ],
+    "lens": 32
+   },
+   "actors": [
+    {
+     "crowd": 16,
+     "area": [
+      -20,
+      20,
+      -7,
+      4
+     ],
+     "mode": "walk"
+    },
+    {
+     "who": "worker1",
+     "pos": [
+      -2,
+      -5.6
+     ],
+     "face": 0,
+     "anim": "sit"
+    },
+    {
+     "who": "worker2",
+     "pos": [
+      -0.8,
+      -5.6
+     ],
+     "face": 0,
+     "anim": "sit"
+    }
+   ],
+   "sfx": [
+    "city",
+    "harbor"
+   ]
+  },
+  {
+   "id": "s19",
+   "ch": "warm",
+   "kind": "3d",
+   "set": "waterfront",
+   "state": "painted",
+   "time": "noon",
+   "mood": "sad",
+   "line": "Near the freight tracks, children gathered scraps of firewood to bring home to their families.",
+   "claims": [
+    "C20"
+   ],
+   "cam": {
+    "from": [
+     -24,
+     3,
+     1.1
+    ],
+    "to": [
+     -20,
+     4,
+     1.2
+    ],
+    "look_from": [
+     -12,
+     9,
+     1
+    ],
+    "look_to": [
+     -10,
+     10,
+     1.4
+    ],
+    "lens": 40
+   },
+   "actors": [
+    {
+     "who": "child1",
+     "pos": [
+      -12,
+      9
+     ],
+     "to": [
+      -9,
+      9.4
+     ],
+     "anim": "walk"
+    },
+    {
+     "who": "child2",
+     "pos": [
+      -13,
+      10
+     ],
+     "face": 90,
+     "anim": "gather"
+    }
+   ],
+   "sfx": [
+    "harbor",
+    "wood"
+   ],
+   "portrayal": "Children (dramatized portrayal)"
+  },
+  {
+   "id": "s20",
+   "ch": "wave",
+   "kind": "3d",
+   "set": "waterfront",
+   "state": "burst",
+   "time": "noon",
+   "mood": "tension",
+   "line": "At about twelve thirty, the tank gave way. Its steel walls tore apart, and more than two million gallons of molasses came out at once.",
+   "claims": [
+    "C01",
+    "C03"
+   ],
+   "burst_at": 0.3,
+   "cam": {
+    "from": [
+     0,
+     -6,
+     2.4
+    ],
+    "to": [
+     0,
+     -7.6,
+     3.0
+    ],
+    "look_from": [
+     0,
+     24,
+     11
+    ],
+    "look_to": [
+     0,
+     20,
+     6
+    ],
+    "lens": 18,
+    "shake": 1.2
+   },
+   "actors": [
+    {
+     "crowd": 10,
+     "area": [
+      -20,
+      20,
+      -6,
+      4
+     ],
+     "mode": "flee"
+    }
+   ],
+   "sfx": [
+    "rivets",
+    "tear",
+    "roar"
+   ],
+   "tau_max": 0.09
+  },
+  {
+   "id": "s21",
+   "ch": "wave",
+   "kind": "3d",
+   "set": "waterfront",
+   "state": "flood",
+   "time": "noon",
+   "mood": "tension",
+   "line": "The wave was later estimated at twenty-five feet high. A common estimate puts its speed at thirty-five miles an hour, though some scientists think it was slower. Either way, people near the tank had seconds.",
+   "claims": [
+    "C06",
+    "C07"
+   ],
+   "flood_t": [
+    0.05,
+    0.7
+   ],
+   "cam": {
+    "from": [
+     -40,
+     -4,
+     2
+    ],
+    "to": [
+     -42,
+     -6,
+     2.4
+    ],
+    "look_from": [
+     -10,
+     8,
+     4
+    ],
+    "look_to": [
+     -25,
+     4,
+     2
+    ],
+    "lens": 22,
+    "shake": 0.8
+   },
+   "actors": [
+    {
+     "crowd": 14,
+     "area": [
+      -40,
+      10,
+      -7,
+      6
+     ],
+     "mode": "flee"
+    },
+    {
+     "carts": 1
+    }
+   ],
+   "sfx": [
+    "roar",
+    "crash"
+   ]
+  },
+  {
+   "id": "s22",
+   "ch": "wave",
+   "kind": "3d",
+   "set": "waterfront",
+   "state": "flood",
+   "time": "noon",
+   "mood": "tension",
+   "line": "It slammed into the steel supports of the elevated railway, and knocked a city firehouse off its foundation, with firefighters inside.",
+   "claims": [
+    "C14",
+    "C15"
+   ],
+   "flood_t": [
+    0.35,
+    0.95
+   ],
+   "el_bend": true,
+   "cam": {
+    "from": [
+     -20,
+     -6,
+     10
+    ],
+    "to": [
+     -26,
+     -5,
+     9
+    ],
+    "look_from": [
+     -36,
+     12,
+     4
+    ],
+    "look_to": [
+     -38,
+     16,
+     3
+    ],
+    "lens": 28,
+    "shake": 0.5
+   },
+   "actors": [],
+   "sfx": [
+    "roar",
+    "metal",
+    "crash"
+   ]
+  },
+  {
+   "id": "s23",
+   "ch": "wave",
+   "kind": "3d",
+   "set": "waterfront",
+   "state": "flood",
+   "time": "noon",
+   "mood": "tension",
+   "line": "Wagons, horses and people were swept off their feet. Within minutes, the waterfront lay under a sticky brown flood.",
+   "claims": [
+    "C21"
+   ],
+   "flood_t": [
+    0.0,
+    1.0
+   ],
+   "cam": {
+    "from": [
+     0,
+     -60,
+     60
+    ],
+    "to": [
+     0,
+     -50,
+     48
+    ],
+    "look_from": [
+     0,
+     10,
+     0
+    ],
+    "look_to": [
+     0,
+     12,
+     0
+    ],
+    "lens": 30
+   },
+   "actors": [
+    {
+     "carts": 2
+    }
+   ],
+   "sfx": [
+    "roar",
+    "wind"
+   ]
+  },
+  {
+   "id": "s24",
+   "ch": "rescue",
+   "kind": "3d",
+   "set": "waterfront",
+   "state": "after",
+   "time": "afternoon",
+   "mood": "triumph",
+   "line": "The first rescuers came from the water. A hundred and sixteen cadets from the training ship U.S.S. Nantucket, docked nearby, ran toward the wreckage.",
+   "claims": [
+    "C16"
+   ],
+   "cam": {
+    "from": [
+     70,
+     38,
+     5
+    ],
+    "to": [
+     62,
+     36,
+     4
+    ],
+    "look_from": [
+     52,
+     52,
+     4
+    ],
+    "look_to": [
+     40,
+     40,
+     2
+    ],
+    "lens": 30
+   },
+   "actors": [
+    {
+     "cadets": 14,
+     "from": [
+      58,
+      47
+     ],
+     "to": [
+      36,
+      36
+     ]
+    }
+   ],
+   "sfx": [
+    "harbor",
+    "bell",
+    "steps"
+   ]
+  },
+  {
+   "id": "s25",
+   "ch": "rescue",
+   "kind": "3d",
+   "set": "waterfront",
+   "state": "after",
+   "time": "afternoon",
+   "mood": "sad",
+   "line": "Police, firefighters, Red Cross volunteers, soldiers and sailors followed. They waded in up to their waists.",
+   "claims": [
+    "C17"
+   ],
+   "cam": {
+    "from": [
+     -14,
+     -4,
+     1.8
+    ],
+    "to": [
+     -10,
+     -3,
+     1.9
+    ],
+    "look_from": [
+     -2,
+     6,
+     1
+    ],
+    "look_to": [
+     2,
+     8,
+     1
+    ],
+    "lens": 32
+   },
+   "actors": [
+    {
+     "rescuers": 10,
+     "area": [
+      -8,
+      10,
+      0,
+      12
+     ]
+    }
+   ],
+   "sfx": [
+    "wade",
+    "wind"
+   ]
+  },
+  {
+   "id": "s26",
+   "ch": "rescue",
+   "kind": "chart",
+   "chart": "viscosity",
+   "mood": "sad",
+   "line": "As the afternoon cooled, the molasses thickened. Researchers later estimated it became several times more viscous as the temperature dropped, holding people in place.",
+   "claims": [
+    "C18"
+   ],
+   "sfx": [
+    "tick"
+   ]
+  },
+  {
+   "id": "s27",
+   "ch": "rescue",
+   "kind": "3d",
+   "set": "waterfront",
+   "state": "after",
+   "time": "dusk",
+   "mood": "sad",
+   "line": "One of those researchers concluded that about half of the people who died, died because they were stuck.",
+   "claims": [
+    "C19"
+   ],
+   "cam": {
+    "from": [
+     6,
+     2,
+     1.2
+    ],
+    "to": [
+     4,
+     1,
+     1.4
+    ],
+    "look_from": [
+     -2,
+     10,
+     0.8
+    ],
+    "look_to": [
+     -3,
+     11,
+     1
+    ],
+    "lens": 45
+   },
+   "actors": [
+    {
+     "rescuers": 6,
+     "area": [
+      -8,
+      4,
+      6,
+      14
+     ]
+    }
+   ],
+   "sfx": [
+    "wind",
+    "wade"
+   ]
+  },
+  {
+   "id": "s28",
+   "ch": "rescue",
+   "kind": "memorial",
+   "mood": "sad",
+   "line": "Twenty-one people lost their lives. Among them were two ten-year-olds, Pasquale Iantosca and Maria Distasio, who had been gathering firewood near the tank.",
+   "claims": [
+    "C08",
+    "C20"
+   ],
+   "names": [
+    "Pasquale Iantosca, 10",
+    "Maria Distasio, 10"
+   ],
+   "sfx": []
+  },
+  {
+   "id": "s29",
+   "ch": "science",
+   "kind": "chart",
+   "chart": "gravity",
+   "mood": "mystery",
+   "line": "Nearly a century later, in 2016, a Harvard team led by fluid dynamicist Nicole Sharp studied the flood using historical accounts, old maps, weather records and lab tests on molasses. Their conclusion: the warm day helped the molasses move fast. The cold that followed is what made it so deadly.",
+   "claims": [
+    "C18",
+    "C37"
+   ],
+   "sfx": [
+    "paper"
+   ]
+  },
+  {
+   "id": "s30",
+   "ch": "science",
+   "kind": "3d",
+   "set": "waterfront",
+   "state": "flood",
+   "time": "noon",
+   "mood": "mystery",
+   "xray": false,
+   "line": "Molasses is heavier than water. Released all at once, it spread as what physicists call a gravity current, a heavy fluid driven outward by its own weight, pushing everything ahead of it.",
+   "claims": [
+    "C32"
+   ],
+   "flood_t": [
+    0.0,
+    0.85
+   ],
+   "slowmo": true,
+   "cam": {
+    "from": [
+     30,
+     0,
+     22
+    ],
+    "to": [
+     24,
+     -6,
+     18
+    ],
+    "look_from": [
+     0,
+     22,
+     2
+    ],
+    "look_to": [
+     -4,
+     14,
+     1
+    ],
+    "lens": 30
+   },
+   "actors": [],
+   "sfx": [
+    "roar"
+   ]
+  },
+  {
+   "id": "s31",
+   "ch": "science",
+   "kind": "3d",
+   "set": "waterfront",
+   "state": "after",
+   "time": "night",
+   "mood": "sad",
+   "line": "Then, as the evening cold set in, it began to set like glue, trapping anyone still caught in it.",
+   "claims": [
+    "C18"
+   ],
+   "cam": {
+    "from": [
+     -6,
+     -3,
+     1.0
+    ],
+    "to": [
+     -6,
+     -1,
+     1.2
+    ],
+    "look_from": [
+     -4,
+     8,
+     0.4
+    ],
+    "look_to": [
+     -4,
+     9,
+     0.6
+    ],
+    "lens": 40
+   },
+   "actors": [
+    {
+     "rescuers": 4,
+     "area": [
+      -10,
+      0,
+      4,
+      12
+     ],
+     "lanterns": true
+    }
+   ],
+   "sfx": [
+    "wind"
+   ]
+  },
+  {
+   "id": "s31b",
+   "ch": "science",
+   "kind": "3d",
+   "set": "waterfront",
+   "state": "after",
+   "time": "night",
+   "mood": "sad",
+   "line": "Rescuers worked by lantern light, cutting through the sticky mess with whatever tools they had. Some victims were not found for days.",
+   "claims": [
+    "C40"
+   ],
+   "cam": {
+    "from": [
+     -20,
+     -6,
+     6
+    ],
+    "to": [
+     -16,
+     -7,
+     5
+    ],
+    "look_from": [
+     -6,
+     8,
+     0.5
+    ],
+    "look_to": [
+     -4,
+     9,
+     0.5
+    ],
+    "lens": 32
+   },
+   "actors": [
+    {
+     "rescuers": 8,
+     "area": [
+      -14,
+      4,
+      2,
+      14
+     ],
+     "lanterns": true
+    }
+   ],
+   "sfx": [
+    "wind",
+    "wade"
+   ]
+  },
+  {
+   "id": "s32",
+   "ch": "blame",
+   "kind": "archival",
+   "image": "frontpage",
+   "mood": "reveal",
+   "line": "The next morning, the disaster was on the front pages of Boston's newspapers.",
+   "claims": [
+    "C33"
+   ],
+   "sfx": [
+    "paper"
+   ]
+  },
+  {
+   "id": "s33",
+   "ch": "blame",
+   "kind": "3d",
+   "set": "office",
+   "time": "day",
+   "mood": "reveal",
+   "line": "The company that owned the tank, United States Industrial Alcohol, said it was not to blame. It claimed the tank had been blown up by anarchists.",
+   "claims": [
+    "C04",
+    "C23"
+   ],
+   "portrayal": "Company officials (dramatized portrayal)",
+   "cam": {
+    "from": [
+     -2.4,
+     -3.0,
+     1.6
+    ],
+    "to": [
+     -1.6,
+     -2.6,
+     1.5
+    ],
+    "look_from": [
+     0.2,
+     0.4,
+     1.2
+    ],
+    "look_to": [
+     0.3,
+     0.6,
+     1.3
+    ],
+    "lens": 35
+   },
+   "actors": [
+    {
+     "who": "jell",
+     "pos": [
+      0.4,
+      0.8
+     ],
+     "face": 15,
+     "anim": "idle"
+    },
+    {
+     "who": "lawyer",
+     "pos": [
+      -0.6,
+      0.6
+     ],
+     "face": -25,
+     "anim": "point"
+    }
+   ],
+   "sfx": [
+    "room"
+   ]
+  },
+  {
+   "id": "s34",
+   "ch": "blame",
+   "kind": "timeline",
+   "mood": "mystery",
+   "line": "In 1919, that was not an absurd claim. Anarchist bombings were a real and frightening part of American life that year. The day after the flood, the country ratified Prohibition.",
+   "claims": [
+    "C24",
+    "C29"
+   ],
+   "events": [
+    [
+     "Jan 15, 1919",
+     "Molasses Flood"
+    ],
+    [
+     "Jan 16, 1919",
+     "Prohibition ratified"
+    ],
+    [
+     "1919",
+     "Anarchist bombings across the U.S."
+    ],
+    [
+     "1925",
+     "Court auditor's report"
+    ]
+   ],
+   "highlight": 1,
+   "sfx": [
+    "tick"
+   ]
+  },
+  {
+   "id": "s35",
+   "ch": "blame",
+   "kind": "3d",
+   "set": "hearing",
+   "time": "day",
+   "mood": "mystery",
+   "line": "More than a hundred lawsuits were filed. They were combined into one of the first class-action style cases in Massachusetts. The court appointed an auditor, Hugh Ogden, to hear the evidence. It took him years, and a long parade of witnesses, including engineers and scientists.",
+   "claims": [
+    "C25",
+    "C26",
+    "C38"
+   ],
+   "portrayal": "Hugh Ogden (dramatized portrayal, likeness not known)",
+   "cam": {
+    "from": [
+     4.5,
+     -4.6,
+     2.3
+    ],
+    "to": [
+     3.3,
+     -4.0,
+     2.0
+    ],
+    "look_from": [
+     0,
+     1,
+     1.2
+    ],
+    "look_to": [
+     0,
+     1.4,
+     1.3
+    ],
+    "lens": 32
+   },
+   "actors": [
+    {
+     "who": "ogden",
+     "pos": [
+      0,
+      1.6
+     ],
+     "face": 0,
+     "anim": "write"
+    },
+    {
+     "who": "witness",
+     "pos": [
+      2.6,
+      -1.2
+     ],
+     "face": 223,
+     "anim": "idle"
+    }
+   ],
+   "sfx": [
+    "room",
+    "paper"
+   ]
+  },
+  {
+   "id": "s36",
+   "ch": "blame",
+   "kind": "3d",
+   "set": "hearing",
+   "time": "day",
+   "mood": "reveal",
+   "line": "In 1925, Ogden delivered his finding. He rejected the bomb theory. The tank had failed because it was not built strong enough, and the company was responsible.",
+   "claims": [
+    "C26"
+   ],
+   "cam": {
+    "from": [
+     0,
+     -2.2,
+     1.35
+    ],
+    "to": [
+     0,
+     -1.4,
+     1.4
+    ],
+    "look_from": [
+     0,
+     1.6,
+     1.35
+    ],
+    "look_to": [
+     0,
+     1.6,
+     1.4
+    ],
+    "lens": 45
+   },
+   "actors": [
+    {
+     "who": "ogden",
+     "pos": [
+      0,
+      1.6
+     ],
+     "face": 0,
+     "anim": "stand"
+    }
+   ],
+   "sfx": [
+    "room",
+    "boom"
+   ],
+   "portrayal": "Hugh Ogden (dramatized portrayal, likeness not known)"
+  },
+  {
+   "id": "s37",
+   "ch": "blame",
+   "kind": "card",
+   "mood": "calm",
+   "line": "The company paid damages to the victims' families and others. How much, exactly, depends on which account you read. Reported totals vary widely.",
+   "claims": [
+    "C27"
+   ],
+   "text": [
+    "Reported settlement totals differ by source:",
+    "$300,000 \u00b7 $628,000 \u00b7 $1,000,000",
+    "We could not confirm one figure."
+   ]
+  },
+  {
+   "id": "s38",
+   "ch": "legacy",
+   "kind": "3d",
+   "set": "waterfront",
+   "state": "harbor_brown",
+   "time": "afternoon",
+   "mood": "calm",
+   "line": "The cleanup took weeks. Crews washed the streets with salt water from a fireboat and soaked up the rest with sand. The harbor stayed brown until summer.",
+   "claims": [
+    "C22"
+   ],
+   "cam": {
+    "from": [
+     -50,
+     70,
+     14
+    ],
+    "to": [
+     -40,
+     64,
+     12
+    ],
+    "look_from": [
+     -20,
+     40,
+     1
+    ],
+    "look_to": [
+     -10,
+     36,
+     1
+    ],
+    "lens": 28
+   },
+   "actors": [
+    {
+     "fireboat": true
+    },
+    {
+     "rescuers": 8,
+     "area": [
+      -30,
+      10,
+      -4,
+      10
+     ]
+    }
+   ],
+   "sfx": [
+    "harbor",
+    "hose"
+   ]
+  },
+  {
+   "id": "s39",
+   "ch": "legacy",
+   "kind": "3d",
+   "set": "drafting",
+   "time": "day",
+   "mood": "triumph",
+   "line": "The disaster changed the rules. Engineers and architects would have to show their calculations, sign and seal their plans, and have their work inspected. Historian Stephen Puleo, who wrote the definitive book on the flood, has argued that many building standards we now take for granted trace back to that day in Boston.",
+   "claims": [
+    "C28",
+    "C39"
+   ],
+   "cam": {
+    "from": [
+     0.2,
+     -1.4,
+     1.9
+    ],
+    "to": [
+     0.0,
+     -0.9,
+     1.6
+    ],
+    "look_from": [
+     0,
+     0.2,
+     0.8
+    ],
+    "look_to": [
+     0,
+     0.25,
+     0.78
+    ],
+    "lens": 35
+   },
+   "actors": [],
+   "sfx": [
+    "room",
+    "stamp"
+   ]
+  },
+  {
+   "id": "s40",
+   "ch": "legacy",
+   "kind": "archival",
+   "image": "marker",
+   "mood": "calm",
+   "line": "Today the site is a park by the water. A small plaque marks what happened there.",
+   "claims": [
+    "C30"
+   ],
+   "sfx": [
+    "harbor"
+   ]
+  },
+  {
+   "id": "s41",
+   "ch": "legacy",
+   "kind": "3d",
+   "set": "waterfront",
+   "state": "painted",
+   "time": "sunset",
+   "mood": "sad",
+   "line": "For years, the tank stood in plain sight. People watched it leak. And the company painted it brown.",
+   "claims": [
+    "C12"
+   ],
+   "cam": {
+    "from": [
+     2,
+     -6.5,
+     1.8
+    ],
+    "to": [
+     -8,
+     -7.5,
+     2.6
+    ],
+    "look_from": [
+     0,
+     24,
+     9
+    ],
+    "look_to": [
+     0,
+     24,
+     8
+    ],
+    "lens": 35
+   },
+   "actors": [
+    {
+     "crowd": 6,
+     "area": [
+      -30,
+      30,
+      -7,
+      5
+     ],
+     "mode": "walk"
+    }
+   ],
+   "sfx": [
+    "harbor",
+    "wind"
+   ]
+  },
+  {
+   "id": "s42",
+   "ch": "legacy",
+   "kind": "end",
+   "mood": "reveal",
+   "line": "The Great Molasses Flood was no freak accident. It was a warning that nobody acted on. If there's a forgotten disaster you think we should cover next, tell us in the comments.",
+   "claims": [
+    "C26"
+   ],
+   "sfx": [
+    "boom"
+   ]
+  }
+ ],
+ "real_cast": [
+  "jell",
+  "ogden"
+ ]
+}

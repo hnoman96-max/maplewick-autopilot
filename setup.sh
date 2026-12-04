@@ -4,7 +4,7 @@
 set -e
 cd "$(dirname "$0")"
 if ! python3 -c "import bpy" 2>/dev/null; then pip install -q bpy; fi
-pip install -q kokoro-onnx soundfile mido numpy pillow requests
+pip install -q kokoro-onnx soundfile mido numpy pillow requests scipy  # scipy: documentary audio
 if ! command -v fluidsynth >/dev/null || [ ! -f /usr/share/sounds/sf2/FluidR3_GM.sf2 ]; then
   apt-get update -qq && DEBIAN_FRONTEND=noninteractive apt-get install -y -qq \
     fluidsynth fluid-soundfont-gm libegl1 libegl-mesa0 libgl1-mesa-dri libgles2 \
@@ -12,7 +12,9 @@ if ! command -v fluidsynth >/dev/null || [ ! -f /usr/share/sounds/sf2/FluidR3_GM
 fi
 mkdir -p voices
 for f in kokoro-v1.0.onnx voices-v1.0.bin; do
-  [ -s "voices/$f" ] || curl -sSfL -o "voices/$f" "https://huggingface.co/fastrtc/kokoro-onnx/resolve/main/$f"
+  # Hugging Face first; if it is blocked, the same Apache-2.0 files from the kokoro-onnx GitHub release
+  [ -s "voices/$f" ] || curl -sSfL -o "voices/$f" "https://huggingface.co/fastrtc/kokoro-onnx/resolve/main/$f" \
+    || curl -sSfL -o "voices/$f" "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/$f"
 done
 # Third-party YouTube skills, each pinned to a commit that was read in full before adoption.
 # To update: read the new commit's diff, then change the hash here. Never install from a moving branch.

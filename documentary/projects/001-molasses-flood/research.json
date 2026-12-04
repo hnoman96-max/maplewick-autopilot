@@ -1,0 +1,520 @@
+{
+ "topic": "The Great Molasses Flood, Boston, January 15, 1919",
+ "method": "Every narrated claim is tagged with claim ids. A claim is 'verified' only when at least two independent outlets agree (a tertiary encyclopedia counts as one). Figures that sources dispute are narrated as estimates or as disputed, never as settled. Claims found in only one source are 'single' and may not be narrated. Verification for this episode was done through web search result excerpts; direct page fetches were blocked by the session network policy, so the owner should spot-check the links below before publishing.",
+ "checked_on": "2026-12-04",
+ "sources": {
+  "wiki": {
+   "title": "Great Molasses Flood (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Great_Molasses_Flood",
+   "kind": "tertiary"
+  },
+  "brit": {
+   "title": "Great Molasses Flood (Encyclopaedia Britannica)",
+   "url": "https://www.britannica.com/topic/Great-Molasses-Flood",
+   "kind": "tertiary"
+  },
+  "npr13": {
+   "title": "After 100 Years, A Look Back At Boston's Great Molasses Flood Of 1919 (NPR, 2019)",
+   "url": "https://www.npr.org/2019/01/13/684894921/after-100-years-a-look-back-at-bostons-great-molasses-flood-of-1919",
+   "kind": "news"
+  },
+  "npr15": {
+   "title": "A Deadly Tsunami Of Molasses In Boston's North End (NPR, 2019)",
+   "url": "https://www.npr.org/2019/01/15/685154620/a-deadly-tsunami-of-molasses-in-bostons-north-end",
+   "kind": "news"
+  },
+  "hist": {
+   "title": "The Great Molasses Flood of 1919 (History.com, Evan Andrews)",
+   "url": "https://www.history.com/news/the-great-molasses-flood-of-1919",
+   "kind": "secondary"
+  },
+  "bgov": {
+   "title": "100 years ago today, molasses crashes through Boston's North End (City of Boston)",
+   "url": "https://www.boston.gov/news/100-years-ago-today-molasses-crashes-through-bostons-north-end",
+   "kind": "government"
+  },
+  "nbc": {
+   "title": "Great Boston Molasses Flood of 1919 killed 21 (NBC News, 2019)",
+   "url": "https://www.nbcnews.com/news/us-news/great-boston-molasses-flood-1919-killed-21-after-2-million-n958326",
+   "kind": "news"
+  },
+  "bcomv": {
+   "title": "These are the 21 victims of the Great Boston Molasses Flood (Boston.com, 2019)",
+   "url": "https://www.boston.com/news/history/2019/01/13/victims-great-boston-molasses-flood-1919/",
+   "kind": "news"
+  },
+  "bcomc": {
+   "title": "The painstaking cleanup and tragic aftermath of Boston's Great Molasses Flood (Boston.com, 2019)",
+   "url": "https://www.boston.com/news/history/2019/01/14/great-molasses-flood-cleanup-aftermath/",
+   "kind": "news"
+  },
+  "aps": {
+   "title": "January 15, 1919: Physics and the Boston Molasses Flood (APS News, 2017)",
+   "url": "https://www.aps.org/apsnews/2017/01/this-month-in-physics-history",
+   "kind": "science"
+  },
+  "csm": {
+   "title": "Scientists finally decode the Great Molasses Flood of 1919 (Christian Science Monitor, 2016)",
+   "url": "https://www.csmonitor.com/Science/2016/1129/Scientists-finally-decode-the-Great-Molasses-Flood-of-1919",
+   "kind": "science-news"
+  },
+  "ij": {
+   "title": "Study Explains How Winter Chill Contributed to Deadly 1919 Molasses Disaster (Insurance Journal, 2016)",
+   "url": "https://www.insurancejournal.com/news/east/2016/11/29/433372.htm",
+   "kind": "science-news"
+  },
+  "navy": {
+   "title": "A Sticky Situation: The Navy and the Great Molasses Flood (U.S. Navy history)",
+   "url": "https://usnhistory.navylive.dodlive.mil/Recent/Article-View/Article/2686883/a-sticky-situation-the-navy-and-the-great-molasses-flood",
+   "kind": "government"
+  },
+  "oldn": {
+   "title": "The 1919 Molasses Flood (Old North Church & Historic Site)",
+   "url": "https://oldnorth.com/blog/the-1919-molasses-flood/",
+   "kind": "secondary"
+  },
+  "mass": {
+   "title": "January 15, 1919 (Mass Moments)",
+   "url": "https://www.massmoments.org/moment-details.html?mid=19",
+   "kind": "secondary"
+  },
+  "schol": {
+   "title": "Death by Molasses (Junior Scholastic, 2019)",
+   "url": "https://junior.scholastic.com/issues/2019-20/120919/death-by-molasses.html",
+   "kind": "secondary"
+  },
+  "salert": {
+   "title": "A deadly wave of molasses once tore through Boston (ScienceAlert)",
+   "url": "https://www.sciencealert.com/a-deadly-wave-of-molasses-once-tore-through-the-town-of-boston",
+   "kind": "science-news"
+  },
+  "globe": {
+   "title": "The Great Molasses Flood was Boston's strangest disaster (Boston Globe Magazine, 2019)",
+   "url": "https://www.bostonglobe.com/magazine/2019/01/09/the-great-molasses-flood-was-boston-strangest-disaster/VawySumFUf5vKCibM9PLtJ/story.html",
+   "kind": "news"
+  },
+  "fw": {
+   "title": "Negligent supply storage led to tragedy in 1919 Great Molasses Flood (FreightWaves)",
+   "url": "https://www.freightwaves.com/news/negligent-supply-storage-led-to-tragedy-in-1919-great-molasses-flood",
+   "kind": "news"
+  },
+  "inq": {
+   "title": "100 years ago in Boston, the day molasses was deadly fast (Philadelphia Inquirer / AP, 2019)",
+   "url": "https://www.inquirer.com/news/nation-world/years-ago-boston-day-molasses-was-deadly-fast-20190115.html",
+   "kind": "news"
+  },
+  "mf": {
+   "title": "Boston's Great Molasses Flood of 1919 (Mental Floss)",
+   "url": "https://www.mentalfloss.com/history/bostons-great-molasses-flood-1919",
+   "kind": "secondary"
+  },
+  "upi": {
+   "title": "Nebraska is 36th to ratify, making Prohibition law (UPI Archives, Jan 16, 1919)",
+   "url": "https://www.upi.com/Archives/1919/01/16/Nebraska-is-36th-to-ratify-making-Prohibition-law/1089341881791/",
+   "kind": "primary-news"
+  },
+  "ncc": {
+   "title": "Happy birthday, kind of, to the 18th Amendment (National Constitution Center)",
+   "url": "https://constitutioncenter.org/blog/happy-birthday-kind-of-to-the-18th-amendment",
+   "kind": "secondary"
+  },
+  "pdh": {
+   "title": "ET-1014 course notes on the Boston molasses tank failure (PDH Engineer)",
+   "url": "https://pds.pdhengineer.com/data/previews/pdf/et/1/ET-1014.pdf",
+   "kind": "engineering"
+  },
+  "atlas": {
+   "title": "Great Boston Molasses Flood Plaque (Atlas Obscura)",
+   "url": "https://www.atlasobscura.com/places/great-boston-molasses-flood-plaque",
+   "kind": "secondary"
+  },
+  "langone": {
+   "title": "Langone Park (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Langone_Park",
+   "kind": "tertiary"
+  },
+  "smith": {
+   "title": "Without Warning, Molasses in January Surged Over Boston (Smithsonian Magazine)",
+   "url": "https://www.smithsonianmag.com/history/without-warning-molasses-january-surged-over-boston-180971251/",
+   "kind": "secondary"
+  },
+  "yankee": {
+   "title": "The Great Molasses Flood (New England Today / Yankee Magazine)",
+   "url": "https://newengland.com/article/history/great-molasses-flood",
+   "kind": "secondary"
+  }
+ },
+ "claims": {
+  "C01": {
+   "text": "The tank burst in Boston's North End on January 15, 1919, around 12:30 p.m.",
+   "sources": [
+    "wiki",
+    "fw",
+    "hist",
+    "bgov"
+   ],
+   "status": "verified",
+   "note": "Times quoted range 12:30-12:40."
+  },
+  "C02": {
+   "text": "The tank was about 50 feet tall.",
+   "sources": [
+    "wiki",
+    "fw",
+    "nbc"
+   ],
+   "status": "verified"
+  },
+  "C03": {
+   "text": "It held about 2.3 million gallons of molasses (Britannica: more than two million).",
+   "sources": [
+    "wiki",
+    "nbc",
+    "brit"
+   ],
+   "status": "verified",
+   "note": "Some outlets say 2.5 million; narrate 'more than two million' or 'about 2.3 million'."
+  },
+  "C04": {
+   "text": "Built in 1915 by Purity Distilling; owned by United States Industrial Alcohol (USIA).",
+   "sources": [
+    "wiki",
+    "fw",
+    "hist"
+   ],
+   "status": "verified"
+  },
+  "C05": {
+   "text": "The molasses was mainly fermented into industrial alcohol used in munitions; some went to rum.",
+   "sources": [
+    "wiki",
+    "bgov"
+   ],
+   "status": "verified"
+  },
+  "C06": {
+   "text": "The wave was about 25 feet high at its peak.",
+   "sources": [
+    "wiki",
+    "nbc",
+    "inq"
+   ],
+   "status": "verified"
+  },
+  "C07": {
+   "text": "A common estimate puts its speed at 35 mph; fluid-dynamics researcher Nicole Sharp has questioned it.",
+   "sources": [
+    "wiki",
+    "nbc",
+    "inq"
+   ],
+   "status": "disputed",
+   "note": "Narrate as an estimate that is questioned."
+  },
+  "C08": {
+   "text": "21 people were killed and about 150 injured.",
+   "sources": [
+    "wiki",
+    "npr13",
+    "nbc",
+    "aps"
+   ],
+   "status": "verified"
+  },
+  "C09": {
+   "text": "Temperatures rose from about 2 F days earlier to above 40 F on January 15.",
+   "sources": [
+    "wiki",
+    "salert",
+    "globe"
+   ],
+   "status": "verified",
+   "note": "Reported peaks 40-46 F; narrate 'above forty'."
+  },
+  "C10": {
+   "text": "Arthur Jell, a company treasurer with no engineering or architectural training, oversaw the tank's construction.",
+   "sources": [
+    "wiki",
+    "pdh"
+   ],
+   "status": "verified",
+   "note": "Some sources say assistant treasurer; narrate 'a company treasurer'."
+  },
+  "C11": {
+   "text": "The tank was tested with only about six inches of water instead of being filled.",
+   "sources": [
+    "wiki",
+    "pdh"
+   ],
+   "status": "verified"
+  },
+  "C12": {
+   "text": "The tank leaked; neighbors complained; the company painted it brown to hide the leaks.",
+   "sources": [
+    "wiki",
+    "fw",
+    "hist"
+   ],
+   "status": "verified"
+  },
+  "C13": {
+   "text": "In the days before the collapse, a fresh shipment of warmer molasses was pumped into the tank.",
+   "sources": [
+    "fw",
+    "csm",
+    "ij"
+   ],
+   "status": "verified",
+   "note": "Timing differs (two days vs. a week); narrate 'in the days before'."
+  },
+  "C14": {
+   "text": "The elevated railway's steel structure along Commercial Street was bent and damaged.",
+   "sources": [
+    "wiki",
+    "hist"
+   ],
+   "status": "verified"
+  },
+  "C15": {
+   "text": "A city firehouse was knocked off its foundation with firefighters inside.",
+   "sources": [
+    "csm",
+    "hist",
+    "bcomc"
+   ],
+   "status": "verified"
+  },
+  "C16": {
+   "text": "116 cadets from the training ship USS Nantucket, docked nearby, were the first rescuers.",
+   "sources": [
+    "wiki",
+    "navy"
+   ],
+   "status": "verified"
+  },
+  "C17": {
+   "text": "Police, Red Cross, Army and Navy personnel joined the rescue.",
+   "sources": [
+    "wiki",
+    "hist"
+   ],
+   "status": "verified"
+  },
+  "C18": {
+   "text": "A 2016 Harvard-led study (Nicole Sharp, Jordan Kennedy, Shmuel Rubinstein) found the molasses grew far more viscous as it cooled, roughly four times or more, hampering rescue.",
+   "sources": [
+    "aps",
+    "csm",
+    "ij",
+    "brit"
+   ],
+   "status": "verified"
+  },
+  "C19": {
+   "text": "About half of the victims died because they were stuck (Rubinstein).",
+   "sources": [
+    "csm",
+    "ij"
+   ],
+   "status": "verified",
+   "note": "Attribute to the researcher."
+  },
+  "C20": {
+   "text": "Victims included two ten-year-olds, Pasquale Iantosca and Maria Distasio, who had been gathering firewood near the tank.",
+   "sources": [
+    "bcomv",
+    "schol",
+    "hist"
+   ],
+   "status": "verified"
+  },
+  "C21": {
+   "text": "Several horses were also killed.",
+   "sources": [
+    "wiki",
+    "ij"
+   ],
+   "status": "verified"
+  },
+  "C22": {
+   "text": "Cleanup used salt water from a fireboat and sand; the harbor stayed brown until summer.",
+   "sources": [
+    "bcomc",
+    "wiki"
+   ],
+   "status": "verified"
+  },
+  "C23": {
+   "text": "USIA blamed anarchists and claimed sabotage.",
+   "sources": [
+    "oldn",
+    "hist",
+    "mf"
+   ],
+   "status": "verified"
+  },
+  "C24": {
+   "text": "Anarchist bombings were a real threat in the United States in 1919.",
+   "sources": [
+    "hist",
+    "mf"
+   ],
+   "status": "verified"
+  },
+  "C25": {
+   "text": "More than a hundred lawsuits were filed (counts of 119 and 125 are reported).",
+   "sources": [
+    "hist",
+    "wiki"
+   ],
+   "status": "verified"
+  },
+  "C26": {
+   "text": "Court-appointed auditor Hugh Ogden spent years on the case; his 1925 report rejected sabotage and held the company responsible.",
+   "sources": [
+    "oldn",
+    "hist",
+    "mf"
+   ],
+   "status": "verified"
+  },
+  "C27": {
+   "text": "Reported damage totals vary widely between sources ($300,000; $628,000; $1 million).",
+   "sources": [
+    "oldn",
+    "mass",
+    "hist"
+   ],
+   "status": "disputed",
+   "note": "Do not narrate a figure."
+  },
+  "C28": {
+   "text": "The disaster led to rules requiring engineers and architects to show their calculations and sign and seal plans, and buildings to be inspected.",
+   "sources": [
+    "npr15",
+    "bgov"
+   ],
+   "status": "verified"
+  },
+  "C29": {
+   "text": "On January 16, 1919, the day after the flood, Nebraska became the 36th state to ratify the 18th Amendment (Prohibition).",
+   "sources": [
+    "upi",
+    "ncc"
+   ],
+   "status": "verified"
+  },
+  "C30": {
+   "text": "The site is now Langone Park, where a plaque marks the disaster.",
+   "sources": [
+    "atlas",
+    "langone"
+   ],
+   "status": "verified"
+  },
+  "C31": {
+   "text": "The North End was densely populated and an elevated railway ran along Commercial Street past the tank.",
+   "sources": [
+    "nbc",
+    "wiki",
+    "hist"
+   ],
+   "status": "verified"
+  },
+  "C32": {
+   "text": "Physicists explain the flood's speed as a gravity current: a heavy, dense fluid driven outward by gravity.",
+   "sources": [
+    "aps",
+    "csm"
+   ],
+   "status": "verified"
+  },
+  "C33": {
+   "text": "The flood was front-page news in Boston on January 16, 1919 (Boston Post: 'Huge Molasses Tank Explodes in North End'; the Boston Daily Globe front page showed the wrecked tank).",
+   "sources": [
+    "yankee",
+    "smith"
+   ],
+   "status": "verified",
+   "note": "The New York Times ran it on page 4, so 'front pages across the country' is NOT claimed. Original pages not reproduced (archive images unavailable here); shown as a labelled illustration."
+  },
+  "C34": {
+   "text": "The United States was at war (World War I) when the tank was filled for munitions production; the war's fighting ended in November 1918.",
+   "sources": [
+    "wiki",
+    "bgov"
+   ],
+   "status": "verified"
+  },
+  "C36": {
+   "text": "Sharp's team suggested warm molasses pumped into colder molasses (mixing) may have contributed to the failure.",
+   "sources": [
+    "csm",
+    "ij"
+   ],
+   "status": "verified",
+   "note": "Attributed as a suggestion by the researchers."
+  },
+  "C37": {
+   "text": "The study concluded warmth let the molasses spread fast and the subsequent cold thickened it, impeding rescue.",
+   "sources": [
+    "wiki",
+    "ij",
+    "brit"
+   ],
+   "status": "verified"
+  },
+  "C38": {
+   "text": "The suits were consolidated into one of the first class-action-style suits in Massachusetts, with extensive expert testimony.",
+   "sources": [
+    "wiki",
+    "npr15"
+   ],
+   "status": "verified",
+   "note": "Witness counts differ; no number narrated."
+  },
+  "C39": {
+   "text": "Historian Stephen Puleo (Dark Tide, 2003) argues modern construction standards trace back to the flood.",
+   "sources": [
+    "npr15",
+    "bgov"
+   ],
+   "status": "verified",
+   "note": "Paraphrase, not a direct quote."
+  },
+  "C40": {
+   "text": "Rescue continued after dark and some victims' bodies were found days or months later (one under Commercial Wharf four months later).",
+   "sources": [
+    "wiki",
+    "globe"
+   ],
+   "status": "verified"
+  }
+ },
+ "rejected": [
+  {
+   "text": "Isaac Gonzalez warned the company about the tank.",
+   "reason": "found in one source only"
+  },
+  {
+   "text": "Ogden heard 3,000 witnesses and 45,000 pages of testimony.",
+   "reason": "sources give conflicting figures"
+  },
+  {
+   "text": "The North End's residents were mainly Italian immigrants.",
+   "reason": "not stated by the sources checked"
+  },
+  {
+   "text": "The tank walls were 10% thinner than designed.",
+   "reason": "single source"
+  },
+  {
+   "text": "Groaning noises every time the tank was filled.",
+   "reason": "single source"
+  },
+  {
+   "text": "On hot days the North End still smells of molasses.",
+   "reason": "folklore"
+  }
+ ]
+}
