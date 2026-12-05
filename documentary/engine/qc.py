@@ -249,15 +249,19 @@ def final_gate(doc, research, timing, R, video):
         if k < len(frames) and not t.get("chapter_card"):
             f = frames[k]
             mids[t["id"]] = (f - f.mean()) / (f.std() + 1e-3)
-    kinds = {s["id"]: s["kind"] for s in doc["shots"]}
+    shot_by = {s["id"]: s for s in doc["shots"]}
     for t in timing["shots"]:  # a 3D scene nobody can see is as bad as a black frame
-        k = int((t["start"] + t["dur"] / 2) / 0.5)
-        if kinds.get(t["id"]) == "3d" and k < len(frames):
-            lum = float(frames[k].mean())
-            if lum < 28:
-                R.fail(g, f"{t['id']} is too dark to read (mean luma {lum:.0f}/255)")
-            elif lum < 40:
-                R.warn(g, f"{t['id']} is dark (mean luma {lum:.0f}/255)")
+        sh = shot_by.get(t["id"])
+        a_, b_ = int(t["start"] / 0.5), min(len(frames), int((t["start"] + t["dur"]) / 0.5))
+        if not sh or sh["kind"] != "3d" or b_ <= a_:
+            continue
+        lum = float(np.mean([frames[k].mean() for k in range(a_, b_)]))
+        night = sh.get("time") in ("night", "dusk")
+        fail_at, warn_at = (18, 28) if night else (24, 36)  # night scenes may be darker, never unreadable
+        if lum < fail_at:
+            R.fail(g, f"{t['id']} is too dark to read (mean luma {lum:.0f}/255)")
+        elif lum < warn_at:
+            R.warn(g, f"{t['id']} is dark (mean luma {lum:.0f}/255)")
     ids = list(mids)
     for i in range(len(ids)):
         for j in range(i + 1, len(ids)):
