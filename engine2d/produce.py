@@ -230,7 +230,7 @@ def captions(c, tl, t, emph, style):
             x += wd + space
 
 
-def render_frame(story, tl, spans, f):
+def render_frame(story, tl, spans, f, with_captions=True):
     t = f / FPS
     surf = skia.Surface(W, H)
     c = surf.getCanvas()
@@ -251,7 +251,8 @@ def render_frame(story, tl, spans, f):
             if fo and b - t < fo:
                 c.drawRect(skia.Rect(0, 0, W, H), skia.Paint(Color=skia.Color(0, 0, 0, int(255 * (1 - (b - t) / fo)))))
             break
-    captions(c, tl, t, getattr(story, "EMPHASIS", set()), getattr(story, "CAPTION_STYLE", {}))
+    if with_captions:
+        captions(c, tl, t, getattr(story, "EMPHASIS", set()), getattr(story, "CAPTION_STYLE", {}))
     return surf.makeImageSnapshot().toarray(colorType=skia.kRGBA_8888_ColorType)
 
 

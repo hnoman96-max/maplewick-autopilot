@@ -37,4 +37,13 @@ pip install -q "google-api-python-client>=2.100" "google-auth>=2.23" "google-aut
   "youtube-transcript-api>=1.0" tzdata
 python3 engine/ytbridge.py
 mkdir -p "$HOME/.claude/youtube" && cp -n VOICE.md "$HOME/.claude/youtube/voice.md" 2>/dev/null || true
+# 2D horror studio (engine2d): skia renderer, Whisper QA, Rhubarb lip-sync (MIT, pinned release)
+pip install -q skia-python faster-whisper
+if [ ! -x tools/Rhubarb-Lip-Sync-1.14.0-Linux/rhubarb ]; then
+  mkdir -p tools && tmp=$(mktemp -d)
+  curl -sSfL -o "$tmp/r.zip" https://github.com/DanielSWolf/rhubarb-lip-sync/releases/download/v1.14.0/Rhubarb-Lip-Sync-1.14.0-Linux.zip
+  python3 -c "import zipfile,sys;zipfile.ZipFile(sys.argv[1]).extractall('tools')" "$tmp/r.zip"
+  chmod +x tools/Rhubarb-Lip-Sync-1.14.0-Linux/rhubarb; rm -rf "$tmp"
+fi
+python3 engine2d/db.py init
 echo "setup ok"

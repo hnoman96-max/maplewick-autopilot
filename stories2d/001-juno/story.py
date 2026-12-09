@@ -92,7 +92,7 @@ def s_open(c, t, T, ctx):
     flick = ease((t - 1.6) / 0.25) - ease((t - 2.2) / 0.3)
     pose = {"sit": 1, "head_ang": -6 + 1.5 * math.sin(t * 0.8) - 6 * flick, "ear": 0.15 + 0.5 * flick,
             "tail_ang": -20 - 25 * flick, "blink": jblink(t), "breath_rate": 0.9}
-    night_hall(c, t, cam, door=drift, juno_pose=pose, juno_x=560)
+    night_hall(c, t, cam, door=drift, juno_pose=pose, juno_x=640)
 
 
 def s_dog_close(c, t, T, ctx):

@@ -185,8 +185,8 @@ def s_locked(c, t, T, ctx):
 
 def s_stamp(c, t, T, ctx):
     img = feed_scene(t)
-    z = 2.3 + 0.6 * ease(t / T)
-    c.save(); c.translate(W / 2, H / 2); c.scale(z, z); c.translate(-330, -1700)
+    z = 2.0 + 0.4 * ease(t / T)
+    c.save(); c.translate(W / 2, H / 2); c.scale(z, z); c.translate(-W / (2 * z) - 0, -(H - H / (2 * z)))
     footage(img, c, t, label="CAM 4   LEVEL 4", stamp=stamp(t, 45), frame=ctx.frame)
     c.restore()
     # the stamp bleeds red once he reads it

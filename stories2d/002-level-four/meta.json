@@ -1,9 +1,31 @@
-{"slug": "002-level-four",
- "title": "The Driver on Level 4 Never Moved… #shorts",
+{
+ "slug": "002-level-four",
+ "title": "The Driver on Level 4 Never Moved\u2026 #shorts",
  "description": "One car left on level four. The driver hadn't moved in three hours. Then he looked straight into the camera.\n\nAn original animated horror story by Maplewick Stories. This story is fiction.\n\n#horrorstory #animatedhorror #nightshift #scarystories #shorts",
- "tags": ["horror story", "animated horror", "night shift horror", "parking garage", "security camera", "cctv horror", "scary story", "horror shorts", "fiction"],
- "category": "disturbing encounter", "premise": "Garage night attendant watches a motionless driver walk level by level toward his booth on CCTV.",
+ "tags": [
+  "horror story",
+  "animated horror",
+  "night shift horror",
+  "parking garage",
+  "security camera",
+  "cctv horror",
+  "scary story",
+  "horror shorts",
+  "fiction"
+ ],
+ "category": "disturbing encounter",
+ "premise": "Garage night attendant watches a motionless driver walk level by level toward his booth on CCTV.",
  "hook": "There was one car left on level four. The driver hadn't moved in three hours.",
  "twist": "The feed is four hours old; the man reached the booth hours ago.",
  "ending": "He has been standing behind the attendant all night.",
- "cover": {"t": 16.2, "text": ["HE LOOKED", "INTO THE", "CAMERA"], "red": 2}}
+ "cover": {
+  "text": [
+   "HE LOOKED",
+   "INTO THE",
+   "CAMERA"
+  ],
+  "red": 2,
+  "line": 3,
+  "off": 2.2
+ }
+}

@@ -13,10 +13,13 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 def main(slug):
     meta = json.load(open(os.path.join(ROOT, "stories2d", slug, "meta.json")))
     cv = meta["cover"]
-    mp4 = os.path.join(ROOT, "output", f"{slug}.mp4")
-    raw = subprocess.run(["ffmpeg", "-v", "error", "-ss", str(cv["t"]), "-i", mp4, "-frames:v", "1", "-f", "rawvideo",
-                          "-pix_fmt", "rgba", "-"], capture_output=True, check=True).stdout
-    arr = np.frombuffer(raw, np.uint8).reshape(1920, 1080, 4).copy()
+    # render the cover frame straight from the scene (no burned-in captions)
+    sys.path.insert(0, os.path.join(ROOT, "engine2d"))
+    from produce import load_story, render_frame, shot_spans, FPS
+    story = load_story(os.path.join(ROOT, "stories2d", slug, "story.py"))
+    tl = json.load(open(os.path.join(ROOT, "work2d", slug, "timeline.json")))
+    t = tl["lines"][cv["line"]]["start"] + cv["off"] if "line" in cv else cv["t"]
+    arr = render_frame(story, tl, shot_spans(story, tl, tl["total"]), int(t * FPS), with_captions=False).copy()
     img = skia.Image.fromarray(arr, colorType=skia.kRGBA_8888_ColorType)
     s = skia.Surface(1080, 1920)
     c = s.getCanvas()

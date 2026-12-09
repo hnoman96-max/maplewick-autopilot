@@ -18,10 +18,15 @@ class Cam:
         if self.shake:
             sx = self.shake * (math.sin(t * 1.7 + self.seed) * 0.6 + math.sin(t * 4.3 + 1.3 * self.seed) * 0.4)
             sy = self.shake * (math.sin(t * 1.3 + 2 * self.seed) * 0.6 + math.sin(t * 3.7 + self.seed) * 0.4)
+        # never show past the edge of the 1080x1920 set (keep a small margin for shake)
+        z = max(self.zoom, 1.0)
+        hw, hh = W / (2 * z) + abs(self.shake), H / (2 * z) + abs(self.shake)
+        x = min(max(self.x, hw), W - hw) if hw < W / 2 else W / 2
+        y = min(max(self.y, hh), H - hh) if hh < H / 2 else H / 2
         c.translate(W / 2, H / 2)
         c.rotate(self.roll + (self.shake * 0.02 * math.sin(t * 1.1 + self.seed)))
         c.scale(self.zoom, self.zoom)
-        c.translate(-self.x - sx, -self.y - sy)
+        c.translate(-x - sx, -y - sy)
 
 
 def cam_move(a, b, u, ease=True):

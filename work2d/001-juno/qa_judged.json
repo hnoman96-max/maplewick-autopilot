@@ -1,0 +1,10 @@
+{"originality": [9, "Original script and premise written for this channel; no borrowed characters, lines or art"],
+ "hook": [8, "Line 1 is specific (nine nights, closet) and the first frame shows the dog staring at a door left open on blackness; the door drifts on its own"],
+ "animation": [7, "Real rig motion in every shot (door drift, dog breath/blink/ears/head snap/rear-up, Maya reach/turn/tremble, feet shuffle). Cut-out style with limited full-body acting; no on-screen lip-sync (voiceover)"],
+ "consistency": [9, "Maya and Juno use the same cast.py designs in every scene; hallway set identical day/night/footage"],
+ "cinematography": [7, "Varied shot sizes, night-vision footage device, close-ups on realisation beats; a few frames still on the dark side for phones"],
+ "narration": [8, "ElevenLabs v3 Sarah with emotion tags; Whisper recovers 98% of the script; judged from transcript and timing, not by ear"],
+ "sound": [7, "Score (creep -> dread), 7 ElevenLabs SFX, ambience, ducking, -14.5 LUFS / -4.4 dBTP verified; balance not judged by ear"],
+ "ending": [9, "Mimic twist turns inward (her own voice calling the dog); unsettling last line, no gore"],
+ "copyright": [10, "All visuals drawn by code; ElevenLabs premade voices and generated SFX (paid plan, commercial use); FluidR3 GM soundfont (MIT)"],
+ "monetization": [9, "No gore, profanity or real events; labelled as fiction; not made for kids"]}
