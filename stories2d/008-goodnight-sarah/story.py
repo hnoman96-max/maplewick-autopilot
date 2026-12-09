@@ -82,6 +82,23 @@ def s_hook(c, t, T, ctx):
          face={"blink": 1.0 - wake, "brow": "worry" if wake else "neutral", "gaze": (0.2, -1.0), "wide": 0.5 * wake})
 
 
+def s_wake(c, t, T, ctx):
+    # tight on her face on the pillow, eyes open in the dark, the speaker's blue glow on her cheek
+    Hc = 460
+    j = maya.skeleton({}, Hc)
+    c.drawPaint(skia.Paint(Color=col("#0c101a")))
+    c.save()
+    c.translate(W / 2, H / 2); z = 1.0 + 0.1 * ease(t / T); c.scale(z, z); c.translate(-W / 2, -H / 2)
+    c.drawOval(skia.Rect(-200, 900, 900, 1250), skia.Paint(AntiAlias=True, Color=col("#c8ccd8")))  # pillow
+    c.save(); c.translate(560, 930); c.rotate(-80)
+    maya.draw(c, -j["head"][0], -j["head"][1], Hc, pose=breathe(t, scared=0.8),
+              face={"brow": "fear", "wide": 0.6, "gaze": (0.6 - 1.4 * ease((t - 1.2) / 0.5), -0.4), "blink": blink_scared(t), "tired": 1},
+              light=Light(-0.9, 0.0, rim=col("#3aa0ff"), rim_k=0.7, shadow=0.45))
+    c.restore()
+    Lighting(col("#2c3450")).point(-50, 850, 1000, col("#3aa0ff"), 1.2).apply(c)
+    c.restore()
+
+
 def s_app(c, t, T, ctx):
     room(c, t, Cam(620, 1300, 1.45, seed=2), lying=False, phone=True,
          face={"brow": "worry", "gaze": (0.6, 0.8), "blink": blink(t), "tired": 1})
@@ -151,6 +168,7 @@ def s_end(c, t, T, ctx):
 
 SHOTS = [
     {"line": 0, "draw": s_hook},
+    {"line": 0, "at": 0.5, "draw": s_wake},
     {"line": 1, "draw": s_app},
     {"line": 2, "draw": s_history},
     {"line": 3, "draw": s_quotes},
