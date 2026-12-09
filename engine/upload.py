@@ -63,15 +63,24 @@ def next_slot(now=None):
 
 
 def access_token():
-    missing = [k for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN") if not os.environ.get(k)]
+    missing = [k for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET") if not os.environ.get(k)]
     if missing:
         sys.exit(f"NOT CONNECTED: missing environment variables {', '.join(missing)}")
-    r = requests.post("https://oauth2.googleapis.com/token", data={
-        "client_id": os.environ["YT_CLIENT_ID"], "client_secret": os.environ["YT_CLIENT_SECRET"],
-        "refresh_token": os.environ["YT_REFRESH_TOKEN"], "grant_type": "refresh_token"}, timeout=30)
-    if r.status_code != 200:
-        sys.exit(f"AUTH FAILED {r.status_code}: {r.text[:300]}")
-    return r.json()["access_token"]
+    # a freshly re-authorised token (engine/reauth.py) wins over the env var until the env is updated
+    tf = os.path.expanduser("~/.config/maplewick/yt_token.json")
+    cands = []
+    if os.path.exists(tf):
+        cands.append(json.load(open(tf)).get("refresh_token"))
+    cands.append(os.environ.get("YT_REFRESH_TOKEN"))
+    last = None
+    for rt in [c for c in cands if c]:
+        r = requests.post("https://oauth2.googleapis.com/token", data={
+            "client_id": os.environ["YT_CLIENT_ID"], "client_secret": os.environ["YT_CLIENT_SECRET"],
+            "refresh_token": rt, "grant_type": "refresh_token"}, timeout=30)
+        if r.status_code == 200:
+            return r.json()["access_token"]
+        last = r
+    sys.exit(f"AUTH FAILED {last.status_code if last else ''}: {last.text[:300] if last else 'no refresh token'}")
 
 
 def set_thumbnail(tok, video_id, slug):
@@ -123,6 +132,7 @@ def upload(story, video_path, publish_at=None, dry_run=False, hold=False):
         print("DRY RUN ok, " + (f"would publish at {publish_at}" if publish_at else "HELD: private, no publish time"))
         return None
     tok = access_token()
+    verify_channel(tok)
     size = os.path.getsize(video_path)
     init = requests.post(f"{API}/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
                          headers={"Authorization": f"Bearer {tok}", "Content-Type": "application/json; charset=UTF-8",
@@ -142,10 +152,63 @@ def upload(story, video_path, publish_at=None, dry_run=False, hold=False):
            "publish_at": publish_at, "privacy": v.get("status", {}).get("privacyStatus"), "thumbnail": thumb}
     if hold:
         rec["held"] = True
+    rec["playlist"] = add_to_playlist(tok, v["id"])
+    rec["verified"] = verify_upload(tok, v["id"], publish_at)
     with open(LOG, "a") as fh:
         fh.write(json.dumps(rec) + "\n")
     print("UPLOADED " + json.dumps(rec))
     return rec
+
+
+def verify_channel(tok):
+    """refuse to upload unless the authorised account is the Maplewick Stories channel"""
+    want = CONFIG.get("channel_id")
+    r = requests.get(f"{API}/youtube/v3/channels", params={"part": "id,snippet", "mine": "true"},
+                     headers={"Authorization": f"Bearer {tok}"}, timeout=30)
+    if r.status_code != 200:
+        sys.exit(f"CHANNEL CHECK FAILED {r.status_code}: {r.text[:300]}")
+    ids = [c["id"] for c in r.json().get("items", [])]
+    if want and want not in ids:
+        sys.exit(f"WRONG CHANNEL: token belongs to {ids}, expected {want}. Nothing uploaded.")
+    return ids
+
+
+def add_to_playlist(tok, video_id):
+    """add to the horror playlist (created once, id stored in config.json)"""
+    name = CONFIG.get("playlist_title")
+    if not name:
+        return None
+    pid = CONFIG.get("playlist_id")
+    h = {"Authorization": f"Bearer {tok}"}
+    if not pid:
+        r = requests.post(f"{API}/youtube/v3/playlists?part=snippet,status", headers=h, json={
+            "snippet": {"title": name, "description": CONFIG.get("playlist_description", "")},
+            "status": {"privacyStatus": "public"}}, timeout=30)
+        if r.status_code not in (200, 201):
+            print("playlist create failed", r.status_code, r.text[:200])
+            return None
+        pid = r.json()["id"]
+        CONFIG["playlist_id"] = pid
+        json.dump(CONFIG, open(os.path.join(ROOT, "config.json"), "w"), indent=2)
+    r = requests.post(f"{API}/youtube/v3/playlistItems?part=snippet", headers=h, json={
+        "snippet": {"playlistId": pid, "resourceId": {"kind": "youtube#video", "videoId": video_id}}}, timeout=30)
+    if r.status_code not in (200, 201):
+        print("playlist add failed", r.status_code, r.text[:200])
+        return None
+    return pid
+
+
+def verify_upload(tok, video_id, publish_at):
+    r = requests.get(f"{API}/youtube/v3/videos", params={"part": "status,processingDetails", "id": video_id},
+                     headers={"Authorization": f"Bearer {tok}"}, timeout=30)
+    if r.status_code != 200 or not r.json().get("items"):
+        print("verify failed", r.status_code, r.text[:200])
+        return False
+    st = r.json()["items"][0]["status"]
+    ok = st.get("privacyStatus") == "private" and (not publish_at or st.get("publishAt", "").startswith(publish_at[:16]))
+    print("VERIFY", json.dumps({"privacy": st.get("privacyStatus"), "publishAt": st.get("publishAt"),
+                                "uploadStatus": st.get("uploadStatus"), "madeForKids": st.get("madeForKids"), "ok": ok}))
+    return ok
 
 
 def schedule_existing(slug, publish_at=None):

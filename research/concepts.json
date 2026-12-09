@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "category": "night shift",
+    "premise": "A parking-garage night attendant watches a parked car whose driver never moves on the CCTV.",
+    "hook": "Level four had one car, and its driver never moved.",
+    "revelation": "The camera feed runs on a hidden 6-hour delay. The figure he watched walk toward his booth arrived hours ago.",
+    "ending": "The timestamp on the footage said 9:14 p.m. That's when I clocked in."
+  },
+  {
+    "id": 2,
+    "category": "night shift",
+    "premise": "A last-route bus driver has the same silent passenger every night, who never gets off.",
+    "hook": "My last passenger every night never gets off the bus.",
+    "revelation": "The passenger isn't riding to a stop. He's waiting for the driver to remember his own stop, which the driver realizes he can't.",
+    "ending": "He reached past me, pressed the bell, and said, 'This one's yours.'"
+  },
+  {
+    "id": 3,
+    "category": "neighbour",
+    "premise": "A new neighbor repeats the narrator's exact routine, one day behind.",
+    "hook": "My new neighbor does everything I do, one day later.",
+    "revelation": "The neighbor has been closing the gap: half a day behind, then an hour, then minutes. He's learning to be first.",
+    "ending": "This morning he mowed my lawn, then waved from my kitchen window."
+  },
+  {
+    "id": 4,
+    "category": "neighbour",
+    "premise": "A neighbor in the next unit leaves notes asking the narrator to stop knocking on the shared wall at night.",
+    "hook": "My neighbor left a note: please stop knocking on our wall.",
+    "revelation": "The narrator's side of that wall is a sealed gap. Something living between the two homes has been knocking at both.",
+    "ending": "The next note just said: 'Thank you. It's on our side now.'"
+  },
+  {
+    "id": 5,
+    "category": "intruder",
+    "premise": "A smart speaker keeps reporting two occupants in a one-person home.",
+    "hook": "My smart speaker keeps saying two people are home.",
+    "revelation": "The second profile was created by the house's previous owner. He never moved out, and the assistant has been taking his commands from the crawlspace.",
+    "ending": "It just confirmed a 3 a.m. alarm. I didn't set it."
+  },
+  {
+    "id": 6,
+    "category": "intruder",
+    "premise": "A dog stares at the hall closet for nine nights, so the owner sets up a camera.",
+    "hook": "My dog has stared at the hall closet for nine nights.",
+    "revelation": "The footage shows the closet door easing open each night, and the dog leaning his whole body against it until it shuts.",
+    "ending": "Max died this morning. The closet door is already open."
+  },
+  {
+    "id": 7,
+    "category": "stranger",
+    "premise": "At a late-night laundromat, a stranger is calmly folding clothes the narrator owns.",
+    "hook": "The man at the laundromat was folding my clothes.",
+    "revelation": "He's been living in her apartment during her night shifts. These are his \"own\" clothes now.",
+    "ending": "He held up my favorite sweater and said, 'You left this on my bed.'"
+  },
+  {
+    "id": 8,
+    "category": "stranger",
+    "premise": "A motel clerk hands the narrator a key and says her friend already checked in under her name.",
+    "hook": "The motel clerk said my friend had already checked in.",
+    "revelation": "Someone wearing her face checked in an hour earlier, and gave the clerk a warning about an impostor who would come later.",
+    "ending": "The clerk slid the key back and said, 'She said you'd say that.'"
+  },
+  {
+    "id": 9,
+    "category": "disappearance",
+    "premise": "Missing-person posters across town all show photos taken from the same angle.",
+    "hook": "Every missing poster in town was photographed from my window.",
+    "revelation": "Someone has been using the narrator's bedroom as a blind to choose victims, entering while he sleeps.",
+    "ending": "The newest poster went up today. It's a photo of me, asleep."
+  },
+  {
+    "id": 10,
+    "category": "disappearance",
+    "premise": "A summer lake town where one swimmer vanishes every season, and the lifeguard always counts twice.",
+    "hook": "Our lifeguard counts swimmers twice. Nobody asks why.",
+    "revelation": "The count never comes up short because something takes a swimmer's place. The town knows and counts so no one panics.",
+    "ending": "Forty-one went in. Forty-one came out. Nobody asked which forty-one."
+  },
+  {
+    "id": 11,
+    "category": "camping/road trip",
+    "premise": "On a night drive, mile markers start counting down and the GPS insists they've arrived in empty forest.",
+    "hook": "The mile markers started counting down after midnight.",
+    "revelation": "The road loops, and each lap they pass their own car coming the other way, slightly older each time.",
+    "ending": "This time, the driver of the other car was alone."
+  },
+  {
+    "id": 12,
+    "category": "camping/road trip",
+    "premise": "Two friends' trail camera photographs their tent every night at the same minute, from closer each time.",
+    "hook": "Our trail camera took a photo every night at 3:12.",
+    "revelation": "Nothing is approaching. Someone is moving the camera closer each night, so they can watch rather than hunt.",
+    "ending": "The last photo was taken from inside the tent. We were both asleep in it."
+  },
+  {
+    "id": 13,
+    "category": "late-night encounter",
+    "premise": "An early-morning jogger hears footsteps matching his rhythm perfectly.",
+    "hook": "At 5 a.m., someone matched my footsteps exactly.",
+    "revelation": "The steps were never behind him. They were ahead, coming toward him in his own rhythm, and they followed him home.",
+    "ending": "I'm inside with the door locked. Something on my porch is jogging in place."
+  },
+  {
+    "id": 14,
+    "category": "paranormal",
+    "premise": "A baby monitor plays a lullaby in the voice of a grandmother who died months ago.",
+    "hook": "The baby monitor plays Grandma's lullaby. Grandma died in March.",
+    "revelation": "The singing was never a haunting of the baby. Grandma has been singing to keep something else in the nursery asleep.",
+    "ending": "Tonight the singing stopped mid-verse. Then the baby laughed."
+  },
+  {
+    "id": 15,
+    "category": "paranormal",
+    "premise": "Friends insist the narrator phoned them for an hour last night while she was asleep.",
+    "hook": "My friends say I called them last night. I was asleep.",
+    "revelation": "Something is using her voice to learn which friends would come running if she sounded scared.",
+    "ending": "My sister just texted: 'On my way. You sounded terrified.'"
+  }
+]

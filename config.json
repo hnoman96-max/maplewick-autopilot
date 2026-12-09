@@ -1,19 +1,15 @@
 {
   "channel": "Maplewick Stories",
-  "max_per_day": 1,
+  "max_per_day": 2,
   "privacy": "public",
   "made_for_kids": false,
   "category_id": "24",
   "slots_utc": [
-    23
+    18,
+    0
   ],
   "tracker": "https://claude.ai/artifact/AFJSukuDE6beaJWFPGdz7s",
   "pipeline": "2d-horror",
-  "ramp": {
-    "start": "2026-12-02",
-    "days": 14,
-    "per_day": 2
-  },
   "research": {
     "competitors": [
       "MJV Animations"
@@ -28,5 +24,9 @@
     ],
     "region": "US"
   },
-  "hold_uploads": false
+  "hold_uploads": false,
+  "channel_id": "UCuKGjBZCQPHlf1iKFh-iNAw",
+  "playlist_title": "Maplewick Horror Stories (Animated Fiction)",
+  "playlist_description": "Original animated horror shorts. All stories are fiction.",
+  "owner_tz": "Asia/Karachi"
 }

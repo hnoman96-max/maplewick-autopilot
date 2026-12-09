@@ -5,3 +5,9 @@ __pycache__/
 .env
 work/
 cache/
+tools/
+work2d/*/seg*
+work2d/*/*.mp4
+work2d/*/*.npy
+work2d/*/preview/
+work2d/voicetest/
