@@ -13,7 +13,7 @@ skip what is already done for a slug (see `python3 engine2d/db.py report`).
 
 ## Steps
 1. `git pull`; `python3 engine2d/db.py report`. If 3+ approved Shorts are queued and unscheduled, skip to step 8.
-2. Pick a premise: read `research/horror_research.md`, `research/concepts.json` and `db.py concepts`.
+2. Read `STORY_GUIDE_HORROR.md` (mandatory rules for hooks, shown twists, endings, shots). Pick a premise: read `research/horror_research.md`, `research/concepts.json` and `db.py concepts`.
    Category mix: 50% everyday horror, 30% disturbing encounters, 20% supernatural. No repeated premise or twist.
 3. Write `stories2d/<NNN-slug>/story.py` (LINES, SHOTS, SFX, MUSIC) + `meta.json`, using existing
    cast/sets where they fit; add new designs to `engine2d/cast.py` / `engine2d/sets.py` when needed.

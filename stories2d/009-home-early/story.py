@@ -79,7 +79,7 @@ def living(c, t, cam, ava_face=None, leo_face=None, door_open=0.0, figures=0.0, 
     c.restore()
 
 
-def under_bed(c, t, feet=0.0, stop=False, leo_face=None, ava_face=None, leo_finger=0.0):
+def under_bed(c, t, feet=0.0, stop=False, leo_face=None, ava_face=None, leo_finger=0.0, crouch=0.0, hand=0.0):
     """floor-level view from under the bed: slats overhead, Leo and her lying on the carpet in the
     foreground, the bedroom door at the back; legs walk in and stop by the bed."""
     c.drawRect(skia.Rect(0, 0, W, H), skia.Paint(Color=col("#2a2a3a")))
@@ -90,14 +90,27 @@ def under_bed(c, t, feet=0.0, stop=False, leo_face=None, ava_face=None, leo_fing
     # legs entering (cropped by the bed edge above): two people walking in step, then stopping
     for k, (who, x0) in enumerate(((mom, 640), (dad, 760))):
         u = feet
-        x = x0 - 300 * u + 40 * k
+        x = x0 + 230 * u + 60 * k
         pose = walk(t * 0.6 + k * 0.5, 0.6) if (not stop and 0 < u < 1) else {}
-        who.draw(c, x, 1120 + 160 * u, 150 + 90 * u, pose=pose, face={}, light=NIGHT, facing=-1)
+        if k == 0 and crouch:  # her knees slowly bend: she is getting down to look
+            pose = {"near_hip": -60 * crouch, "far_hip": -55 * crouch, "near_knee": -110 * crouch, "far_knee": -105 * crouch,
+                    "bob": 0.9 * crouch, "lean": 25 * crouch}
+        who.draw(c, x, 1120 + 160 * u, 150 + 90 * u, pose=pose, face={}, light=Light(0.6, -0.4, rim=col("#ffe8b8"), rim_k=0.8, shadow=0.5), facing=-1)
     # bed underside (top of frame) occludes everything above the shins
     c.drawRect(skia.Rect(0, 0, W, 900), skia.Paint(Color=col("#0c0b10")))
     for x in range(-40, W, 150):
         c.drawRect(skia.Rect(x, 860, x + 110, 900), skia.Paint(Color=col("#2a1e18")))
     c.drawRect(skia.Rect(0, 880, W, 912), skia.Paint(Color=col("#3a2a20")))
+    if hand:  # a pale hand comes down and spreads its fingers on the carpet at the bed's edge
+        a = int(255 * min(1.0, hand * 1.5))
+        hy = 760 + 330 * hand
+        hx = 560
+        c.drawRoundRect(skia.Rect(hx - 30, 880, hx + 30, hy), 28, 28, skia.Paint(AntiAlias=True, Color=skia.Color(60, 44, 70, a)))
+        c.drawOval(skia.Rect(hx - 62, hy - 38, hx + 62, hy + 38), skia.Paint(AntiAlias=True, Color=skia.Color(216, 204, 196, a)))
+        for k_ in range(4):
+            fx = hx - 64 + k_ * 36
+            c.drawRoundRect(skia.Rect(fx, hy, fx + 22, hy + 90 + 14 * (k_ % 2)), 11, 11, skia.Paint(AntiAlias=True, Color=skia.Color(216, 204, 196, a)))
+            c.drawRoundRect(skia.Rect(fx, hy, fx + 22, hy + 90 + 14 * (k_ % 2)), 11, 11, skia.Paint(AntiAlias=True, Color=skia.Color(14, 11, 16, a), Style=skia.Paint.kStroke_Style, StrokeWidth=3))
     # the two of them, lying on their fronts, faces toward camera, in the dark foreground
     for who, x, face in ((ava, 380, ava_face or {"brow": "fear", "wide": 1, "gaze": (0.3, -0.5), "blink": blink_scared(t)}),
                          (leo, 760, leo_face or {"brow": "worry", "gaze": (-0.6, -0.2), "blink": blink(t)})):
@@ -109,7 +122,7 @@ def under_bed(c, t, feet=0.0, stop=False, leo_face=None, ava_face=None, leo_fing
         who.draw(c, x - j["head"][0], 1250 - j["head"][1], Hc, pose=pose, face=face, light=Light(0.0, -1.0, rim=col("#e8d8b0"), rim_k=0.5),
                  facing=1 if who is ava else -1)
         c.restore()
-    Lighting(col("#3a3c4c")).point(690, 900, 800, col("#e8d8b0"), 0.9).point(560, 1250, 600, col("#c8c0b0"), 0.7).apply(c, None, t, glow=True)
+    Lighting(col("#3a3c4c")).point(690, 900, 900, col("#ffe8b8"), 1.3).point(560, 1250, 600, col("#c8c0b0"), 0.7).apply(c, None, t, glow=True)
 
 
 # ---------------------------------------------------------------- shots
@@ -118,6 +131,13 @@ def s_rule(c, t, T, ctx):
     # first frame: the handwritten rules, the last one in red, push in
     z = 1.9 + 0.6 * ease(t / T)
     living(c, t, Cam(370, 760, z, seed=1), note=True)
+
+
+def s_read(c, t, T, ctx):
+    # she reads the note, half smiling; Leo watches her, not smiling
+    living(c, t, Cam(430, 1150, 2.0, seed=11), note=True,
+           ava_face={"smile": 0.35, "gaze": (-0.2, -0.9), "blink": blink(t), "brow": "neutral"},
+           leo_face={"brow": "worry", "gaze": (-1, -0.2), "blink": blink(t + 2)})
 
 
 def s_leo(c, t, T, ctx):
@@ -171,16 +191,21 @@ def s_steps(c, t, T, ctx):
 
 
 def s_voice(c, t, T, ctx):
-    under_bed(c, t, feet=1.0, stop=True)
+    under_bed(c, t, feet=1.0, stop=True, crouch=ease((t - 0.6) / (T - 0.6)) * 0.6)
 
 
 def s_finger(c, t, T, ctx):
-    under_bed(c, t, feet=1.0, stop=True, leo_finger=ease(t / 0.5),
+    under_bed(c, t, feet=1.0, stop=True, leo_finger=ease(t / 0.5), crouch=0.6 + 0.4 * ease(t / T),
               leo_face={"brow": "worry", "gaze": (-1, -0.1), "blink": blink(t), "mouth": "F" if 1.2 < t < T - 0.3 else "X"})
 
 
 def s_end(c, t, T, ctx):
-    # close on her face under the bed; at the end the feet turn... toward the bed
+    if t < T * 0.55:  # the hand comes down onto the carpet
+        under_bed(c, t, feet=1.0, stop=True, crouch=1.0, hand=ease(t / (T * 0.45)),
+                  ava_face={"brow": "fear", "wide": 1, "gaze": (-0.8, -0.3), "blink": 0.0, "gasp": 0.3})
+        return
+    t = t - T * 0.55
+    # close on her face under the bed
     Hc = 520
     j = ava.skeleton({}, Hc)
     c.drawPaint(skia.Paint(Color=col("#08080c")))
@@ -197,6 +222,7 @@ def s_end(c, t, T, ctx):
 
 SHOTS = [
     {"line": 0, "draw": s_rule},
+    {"line": 0, "at": 0.5, "draw": s_read},
     {"line": 1, "draw": s_leo},
     {"line": 2, "draw": s_door},
     {"line": 3, "draw": s_text},
