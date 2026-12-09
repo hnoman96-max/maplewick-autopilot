@@ -180,6 +180,7 @@ class Character:
             knee = add(hip, rot((0, thigh), th))
             ankle = add(knee, rot((0, shin), th - kn))
             toe = add(ankle, rot((H * 0.62, H * 0.02), pose.get(f"{side}_foot", 0.0) + (th - kn) * 0.4))
+            j[f"{side}_wr"] = pose.get(f"{side}_wrist", 0.0)
             j.update({f"{side}_shoulder": shoulder, f"{side}_elbow": elbow, f"{side}_wrist": wrist,
                       f"{side}_hand": hand, f"{side}_hip": hip, f"{side}_knee": knee,
                       f"{side}_ankle": ankle, f"{side}_toe": toe, f"{side}_ua": ua, f"{side}_el": el})
@@ -192,6 +193,7 @@ class Character:
         face = face or {}
         light = light or Light()
         j = self.skeleton(pose, H)
+        self._pose = pose
         c.save()
         c.translate(x, y)
         if facing < 0:
@@ -223,16 +225,35 @@ class Character:
         lower = capsule(e, w, H * 0.19 * bw, H * 0.15 * bw)
         arm = union(upper, lower)
         fill_part(c, arm, shade(sleeve, dim), light, H, facing=facing)
-        # cuff + hand (mitten with thumb, fingers suggested)
-        ang = j[f"{side}_ua"] + j[f"{side}_el"]
-        hand = skia.Path()
-        pts = [(-0.15, -0.02), (0.15, -0.02), (0.18, 0.24), (0.13, 0.44), (-0.02, 0.5), (-0.14, 0.36)]
-        pts = [add(w, rot((px * H, py * H), ang)) for px, py in pts]
-        hand = smooth_poly(pts)
-        thumb = capsule(add(w, rot((0.1 * H, 0.08 * H), ang)), add(w, rot((0.2 * H, 0.26 * H), ang + 10)),
-                        H * 0.06, H * 0.045)
-        handp = union(hand, thumb)
-        fill_part(c, handp, shade(self.skin, dim), light, H, facing=facing)
+        bend = abs(j[f"{side}_el"])
+        if bend > 15:
+            fp = skia.Paint(AntiAlias=True, Color=shade(sleeve, 0.55 * dim), Style=skia.Paint.kStroke_Style,
+                            StrokeWidth=max(1.2, H * 0.018), StrokeCap=skia.Paint.kRound_Cap)
+            for k_ in (-1, 1):
+                a0 = add(e, rot((H * 0.1 * k_, -H * 0.04), j[f"{side}_ua"]))
+                a1 = add(e, rot((H * 0.02 * k_, H * 0.06), j[f"{side}_ua"]))
+                c.drawLine(a0[0], a0[1], a1[0], a1[1], fp)
+        # hand: palm + four jointed fingers + thumb. grip 0 = open/relaxed, 1 = fist / holding
+        ang = j[f"{side}_ua"] + j[f"{side}_el"] + j.get(f"{side}_wr", 0.0)
+        grip = self._pose.get(f"{side}_grip", 0.35)
+        spread = self._pose.get(f"{side}_spread", 0.0)
+        Hh = H * 1.55  # hand scale: about 3/4 of a head long
+        palm = smooth_poly([add(w, rot((px * Hh, py * Hh), ang)) for px, py in
+                            [(-0.13, -0.02), (0.13, -0.02), (0.15, 0.2), (0.0, 0.26), (-0.13, 0.2)]])
+        parts = [palm]
+        for k, fx in enumerate((-0.09, -0.03, 0.03, 0.09)):
+            base = add(w, rot((fx * Hh, 0.2 * Hh), ang))
+            fa = ang + (k - 1.5) * 6 * (1 + 3 * spread)
+            L1 = H * (0.15 if k in (1, 2) else 0.13)
+            mid = add(base, rot((0, L1), fa - 55 * grip))
+            tip = add(mid, rot((0, L1 * 0.85), fa - 130 * grip))
+            parts.append(union(capsule(base, mid, Hh * 0.034, Hh * 0.03), capsule(mid, tip, Hh * 0.03, Hh * 0.026)))
+        tb = add(w, rot((0.12 * Hh, 0.06 * Hh), ang))
+        tm = add(tb, rot((0, 0.12 * Hh), ang - 40 + 40 * grip))
+        parts.append(union(capsule(tb, tm, Hh * 0.045, Hh * 0.036),
+                           capsule(tm, add(tm, rot((0, 0.09 * Hh), ang - 20 + 50 * grip)), Hh * 0.036, Hh * 0.03)))
+        handp = union(*parts)
+        fill_part(c, handp, shade(self.skin, dim), light, H, facing=facing, inkw=max(1.6, min(4.5, H * 0.026)))
         cuff = capsule(add(w, rot((0, -0.06 * H), ang)), add(w, rot((0, -0.01 * H), ang)), H * 0.16, H * 0.16)
         if self.d["top_style"] in ("hoodie", "jacket", "uniform", "coat"):
             fill_part(c, cuff, shade(sleeve, dim * 0.85), light, H, shadow=False, facing=facing)
@@ -328,6 +349,16 @@ class Character:
                                                              (0.3, 0.42), (0.06, 0.52), (-0.22, 0.38)]])
             beard = inter(beard, skull)
             c.drawPath(beard, skia.Paint(AntiAlias=True, Color=mix(self.skin, self.hair, 0.55)))
+        c.save()
+        c.clipPath(skull, doAntiAlias=True)
+        blur = skia.MaskFilter.MakeBlur(skia.kNormal_BlurStyle, H * 0.05)
+        c.drawOval(skia.Rect((fx + 0.32) * H, 0.08 * H, (fx + 0.56) * H, 0.24 * H),
+                   skia.Paint(AntiAlias=True, Color=skia.Color(200, 90, 80, 38), MaskFilter=blur))
+        c.drawOval(skia.Rect(-0.5 * H, 0.0, -0.05 * H, 0.6 * H),
+                   skia.Paint(AntiAlias=True, Color=skia.Color(40, 20, 30, 40), MaskFilter=blur))
+        c.drawOval(skia.Rect((fx + 0.12) * H, 0.1 * H, (fx + 0.3) * H, 0.19 * H),
+                   skia.Paint(AntiAlias=True, Color=skia.Color(60, 30, 20, 50), MaskFilter=blur))
+        c.restore()
         self._eyes(c, H, face, fx)
         self._brows(c, H, face, fx)
         # nose (3/4: a single ink stroke + nostril)
@@ -358,10 +389,18 @@ class Character:
             c.drawPaint(skia.Paint(Color=0xFFEDE6DA))
             ir = (0.058 + 0.0 * wide) * H * sz
             ix, iy = cx + gx * ew * 0.55, ey + gy * eh * 0.5
-            c.drawCircle(ix, iy, ir, skia.Paint(AntiAlias=True, Color=self.iris))
-            pr = ir * (0.42 if wide < 0.5 else 0.3)
+            sh = skia.GradientShader.MakeRadial((ix, iy + ir * 0.2), ir, [shade(self.iris, 1.35), self.iris, shade(self.iris, 0.45)],
+                                                [0.0, 0.6, 1.0])
+            c.drawCircle(ix, iy, ir, skia.Paint(AntiAlias=True, Shader=sh))
+            c.drawCircle(ix, iy, ir, skia.Paint(AntiAlias=True, Color=0xFF0A0806, Style=skia.Paint.kStroke_Style,
+                                                StrokeWidth=max(1.0, ir * 0.14)))
+            pr = ir * (0.12 if face.get("pinprick") else (0.42 if wide < 0.5 else 0.28))
             c.drawCircle(ix, iy, pr, skia.Paint(AntiAlias=True, Color=0xFF050406))
-            c.drawCircle(ix - ir * 0.35, iy - ir * 0.35, ir * 0.22, skia.Paint(AntiAlias=True, Color=0xCCFFFFFF))
+            c.drawCircle(ix - ir * 0.35, iy - ir * 0.38, ir * 0.24, skia.Paint(AntiAlias=True, Color=0xE6FFFFFF))
+            c.drawCircle(ix + ir * 0.32, iy + ir * 0.3, ir * 0.1, skia.Paint(AntiAlias=True, Color=0x99FFFFFF))
+            # soft shadow cast by the upper lid onto the eyeball
+            c.drawRect(skia.Rect(cx - ew * 1.2, ey - eh * 1.2, cx + ew * 1.2, ey - eh * 0.45),
+                       skia.Paint(Color=skia.Color(60, 30, 20, 45)))
             # upper lid shadow + blink lid
             lid_y = ey - eh + 2 * eh * blink
             c.drawRect(skia.Rect(cx - ew * 1.2, ey - eh * 1.2, cx + ew * 1.2, lid_y),
@@ -376,6 +415,18 @@ class Character:
             c.drawPath(p, skia.Paint(AntiAlias=True, Color=INK, Style=skia.Paint.kStroke_Style,
                                      StrokeWidth=max(1.6, H * (0.032 if self.d["female"] else 0.026)),
                                      StrokeCap=skia.Paint.kRound_Cap))
+            # lid crease above the eye
+            cr = skia.Path()
+            cr.moveTo(cx - ew * 0.85, ey - eh * 1.35 - 0.01 * H)
+            cr.quadTo(cx, ey - eh * 1.9 - 0.012 * H, cx + ew * 0.95, ey - eh * 1.3 - 0.01 * H)
+            c.drawPath(cr, skia.Paint(AntiAlias=True, Color=shade(self.skin, 0.66), Style=skia.Paint.kStroke_Style,
+                                      StrokeWidth=max(1.0, H * 0.012), StrokeCap=skia.Paint.kRound_Cap))
+            if self.d["female"] and blink < 0.8:
+                for k_ in range(3):
+                    lx = cx + ew * (0.45 + 0.28 * k_)
+                    ly = ey + (lid_y - ey) * 0.45 - eh * 0.1 * (2 - k_)
+                    c.drawLine(lx, ly, lx + ew * 0.22, ly - eh * 0.32, skia.Paint(AntiAlias=True, Color=INK, StrokeWidth=max(1.2, H * 0.016),
+                                                                               StrokeCap=skia.Paint.kRound_Cap))
             if blink < 0.6:  # lower lid line
                 q = skia.Path()
                 q.moveTo(cx - ew * 0.7, ey + eh * 0.95)
@@ -408,6 +459,22 @@ class Character:
               "F": (0.08, 0.05, 0.9), "G": (0.16, 0.03, 0.0), "H": (0.16, 0.07, 0.0)}
 
     def _mouth(self, c, H, face, fx):
+        grin = face.get("grin", 0.0)
+        if grin > 0:  # uncanny too-wide smile with teeth
+            mx, my = (fx + 0.12) * H, 0.27 * H
+            w = (0.2 + 0.16 * grin) * H
+            p = skia.Path()
+            p.moveTo(mx - w / 2, my - 0.05 * H * grin)
+            p.quadTo(mx, my + 0.13 * H * grin, mx + w / 2, my - 0.07 * H * grin)
+            p.quadTo(mx, my + 0.02 * H, mx - w / 2, my - 0.05 * H * grin)
+            c.drawPath(p, skia.Paint(AntiAlias=True, Color=0xFFEFE8DA))
+            c.save(); c.clipPath(p, doAntiAlias=True)
+            for k in range(-4, 5):
+                c.drawLine(mx + k * w * 0.1, my - 0.1 * H, mx + k * w * 0.1, my + 0.15 * H,
+                           skia.Paint(AntiAlias=True, Color=0x66000000, StrokeWidth=max(1.0, H * 0.008)))
+            c.restore()
+            c.drawPath(p, skia.Paint(AntiAlias=True, Color=INK, Style=skia.Paint.kStroke_Style, StrokeWidth=max(1.6, H * 0.024)))
+            return
         shape = face.get("mouth", "X")
         w, h, round_ = self.MOUTHS.get(shape, self.MOUTHS["X"])
         smile = face.get("smile", 0.0)  # -1 frown .. 1 smile
@@ -477,6 +544,14 @@ class Character:
         if st == "bun":
             fill_part(c, P([(-0.35, -0.6), (-0.3, -0.85), (0.0, -0.92), (0.12, -0.72), (-0.05, -0.6)]),
                       self.hair, light, H, facing=facing)
+        if st not in ("cap", "bald"):
+            hp = P(pts)
+            c.save(); c.clipPath(hp, doAntiAlias=True)
+            band = skia.Path(); band.moveTo(-0.6 * H, -0.42 * H); band.quadTo(0.0, -0.66 * H, 0.6 * H, -0.5 * H)
+            c.drawPath(band, skia.Paint(AntiAlias=True, Color=shade(color, 1.45), Style=skia.Paint.kStroke_Style,
+                                        StrokeWidth=H * 0.05, StrokeCap=skia.Paint.kRound_Cap,
+                                        MaskFilter=skia.MaskFilter.MakeBlur(skia.kNormal_BlurStyle, H * 0.015)))
+            c.restore()
         # a couple of strand lines for hand-drawn texture
         if st not in ("buzz", "cap"):
             ink = skia.Paint(AntiAlias=True, Color=shade(self.hair, 0.55), Style=skia.Paint.kStroke_Style,
