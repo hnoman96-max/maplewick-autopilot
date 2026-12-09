@@ -180,9 +180,9 @@ def captions(c, tl, t, emph, style):
     global FONT
     if FONT is None:
         FONT = skia.Typeface.MakeFromFile("/usr/share/fonts/opentype/inter/Inter-ExtraBold.otf") or skia.Typeface("Inter")
-    for ln in tl["lines"]:
-        if not ln["words"] or not (ln["words"][0][1] - 0.05 <= t <= ln["words"][-1][2] + 0.35):
-            continue
+    # only one line on screen: the latest captioned line that has started (a lingering line yields to the next)
+    active = [ln for ln in tl["lines"] if ln["words"] and ln["words"][0][1] - 0.05 <= t <= ln["words"][-1][2] + 0.35]
+    for ln in active[-1:]:
         ws = ln["words"]
         # chunk into groups of <= 3 words / 18 chars; show the group containing t
         groups, g = [], []

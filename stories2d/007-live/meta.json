@@ -1,0 +1,31 @@
+{
+ "slug": "007-live",
+ "title": "My Stream Crashed. Chat Kept Watching. \ud83d\ude28 #shorts",
+ "description": "Chat kept asking who was behind me. My stream had crashed ten minutes earlier. So what were they watching?\n\nAn original animated horror story by Maplewick Stories. This story is fiction.\n\n#horrorstory #animatedhorror #livestream #scarystories #shorts",
+ "tags": [
+  "horror story",
+  "animated horror",
+  "livestream horror",
+  "streamer",
+  "stalker",
+  "scary story",
+  "horror shorts",
+  "creepy",
+  "fiction"
+ ],
+ "category": "disturbing encounter",
+ "premise": "Streamer's chat says someone is behind her after her stream crashed; they are watching a stream filmed from her closet.",
+ "hook": "I was streaming alone when chat started spamming: 'Who's behind you?'",
+ "twist": "A live stream of her, filmed from inside her closet.",
+ "ending": "On that stream, the closet door behind her slides open.",
+ "cover": {
+  "line": 7,
+  "off": 1.0,
+  "text": [
+   "FILMED FROM",
+   "INSIDE MY",
+   "CLOSET"
+  ],
+  "red": 2
+ }
+}

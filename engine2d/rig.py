@@ -13,6 +13,8 @@ INK = 0xFF0E0B10
 
 def col(hexstr, a=255):
     h = hexstr.lstrip("#")
+    if len(h) == 3:
+        h = "".join(ch * 2 for ch in h)
     return skia.Color(int(h[0:2], 16), int(h[2:4], 16), int(h[4:6], 16), a)
 
 

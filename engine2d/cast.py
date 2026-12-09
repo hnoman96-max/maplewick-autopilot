@@ -20,6 +20,16 @@ DESIGNS = {
             "bottom": "#141c2e", "build": 1.1, "eyes": "#3a4a5a"},
     "cop2": {"skin": "#8a5a40", "hair": "#120e0c", "hair_style": "cap", "cap": "#141c2e", "top": "#1c2840", "top_style": "uniform",
              "bottom": "#141c2e", "female": True, "eyes": "#2a1a10"},
+    "kai": {"skin": "#d9a07a", "hair": "#1e1612", "hair_style": "cap", "cap": "#b02a2a", "top": "#a8352c", "top_style": "jacket",
+            "bottom": "#2a2e38", "build": 1.0, "eyes": "#3a2a1a"},
+    "vale": {"skin": "#e6c3a8", "hair": "#cfcac4", "hair_style": "bun", "top": "#6a5a7a", "top_style": "jacket",
+             "bottom": "#4a3a40", "female": True, "build": 0.92, "height": 7.0, "eyes": "#4a4a5a", "lips": "#a0706a"},
+    "walt": {"skin": "#e2bca2", "hair": "#d8d4ce", "hair_style": "buzz", "top": "#6a5040", "top_style": "jacket",
+             "bottom": "#4a4038", "build": 1.0, "height": 7.1, "eyes": "#4a5060"},
+    "mia": {"skin": "#f0c8a8", "hair": "#c8752e", "hair_style": "long", "top": "#2c2c34", "top_style": "hoodie",
+            "bottom": "#1e2230", "female": True, "eyes": "#4a6a3a", "lips": "#b05a60"},
+    "ella": {"skin": "#8a5a40", "hair": "#120e0c", "hair_style": "long", "top": "#5a6a8a", "top_style": "hoodie",
+             "bottom": "#2a2e3a", "female": True, "eyes": "#2a1a10", "lips": "#7a3a3a"},
     # the pale man: almost human, one detail wrong (too tall, too thin, never blinks)
     "pale": {"skin": "#c9c4bb", "hair": "#141414", "hair_style": "short", "top": "#1b1d21", "top_style": "coat",
              "bottom": "#151619", "build": 0.86, "height": 8.3, "eyes": "#111111"},
@@ -30,6 +40,10 @@ VOICES = {  # ElevenLabs premade voices (licensed for commercial use on paid pla
     "nora": "EXAVITQu4vr4xnSDxMaL",   # Sarah
     "jess": "cgSgspJ2msm6clMCkdW9",   # Jessica: young American female
     "marcus": "nPczCjzI2devNBz1zQrb", # Brian: deep, calm American male
+    "kai": "iP95p4xoKVk53GoZ742B",    # Chris: down-to-earth American male
+    "vale": "pFZP5JQG7iQjIQuC4Bku",   # Lily: velvety older-sounding female (dialogue only)
+    "mia": "FGY2WhTYpPnrIDTdsKH5",    # Laura: young American female
+    "ella": "XrExE9yKIg1WjnnlVkGX",   # Matilda: American female
 }
 
 
