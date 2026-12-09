@@ -395,8 +395,23 @@ def audio_stage(story, work):
     with wave.open(raw, "wb") as wf:
         wf.setnchannels(1); wf.setsampwidth(2); wf.setframerate(SR)
         wf.writeframes((np.clip(mix / max(1.0, np.abs(mix).max()), -1, 1) * 32767).astype(np.int16).tobytes())
+    out = os.path.join(work, "mix.wav")
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", raw, "-af", "loudnorm=I=-14:TP=-1.5:LRA=11",
-                    "-ar", "48000", "-ac", "2", os.path.join(work, "mix.wav")], check=True)
+                    "-ar", "48000", "-ac", "2", out], check=True)
+    # second pass: measure, then correct the integrated loudness to -14 LUFS (peak-safe)
+    st = subprocess.run(["ffmpeg", "-hide_banner", "-i", out, "-af", "ebur128=peak=true", "-f", "null", "-"],
+                        capture_output=True, text=True).stderr
+    li = re.findall(r"I:\s+(-?[\d.]+) LUFS", st)
+    pk = re.findall(r"Peak:\s+(-?[\d.]+) dBFS", st)
+    if li:
+        gain = -14.0 - float(li[-1])
+        if pk:
+            gain = min(gain, -1.5 - float(pk[-1]))
+        if abs(gain) > 0.2:
+            tmp = out + ".tmp.wav"
+            os.replace(out, tmp)
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", tmp, "-af", f"volume={gain:.2f}dB", out], check=True)
+            os.remove(tmp)
     print("audio: mixed", f"{total:.1f}s")
 
 
