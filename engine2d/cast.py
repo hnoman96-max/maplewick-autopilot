@@ -30,6 +30,14 @@ DESIGNS = {
             "bottom": "#1e2230", "female": True, "eyes": "#4a6a3a", "lips": "#b05a60"},
     "ella": {"skin": "#8a5a40", "hair": "#120e0c", "hair_style": "long", "top": "#5a6a8a", "top_style": "hoodie",
              "bottom": "#2a2e3a", "female": True, "eyes": "#2a1a10", "lips": "#7a3a3a"},
+    "ava": {"skin": "#f2cdb0", "hair": "#d8b060", "hair_style": "ponytail", "top": "#4a7a6a", "top_style": "hoodie",
+            "bottom": "#2a2e3a", "female": True, "eyes": "#3a5a7a", "lips": "#b06a6a"},
+    "leo": {"skin": "#e8c0a0", "hair": "#5a3a22", "hair_style": "messy", "top": "#c8a040", "top_style": "hoodie",
+            "bottom": "#3a4a6a", "build": 0.82, "height": 5.3, "eyes": "#3a2a1a"},
+    "mom": {"skin": "#d8c8bc", "hair": "#3a2a20", "hair_style": "long", "top": "#8a5a6a", "top_style": "jacket",
+            "bottom": "#2c2a30", "female": True, "eyes": "#1a1a1a", "lips": "#8a5a5a"},
+    "dad": {"skin": "#d4c4b8", "hair": "#2a2420", "hair_style": "short", "top": "#3a4a5a", "top_style": "jacket",
+            "bottom": "#24262c", "build": 1.06, "eyes": "#1a1a1a"},
     # the pale man: almost human, one detail wrong (too tall, too thin, never blinks)
     "pale": {"skin": "#c9c4bb", "hair": "#141414", "hair_style": "short", "top": "#1b1d21", "top_style": "coat",
              "bottom": "#151619", "build": 0.86, "height": 8.3, "eyes": "#111111"},
@@ -44,6 +52,8 @@ VOICES = {  # ElevenLabs premade voices (licensed for commercial use on paid pla
     "vale": "pFZP5JQG7iQjIQuC4Bku",   # Lily: velvety older-sounding female (dialogue only)
     "mia": "FGY2WhTYpPnrIDTdsKH5",    # Laura: young American female
     "ella": "XrExE9yKIg1WjnnlVkGX",   # Matilda: American female
+    "ava": "cgSgspJ2msm6clMCkdW9",    # Jessica: young American female
+    "mom": "EXAVITQu4vr4xnSDxMaL",    # Sarah (sweet, slightly wrong delivery via tags)
 }
 
 

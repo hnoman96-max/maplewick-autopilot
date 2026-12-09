@@ -131,11 +131,11 @@ def clip_list(c, r, t, rows, highlight=None, reveal=1.0):
         y += 132 * sc
 
 
-def messages(c, r, t, msgs, typing=False):
+def messages(c, r, t, msgs, typing=False, title="Sis"):
     """iMessage-style thread. msgs = [(from_me, text, appear_t)]"""
     c.drawRect(r, P(0xFF000000))
     sc = r.width() / 576
-    text(c, "Sis", r.centerX(), r.top() + 120 * sc, UI(32 * sc, True), center=True)
+    text(c, title, r.centerX(), r.top() + 120 * sc, UI(32 * sc, True), center=True)
     y = r.top() + 190 * sc
     f = UI(28 * sc)
     for me, msg, at in msgs:
