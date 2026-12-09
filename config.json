@@ -1,29 +1,30 @@
 {
   "channel": "Maplewick Stories",
-  "max_per_day": 2,
+  "max_per_day": 1,
   "privacy": "public",
-  "made_for_kids": true,
+  "made_for_kids": false,
   "category_id": "24",
   "slots_utc": [
-    19,
     23
   ],
   "tracker": "https://claude.ai/artifact/AFJSukuDE6beaJWFPGdz7s",
-  "pipeline": "3d",
+  "pipeline": "2d-horror",
   "ramp": {
     "start": "2026-12-02",
     "days": 14,
     "per_day": 2
   },
   "research": {
-    "competitors": [],
+    "competitors": [
+      "MJV Animations"
+    ],
     "trend_seeds": [
-      "animated story shorts",
-      "3d animation story"
+      "animated horror stories",
+      "scary animated story shorts"
     ],
     "suggest_seeds": [
-      "in this town",
-      "animated story"
+      "horror story animated",
+      "night shift horror story"
     ],
     "region": "US"
   },
