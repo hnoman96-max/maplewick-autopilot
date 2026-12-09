@@ -54,7 +54,7 @@ def next_slot(now=None):
         if taken.get(day.isoformat(), 0) >= limit:
             continue
         used = sorted(p.get("publish_at", "") for p in posts() if (p.get("publish_at") or "")[:10] == day.isoformat())
-        for h in CONFIG.get("slots_utc", [19, 23])[:limit]:
+        for h in sorted(CONFIG.get("slots_utc", [19, 23]))[:limit]:
             t = dt.datetime(day.year, day.month, day.day, h, 0, tzinfo=dt.timezone.utc)
             iso = t.strftime("%Y-%m-%dT%H:%M:%SZ")
             if t > now + dt.timedelta(minutes=20) and iso not in used:
