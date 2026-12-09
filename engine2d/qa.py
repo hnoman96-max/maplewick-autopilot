@@ -76,7 +76,9 @@ def main(slug):
     # subtitles: Whisper transcript vs script
     from faster_whisper import WhisperModel
     model = WhisperModel("base.en", device="cpu", compute_type="int8")
-    segs, _ = model.transcribe(mp4, word_timestamps=True, vad_filter=True)
+    pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", mp4, "-f", "f32le", "-ac", "1", "-ar", "16000", "-"],
+                         capture_output=True, check=True).stdout
+    segs, _ = model.transcribe(np.frombuffer(pcm, np.float32), word_timestamps=True, vad_filter=True)
     heard = " ".join(s.text for s in segs)
     script = " ".join(ln["text"] for ln in story.LINES)
     sm = difflib.SequenceMatcher(None, norm(script), norm(heard))

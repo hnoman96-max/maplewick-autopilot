@@ -46,6 +46,11 @@ maya = cast.get("maya")
 juno = cast.juno()
 blink = Blinker(3)
 blink_scared = Blinker(5, scared=True)
+_jb = Blinker(17)
+
+
+def jblink(t):
+    return _jb(t)
 MOON = Light(0.75, -0.45, rim=col("#9db8ff"), rim_k=0.55, shadow=0.55)
 WARM = Light(-0.7, -0.4, rim=col("#ffc890"), rim_k=0.35, shadow=0.6)
 
@@ -81,10 +86,13 @@ def night_hall(c, t, cam, door=0.04, ir=False, juno_pose=None, juno_x=520, maya_
 
 def s_open(c, t, T, ctx):
     # first frame: dog rigid, staring at a door left open a sliver of black
-    z = 1.22 + 0.16 * ease(t / T)
-    cam = Cam(780, 1480, z, shake=2, seed=1)
-    pose = {"sit": 1, "head_ang": -6 + 1.5 * math.sin(t * 0.8), "ear": 0.15, "tail_ang": -20}
-    night_hall(c, t, cam, door=0.12, juno_pose=pose, juno_x=560)
+    z = 1.5 + 0.2 * ease(t / T)
+    cam = Cam(790, 1430, z, shake=2, seed=1)
+    drift = 0.1 + 0.07 * ease(t / 2.2) - 0.03 * ease((t - 2.6) / 1.0)
+    flick = ease((t - 1.6) / 0.25) - ease((t - 2.2) / 0.3)
+    pose = {"sit": 1, "head_ang": -6 + 1.5 * math.sin(t * 0.8) - 6 * flick, "ear": 0.15 + 0.5 * flick,
+            "tail_ang": -20 - 25 * flick, "blink": jblink(t), "breath_rate": 0.9}
+    night_hall(c, t, cam, door=drift, juno_pose=pose, juno_x=560)
 
 
 def s_dog_close(c, t, T, ctx):
@@ -95,15 +103,24 @@ def s_dog_close(c, t, T, ctx):
     hallway(c, {"door": 0.12})
     c.drawOval(skia.Rect(330, 1660, 440, 1700), skia.Paint(AntiAlias=True, Color=0xFF8A2E2E))
     c.drawOval(skia.Rect(340, 1655, 430, 1675), skia.Paint(AntiAlias=True, Color=0xFF6A4A2A))
-    juno.draw(c, 470, 1700, 66, {"sit": 1, "head_ang": -6, "ear": 0.1 + 0.1 * math.sin(t * 3), "tail_ang": -20},
-              light=MOON, t=t)
+    look = ease((t - (T - 1.0)) / 0.25)
+    juno.draw(c, 470, 1700, 66, {"sit": 1, "head_ang": -6 + 8 * math.sin(t * 1.3) * (1 - look) + 10 * look,
+                                 "ear": 0.1 + 0.25 * abs(math.sin(t * 2.2)), "tail_ang": -20 + 6 * math.sin(t * 0.7),
+                                 "mouth": 0.25 * max(0.0, math.sin(t * 4.0)) * (t < 1.5), "blink": jblink(t + 1),
+                                 "breath_rate": 1.1, "whale_eye": look > 0.5}, light=MOON, t=t)
     Lighting(col("#25304a")).point(880, 760, 900, col("#6f86c0"), 0.9).point(600, 1500, 400, col("#4a5a80"), 0.7).apply(c, cam, t)
     c.restore()
 
 
 def s_door_slit(c, t, T, ctx):
     cam = Cam(900, 1050, 2.0 + 0.45 * ease(t / T), seed=3)
-    night_hall(c, t, cam, door=0.12)
+    night_hall(c, t, cam, door=0.12 + 0.05 * ease(t / T))
+    shift = ease((t - 0.5) / (T - 0.5))
+    c.save(); cam.apply(c, t)
+    c.drawOval(skia.Rect(950, 820 - 40 * shift, 990, 900 - 40 * shift),
+               skia.Paint(AntiAlias=True, Color=skia.Color(170, 170, 180, int(55 * shift)),
+                          MaskFilter=skia.MaskFilter.MakeBlur(skia.kNormal_BlurStyle, 10)))
+    c.restore()
     # breath of cold air: dust drifting out of the gap
     dust(c, t, n=30, rect=(560, 300, 1080, 1700), alpha=45)
 
@@ -149,12 +166,13 @@ def s_rec_open(c, t, T, ctx):
 def s_rec_lean(c, t, T, ctx):
     # Juno stands, walks to the door, leans into it until it closes
     stand = ease(t / 0.6)
-    walk_u = ease((t - 0.6) / 1.2)
-    lean = ease((t - 1.8) / 1.0)
-    door = 0.2 * (1 - ease((t - 2.2) / (T - 2.6)))
-    jx = 470 + 200 * walk_u
-    jp = {"sit": 1 - stand, "head_ang": -6 + 10 * lean, "ear": 0.6 * lean, "lean": -0.6 * lean,
-          "walk": (t * 1.4) % 1 if 0.6 < t < 1.8 else None, "tail_ang": -20 - 40 * lean}
+    walk_u = ease((t - 0.6) / 1.4)
+    rear = ease((t - 2.0) / 0.7)
+    door = 0.2 * (1 - ease((t - 2.6) / max(0.5, T - 3.2)))
+    jx = 470 + 360 * walk_u
+    push = 0.06 * math.sin(t * 9) * rear * (door > 0.02)
+    jp = {"sit": 1 - stand, "head_ang": -10 * rear, "ear": 0.7 * rear, "rear": rear + push,
+          "walk": (t * 1.4) % 1 if 0.6 < t < 2.0 else None, "tail_ang": -20 - 40 * rear}
     sec = 12 + int(t + 4)
     footage(_footage_scene(t, door, jp, jx), c, t, label="NIGHT MODE", stamp=f"03:40:{sec:02d}", mode="phone",
             frame=ctx.frame)
@@ -171,8 +189,10 @@ def s_realise(c, t, T, ctx):
     c.scale(z, z)
     c.translate(-W / 2, -H / 2)
     c.drawPaint(skia.Paint(Color=col("#10141f")))
-    face = {"brow": "fear", "wide": 0.6 + 0.4 * ease(t / 1.5), "gaze": (0.5, 0.7), "blink": blink_scared(t),
-            "gasp": 0.5 * ease((t - 1.0) / 0.5), "tired": 1}
+    turn = ease((t - 1.6) / 0.8)
+    face = {"brow": "fear", "wide": 0.6 + 0.4 * ease(t / 1.5), "gaze": (0.5 - 1.4 * turn, 0.7 - 0.7 * turn),
+            "blink": blink_scared(t), "gasp": 0.5 * ease((t - 1.0) / 0.5), "tired": 1, "turn": -0.5 * turn}
+    c.translate(3 * math.sin(t * 23), 2 * math.sin(t * 19))
     maya.draw(c, 520 - j["head"][0], 1150 - j["head"][1] + cam_y, Hc, pose=breathe(t, scared=1), face=face,
               light=Light(0.2, 0.9, rim=col("#bcd6ff"), rim_k=0.6, shadow=0.45), props={"phone": "lit"})
     Lighting(col("#1c2236")).point(560, 1500, 800, col("#a8c4ff"), 1.0).apply(c)
@@ -186,9 +206,12 @@ def s_bedroom(c, t, T, ctx):
     bedroom(c, {"lamp": 0.0, "hall_light": 0.3})
     maya.draw(c, 300, 1560, 110, pose=merge(breathe(t), {"near_hip": -85, "far_hip": -85, "near_knee": -85,
                                                           "far_knee": -85, "bob": 1.75, "lean": -4}),
-              face={"brow": "worry", "gaze": (0.9, 0.2), "blink": blink(t + 7), "tired": 1}, light=MOON)
+              face={"brow": "worry", "gaze": (0.9 + 0.1 * math.sin(t), 0.2 - 0.3 * ease((t - 1.2) / 0.5)),
+                    "blink": blink(t + 7), "tired": 1, "turn": 0.3 * ease((t - 1.2) / 0.6)}, light=MOON)
     bed(c, 180, 1560)
-    juno.draw(c, 720, 1760, 60, {"sit": 1, "head_ang": -8, "ear": 0.2}, light=MOON, t=t)
+    up = ease((t - 1.6) / 0.4)
+    juno.draw(c, 720, 1760, 60, {"sit": 1, "head_ang": -8 - 10 * up, "ear": 0.2 - 0.2 * up + 0.8 * up * (t > T - 0.6),
+                                 "blink": jblink(t + 2), "breath_rate": 0.8}, light=MOON, t=t)
     Lighting(col("#2c3652")).point(270, 640, 650, col("#8fa8e0"), 0.85).rect(skia.Rect(760, 1430, 1050, 1460),
                                                                                col("#b0c0e0"), 0.8, 30).apply(c, cam, t)
     c.restore()
@@ -209,7 +232,7 @@ def s_whine(c, t, T, ctx):
 def s_gap(c, t, T, ctx):
     # the light under the door: two shadows step into it
     cam = Cam(905, 1440, 3.6 + 0.3 * ease(t / T), seed=8)
-    feet = ease((t - 0.6) / 0.5)
+    feet = ease((t - 0.6) / 0.5) * (0.85 + 0.15 * math.sin(t * 2.3))
     c.save()
     cam.apply(c, t)
     bedroom(c, {"lamp": 0.0, "hall_light": 0.7, "feet_under_door": feet})
@@ -221,7 +244,9 @@ def s_end(c, t, T, ctx):
     Hc = 560
     j = maya.skeleton({}, Hc)
     c.drawPaint(skia.Paint(Color=col("#0c0f18")))
-    face = {"brow": "fear", "wide": 1, "gaze": (1.0, 0.0), "blink": 0.0, "gasp": 0.3, "tired": 1}
+    turn = ease((t - 0.9) / 1.4)
+    face = {"brow": "fear", "wide": 1, "gaze": (1.0 - 0.2 * turn, 0.0), "blink": blink_scared(t) if t < 1.2 else 0.0,
+            "gasp": 0.3 + 0.4 * ease((t - 2.4) / 0.3), "tired": 1, "turn": 0.25 * turn}
     z = 1.0 + 0.12 * ease(t / T)
     c.save()
     c.translate(W / 2, H / 2); c.scale(z, z); c.translate(-W / 2, -H / 2)

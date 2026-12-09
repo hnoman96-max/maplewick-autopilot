@@ -309,11 +309,14 @@ class Dog:
         light = light or Light()
         sit = pose.get("sit", 0.0)
         lean = pose.get("lean", 0.0)
+        rear = pose.get("rear", 0.0)  # 0..1: stands on hind legs, front paws up (pushing a door)
+        breath = 1.0 + 0.025 * math.sin(t * 2 * math.pi * pose.get("breath_rate", 0.6))
         c.save()
         c.translate(x, y)
         if facing < 0:
             c.scale(-1, 1)
-        c.rotate(-lean * 8 - sit * 14)
+        c.rotate(-lean * 8 - sit * 14 - rear * 48)
+        c.scale(1.0, breath)
         L = S
         chest = (0.55 * L, -1.62 * L)
         hips = (-1.35 * L, -1.55 * L + 0.75 * L * sit)
@@ -382,6 +385,9 @@ class Dog:
             c.drawLine(0.55 * L, 0.18 * L, 0.98 * L, 0.16 * L + 0.08 * L * mo, ink(max(2, L * 0.04)))
         # eye: glint; whites show when scared
         c.drawOval(skia.Rect(0.22 * L, -0.24 * L, 0.38 * L, -0.08 * L), skia.Paint(AntiAlias=True, Color=0xFF0B0908))
+        if pose.get("blink", 0) > 0.5:
+            c.drawOval(skia.Rect(0.2 * L, -0.26 * L, 0.4 * L, -0.06 * L), skia.Paint(AntiAlias=True, Color=shade(self.coat, 0.85)))
+            c.drawLine(0.2 * L, -0.15 * L, 0.4 * L, -0.14 * L, ink(max(1.5, L * 0.03)))
         if pose.get("whale_eye"):
             c.drawOval(skia.Rect(0.18 * L, -0.24 * L, 0.26 * L, -0.1 * L), skia.Paint(AntiAlias=True, Color=0xFFE8E0D0))
         c.drawCircle(0.33 * L, -0.2 * L, 0.03 * L, skia.Paint(AntiAlias=True, Color=0xDDFFFFFF))
