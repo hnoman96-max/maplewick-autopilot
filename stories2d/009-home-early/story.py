@@ -90,12 +90,12 @@ def under_bed(c, t, feet=0.0, stop=False, leo_face=None, ava_face=None, leo_fing
     # legs entering (cropped by the bed edge above): two people walking in step, then stopping
     for k, (who, x0) in enumerate(((mom, 640), (dad, 760))):
         u = feet
-        x = x0 + 230 * u + 60 * k
+        x = x0 + 150 * u + 70 * k
         pose = walk(t * 0.6 + k * 0.5, 0.6) if (not stop and 0 < u < 1) else {}
         if k == 0 and crouch:  # her knees slowly bend: she is getting down to look
             pose = {"near_hip": -60 * crouch, "far_hip": -55 * crouch, "near_knee": -110 * crouch, "far_knee": -105 * crouch,
                     "bob": 0.9 * crouch, "lean": 25 * crouch}
-        who.draw(c, x, 1120 + 160 * u, 150 + 90 * u, pose=pose, face={}, light=Light(0.6, -0.4, rim=col("#ffe8b8"), rim_k=0.8, shadow=0.5), facing=-1)
+        who.draw(c, x, 1150 + 110 * u, 150 + 70 * u, pose=pose, face={}, light=Light(0.6, -0.4, rim=col("#ffe8b8"), rim_k=0.9, shadow=0.6), facing=-1)
     # bed underside (top of frame) occludes everything above the shins
     c.drawRect(skia.Rect(0, 0, W, 900), skia.Paint(Color=col("#0c0b10")))
     for x in range(-40, W, 150):
@@ -112,14 +112,14 @@ def under_bed(c, t, feet=0.0, stop=False, leo_face=None, ava_face=None, leo_fing
             c.drawRoundRect(skia.Rect(fx, hy, fx + 22, hy + 90 + 14 * (k_ % 2)), 11, 11, skia.Paint(AntiAlias=True, Color=skia.Color(216, 204, 196, a)))
             c.drawRoundRect(skia.Rect(fx, hy, fx + 22, hy + 90 + 14 * (k_ % 2)), 11, 11, skia.Paint(AntiAlias=True, Color=skia.Color(14, 11, 16, a), Style=skia.Paint.kStroke_Style, StrokeWidth=3))
     # the two of them, lying on their fronts, faces toward camera, in the dark foreground
-    for who, x, face in ((ava, 380, ava_face or {"brow": "fear", "wide": 1, "gaze": (0.3, -0.5), "blink": blink_scared(t)}),
-                         (leo, 760, leo_face or {"brow": "worry", "gaze": (-0.6, -0.2), "blink": blink(t)})):
-        Hc = 300 if who is ava else 260
+    for who, x, face in ((ava, 330, ava_face or {"brow": "fear", "wide": 1, "gaze": (0.3, -0.5), "blink": blink_scared(t)}),
+                         (leo, 620, leo_face or {"brow": "worry", "gaze": (-0.6, -0.2), "blink": blink(t)})):
+        Hc = 210 if who is ava else 185
         j = who.skeleton({}, Hc)
         c.save()
-        c.clipRect(skia.Rect(0, 912, W, H))
+        c.clipRect(skia.Rect(0, 1240, W, H))
         pose = {"near_shoulder": -88 * leo_finger, "near_elbow": -150 * leo_finger, "near_grip": 0.7} if who is leo else {}
-        who.draw(c, x - j["head"][0], 1250 - j["head"][1], Hc, pose=pose, face=face, light=Light(0.0, -1.0, rim=col("#e8d8b0"), rim_k=0.5),
+        who.draw(c, x - j["head"][0], 1420 - j["head"][1], Hc, pose=pose, face=face, light=Light(0.0, -1.0, rim=col("#e8d8b0"), rim_k=0.5),
                  facing=1 if who is ava else -1)
         c.restore()
     Lighting(col("#3a3c4c")).point(690, 900, 900, col("#ffe8b8"), 1.3).point(560, 1250, 600, col("#c8c0b0"), 0.7).apply(c, None, t, glow=True)

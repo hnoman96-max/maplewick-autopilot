@@ -14,7 +14,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "..", "engine2d
 import skia  # noqa: E402
 
 import cast  # noqa: E402
-from anim import Blinker, breathe, ease, merge  # noqa: E402
+from anim import Blinker, breathe, ease, merge, walk  # noqa: E402
 from fx import Cam, Lighting, W, H  # noqa: E402
 from rig import Light, col  # noqa: E402
 from scenes2 import bed2, bedroom2, phone_frame  # noqa: E402
@@ -114,8 +114,26 @@ def s_history(c, t, T, ctx):
 
 
 def s_quotes(c, t, T, ctx):
-    k = min(3, int(t / (T / 3.2)))
-    log_shot(c, t, ROWS[1:], hl=[[2], [1], [0], [0, 1, 2]][k], z=1.25 + 0.15 * ease(t / T))
+    # the hallway camera at 2 a.m.: a pale woman walks slowly toward the bedroom door, then the feed dies
+    from sets import hallway
+    from fx import footage
+    off = t > T * 0.72
+    if off:
+        c.drawPaint(skia.Paint(Color=col("#000000")))
+        f = skia.Font(skia.Typeface("DejaVu Sans Mono", skia.FontStyle.Bold()), 64)
+        c.drawString("CAMERA OFF", 540 - f.measureText("CAMERA OFF") / 2, 960, f, skia.Paint(AntiAlias=True, Color=0xFFE8E8E8))
+        return
+    sub = skia.Surface(W, H)
+    g = sub.getCanvas()
+    hallway(g, {"door": 0.0})
+    u = t / (T * 0.72)
+    woman = cast.get("mom")
+    woman.draw(g, 980 - 620 * u, 1720, 112, pose=walk(t, 0.5), face={"brow": "blank", "blink": 0.0, "gaze": (-1, 0)},
+               light=Light(0.0, -1.0, rim=col("#e8f0ff"), rim_k=0.5), facing=-1)
+    Lighting(col("#6a7080")).point(540, 800, 900, col("#e8eef8"), 0.9).apply(g, None, t, glow=False)
+    footage(sub.makeImageSnapshot(), c, t, label="HALLWAY CAM", stamp=f"12/09  01:58:{10 + int(t):02d}", frame=ctx.frame)
+    if T * 0.62 < t < T * 0.72:  # glitch before it cuts out
+        c.drawRect(skia.Rect(0, H * ((t * 37) % 1), W, H * ((t * 37) % 1) + 120), skia.Paint(Color=0x66FFFFFF))
 
 
 def s_first(c, t, T, ctx):

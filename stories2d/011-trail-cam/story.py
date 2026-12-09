@@ -109,9 +109,9 @@ def s_hike(c, t, T, ctx):
         x = x0 - 760 * u
         j = who.draw(c, x, 1720, 112, pose=walk(t + off, 1.2), face={"brow": "fear", "gaze": (1, 0), "blink": blink(t + off)},
                      light=Light(0.6, -0.6, rim=col("#e8eef8"), rim_k=0.5), facing=-1)
-    lit = Lighting(col("#34404e"))
+    lit = Lighting(col("#3c4858"))
     for x0, off in ((900, 0.0), (700, 0.3)):
-        lit.cone(x0 - 760 * u - 40, 900, 180, 22, 700, col("#f0f4ff"), 1.2)
+        lit.cone(x0 - 760 * u - 30, 840, 175, 18, 900, col("#f8fbff"), 2.0)
     lit.apply(c, cam, t)
     c.restore()
 
@@ -132,8 +132,24 @@ def tent_scene(c, t, cam):
 
 
 def s_buzz(c, t, T, ctx):
-    # inside the new tent: the phone lights up between them
-    tent_scene(c, t, Cam(540, 1150, 1.2 + 0.1 * ease(t / T), seed=5))
+    # inside the new tent: the phone buzzes, she lifts her head and looks around; he sleeps on, breathing
+    c.save()
+    cam = Cam(540, 1250, 1.25 + 0.1 * ease(t / T), seed=5)
+    cam.apply(c, t)
+    tent_inside(c, t, {"cam": 0.0})
+    lift = ease((t - 0.3) / 0.5)
+    look = math.sin(max(0.0, t - 1.0) * 2.2) * ease((t - 1.0) / 0.4)
+    Hc = 230
+    j = jess.skeleton({}, Hc)
+    jess.draw(c, 360 - j["head"][0], 1460 - 60 * lift - j["head"][1], Hc, pose=merge(breathe(t, scared=1), {"head": -8 * lift}),
+              face={"brow": "fear", "wide": 0.6, "gaze": (look, 0.6 - 0.8 * lift), "blink": blink_scared(t), "turn": -0.3 * look},
+              light=Light(0.0, 1.0, rim=col("#bcd6ff"), rim_k=0.6), props={"phone": "lit"})
+    j2 = friend.skeleton({}, Hc)
+    friend.draw(c, 760 + j2["head"][0], 1460 - j2["head"][1] + 4 * math.sin(t * 1.6), Hc, pose=breathe(t, rate=0.2),
+                face={"blink": 1.0, "mouth": "B" if math.sin(t * 1.6) > 0.6 else "X"}, light=Light(0.0, 1.0, rim=col("#bcd6ff"), rim_k=0.6), facing=-1)
+    c.drawRect(skia.Rect(0, 1560, W, H), skia.Paint(Color=col("#3a5070")))
+    Lighting(col("#22304a")).point(470, 1400, 700, col("#bcd6ff"), 1.2).apply(c, cam, t)
+    c.restore()
 
 
 def s_new_tent(c, t, T, ctx):
@@ -151,7 +167,21 @@ def s_new_tent(c, t, T, ctx):
 
 
 def s_pole(c, t, T, ctx):
-    # she slowly looks up: the pole, the strapped camera, the red light blinking
+    # her face: eyes drifting up toward the pole; then the strapped camera, red light blinking
+    if t < T * 0.38:
+        Hc = 470
+        j = jess.skeleton({}, Hc)
+        c.drawPaint(skia.Paint(Color=col("#0e1420")))
+        up = ease(t / (T * 0.3))
+        c.save(); c.translate(W / 2, H / 2); z = 1.0 + 0.08 * ease(t / (T * 0.38)); c.scale(z, z); c.translate(-W / 2, -H / 2)
+        jess.draw(c, 560 - j["head"][0], 1150 - j["head"][1], Hc, pose={"head": -10 * up, "neck": -6 * up},
+                  face={"brow": "fear", "wide": 0.5 + 0.5 * up, "gaze": (0.1, 0.5 - 1.5 * up), "blink": 0.0},
+                  light=Light(0.0, 1.0, rim=col("#ff4040"), rim_k=0.5 * up, shadow=0.45))
+        Lighting(col("#1e2a3c")).point(560, 1500, 900, col("#bcd6ff"), 1.0).point(560, 400, 500, col("#ff3030"), 0.6 * up).apply(c)
+        c.restore()
+        return
+    t = t - T * 0.38
+    T = T * 0.62
     up = ease(t / (T * 0.5))
     z = 1.0 + 1.3 * ease((t - T * 0.45) / (T * 0.5))
     c.save(); c.translate(W / 2, H / 2); c.scale(z, z); c.translate(-W / 2, -H / 2 - (380 * ease((t - T * 0.45) / (T * 0.5))))
