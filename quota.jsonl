@@ -2,3 +2,12 @@
 {"day": "2026-12-18", "units": 50, "what": "channel branding update", "ts": "2026-12-18T08:01:13+00:00"}
 {"day": "2026-12-18", "units": 1, "what": "playlists list", "ts": "2026-12-18T08:01:13+00:00"}
 {"day": "2026-12-18", "units": 50, "what": "playlist private", "ts": "2026-12-18T08:01:14+00:00"}
+{"day": "2026-12-18", "units": 1702, "what": "upload atlas-001-egypt-nile", "ts": "2026-12-18T08:04:00+00:00"}
+{"day": "2026-12-18", "units": 400, "what": "caption en atlas-001-egypt-nile", "ts": "2026-12-18T08:04:01+00:00"}
+{"day": "2026-12-18", "units": 400, "what": "caption ar atlas-001-egypt-nile", "ts": "2026-12-18T08:04:02+00:00"}
+{"day": "2026-12-18", "units": 400, "what": "caption es atlas-001-egypt-nile", "ts": "2026-12-18T08:04:02+00:00"}
+{"day": "2026-12-18", "units": 400, "what": "caption pt atlas-001-egypt-nile", "ts": "2026-12-18T08:04:03+00:00"}
+{"day": "2026-12-18", "units": -1596, "what": "correction: 4 Egypt caption calls failed 403 (scope), counted as 1 unit each", "ts": "2026-12-18T08:06:00+00:00"}
+{"day": "2026-12-18", "units": 1, "what": "caption en retry test FAILED 403", "ts": "2026-12-18T08:05:00+00:00"}
+{"day": "2026-12-18", "units": 1702, "what": "upload atlas-002-mongolia-one-city", "ts": "2026-12-18T08:04:47+00:00"}
+{"day": "2026-12-18", "units": 1, "what": "verify list", "ts": "2026-12-18T08:06:30+00:00"}

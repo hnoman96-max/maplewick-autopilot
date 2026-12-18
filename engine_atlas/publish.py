@@ -76,10 +76,19 @@ def main():
     story = load_story(os.path.join(a.story_dir, "story.py"))
     tl = json.load(open(os.path.join(ROOT, "work2d", slug, "timeline.json")))
     done = []
+    scopes = ""
+    try:
+        scopes = json.load(open(os.path.expanduser("~/.config/maplewick/yt_token.json"))).get("scope", "")
+    except Exception:
+        pass
+    if "youtube.force-ssl" not in scopes:
+        print("captions: skipped (token lacks youtube.force-ssl scope; run engine/reauth.py, then add them later "
+              "with engine_atlas/add_captions.py)")
+        langs = []
     for lang in langs:
         lines = [ln["text"] for ln in story.LINES] if lang == "en" else tr[lang]["lines"]
         code, res = i18n.upload_caption(tok, vid, lang, i18n.srt(tl, lines))
-        spend(400, f"caption {lang} {slug}")
+        spend(400 if code == 200 else 1, f"caption {lang} {slug}" + ("" if code == 200 else f" FAILED {code}"))
         done.append((lang, code))
     print("captions:", done)
 
