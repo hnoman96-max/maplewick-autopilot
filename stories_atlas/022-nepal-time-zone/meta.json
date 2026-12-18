@@ -1,0 +1,76 @@
+{
+ "slug": "atlas-022-nepal-time-zone",
+ "title": "Nepal's Clocks Are 45 Minutes Off the Hour 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Nepal runs on UTC+5:45, set by the meridian through Gauri Shankar, a Himalayan peak east of Kathmandu. That keeps its clocks close to the real sun and exactly 15 minutes ahead of India. Only a few places use a 45-minute offset.\n\nSources: Wikipedia, 'Nepal Standard Time' and 'UTC+05:45'; timeanddate.com, 'Time zone in Nepal'. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "nepal",
+  "time zones",
+  "nepal time",
+  "utc+5:45",
+  "kathmandu",
+  "gauri shankar",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "Nepal's Clocks Are 45 Minutes Off the Hour",
+ "hook": "Almost every country sets its clocks in whole hours, or at least half hours. Nepal is forty-five minutes off.",
+ "twist": "",
+ "ending": "Did you know a time zone could be set by a mountain?",
+ "cover": {
+  "line": 1,
+  "off": 1.4,
+  "text": [
+   "NEPAL'S CLOCK",
+   "IS 45 MIN OFF"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Los relojes de Nepal van 45 minutos desfasados 🗺️",
+   "description": "Nepal usa UTC+5:45, fijado por el meridiano que pasa por el monte Gauri Shankar: 15 minutos por delante de la India.\n\n#shorts"
+  },
+  "pt": {
+   "title": "Os relógios do Nepal estão 45 minutos fora da hora cheia 🗺️",
+   "description": "O Nepal usa UTC+5:45, definido pelo meridiano que passa pelo monte Gauri Shankar: 15 minutos à frente da Índia.\n\n#shorts"
+  },
+  "hi": {
+   "title": "नेपाल की घड़ियाँ 45 मिनट के फ़र्क़ पर चलती हैं 🗺️",
+   "description": "नेपाल UTC+5:45 पर चलता है, जो गौरीशंकर पर्वत से होकर जाने वाली देशांतर रेखा पर आधारित है: भारत से ठीक 15 मिनट आगे।\n\n#shorts"
+  },
+  "id": {
+   "title": "Jam di Nepal Selisih 45 Menit dari Jam Bulat 🗺️",
+   "description": "Nepal memakai UTC+5:45, berdasarkan meridian yang melewati gunung Gauri Shankar: tepat 15 menit lebih cepat dari India.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Au Népal, l'heure est décalée de 45 minutes 🗺️",
+   "description": "Le Népal vit à UTC+5:45, fixé par le méridien du Gauri Shankar : 15 minutes d'avance sur l'Inde.\n\n#shorts"
+  },
+  "de": {
+   "title": "Nepals Uhren gehen 45 Minuten neben der vollen Stunde 🗺️",
+   "description": "Nepal nutzt UTC+5:45, festgelegt nach dem Meridian des Gauri Shankar: 15 Minuten vor Indien.\n\n#shorts"
+  },
+  "ar": {
+   "title": "ساعات نيبال منحرفة بـ45 دقيقة 🗺️",
+   "description": "تعتمد نيبال توقيت UTC+5:45 المحدد بخط الطول المار بجبل غوري شانكار، متقدمة 15 دقيقة على الهند.\n\n#shorts"
+  },
+  "ja": {
+   "title": "ネパールの時計は45分ずれている 🗺️",
+   "description": "ネパールはガウリシャンカール山を通る経線に基づくUTC+5:45を採用し、インドより15分進んでいる。\n\n#shorts"
+  }
+ }
+}

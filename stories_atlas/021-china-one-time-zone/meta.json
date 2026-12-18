@@ -1,0 +1,76 @@
+{
+ "slug": "atlas-021-china-one-time-zone",
+ "title": "China Is as Wide as the US, but Has ONE Time Zone 🗺️ #shorts",
+ "category_id": "27",
+ "description": "By the sun, China spans about five time zones, but since 1949 the whole country officially runs on Beijing time. In Xinjiang the sun can rise around 10 a.m., so many people use an unofficial local time two hours behind.\n\nSources: Wikipedia, 'Time in China' and 'Xinjiang Time'; timeanddate.com, 'China has one time zone'. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "china",
+  "time zones",
+  "beijing time",
+  "xinjiang",
+  "one time zone",
+  "geography trivia",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "China Is as Wide as the US, but Has ONE Time Zone",
+ "hook": "China is about as wide as the continental United States. But the whole country runs on a single clock.",
+ "twist": "",
+ "ending": "Would you want your whole country on one clock?",
+ "cover": {
+  "line": 1,
+  "off": 2.0,
+  "text": [
+   "5 TIME ZONES",
+   "ONE CLOCK"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "China es tan ancha como EE. UU., pero tiene UN solo huso horario 🗺️",
+   "description": "Por el sol, China abarca unos cinco husos horarios, pero desde 1949 todo el país usa la hora de Pekín. En Xinjiang el sol puede salir cerca de las 10 de la mañana.\n\n#shorts"
+  },
+  "pt": {
+   "title": "A China é tão larga quanto os EUA, mas tem UM fuso horário 🗺️",
+   "description": "Pelo sol, a China abrange uns cinco fusos, mas desde 1949 o país inteiro usa o horário de Pequim. Em Xinjiang o sol pode nascer perto das 10 da manhã.\n\n#shorts"
+  },
+  "hi": {
+   "title": "चीन अमेरिका जितना चौड़ा है, फिर भी टाइम ज़ोन एक 🗺️",
+   "description": "सूरज के हिसाब से चीन लगभग पाँच टाइम ज़ोन में फैला है, लेकिन 1949 से पूरा देश बीजिंग समय पर चलता है। शिनजियांग में सूरज सुबह 10 बजे के आसपास उगता है।\n\n#shorts"
+  },
+  "id": {
+   "title": "Tiongkok Selebar AS, tapi Hanya Punya SATU Zona Waktu 🗺️",
+   "description": "Menurut matahari, Tiongkok mencakup sekitar lima zona waktu, tetapi sejak 1949 seluruh negeri memakai waktu Beijing. Di Xinjiang matahari bisa terbit sekitar pukul 10 pagi.\n\n#shorts"
+  },
+  "fr": {
+   "title": "La Chine est aussi large que les États-Unis… avec UN seul fuseau 🗺️",
+   "description": "Selon le soleil, la Chine couvre environ cinq fuseaux, mais depuis 1949 tout le pays vit à l'heure de Pékin.\n\n#shorts"
+  },
+  "de": {
+   "title": "China ist so breit wie die USA, hat aber EINE Zeitzone 🗺️",
+   "description": "Nach dem Sonnenstand umfasst China etwa fünf Zeitzonen, doch seit 1949 gilt im ganzen Land die Pekinger Zeit.\n\n#shorts"
+  },
+  "ar": {
+   "title": "الصين بعرض الولايات المتحدة… لكن بمنطقة زمنية واحدة 🗺️",
+   "description": "وفق الشمس تمتد الصين عبر نحو خمس مناطق زمنية، لكن منذ 1949 يعتمد البلد كله توقيت بكين.\n\n#shorts"
+  },
+  "ja": {
+   "title": "アメリカ並みに広い中国、時間帯はたった一つ 🗺️",
+   "description": "太陽の動きで見ると中国は約5つの時間帯にまたがるが、1949年以降は全国で北京時間を使っている。\n\n#shorts"
+  }
+ }
+}
