@@ -1,0 +1,76 @@
+{
+ "slug": "atlas-018-kazakhstan-landlocked",
+ "title": "The Biggest Country With NO Coastline 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Kazakhstan covers 2.72 million km², bigger than France, Spain, Germany, Italy and the UK combined, yet it has no ocean coast. The Caspian Sea it borders has no outlet, and the point on land farthest from any ocean lies just across its border in China.\n\nSources: CIA World Factbook (Kazakhstan, 2,724,900 km²; Caspian Sea); Government of Kazakhstan; Guinness World Records; Wikipedia, 'Pole of inaccessibility'. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "kazakhstan",
+  "landlocked",
+  "largest landlocked country",
+  "caspian sea",
+  "steppe",
+  "central asia",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "The Biggest Country With NO Coastline",
+ "hook": "The biggest country in the world with no coastline at all is Kazakhstan.",
+ "twist": "",
+ "ending": "Could you live this far from the sea?",
+ "cover": {
+  "line": 1,
+  "off": 2.4,
+  "text": [
+   "HUGE COUNTRY",
+   "ZERO COASTLINE"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "El país más grande SIN costa 🗺️",
+   "description": "Kazajistán mide 2,72 millones de km², más que Francia, España, Alemania, Italia y Reino Unido juntos, y no tiene costa oceánica.\n\n#shorts"
+  },
+  "pt": {
+   "title": "O maior país SEM litoral 🗺️",
+   "description": "O Cazaquistão tem 2,72 milhões de km², mais que França, Espanha, Alemanha, Itália e Reino Unido juntos, e não tem costa oceânica.\n\n#shorts"
+  },
+  "hi": {
+   "title": "बिना समुद्र तट वाला सबसे बड़ा देश 🗺️",
+   "description": "कज़ाख़स्तान 27.2 लाख वर्ग किमी का है, फ़्रांस, स्पेन, जर्मनी, इटली और ब्रिटेन को मिलाकर भी बड़ा, फिर भी इसका कोई समुद्री तट नहीं है।\n\n#shorts"
+  },
+  "id": {
+   "title": "Negara Terbesar TANPA Garis Pantai 🗺️",
+   "description": "Kazakhstan seluas 2,72 juta km², lebih besar dari gabungan Prancis, Spanyol, Jerman, Italia dan Inggris, tetapi tidak punya pantai laut lepas.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Le plus grand pays SANS littoral 🗺️",
+   "description": "Le Kazakhstan couvre 2,72 millions de km², plus que la France, l'Espagne, l'Allemagne, l'Italie et le Royaume-Uni réunis, sans aucune côte océanique.\n\n#shorts"
+  },
+  "de": {
+   "title": "Das größte Land OHNE Küste 🗺️",
+   "description": "Kasachstan ist 2,72 Mio. km² groß, größer als Frankreich, Spanien, Deutschland, Italien und Großbritannien zusammen, und hat keine Meeresküste.\n\n#shorts"
+  },
+  "ar": {
+   "title": "أكبر دولة بلا ساحل 🗺️",
+   "description": "تبلغ مساحة كازاخستان 2.72 مليون كم²، أكبر من فرنسا وإسبانيا وألمانيا وإيطاليا وبريطانيا مجتمعة، ومع ذلك لا ساحل محيطيًا لها.\n\n#shorts"
+  },
+  "ja": {
+   "title": "海岸線のない最大の国 🗺️",
+   "description": "カザフスタンの面積は272万km²で、仏・西・独・伊・英を合わせたより広いが、海に面した海岸はない。\n\n#shorts"
+  }
+ }
+}
