@@ -1,0 +1,75 @@
+{
+ "slug": "atlas-001-egypt-nile",
+ "title": "Why 95% of Egypt Lives Next to One River 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Over 112 million people live in Egypt, and about 95% of them live within 20 km of the Nile. Here's why.\n\nSources: CIA World Factbook (Egypt: population, population distribution, land use, 2023-2025 estimates); US Census Bureau state areas. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #egypt #nile #shorts",
+ "tags": [
+  "geography",
+  "maps",
+  "egypt",
+  "nile",
+  "nile river",
+  "why egypt",
+  "map explained",
+  "geography facts",
+  "world map",
+  "animated map",
+  "education",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "Why 95% of Egyptians live within 20 km of the Nile",
+ "hook": "Over 112 million people live in Egypt. And about 95% of them live within 20 kilometers of one river.",
+ "twist": "",
+ "ending": "Which country should we explain next?",
+ "cover": {
+  "line": 0,
+  "off": 3.0,
+  "text": [
+   "95% OF EGYPT",
+   "LIVES HERE"
+  ],
+  "red": 0
+ },
+ "caption_langs": [
+  "en",
+  "ar",
+  "es",
+  "pt",
+  "hi"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Por qué el 95% de Egipto vive junto a un solo río 🗺️",
+   "description": "Más de 112 millones de personas viven en Egipto, y cerca del 95% vive a menos de 20 km del Nilo. Te explicamos por qué.\n\nFuentes: CIA World Factbook; mapas: Natural Earth.\n#geografia #egipto #nilo #shorts"
+  },
+  "pt": {
+   "title": "Por que 95% do Egito vive ao lado de um único rio 🗺️",
+   "description": "Mais de 112 milhões de pessoas vivem no Egito, e cerca de 95% delas vivem a até 20 km do Nilo. Veja por quê.\n\nFontes: CIA World Factbook; mapas: Natural Earth.\n#geografia #egito #nilo #shorts"
+  },
+  "hi": {
+   "title": "मिस्र के 95% लोग सिर्फ़ एक नदी के पास क्यों रहते हैं 🗺️",
+   "description": "मिस्र में 11.2 करोड़ से ज़्यादा लोग रहते हैं, और उनमें से लगभग 95% नील नदी के 20 किमी के अंदर रहते हैं। जानिए क्यों।\n\nस्रोत: CIA World Factbook; नक्शे: Natural Earth.\n#भूगोल #मिस्र #नील #shorts"
+  },
+  "ar": {
+   "title": "لماذا يعيش 95% من المصريين بجوار نهر واحد؟ 🗺️",
+   "description": "يعيش في مصر أكثر من 112 مليون شخص، ونحو 95% منهم على بُعد 20 كيلومترًا من النيل. إليك السبب.\n\nالمصادر: كتاب حقائق العالم (CIA)؛ الخرائط: Natural Earth.\n#جغرافيا #مصر #النيل #shorts"
+  },
+  "fr": {
+   "title": "Pourquoi 95 % des Égyptiens vivent près d'un seul fleuve 🗺️",
+   "description": "Plus de 112 millions de personnes vivent en Égypte, et environ 95 % d'entre elles à moins de 20 km du Nil. Voici pourquoi.\n\nSources : CIA World Factbook ; cartes : Natural Earth.\n#geographie #egypte #nil #shorts"
+  },
+  "id": {
+   "title": "Kenapa 95% Penduduk Mesir Tinggal di Dekat Satu Sungai 🗺️",
+   "description": "Lebih dari 112 juta orang tinggal di Mesir, dan sekitar 95% tinggal dalam jarak 20 km dari Sungai Nil. Ini alasannya.\n\nSumber: CIA World Factbook; peta: Natural Earth.\n#geografi #mesir #nil #shorts"
+  },
+  "de": {
+   "title": "Warum 95 % der Ägypter an einem einzigen Fluss leben 🗺️",
+   "description": "Über 112 Millionen Menschen leben in Ägypten – rund 95 % davon weniger als 20 km vom Nil entfernt. Hier ist der Grund.\n\nQuellen: CIA World Factbook; Karten: Natural Earth.\n#geografie #ägypten #nil #shorts"
+  },
+  "ja": {
+   "title": "エジプト人の95%がたった一本の川のそばに住む理由 🗺️",
+   "description": "エジプトには1億1200万人以上が暮らし、その約95%がナイル川から20km以内に住んでいます。その理由とは。\n\n出典：CIA World Factbook／地図：Natural Earth\n#地理 #エジプト #ナイル川 #shorts"
+  }
+ }
+}

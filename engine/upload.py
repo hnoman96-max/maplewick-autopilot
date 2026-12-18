@@ -123,10 +123,12 @@ def upload(story, video_path, publish_at=None, dry_run=False, hold=False):
         status["publishAt"] = publish_at
     body = {
         "snippet": {"title": story["title"][:100], "description": story.get("description", "")[:4900],
-                    "tags": story.get("tags", [])[:15], "categoryId": str(CONFIG.get("category_id", "24")),
-                    "defaultLanguage": "en-US", "defaultAudioLanguage": "en-US"},
+                    "tags": story.get("tags", [])[:15], "categoryId": str(story.get("category_id", CONFIG.get("category_id", "24"))),
+                    "defaultLanguage": "en", "defaultAudioLanguage": "en"},
         "status": status,
     }
+    if story.get("localizations"):
+        body["localizations"] = story["localizations"]
     if dry_run:
         print(json.dumps(body, indent=2))
         print("DRY RUN ok, " + (f"would publish at {publish_at}" if publish_at else "HELD: private, no publish time"))
@@ -134,7 +136,8 @@ def upload(story, video_path, publish_at=None, dry_run=False, hold=False):
     tok = access_token()
     verify_channel(tok)
     size = os.path.getsize(video_path)
-    init = requests.post(f"{API}/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
+    parts = "snippet,status,localizations" if body.get("localizations") else "snippet,status"
+    init = requests.post(f"{API}/upload/youtube/v3/videos?uploadType=resumable&part={parts}",
                          headers={"Authorization": f"Bearer {tok}", "Content-Type": "application/json; charset=UTF-8",
                                   "X-Upload-Content-Type": "video/mp4", "X-Upload-Content-Length": str(size)},
                          data=json.dumps(body), timeout=60)

@@ -1,0 +1,1558 @@
+{
+ "generated": "2026-12-18",
+ "note": "Live counts scraped from public YouTube channel pages on 2026-12-18. long_median_recent = median views of the latest ~15 long-form uploads; shorts_median_recent = median of latest ~24 Shorts on the Shorts tab. long_uploads_last31d is capped at 15 (sample size).",
+ "channels": [
+  {
+   "title": "Zack D. Films",
+   "handle": "@zackdfilms",
+   "channel_id": "UCvz84_Q0BbvZThy75mbd-Dg",
+   "subs": 30000000.0,
+   "views": 85333741613.0,
+   "videos": 4384.0,
+   "joined": "Joined Jun 7, 2021",
+   "country": null,
+   "views_per_sub": 2844.5,
+   "views_per_video": 19464813,
+   "long_median_recent": 4800000.0,
+   "long_uploads_last31d": 1,
+   "shorts_median_recent": 2900000.0,
+   "url": "https://www.youtube.com/@zackdfilms",
+   "format": "3D-animated 'what happens if / how it works' Shorts, emoji titles",
+   "format_key": "3d_fact_shorts",
+   "stats_source": "https://www.youtube.com/@zackdfilms/about (+/videos, /shorts) fetched 2026-12-18",
+   "recent_long_examples": [
+    "This Ornament Grants One Wish, But It's Cursed | 649 thousand views | 1 day ago",
+    "5 Unreleased Videos I Thought Would Go Viral | 6.8 million views | 2 months ago",
+    "19 of My Creepiest Fiction Stories (Compilation) | 3.4 million views | 4 months ago"
+   ],
+   "recent_shorts_examples": [
+    "Husband Builds Rotating House For His Wife 🤯 | 1.3 million views",
+    "What Too Much Tuna Does To Your Body 😱 | 2 million views",
+    "He Played Basketball On A Crutch 😮 | 1 million views"
+   ],
+   "growth": {
+    "prior_source": "taletok.io/blog/best-faceless-youtube-channels (stats 2026-10-11)",
+    "prior_subs": 29000000.0,
+    "days": 68,
+    "pct_total": 3.45,
+    "pct_per_30d": 1.52,
+    "note": "public counts are rounded to 3 significant figures; small changes are within rounding"
+   }
+  },
+  {
+   "title": "NYKentertain",
+   "handle": "@NYKentertain",
+   "channel_id": "UCBNqzxdXbV3Oki_aKtiS5UA",
+   "subs": 888000.0,
+   "views": 1583511773.0,
+   "videos": 455.0,
+   "joined": "Joined Apr 2, 2025",
+   "country": null,
+   "views_per_sub": 1783.2,
+   "views_per_video": 3480246,
+   "long_median_recent": null,
+   "long_uploads_last31d": 0,
+   "shorts_median_recent": 282000.0,
+   "url": "https://www.youtube.com/@NYKentertain",
+   "format": "3D-animated fact/trick Shorts (Zack D. clone)",
+   "format_key": "3d_fact_shorts",
+   "stats_source": "https://www.youtube.com/@NYKentertain/about (+/videos, /shorts) fetched 2026-12-18",
+   "recent_long_examples": [],
+   "recent_shorts_examples": [
+    "The $50 Burger Trick That Made Him Rich 💰 | 33 thousand views",
+    "The Cat vs Buttered Toast Paradox 🐈🍞 | 47 thousand views",
+    "Trick to Stop Birds Pooping on Your Head 💩 | 328 thousand views"
+   ],
+   "growth": {
+    "prior_source": "taletok (2026-10-11)",
+    "prior_subs": 871000.0,
+    "days": 68,
+    "pct_total": 1.95,
+    "pct_per_30d": 0.86,
+    "note": "public counts are rounded to 3 significant figures; small changes are within rounding"
+   }
+  },
+  {
+   "title": "Zeck Felms",
+   "handle": "@ZeckFelms",
+   "channel_id": "UCPRmoN_Oq-20XBTQfagEOJA",
+   "subs": 1330000.0,
+   "views": 1167903471.0,
+   "videos": 340.0,
+   "joined": "Joined Feb 7, 2025",
+   "country": null,
+   "views_per_sub": 878.1,
+   "views_per_video": 3435010,
+   "long_median_recent": 234000.0,
+   "long_uploads_last31d": 3,
+   "shorts_median_recent": 1550000.0,
+   "url": "https://www.youtube.com/@ZeckFelms",
+   "format": "3D-animated fact Shorts (Zack D. parody/clone)",
+   "format_key": "3d_fact_shorts",
+   "stats_source": "https://www.youtube.com/@ZeckFelms/about (+/videos, /shorts) fetched 2026-12-18",
+   "recent_long_examples": [
+    "How a Chicken Really Works | 21 thousand views | 1 day ago",
+    "Everytime the subtitles guy FREAKS OUT for no reason | 154 thousand views | 2 weeks ago",
+    "Zeck Felms Vs Original | 402 thousand views | 1 month ago"
+   ],
+   "recent_shorts_examples": [
+    "Never send a love letter at school😱 | 321 thousand views",
+    "Can you stuck your tongue on a frozen pole? 😱 | 921 thousand views",
+    "How To Build A Mom-Proof Room 🎮🚪 | 1.5 million views"
+   ],
+   "growth": {
+    "prior_source": "taletok (2026-10-11)",
+    "prior_subs": 1220000.0,
+    "days": 68,
+    "pct_total": 9.02,
+    "pct_per_30d": 3.98,
+    "note": "public counts are rounded to 3 significant figures; small changes are within rounding"
+   }
+  },
+  {
+   "title": "skibidi",
+   "handle": "@Skibidi",
+   "channel_id": "UCsSsgPaZ2GSmO6il8Cb5iGA",
+   "subs": 48000000.0,
+   "views": 21583054120.0,
+   "videos": 338.0,
+   "joined": "Joined Jun 6, 2016",
+   "country": "United States",
+   "views_per_sub": 449.6,
+   "views_per_video": 63855190,
+   "long_median_recent": 19000000.0,
+   "long_uploads_last31d": 3,
+   "shorts_median_recent": 4000000.0,
+   "url": "https://www.youtube.com/@Skibidi",
+   "format": "3D-animated serialized no-dialogue series",
+   "format_key": "animated_series",
+   "stats_source": "https://www.youtube.com/@Skibidi/about (+/videos, /shorts) fetched 2026-12-18",
+   "recent_long_examples": [
+    "skibidi toilet 83 (part 3) | 12 million views | 13 days ago",
+    "skibidi toilet 83 (part 2) | 16 million views | 3 weeks ago",
+    "skibidi toilet 83 (part 1) | 13 million views | 1 month ago"
+   ],
+   "recent_shorts_examples": [
+    "returning to base (skibidi toilet 83 full episode) | 1.2 million views",
+    "dark tv man on a spree (skibidi toilet 83) | 2.9 million views",
+    "TSM faces off against WOD (skibidi toilet 83) | 3.9 million views"
+   ],
+   "growth": {
+    "prior_source": "awisee.com (2026-11-17)",
+    "prior_subs": 47800000.0,
+    "days": 31,
+    "pct_total": 0.42,
+    "pct_per_30d": 0.4,
+    "note": "public counts are rounded to 3 significant figures; small changes are within rounding"
+   }
+  },
+  {
+   "title": "5-Minute Crafts",
+   "handle": "@5MinuteCraftsYouTube",
+   "channel_id": "UC295-Dw_tDNtZXFeAPAW6Aw",
+   "subs": 80400000.0,
+   "views": 28680404711.0,
+   "videos": 8464.0,
+   "joined": "Joined Nov 15, 2016",
+   "country": "United States",
+   "views_per_sub": 356.7,
+   "views_per_video": 3388517,
+   "long_median_recent": 31000.0,
+   "long_uploads_last31d": 15,
+   "shorts_median_recent": 414000.0,
+   "url": "https://www.youtube.com/@5MinuteCraftsYouTube",
+   "format": "DIY hacks, hands-only (TheSoul)",
+   "format_key": "diy_hands",
+   "stats_source": "https://www.youtube.com/@5MinuteCraftsYouTube/about (+/videos, /shorts) fetched 2026-12-18",
+   "recent_long_examples": [
+    "✨ DIY JEWELRY: EASY HANDMADE ACCESSORIES 💖❄️ | 15 thousand views | 15 hours ago",
+    "⏱️ COLORFUL RECYCLE IDEAS YOU CAN MAKE IN MINUTES ✅ | 39 thousand views | 1 day ago",
+    "🎨 EPOXY \\u0026 POLYMER CLAY CRAFTS WITH A 3D PEN TWIST 🔥 | 17 thousand views | 1 day ago"
+   ],
+   "recent_shorts_examples": [
+    "☀️ YOU NEED THIS SUMMER HACK RIGHT NOW! 🤯🔥 #shorts #parenting | 360 thousand views",
+    "PARENTING PRO TIPS || Fun Hacks for Everyday Challenges | 391 thousand views",
+    "Mind-Blowing Mini Craft Magic! #DIY #epoxy | 393 thousand views"
+   ],
+   "growth": {
+    "prior_source": "awisee (2026-11-17)",
+    "prior_subs": 80500000.0,
+    "days": 31,
+    "pct_total": -0.12,
+    "pct_per_30d": -0.12,
+    "note": "public counts are rounded to 3 significant figures; small changes are within rounding"
+   }
+  },
+  {
+   "title": "BRIGHT SIDE",
+   "handle": "@BRIGHTSIDEOFFICIAL",
+   "channel_id": "UC4rlAVgAK0SGk-yTfe48Qpw",
+   "subs": 44500000.0,
+   "views": 11962958894.0,
+   "videos": 12225.0,
+   "joined": "Joined Mar 15, 2017",
+   "country": null,
+   "views_per_sub": 268.8,
+   "views_per_video": 978565,
+   "long_median_recent": 17000.0,
+   "long_uploads_last31d": 15,
+   "shorts_median_recent": 46000.0,
+   "url": "https://www.youtube.com/@BRIGHTSIDEOFFICIAL",
+   "format": "2D-animated psychology/survival explainers (TheSoul)",
+   "format_key": "2d_explainer_farm",
+   "stats_source": "https://www.youtube.com/@BRIGHTSIDEOFFICIAL/about (+/videos, /shorts) fetched 2026-12-18",
+   "recent_long_examples": [
+    "Everyone Once Wanted This Part of Canada… Now Nobody Seems to Care | 6.1 thousand views | 5 hours ago",
+    "Voyager Discovered Something Strange Beyond the Solar System | 15 thousand views | 6 hours ago",
+    "The Only Volcano on Earth With Black Lava Woke Up Again | 13 thousand views | 15 hours ago"
+   ],
+   "recent_shorts_examples": [
+    "The surprising evolution of high heels 👠 | 68 thousand views",
+    "Internet Panics After Hearing Leaked Audio From The ISS | 161 thousand views",
+    "Meet the Real-Life Superman: Jonny Kim! | 162 thousand views"
+   ],
+   "growth": {
+    "prior_source": "awisee (2026-11-17)",
+    "prior_subs": 44500000.0,
+    "days": 31,
+    "pct_total": 0.0,
+    "pct_per_30d": 0.0,
+    "note": "public counts are rounded to 3 significant figures; small changes are within rounding"
+   }
+  },
+  {
+   "title": "WatchMojo.com",
+   "handle": "@WatchMojo",
+   "channel_id": "UCaWd5_7JhbQBe4dknZhsHJg",
+   "subs": 25800000.0,
+   "views": 18222819288.0,
+   "videos": 34568.0,
+   "joined": "Joined Jan 25, 2007",
+   "country": "Canada",
+   "views_per_sub": 706.3,
+   "views_per_video": 527159,
+   "long_median_recent": 21000.0,
+   "long_uploads_last31d": 15,
+   "shorts_median_recent": 22500.0,
+   "url": "https://www.youtube.com/@WatchMojo",
+   "format": "Top-10 lists over licensed clips",
+   "format_key": "top10_clips",
+   "stats_source": "https://www.youtube.com/@WatchMojo/about (+/videos, /shorts) fetched 2026-12-18",
+   "recent_long_examples": [
+    "5 Christmas Crimes That Sound Completely Made Up | 664 views | 1 hour ago",
+    "Top 20 Most DISTURBING Horror Movie Scenes EVER | 7.9 thousand views | 3 hours ago",
+    "Top 20 Greatest Musical Performances on Live TV | 13 thousand views | 5 hours ago"
+   ],
+   "recent_shorts_examples": [
+    "Best of Marcello Hernandez as Sebastian Maniscalso | 16 thousand views",
+    "Avengers: Doomsday Chaotic Press Tour | 13 thousand views",
+    "Top 10 Iconic Marvel Catchphrases | 34 thousand views"
+   ],
+   "growth": {
+    "prior_source": "awisee (2026-11-17)",
+    "prior_subs": 25800000.0,
+    "days": 31,
+    "pct_total": 0.0,
+    "pct_per_30d": 0.0,
+    "note": "public counts are rounded to 3 significant figures; small changes are within rounding"
+   }
+  },
+  {
+   "title": "Daily Dose Of Internet",
+   "handle": "@DailyDoseOfInternet",
+   "channel_id": "UCdC0An4ZPNr_YiFiYoVbwaw",
+   "subs": 20600000.0,
+   "views": 17721427111.0,
+   "videos": 2041.0,
+   "joined": "Joined Jul 14, 2015",
+   "country": "United States",
+   "views_per_sub": 860.3,
+   "views_per_video": 8682718,
+   "long_median_recent": 1600000.0,
+   "long_uploads_last31d": 15,
+   "shorts_median_recent": 822500.0,
+   "url": "https://www.youtube.com/@DailyDoseOfInternet",
+   "format": "Curated viral clips + voiceover",
+   "format_key": "clip_compilation",
+   "stats_source": "https://www.youtube.com/@DailyDoseOfInternet/about (+/videos, /shorts) fetched 2026-12-18",
+   "recent_long_examples": [
+    "He Let Karma Take Control | 536 thousand views | 9 hours ago",
+    "Best Of The Internet (2026) | 1.3 million views | 2 days ago",
+    "Unluckiest Parking Spot Ever | 1.5 million views | 5 days ago"
+   ],
+   "recent_shorts_examples": [
+    "They Wanted To Make This Birthday Special | 1.3 million views",
+    "Baby Turtle Tries to Get to the Ocean | 229 thousand views",
+    "This Defied Physics | 1.1 million views"
+   ],
+   "growth": {
+    "prior_source": "awisee (2026-11-17)",
+    "prior_subs": 20700000.0,
+    "days": 31,
+    "pct_total": -0.48,
+    "pct_per_30d": -0.47,
+    "note": "public counts are rounded to 3 significant figures; small changes are within rounding"
+   }
+  },
+  {
+   "title": "Kurzgesagt – In a Nutshell",
+   "handle": "@kurzgesagt",
+   "channel_id": "UCsXVk37bltHxD1rDPwtNM8Q",
+   "subs": 25900000.0,
+   "views": 4074532031.0,
+   "videos": 407.0,
+   "joined": "Joined Jul 9, 2013",
+   "country": "Germany",
+   "views_per_sub": 157.3,
+   "views_per_video": 10011135,
+   "long_median_recent": 9100000.0,
+   "long_uploads_last31d": 6,
+   "shorts_median_recent": 1000000.0,
+   "url": "https://www.youtube.com/@kurzgesagt",
+   "format": "Premium 2D-vector science explainers",
+   "format_key": "2d_vector_science",
+   "stats_source": "https://www.youtube.com/@kurzgesagt/about (+/videos, /shorts) fetched 2026-12-18",
+   "recent_long_examples": [
+    "The Most Terrifying Virus on Earth | 7.1 million views | 2 days ago",
+    "This AI Company Has No Shame | 11 million views | 2 weeks ago",
+    "Something Is Very Wrong Inside Neptune | 8.3 million views | 2 weeks ago"
+   ],
+   "recent_shorts_examples": [
+    "Could You Have Two Hearts? | 1.3 million views",
+    "There Is a Secret World Beneath Your Feet! | 285 thousand views",
+    "Something in Your Kitchen Could Save Millions of Lives! | 340 thousand views"
+   ],
+   "growth": {
+    "prior_source": "awisee (2026-11-17)",
+    "prior_subs": 25800000.0,
+    "days": 31,
+    "pct_total": 0.39,
+    "pct_per_30d": 0.38,
+    "note": "public counts are rounded to 3 significant figures; small changes are within rounding"
+   }
+  },
+  {
+   "title": "Dinge Erklärt – Kurzgesagt",
+   "handle": "@KurzgesagtDE",
+   "channel_id": "UCwRH985XgMYXQ6NxXDo8npw",
+   "subs": 2710000.0,
+   "views": 396299945.0,
+   "videos": 197.0,
+   "joined": "Joined Jan 16, 2014",
+   "country": "Germany",
+   "views_per_sub": 146.2,
+   "views_per_video": 2011675,
+   "long_median_recent": 857000.0,
+   "long_uploads_last31d": 7,
+   "shorts_median_recent": null,
+   "url": "https://www.youtube.com/@KurzgesagtDE",
+   "format": "Kurzgesagt German edition",
+   "format_key": "2d_vector_science",
+   "stats_source": "https://www.youtube.com/@KurzgesagtDE/about (+/videos, /shorts) fetched 2026-12-18",
+   "recent_long_examples": [
+    "Das wahnsinnigste Bauprojekt der Geschichte | 779 thousand views | 9 days ago",
+    "Der Pakt mit dem Speed Teufel | 1 million views | 4 weeks ago",
+    "Das Fett Problem | 857 thousand views | 1 month ago"
+   ],
+   "recent_shorts_examples": []
+  },
+  {
+   "title": "En Pocas Palabras – Kurzgesagt",
+   "handle": "@kurzgesagt_es",
+   "channel_id": "UCZcvCpFcLxOKGbMocVgLjEA",
+   "subs": 2360000.0,
+   "views": 220844110.0,
+   "videos": 96.0,
+   "joined": "Joined Aug 7, 2019",
+   "country": "Germany",
+   "views_per_sub": 93.6,
+   "views_per_video": 2300459,
+   "long_median_recent": 1200000.0,
+   "long_uploads_last31d": 0,
+   "shorts_median_recent": null,
+   "url": "https://www.youtube.com/@kurzgesagt_es",
+   "format": "Kurzgesagt Spanish edition",
+   "format_key": "2d_vector_science",
+   "stats_source": "https://www.youtube.com/@kurzgesagt_es/about (+/videos, /shorts) fetched 2026-12-18",
+   "recent_long_examples": [
+    "We are immune to all diseases | 1.3 million views | 11 months ago",
+    "¿Podemos transferir la mente y vivir para siempre? | 688 thousand views | 1 year ago",
+    "How to make friends | 325 thousand views | 1 year ago"
+   ],
+   "recent_shorts_examples": []
+  },
+  {
+   "title": "The Infographics Show",
+   "handle": "@TheInfographicsShow",
+   "channel_id": "UCfdNM3NAhaBOXCafH7krzrA",
+   "subs": 15500000.0,
+   "views": 7082086305.0,
+   "videos": 6442.0,
+   "joined": "Joined Feb 26, 2011",
+   "country": "United States",
+   "views_per_sub": 456.9,
+   "views_per_video": 1099361,
+   "long_median_recent": 199000.0,
+   "long_uploads_last31d": 15,
+   "shorts_median_recent": 347000.0,
+   "url": "https://www.youtube.com/@TheInfographicsShow",
+   "format": "2D-animated narrated facts/history/military",
+   "format_key": "2d_explainer_farm",
+   "stats_source": "https://www.youtube.com/@TheInfographicsShow/about (+/videos, /shorts) fetched 2026-12-18",
+   "recent_long_examples": [
+    "The Most Horrifying Disasters in Modern History (Compilation) | 13 thousand views | 3 hours ago",
+    "Why Being Stronger Backfired for Neanderthals | 81 thousand views | 8 hours ago",
+    "Rogue black holes are drifting through our galaxy now... | 109 thousand views | 1 day ago"
+   ],
+   "recent_shorts_examples": [
+    "Stop Using Google RIGHT NOW | 119 thousand views",
+    "Why Do You Have Pain Here When You Run? | 211 thousand views",
+    "What Makes Some Guys Bigger Than Others | 169 thousand views"
+   ],
+   "growth": {
+    "prior_source": "awisee (2026-11-17)",
+    "prior_subs": 15500000.0,
+    "days": 31,
+    "pct_total": 0.0,
+    "pct_per_30d": 0.0,
+    "note": "public counts are rounded to 3 significant figures; small changes are within rounding"
+   }
+  },
+  {
+   "title": "What If",
+   "handle": "@WhatIfScienceShow",
+   "channel_id": "UCphTF9wHwhCt-BzIq-s4V-g",
+   "subs": 9010000.0,
+   "views": 1789939677.0,
+   "videos": 1748.0,
+   "joined": "Joined Jul 18, 2018",
+   "country": "United States",
+   "views_per_sub": 198.7,
+   "views_per_video": 1023993,
+   "long_median_recent": 358000.0,
+   "long_uploads_last31d": 6,
+   "shorts_median_recent": 23500.0,
+   "url": "https://www.youtube.com/@WhatIfScienceShow",
+   "format": "Hypothetical science, 3D/2D animation",
+   "format_key": "what_if_science",
+   "stats_source": "https://www.youtube.com/@WhatIfScienceShow/about (+/videos, /shorts) fetched 2026-12-18",
+   "recent_long_examples": [
+    "If Earth Stopped Spinning, Would You Fly Off? | 151 thousand views | 6 days ago",
+    "Why Having Superpowers Would Suck | 168 thousand views | 2 weeks ago",
+    "TON-618 is stranger than we think... | 1.3 million views | 3 weeks ago"
+   ],
+   "recent_shorts_examples": [
+    "What Happens If the Mega-Earthquake Hits California Tomorrow? #Shorts #Earthquake #California | 2.8 thousand views",
+    "What If the Gulf Stream Current Stopped? #Shorts #GulfStream | 5 thousand views",
+    "What Would Happen to You If Earth Suddenly Stopped Spinning? #Shorts #Earth #Body #Science | 7.1 thousand views"
+   ]
+  },
+  {
+   "title": "Lofi Girl",
+   "handle": "@LofiGirl",
+   "channel_id": "UCSJ4gkVC6NrvII8umztf0Ow",
+   "subs": 15800000.0,
+   "views": 2766583755.0,
+   "videos": 502.0,
+   "joined": "Joined Mar 18, 2015",
+   "country": "France",
+   "views_per_sub": 175.1,
+   "views_per_video": 5511123,
+   "long_median_recent": 456000.0,
+   "long_uploads_last31d": 5,
+   "shorts_median_recent": 50500.0,
+   "url": "https://www.youtube.com/@LofiGirl",
+   "format": "Lofi music + looping animation",
+   "format_key": "music_loop",
+   "stats_source": "https://www.youtube.com/@LofiGirl/about (+/videos, /shorts) fetched 2026-12-18",
+   "recent_long_examples": [
+    "cozy winter music ❄️ lofi beats to study / relax to | 350 thousand views | 3 days ago",
+    "christmas lofi 🎄 8 hours of cozy holiday music | 1 million views | 2 weeks ago",
+    "a rainy night 🌧️ lofi rain for deep focus | 770 thousand views | 4 weeks ago"
+   ],
+   "recent_shorts_examples": [
+    "You better start studying now. 😉 | 12 thousand views",
+    "CAUGHT YOU! 🫵 #exam #examseason #studytube | 30 thousand views",
+    "maybe it's a bug? 🥹 #cat #catlife | 24 thousand views"
+   ],
+   "growth": {
+    "prior_source": "awisee (2026-11-17)",
+    "prior_subs": 15800000.0,
+    "days": 31,
+    "pct_total": 0.0,
+    "pct_per_30d": 0.0,
+    "note": "public counts are rounded to 3 significant figures; small changes are within rounding"
+   }
+  },
+  {
+   "title": "OverSimplified",
+   "handle": "@OverSimplified",
+   "channel_id": "UCNIuvl7V8zACPpTmmNIqP2A",
+   "subs": 9710000.0,
+   "views": 1449277332.0,
+   "videos": 33.0,
+   "joined": "Joined Oct 28, 2006",
+   "country": "United States",
+   "views_per_sub": 149.3,
+   "views_per_video": 43917495,
+   "long_median_recent": 39000000.0,
+   "long_uploads_last31d": 0,
+   "shorts_median_recent": null,
+   "url": "https://www.youtube.com/@OverSimplified",
+   "format": "Cartoon history, very long, rare uploads",
+   "format_key": "animated_history",
+   "stats_source": "https://www.youtube.com/@OverSimplified/about (+/videos, /shorts) fetched 2026-12-18",
+   "recent_long_examples": [
+    "The Second Punic War  - OverSimplified (Part 3) | 21 million views | 1 year ago",
+    "The Second Punic War - OverSimplified (Part 2) | 21 million views | 2 years ago",
+    "The Second Punic War - OverSimplified (Part 1) | 21 million views | 2 years ago"
+   ],
+   "recent_shorts_examples": [],
+   "growth": {
+    "prior_source": "awisee (2026-11-17)",
+    "prior_subs": 9690000.0,
+    "days": 31,
+    "pct_total": 0.21,
+    "pct_per_30d": 0.2,
+    "note": "public counts are rounded to 3 significant figures; small changes are within rounding"
+   }
+  },
+  {
+   "title": "Simple History",
+   "handle": "@SimpleHistory",
+   "channel_id": "UC510QYlOlKNyhy_zdQxnGYw",
+   "subs": 5120000.0,
+   "views": 1722287479.0,
+   "videos": 1455.0,
+   "joined": "Joined Oct 1, 2014",
+   "country": "United States",
+   "views_per_sub": 336.4,
+   "views_per_video": 1183703,
+   "long_median_recent": 217000.0,
+   "long_uploads_last31d": 15,
+   "shorts_median_recent": 8950.0,
+   "url": "https://www.youtube.com/@SimpleHistory",
+   "format": "2D-animated history",
+   "format_key": "animated_history",
+   "stats_source": "https://www.youtube.com/@SimpleHistory/about (+/videos, /shorts) fetched 2026-12-18",
+   "recent_long_examples": [
+    "These Real Life GTA Moments Happened in History | 34 thousand views | 6 days ago",
+    "Why the Military Ruins Movies for You | 217 thousand views | 9 days ago",
+    "The Man Who Survived 30+ Assassination Attempts | 210 thousand views | 13 days ago"
+   ],
+   "recent_shorts_examples": [
+    "The Pistol That Fired TRIANGULAR Ammunition?! | 4 thousand views",
+    "The German Rifle That Was TOO Advanced? | 6.9 thousand views",
+    "How Charles de Gaulle Survived a MASSIVE Gunfire Ambush! | 5.4 thousand views"
+   ]
+  },
+  {
+   "title": "Kings and Generals",
+   "handle": "@KingsandGenerals",
+   "channel_id": "UCMmaBzfCCwZ2KqaBJjkj0fw",
+   "subs": 4230000.0,
+   "views": 1121364132.0,
+   "videos": 2335.0,
+   "joined": "Joined May 7, 2016",
+   "country": "Canada",
+   "views_per_sub": 265.1,
+   "views_per_video": 480242,
+   "long_median_recent": 247000.0,
+   "long_uploads_last31d": 15,
+   "shorts_median_recent": 40500.0,
+   "url": "https://www.youtube.com/@KingsandGenerals",
+   "format": "Animated map military history",
+   "format_key": "map_history",
+   "stats_source": "https://www.youtube.com/@KingsandGenerals/about (+/videos, /shorts) fetched 2026-12-18",
+   "recent_long_examples": [
+    "Madrid 1936: The City That Stopped Franco - Spanish Civil War DOCUMENTARY | 95 thousand views | 15 hours ago",
+    "How Ancient Egypt Became a Civilization - The Most Ancient Origins | 246 thousand views | 2 days ago",
+    "Ottoman Empire in the Great War - Fall of the Ottomans | 147 thousand views | 4 days ago"
+   ],
+   "recent_shorts_examples": [
+    "Why Frontiers Were A Death Trap In 1763 #fear #history | 10 thousand views",
+    "The Secret Meaning Behind The Janissary Kazan #history #ottoman #shorts | 15 thousand views",
+    "Why Genghis Khan Destroyed Tribal Loyalty #history #education #mongolia | 53 thousand views"
+   ]
+  },
+  {
+   "title": "Epic History",
+   "handle": "@EpicHistoryTV",
+   "channel_id": "UCvPXiKxH-eH9xq-80vpgmKQ",
+   "subs": 3240000.0,
+   "views": 469725052.0,
+   "videos": 406.0,
+   "joined": "Joined Mar 10, 2015",
+   "country": "United Kingdom",
+   "views_per_sub": 145.0,
+   "views_per_video": 1156958,
+   "long_median_recent": 1300000.0,
+   "long_uploads_last31d": 5,
+   "shorts_median_recent": 40500.0,
+   "url": "https://www.youtube.com/@EpicHistoryTV",
+   "format": "Animated map history",
+   "format_key": "map_history",
+   "stats_source": "https://www.youtube.com/@EpicHistoryTV/about (+/videos, /shorts) fetched 2026-12-18",
+   "recent_long_examples": [
+    "World War 2: 1940 (Part 1) | 903 thousand views | 6 days ago",
+    "Seven Years' War - Part 1 | 985 thousand views | 2 weeks ago",
+    "Road to WW2: 1931-39 | 1.4 million views | 2 weeks ago"
+   ],
+   "recent_shorts_examples": [
+    "How did Alexander the Great’s father transform Macedonia? | 7.2 thousand views",
+    "How Russia Survived the Time of Troubles | 26 thousand views",
+    "The Rise and Fall of Kievan Rus | 40 thousand views"
+   ]
+  },
+  {
+   "title": "RealLifeLore",
+   "handle": "@RealLifeLore",
+   "channel_id": "UCP5tjEmvPItGyLhmjdwP7Ww",
+   "subs": 7930000.0,
+   "views": 2004523462.0,
+   "videos": 512.0,
+   "joined": "Joined Feb 14, 2016",
+   "country": "United States",
+   "views_per_sub": 252.8,
+   "views_per_video": 3915085,
+   "long_median_recent": 1400000.0,
+   "long_uploads_last31d": 7,
+   "shorts_median_recent": 219000.0,
+   "url": "https://www.youtube.com/@RealLifeLore",
+   "format": "Map/geography/geopolitics explainers",
+   "format_key": "map_geo",
+   "stats_source": "https://www.youtube.com/@RealLifeLore/about (+/videos, /shorts) fetched 2026-12-18",
+   "recent_long_examples": [
+    "The African Dictator Iceberg Begins | 308 thousand views | 1 day ago",
+    "The El Salvador-Haiti Situation is INSANE | 1.5 million views | 12 days ago",
+    "Why You Can't Drive Anywhere In This Part of Alaska | 843 thousand views | 3 weeks ago"
+   ],
+   "recent_shorts_examples": [
+    "Why Morocco \\u0026 Algeria Hate Each Other | 328 thousand views",
+    "Africa’s Biggest Territorial Dispute | 423 thousand views",
+    "Why Southern Italy Is More Dangerous Than North Italy | 92 thousand views"
+   ]
+  },
+  {
+   "title": "Wendover Productions",
+   "handle": "@Wendoverproductions",
+   "channel_id": "UC9RM-iSvTu1uPJb8X5yp3EQ",
+   "subs": 4920000.0,
+   "views": 852095029.0,
+   "videos": 295.0,
+   "joined": "Joined Feb 11, 2010",
+   "country": "United States",
+   "views_per_sub": 173.2,
+   "views_per_video": 2888458,
+   "long_median_recent": 1000000.0,
+   "long_uploads_last31d": 6,
+   "shorts_median_recent": null,
+   "url": "https://www.youtube.com/@Wendoverproductions",
+   "format": "Logistics/geo explainers (map graphics + footage)",
+   "format_key": "map_geo",
+   "stats_source": "https://www.youtube.com/@Wendoverproductions/about (+/videos, /shorts) fetched 2026-12-18",
+   "recent_long_examples": [
+    "China’s Growing Influence in the Amazon | 311 thousand views | 1 day ago",
+    "The Decay of the National Park Service | 954 thousand views | 2 weeks ago",
+    "The Airport Lounge Race | 1.1 million views | 3 weeks ago"
+   ],
+   "recent_shorts_examples": []
+  },
+  {
+   "title": "PolyMatter",
+   "handle": "@PolyMatter",
+   "channel_id": "UCgNg3vwj3xt7QOrcIDaHdFg",
+   "subs": 1930000.0,
+   "views": 240484370.0,
+   "videos": 188.0,
+   "joined": "Joined Jun 20, 2015",
+   "country": "United States",
+   "views_per_sub": 124.6,
+   "views_per_video": 1279172,
+   "long_median_recent": 195000.0,
+   "long_uploads_last31d": 0,
+   "shorts_median_recent": 117000.0,
+   "url": "https://www.youtube.com/@PolyMatter",
+   "format": "Geo/economics motion-graphics explainers",
+   "format_key": "map_geo",
+   "stats_source": "https://www.youtube.com/@PolyMatter/about (+/videos, /shorts) fetched 2026-12-18",
+   "recent_long_examples": [
+    "Why the Average New Car Costs $50,000 | 195 thousand views | 4 months ago",
+    "How America’s 4,488 Banks Work | 214 thousand views | 5 months ago",
+    "The Entry-Level Job Crisis | 212 thousand views | 6 months ago"
+   ],
+   "recent_shorts_examples": [
+    "This is Not Target | 117 thousand views"
+   ]
+  },
+  {
+   "title": "fern",
+   "handle": "@fern-tv",
+   "channel_id": "UCODHrzPMGbNv67e84WDZhQQ",
+   "subs": 5790000.0,
+   "views": 791499027.0,
+   "videos": 153.0,
+   "joined": "Joined Sep 24, 2020",
+   "country": "Netherlands",
+   "views_per_sub": 136.7,
+   "views_per_video": 5173196,
+   "long_median_recent": 5300000.0,
+   "long_uploads_last31d": 9,
+   "shorts_median_recent": null,
+   "url": "https://www.youtube.com/@fern-tv",
+   "format": "3D-rendered investigative documentaries",
+   "format_key": "3d_documentary",
+   "stats_source": "https://www.youtube.com/@fern-tv/about (+/videos, /shorts) fetched 2026-12-18",
+   "recent_long_examples": [
+    "The Craziest Scandal in Math Right Now | 3 million views | 1 day ago",
+    "The Jewel Thieves Who Outsmarted the World | 2.9 million views | 8 days ago",
+    "The Worst Website on the Dark Web | 6.4 million views | 2 weeks ago"
+   ],
+   "recent_shorts_examples": [],
+   "growth": {
+    "prior_source": "taletok (2026-10-11)",
+    "prior_subs": 5580000.0,
+    "days": 68,
+    "pct_total": 3.76,
+    "pct_per_30d": 1.66,
+    "note": "public counts are rounded to 3 significant figures; small changes are within rounding"
+   }
+  },
+  {
+   "title": "LEMMiNO",
+   "handle": "@LEMMiNO",
+   "channel_id": "UCRcgy6GzDeccI7dkbbBna3Q",
+   "subs": 5930000.0,
+   "views": 688892402.0,
+   "videos": 171.0,
+   "joined": "Joined Feb 15, 2012",
+   "country": "Sweden",
+   "views_per_sub": 116.2,
+   "views_per_video": 4028611,
+   "long_median_recent": 8500000.0,
+   "long_uploads_last31d": 0,
+   "shorts_median_recent": null,
+   "url": "https://www.youtube.com/@LEMMiNO",
+   "format": "Mystery documentaries (motion graphics)",
+   "format_key": "mystery_doc",
+   "stats_source": "https://www.youtube.com/@LEMMiNO/about (+/videos, /shorts) fetched 2026-12-18",
+   "recent_long_examples": [
+    "Shouting at Stars: A History of Interstellar Messages | 5 million views | 1 year ago",
+    "The Unbreakable Kryptos Code | 9.4 million views | 2 years ago",
+    "5,000,000 - Q\\u0026A | 1.3 million views | 3 years ago"
+   ],
+   "recent_shorts_examples": [],
+   "growth": {
+    "prior_source": "taletok (2026-10-11)",
+    "prior_subs": 5920000.0,
+    "days": 68,
+    "pct_total": 0.17,
+    "pct_per_30d": 0.07,
+    "note": "public counts are rounded to 3 significant figures; small changes are within rounding"
+   }
+  },
+  {
+   "title": "Nexpo",
+   "handle": "@Nexpo",
+   "channel_id": "UCpFFItkfZz1qz5PpHpqzYBw",
+   "subs": 4010000.0,
+   "views": 445192816.0,
+   "videos": 135.0,
+   "joined": "Joined May 3, 2017",
+   "country": "United States",
+   "views_per_sub": 111.0,
+   "views_per_video": 3297725,
+   "long_median_recent": 2700000.0,
+   "long_uploads_last31d": 0,
+   "shorts_median_recent": null,
+   "url": "https://www.youtube.com/@Nexpo",
+   "format": "Internet-mystery documentaries",
+   "format_key": "mystery_doc",
+   "stats_source": "https://www.youtube.com/@Nexpo/about (+/videos, /shorts) fetched 2026-12-18",
+   "recent_long_examples": [
+    "The Internet's Deepest Rabbit Hole | 11 million views | 4 months ago",
+    "The Darkest Game I've Ever Played | 2 million views | 8 months ago",
+    "The Horror Games that Haunt Me | 3.3 million views | 1 year ago"
+   ],
+   "recent_shorts_examples": [],
+   "growth": {
+    "prior_source": "taletok (2026-10-11)",
+    "prior_subs": 3990000.0,
+    "days": 68,
+    "pct_total": 0.5,
+    "pct_per_30d": 0.22,
+    "note": "public counts are rounded to 3 significant figures; small changes are within rounding"
+   }
+  },
+  {
+   "title": "The Paint Explainer",
+   "handle": "@ThePaintExplainer",
+   "channel_id": "UCnwUjPK7dXety-AJ4fNw_RQ",
+   "subs": 2020000.0,
+   "views": 333697548.0,
+   "videos": 175.0,
+   "joined": "Joined Jul 18, 2023",
+   "country": null,
+   "views_per_sub": 165.2,
+   "views_per_video": 1906843,
+   "long_median_recent": 184000.0,
+   "long_uploads_last31d": 9,
+   "shorts_median_recent": null,
+   "url": "https://www.youtube.com/@ThePaintExplainer",
+   "format": "MS-Paint stickman 'explained' long-form",
+   "format_key": "stickman_explainer",
+   "stats_source": "https://www.youtube.com/@ThePaintExplainer/about (+/videos, /shorts) fetched 2026-12-18",
+   "recent_long_examples": [
+    "The Most Traumatizing Video Games Ever | 30 thousand views | 1 day ago",
+    "Most Disturbing Things Found in the Deep Ocean Nobody Can Explain | 73 thousand views | 7 days ago",
+    "Serial Killers Caught Because of One TINY Mistake | 76 thousand views | 2 weeks ago"
+   ],
+   "recent_shorts_examples": [],
+   "growth": {
+    "prior_source": "taletok (2026-10-11)",
+    "prior_subs": 2010000.0,
+    "days": 68,
+    "pct_total": 0.5,
+    "pct_per_30d": 0.22,
+    "note": "public counts are rounded to 3 significant figures; small changes are within rounding"
+   }
+  },
+  {
+   "title": "EverythingProfessor",
+   "handle": "@EverythingProfessor",
+   "channel_id": "UCbrSe4uBIeqJweOYnJAOsrw",
+   "subs": 729000.0,
+   "views": 65846549.0,
+   "videos": 114.0,
+   "joined": "Joined Jan 1, 2025",
+   "country": null,
+   "views_per_sub": 90.3,
+   "views_per_video": 577601,
+   "long_median_recent": 41000.0,
+   "long_uploads_last31d": 15,
+   "shorts_median_recent": null,
+   "url": "https://www.youtube.com/@EverythingProfessor",
+   "format": "Stickman 'every X explained' long-form",
+   "format_key": "stickman_explainer",
+   "stats_source": "https://www.youtube.com/@EverythingProfessor/about (+/videos, /shorts) fetched 2026-12-18",
+   "recent_long_examples": [
+    "Medical Condition That Gives You SUPERPOWERS | 3 thousand views | 6 hours ago",
+    "Every Political Ideology Explained | 19 thousand views | 3 days ago",
+    "Things That Sound Fake But Are Actually Real | 58 thousand views | 9 days ago"
+   ],
+   "recent_shorts_examples": [],
+   "growth": {
+    "prior_source": "taletok (2026-10-11)",
+    "prior_subs": 677000.0,
+    "days": 68,
+    "pct_total": 7.68,
+    "pct_per_30d": 3.39,
+    "note": "public counts are rounded to 3 significant figures; small changes are within rounding"
+   }
+  },
+  {
+   "title": "Mr. Nightmare",
+   "handle": "@MrNightmare",
+   "channel_id": "UCnM02drQP-dF7WMgtJHR4Xw",
+   "subs": 7170000.0,
+   "views": 1723661481.0,
+   "videos": 626.0,
+   "joined": "Joined Aug 2, 2014",
+   "country": "United States",
+   "views_per_sub": 240.4,
+   "views_per_video": 2753453,
+   "long_median_recent": 879000.0,
+   "long_uploads_last31d": 15,
+   "shorts_median_recent": 290500.0,
+   "url": "https://www.youtube.com/@MrNightmare",
+   "format": "Narrated horror stories",
+   "format_key": "horror_narration",
+   "stats_source": "https://www.youtube.com/@MrNightmare/about (+/videos, /shorts) fetched 2026-12-18",
+   "recent_long_examples": [
+    "3 Disturbing TRUE Stranded Horror Stories | 150 thousand views | 7 hours ago",
+    "4 Unjolly TRUE Christmas Horror Stories | 717 thousand views | 3 days ago",
+    "4 Disturbing TRUE New Neighbor Horror Stories | 549 thousand views | 7 days ago"
+   ],
+   "recent_shorts_examples": [
+    "Boy cuts through cornfield, hears rustling in the crops.. (TRUE STORY) | 258 thousand views",
+    "Girl Home Alone Hears Knocks at the Door... Then This Happens | 861 thousand views",
+    "Old man lured me inside with this prom dress listing | 316 thousand views"
+   ]
+  },
+  {
+   "title": "Chilling Scares",
+   "handle": "@ChillingScares",
+   "channel_id": "UCGAmpBtWveYp0-3v9npnhvQ",
+   "subs": 2940000.0,
+   "views": 673352766.0,
+   "videos": 196.0,
+   "joined": "Joined Nov 28, 2020",
+   "country": "United States",
+   "views_per_sub": 229.0,
+   "views_per_video": 3435473,
+   "long_median_recent": 2400000.0,
+   "long_uploads_last31d": 5,
+   "shorts_median_recent": null,
+   "url": "https://www.youtube.com/@ChillingScares",
+   "format": "Narrated horror stories",
+   "format_key": "horror_narration",
+   "stats_source": "https://www.youtube.com/@ChillingScares/about (+/videos, /shorts) fetched 2026-12-18",
+   "recent_long_examples": [
+    "6 Most Disturbing Moments Caught on Live TV Footage | 2.5 million views | 3 days ago",
+    "Truly Horrific Fates | 4.4 million views | 2 weeks ago",
+    "5 Most Disturbing 4Chan Threads | 1.3 million views | 4 weeks ago"
+   ],
+   "recent_shorts_examples": []
+  },
+  {
+   "title": "Scary Pumpkin",
+   "handle": "@ScaryPumpkin",
+   "channel_id": "UC0XWC2_UZMkXPGn4bj0R2Uw",
+   "subs": 3850000.0,
+   "views": 1041501597.0,
+   "videos": 591.0,
+   "joined": "Joined Mar 22, 2019",
+   "country": "India",
+   "views_per_sub": 270.5,
+   "views_per_video": 1762270,
+   "long_median_recent": 3000000.0,
+   "long_uploads_last31d": 8,
+   "shorts_median_recent": 78000.0,
+   "url": "https://www.youtube.com/@ScaryPumpkin",
+   "format": "Animated horror stories (India-based)",
+   "format_key": "horror_animation",
+   "stats_source": "https://www.youtube.com/@ScaryPumpkin/about (+/videos, /shorts) fetched 2026-12-18",
+   "recent_long_examples": [
+    "Noora Takaka Horror Story | Hindi Horror Stories | Scary Pumpkin | 1.5 million views | 5 days ago",
+    "ACHERI | Hindi Horror Stories | Scary Pumpkin | 3 million views | 12 days ago",
+    "Kerala wali Chudail : Kalliyankattu Neeli Ki Asli Kahani | Hindi Horror Stories | Scary Pumpkin | 2.9 million views | 2 weeks ago"
+   ],
+   "recent_shorts_examples": [
+    "Annabelle Horror Story #horrorstories #scarypumpkin #annabelle | 93 thousand views",
+    "Real Possesion Story | 70 thousand views",
+    "Aatma Ka keelan | 65 thousand views"
+   ]
+  },
+  {
+   "title": "Horror Shorts Party",
+   "handle": "@HorrorShortsParty",
+   "channel_id": "UCsCAWoG-SagS7aFuWT1IZPw",
+   "subs": 1720000.0,
+   "views": 372604689.0,
+   "videos": 582.0,
+   "joined": "Joined May 5, 2011",
+   "country": null,
+   "views_per_sub": 216.6,
+   "views_per_video": 640214,
+   "long_median_recent": 437000.0,
+   "long_uploads_last31d": 10,
+   "shorts_median_recent": 27000.0,
+   "url": "https://www.youtube.com/@HorrorShortsParty",
+   "format": "Animated horror Shorts",
+   "format_key": "horror_animation",
+   "stats_source": "https://www.youtube.com/@HorrorShortsParty/about (+/videos, /shorts) fetched 2026-12-18",
+   "recent_long_examples": [
+    "3 SANTA True Horror Stories ANIMATED | 86 thousand views | 1 day ago",
+    "3 SNOWMAN True Horror Stories ANIMATED | 166 thousand views | 8 days ago",
+    "12 CREEPY True Horror Stories ANIMATED | 173 thousand views | 2 weeks ago"
+   ],
+   "recent_shorts_examples": [
+    "POPEYES CHICKEN FIGHT 🍗 #shorts | 9.2 thousand views",
+    "POPEYES CHICKEN RAT 🍗 #shorts | 16 thousand views",
+    "CREEPY TEACHER 📏 #shorts | 19 thousand views"
+   ],
+   "growth": {
+    "prior_source": "taletok (2026-10-11)",
+    "prior_subs": 1680000.0,
+    "days": 68,
+    "pct_total": 2.38,
+    "pct_per_30d": 1.05,
+    "note": "public counts are rounded to 3 significant figures; small changes are within rounding"
+   }
+  },
+  {
+   "title": "Astrum",
+   "handle": "@astrumspace",
+   "channel_id": "UC-9b7aDP6ZN0coj9-xFnrtw",
+   "subs": 2930000.0,
+   "views": 661752626.0,
+   "videos": 512.0,
+   "joined": "Joined Oct 9, 2013",
+   "country": "United Kingdom",
+   "views_per_sub": 225.9,
+   "views_per_video": 1292486,
+   "long_median_recent": 1100000.0,
+   "long_uploads_last31d": 12,
+   "shorts_median_recent": 213000.0,
+   "url": "https://www.youtube.com/@astrumspace",
+   "format": "Space documentaries (NASA imagery + CGI)",
+   "format_key": "space_doc",
+   "stats_source": "https://www.youtube.com/@astrumspace/about (+/videos, /shorts) fetched 2026-12-18",
+   "recent_long_examples": [
+    "Jupiter's Moon Europa Is Nothing Like We Expected | 729 thousand views | 1 day ago",
+    "My Take on the Underwater UFO Evidence | 293 thousand views | 8 days ago",
+    "We Just Observed Empty Space Behaving Like a Crystal, and It Confirms a Strange Theory | 600 thousand views | 2 weeks ago"
+   ],
+   "recent_shorts_examples": [
+    "JWST’s Stunning New Image of the Orion Nebula | 24 thousand views",
+    "The Moon Is Shrinking | 44 thousand views",
+    "We Discovered What Happens After Stars Die | 33 thousand views"
+   ]
+  },
+  {
+   "title": "How Money Works",
+   "handle": "@HowMoneyWorks",
+   "channel_id": "UCkCGANrihzExmu9QiqZpPlQ",
+   "subs": 1770000.0,
+   "views": 317803598.0,
+   "videos": 335.0,
+   "joined": "Joined Dec 19, 2018",
+   "country": "United States",
+   "views_per_sub": 179.6,
+   "views_per_video": 948667,
+   "long_median_recent": 1200000.0,
+   "long_uploads_last31d": 8,
+   "shorts_median_recent": 95500.0,
+   "url": "https://www.youtube.com/@HowMoneyWorks",
+   "format": "Finance/business explainers (footage + graphics)",
+   "format_key": "finance_explainer",
+   "stats_source": "https://www.youtube.com/@HowMoneyWorks/about (+/videos, /shorts) fetched 2026-12-18",
+   "recent_long_examples": [
+    "It Turns Out Layoffs Have Consequences | 2.7 million views | 6 days ago",
+    "The Only Economic Variable That Matters (to most people) | 541 thousand views | 2 weeks ago",
+    "Why The Market (actually) Cared So Much About Jensen Huang's Return | 764 thousand views | 2 weeks ago"
+   ],
+   "recent_shorts_examples": [
+    "Amazon Is Being Sued Over Donkey Meat | 97 thousand views",
+    "How The Richest Chef in The World Made $45 Million By leaving Google - How Money Works #shorts | 113 thousand views",
+    "Billionaires Who Made The Most In 2022 - How Money Works #shorts | 74 thousand views"
+   ]
+  },
+  {
+   "title": "Economics Explained",
+   "handle": "@EconomicsExplained",
+   "channel_id": "UCZ4AMrDcNrfy3X6nsU8-rPg",
+   "subs": 2900000.0,
+   "views": 394127271.0,
+   "videos": 464.0,
+   "joined": "Joined Sep 9, 2012",
+   "country": "United States",
+   "views_per_sub": 135.9,
+   "views_per_video": 849412,
+   "long_median_recent": 712000.0,
+   "long_uploads_last31d": 11,
+   "shorts_median_recent": 39000.0,
+   "url": "https://www.youtube.com/@EconomicsExplained",
+   "format": "Economics explainers",
+   "format_key": "finance_explainer",
+   "stats_source": "https://www.youtube.com/@EconomicsExplained/about (+/videos, /shorts) fetched 2026-12-18",
+   "recent_long_examples": [
+    "Japan's $63 Billion Plan to Hide Inflation | 595 thousand views | 13 days ago",
+    "The World's Fastest-Growing Economy Is Really Weird | 565 thousand views | 2 weeks ago",
+    "AI Is Speedrunning India's Economic Demise | 2.5 million views | 3 weeks ago"
+   ],
+   "recent_shorts_examples": [
+    "Why No One Is Saving Money Anymore | 28 thousand views",
+    "What Does the Iran War Mean for Iran? | 36 thousand views",
+    "Are the Olympics Predicting an Economic Disaster in LA? | 29 thousand views"
+   ]
+  },
+  {
+   "title": "MagnatesMedia",
+   "handle": "@MagnatesMedia",
+   "channel_id": "UCE4Gn00XZbpWvGUfIslT-tA",
+   "subs": 1860000.0,
+   "views": 195146463.0,
+   "videos": 255.0,
+   "joined": "Joined Dec 17, 2018",
+   "country": "United Kingdom",
+   "views_per_sub": 104.9,
+   "views_per_video": 765280,
+   "long_median_recent": 512000.0,
+   "long_uploads_last31d": 0,
+   "shorts_median_recent": 68500.0,
+   "url": "https://www.youtube.com/@MagnatesMedia",
+   "format": "Business documentaries",
+   "format_key": "business_doc",
+   "stats_source": "https://www.youtube.com/@MagnatesMedia/about (+/videos, /shorts) fetched 2026-12-18",
+   "recent_long_examples": [
+    "The INSANE Truth About YouTube | 616 thousand views | 1 year ago",
+    "The INSANE Truth About OpenAI | 1.2 million views | 1 year ago",
+    "Thomas Edison: The IDIOT Who Changed The World | 267 thousand views | 1 year ago"
+   ],
+   "recent_shorts_examples": [
+    "The Fugitive CEO Who Escaped In A Box | 144 thousand views",
+    "The Richest Family In Italy: From Small Bakery to Chocolate Empire | 71 thousand views",
+    "Is This Genius Or Crazy? 🤯 | 87 thousand views"
+   ]
+  },
+  {
+   "title": "ColdFusion",
+   "handle": "@ColdFusion",
+   "channel_id": "UC4QZ_LsYcvcq7qOsOhpAX4A",
+   "subs": 5270000.0,
+   "views": 595130696.0,
+   "videos": 597.0,
+   "joined": "Joined Dec 2, 2007",
+   "country": "Australia",
+   "views_per_sub": 112.9,
+   "views_per_video": 996869,
+   "long_median_recent": 1300000.0,
+   "long_uploads_last31d": 9,
+   "shorts_median_recent": 48000.0,
+   "url": "https://www.youtube.com/@ColdFusion",
+   "format": "Tech/business documentaries",
+   "format_key": "business_doc",
+   "stats_source": "https://www.youtube.com/@ColdFusion/about (+/videos, /shorts) fetched 2026-12-18",
+   "recent_long_examples": [
+    "The Wells Fargo Banking Scandal | 572 thousand views | 1 day ago",
+    "Volkswagen is in Serious Crisis | 1.5 million views | 2 weeks ago",
+    "Why Xbox is Dying | 1.3 million views | 2 weeks ago"
+   ],
+   "recent_shorts_examples": [
+    "Microsoft’s $1 Billion Phone Disaster | 39 thousand views",
+    "How Selling A Smartphone For $4 Unsurprisingly Was a Scam | 52 thousand views",
+    "How Motorola Made The First Modern CPU | 40 thousand views"
+   ]
+  },
+  {
+   "title": "Business Casual",
+   "handle": "@BusinessCasual",
+   "channel_id": "UC_E4px0RST-qFwXLJWBav8Q",
+   "subs": 1150000.0,
+   "views": 103214320.0,
+   "videos": 91.0,
+   "joined": "Joined May 15, 2016",
+   "country": "United States",
+   "views_per_sub": 89.8,
+   "views_per_video": 1134223,
+   "long_median_recent": 556000.0,
+   "long_uploads_last31d": 0,
+   "shorts_median_recent": null,
+   "url": "https://www.youtube.com/@BusinessCasual",
+   "format": "Animated business history",
+   "format_key": "business_doc",
+   "stats_source": "https://www.youtube.com/@BusinessCasual/about (+/videos, /shorts) fetched 2026-12-18",
+   "recent_long_examples": [
+    "Why I'm Suing YouTube. | 2.3 million views | 4 years ago",
+    "J.P. Morgan Documentary: How One Man Financed America | 5.3 million views | 6 years ago",
+    "How Starbucks Really Became A Coffee Giant | 401 thousand views | 6 years ago"
+   ],
+   "recent_shorts_examples": []
+  },
+  {
+   "title": "Alux.com",
+   "handle": "@alux",
+   "channel_id": "UCNjPtOCvMrKY5eLwr_-7eUg",
+   "subs": 5110000.0,
+   "views": 660810930.0,
+   "videos": 3141.0,
+   "joined": "Joined Oct 27, 2013",
+   "country": "United States",
+   "views_per_sub": 129.3,
+   "views_per_video": 210382,
+   "long_median_recent": 37000.0,
+   "long_uploads_last31d": 15,
+   "shorts_median_recent": 15000.0,
+   "url": "https://www.youtube.com/@alux",
+   "format": "Wealth/luxury lists",
+   "format_key": "finance_lists",
+   "stats_source": "https://www.youtube.com/@alux/about (+/videos, /shorts) fetched 2026-12-18",
+   "recent_long_examples": [
+    "Every Pricing Trick Companies Use | 13 thousand views | 1 day ago",
+    "15 Things Actually Worth Your Time and Money | 41 thousand views | 4 days ago",
+    "5 Psychological Traps That Make You Spend More Money | 27 thousand views | 5 days ago"
+   ],
+   "recent_shorts_examples": [
+    "How The Rich Live On Loans | 24 thousand views",
+    "How The Rich Live On Loans | 16 thousand views",
+    "Money Habis That Keep You Poor | 8.8 thousand views"
+   ]
+  },
+  {
+   "title": "Motiversity",
+   "handle": "@Motiversity",
+   "channel_id": "UCAPByrKU5-R1emswVlyH_-g",
+   "subs": 4250000.0,
+   "views": 657198923.0,
+   "videos": 1339.0,
+   "joined": "Joined Jun 22, 2015",
+   "country": "Canada",
+   "views_per_sub": 154.6,
+   "views_per_video": 490813,
+   "long_median_recent": 96000.0,
+   "long_uploads_last31d": 15,
+   "shorts_median_recent": 12000.0,
+   "url": "https://www.youtube.com/@Motiversity",
+   "format": "Motivational speech compilations",
+   "format_key": "motivation",
+   "stats_source": "https://www.youtube.com/@Motiversity/about (+/videos, /shorts) fetched 2026-12-18",
+   "recent_long_examples": [
+    "FOCUS ON YOURSELF \\u0026 CONTROL YOUR MIND - Best Motivational Speech Video | Jocko Willink | 13 thousand views | 18 hours ago",
+    "NOBODY CARES, WORK HARDER IN 2027 - The Most Powerful Motivational Speeches Compilation | 44 thousand views | 3 days ago",
+    "IT'S YOU AGAINST YOU IN 2027 - Best Motivational Speech Video | Eric Thomas | 102 thousand views | 7 days ago"
+   ],
+   "recent_shorts_examples": [
+    "What's Holding You Back? 🔥 #motivation #ericthomas #mindset | 2.9 thousand views",
+    "How Hungry Are You for Success? ⚡️ | 3.9 thousand views",
+    "STOP WASTING YOUR POTENTIAL 🔥 #motivation #inspiration #mindset | 9.1 thousand views"
+   ]
+  },
+  {
+   "title": "Pursuit of Wonder",
+   "handle": "@PursuitofWonder",
+   "channel_id": "UC-tLyAaPbRZiYrOJxAGB7dQ",
+   "subs": 3530000.0,
+   "views": 260741896.0,
+   "videos": 331.0,
+   "joined": "Joined Feb 12, 2017",
+   "country": null,
+   "views_per_sub": 73.9,
+   "views_per_video": 787740,
+   "long_median_recent": 343000.0,
+   "long_uploads_last31d": 4,
+   "shorts_median_recent": null,
+   "url": "https://www.youtube.com/@PursuitofWonder",
+   "format": "Philosophy animated essays",
+   "format_key": "philosophy_essay",
+   "stats_source": "https://www.youtube.com/@PursuitofWonder/about (+/videos, /shorts) fetched 2026-12-18",
+   "recent_long_examples": [
+    "The Edge Effect - Why the Most Interesting People Live Between Two Worlds | 187 thousand views | 1 day ago",
+    "The Curse of Intelligence: Why Deep Thinkers Struggle to Express Themselves | 176 thousand views | 2 weeks ago",
+    "It Begins: A Human Brain Was Put on a Computer, and It’s Suffering | 2 million views | 1 month ago"
+   ],
+   "recent_shorts_examples": []
+  },
+  {
+   "title": "Sciencephile the AI",
+   "handle": "@SciencephileTheAI",
+   "channel_id": "UC7BhHN8NyMMru2RUygnDXSg",
+   "subs": 1110000.0,
+   "views": 142139154.0,
+   "videos": 182.0,
+   "joined": "Joined May 17, 2016",
+   "country": null,
+   "views_per_sub": 128.1,
+   "views_per_video": 780984,
+   "long_median_recent": 256000.0,
+   "long_uploads_last31d": 4,
+   "shorts_median_recent": 113000.0,
+   "url": "https://www.youtube.com/@SciencephileTheAI",
+   "format": "Absurdist science explainers",
+   "format_key": "what_if_science",
+   "stats_source": "https://www.youtube.com/@SciencephileTheAI/about (+/videos, /shorts) fetched 2026-12-18",
+   "recent_long_examples": [
+    "Why Physics Won't Let Us Make Fake Salt | 325 thousand views | 9 days ago",
+    "Cosmic Objects Your Brain Cannot Comprehend | 212 thousand views | 3 weeks ago",
+    "The Horror of Eyes | 206 thousand views | 1 month ago"
+   ],
+   "recent_shorts_examples": [
+    "This $127 Spoon Makes Everything Salty | 3.5 thousand views",
+    "Chemists Just Kept Licking Things | 10 thousand views",
+    "Doctors Told Patients To Eat Lithium | 11 thousand views"
+   ]
+  },
+  {
+   "title": "3Blue1Brown",
+   "handle": "@3blue1brown",
+   "channel_id": "UCYO_jab_esuFRV4b17AJtAw",
+   "subs": 8840000.0,
+   "views": 812150090.0,
+   "videos": 255.0,
+   "joined": "Joined Mar 3, 2015",
+   "country": "United States",
+   "views_per_sub": 91.9,
+   "views_per_video": 3184902,
+   "long_median_recent": 1800000.0,
+   "long_uploads_last31d": 3,
+   "shorts_median_recent": 528500.0,
+   "url": "https://www.youtube.com/@3blue1brown",
+   "format": "Code-rendered math animation (manim)",
+   "format_key": "code_animation_math",
+   "stats_source": "https://www.youtube.com/@3blue1brown/about (+/videos, /shorts) fetched 2026-12-18",
+   "recent_long_examples": [
+    "This solution defies* expectations | 778 thousand views | 1 day ago",
+    "We've been asking: “What if AI solved the Riemann Hypothesis?” | 4 million views | 3 weeks ago",
+    "This algorithm changed how I think about compression | Compression is Intelligence, part 3 | 2 million views | 1 month ago"
+   ],
+   "recent_shorts_examples": [
+    "16 ants on a circle | 368 thousand views",
+    "Unfathomable intricacy arising from simple expressions | 67 thousand views",
+    "The music of 3blue1brown | 109 thousand views"
+   ]
+  },
+  {
+   "title": "AI Revolution",
+   "handle": "@AIRevolutionX",
+   "channel_id": "UC5l7RouTQ60oUjLjt1Nh-UQ",
+   "subs": 588000.0,
+   "views": 88768857.0,
+   "videos": 1023.0,
+   "joined": "Joined Jan 14, 2023",
+   "country": "United States",
+   "views_per_sub": 151.0,
+   "views_per_video": 86773,
+   "long_median_recent": 126000.0,
+   "long_uploads_last31d": 15,
+   "shorts_median_recent": 12000.0,
+   "url": "https://www.youtube.com/@AIRevolutionX",
+   "format": "AI news, stock/AI visuals",
+   "format_key": "ai_news",
+   "stats_source": "https://www.youtube.com/@AIRevolutionX/about (+/videos, /shorts) fetched 2026-12-18",
+   "recent_long_examples": [
+    "Anthropic Insiders Just Testified Under Oath... It's WORSE Than We Thought | 9.9 thousand views | 6 hours ago",
+    "OpenAI Just Did It Again... Another $1 Million Math Problem CRACKED | 165 thousand views | 1 day ago",
+    "Everything AI Insiders Expect In 2027... It Will SHOCK The World | 199 thousand views | 2 days ago"
+   ],
+   "recent_shorts_examples": [
+    "Meta and Ray-Ban Reveal AI Smart Glasses | 19 thousand views",
+    "DALL-E 3 by OpenAI | 15 thousand views",
+    "ChatGPT Insane Update: Now it Speak, Hear and See! #chatgpt | 12 thousand views"
+   ]
+  },
+  {
+   "title": "BE AMAZED",
+   "handle": "@BeAmazed",
+   "channel_id": "UCkQO3QsgTpNTsOw6ujimT5Q",
+   "subs": 13600000.0,
+   "views": 4689172784.0,
+   "videos": 2160.0,
+   "joined": "Joined Jul 22, 2015",
+   "country": null,
+   "views_per_sub": 344.8,
+   "views_per_video": 2170913,
+   "long_median_recent": 647000.0,
+   "long_uploads_last31d": 15,
+   "shorts_median_recent": null,
+   "url": "https://www.youtube.com/@BeAmazed",
+   "format": "Top-10 facts lists over footage",
+   "format_key": "top10_clips",
+   "stats_source": "https://www.youtube.com/@BeAmazed/about (+/videos, /shorts) fetched 2026-12-18",
+   "recent_long_examples": [
+    "When The Luckiest People Win The Food Lottery | 129 thousand views | 10 hours ago",
+    "When Influencers Ruin Tourist Attractions for Everyone | 476 thousand views | 4 days ago",
+    "These Beautiful Lakes Are Actually NIGHTMARES | 313 thousand views | 7 days ago"
+   ],
+   "recent_shorts_examples": []
+  },
+  {
+   "title": "Weird History",
+   "handle": "@WeirdHistory",
+   "channel_id": "UCc-N24Y5OA0gqbjBwe1ttfA",
+   "subs": 4740000.0,
+   "views": 746972589.0,
+   "videos": 1182.0,
+   "joined": "Joined Jun 6, 2017",
+   "country": "United States",
+   "views_per_sub": 157.6,
+   "views_per_video": 631957,
+   "long_median_recent": 105000.0,
+   "long_uploads_last31d": 15,
+   "shorts_median_recent": null,
+   "url": "https://www.youtube.com/@WeirdHistory",
+   "format": "Animated/illustrated history",
+   "format_key": "animated_history",
+   "stats_source": "https://www.youtube.com/@WeirdHistory/about (+/videos, /shorts) fetched 2026-12-18",
+   "recent_long_examples": [
+    "The Horrifying Last Days Of Jonestown | 86 thousand views | 4 days ago",
+    "Timeline: The Last Year of Every Decade | Compilation | 45 thousand views | 6 days ago",
+    "TIMELINE 2014 - The Wildest Year Of The Decade | 105 thousand views | 11 days ago"
+   ],
+   "recent_shorts_examples": []
+  },
+  {
+   "title": "SEA",
+   "handle": "@SEA",
+   "channel_id": "UCG9ShGbASoiwHwFcLcAh9EA",
+   "subs": 783000.0,
+   "views": 115380599.0,
+   "videos": 139.0,
+   "joined": "Joined Aug 28, 2015",
+   "country": "United Kingdom",
+   "views_per_sub": 147.4,
+   "views_per_video": 830076,
+   "long_median_recent": 408000.0,
+   "long_uploads_last31d": 2,
+   "shorts_median_recent": 23000.0,
+   "url": "https://www.youtube.com/@SEA",
+   "format": "Space/sci documentaries",
+   "format_key": "space_doc",
+   "stats_source": "https://www.youtube.com/@SEA/about (+/videos, /shorts) fetched 2026-12-18",
+   "recent_long_examples": [
+    "Cosmic Super Structures | 227 thousand views | 11 days ago",
+    "The Real Largest Star | 408 thousand views | 1 month ago",
+    "Higgs Boson: The God Particle | 625 thousand views | 3 months ago"
+   ],
+   "recent_shorts_examples": [
+    "The Cold Spot: The Biggest Mystery in Cosmology #space #universe #mystery | 14 thousand views",
+    "The Milky Way's Galactic Ocean 🌌 #space #galaxy #shorts | 16 thousand views",
+    "Voids in the Early Universe #Voids #Space #Shorts | 15 thousand views"
+   ]
+  },
+  {
+   "title": "American Redact",
+   "handle": "@AmericanRedact",
+   "channel_id": "UCsLGW4mXzWqvtityp1T6CKQ",
+   "subs": 182000.0,
+   "views": 86922093.0,
+   "videos": 156.0,
+   "joined": "Joined Feb 10, 2016",
+   "country": "United States",
+   "views_per_sub": 477.6,
+   "views_per_video": 557193,
+   "long_median_recent": 490000.0,
+   "long_uploads_last31d": 10,
+   "shorts_median_recent": null,
+   "url": "https://www.youtube.com/@AmericanRedact",
+   "format": "Legal/court-case narrations",
+   "format_key": "true_crime_legal",
+   "stats_source": "https://www.youtube.com/@AmericanRedact/about (+/videos, /shorts) fetched 2026-12-18",
+   "recent_long_examples": [
+    "The Ethan Klein Files are Utterly Insane | 247 thousand views | 1 day ago",
+    "Joe Rogan is Scrambling to Save His Reputation | 673 thousand views | 8 days ago",
+    "Brendan Schaub is a Horrible Boss | 490 thousand views | 2 weeks ago"
+   ],
+   "recent_shorts_examples": []
+  },
+  {
+   "title": "Sleepless Historian",
+   "handle": "@SleeplessHistorian",
+   "channel_id": "UCy3Hgwj12x3fDQUcutNm2DA",
+   "subs": 720000.0,
+   "views": 50089275.0,
+   "videos": 385.0,
+   "joined": "Joined Jan 2, 2018",
+   "country": "United States",
+   "views_per_sub": 69.6,
+   "views_per_video": 130102,
+   "long_median_recent": 23000.0,
+   "long_uploads_last31d": 15,
+   "shorts_median_recent": null,
+   "url": "https://www.youtube.com/@SleeplessHistorian",
+   "format": "Sleep history long-form",
+   "format_key": "sleep_history",
+   "stats_source": "https://www.youtube.com/@SleeplessHistorian/about (+/videos, /shorts) fetched 2026-12-18",
+   "recent_long_examples": [
+    "These are the most mysterious cults of the MEDIEVAL world | Boring History For Sleep | 3.4 thousand views | 7 hours ago",
+    "Debunking the biggest myths history made you believe | Boring History For Sleep | 53 thousand views | 2 days ago",
+    "Every Monster From NORSE Mythology Explained | BEST Norse Myths for Sleep | 26 thousand views | 5 days ago"
+   ],
+   "recent_shorts_examples": []
+  }
+ ],
+ "rank_by_views_per_sub_top5": [
+  "Zack D. Films",
+  "NYKentertain",
+  "Zeck Felms",
+  "Daily Dose Of Internet",
+  "WatchMojo.com"
+ ],
+ "formats": [
+  {
+   "format": "what_happens_if_fact_shorts_2d",
+   "fit": 8,
+   "rpm": "shorts-level; feeds long-form",
+   "proof": [
+    "Zack D. Films",
+    "Zeck Felms",
+    "NYKentertain"
+   ]
+  },
+  {
+   "format": "2d_vector_science_explainer",
+   "fit": 8,
+   "rpm": "high (Education & Science median $10.22, AIR)",
+   "proof": [
+    "Kurzgesagt",
+    "What If"
+   ]
+  },
+  {
+   "format": "map_geo_animation",
+   "fit": 9,
+   "rpm": "medium-high",
+   "proof": [
+    "RealLifeLore",
+    "Kings and Generals",
+    "Epic History"
+   ]
+  },
+  {
+   "format": "data_money_explainer",
+   "fit": 7,
+   "rpm": "highest (finance RPM $10-25 est.)",
+   "proof": [
+    "How Money Works",
+    "Economics Explained"
+   ]
+  },
+  {
+   "format": "stickman_explainer",
+   "fit": 9,
+   "rpm": "medium",
+   "saturation": "rising",
+   "proof": [
+    "The Paint Explainer",
+    "EverythingProfessor"
+   ]
+  },
+  {
+   "format": "animated_history",
+   "fit": 7
+  },
+  {
+   "format": "space_doc",
+   "fit": 6
+  },
+  {
+   "format": "horror_animation",
+   "fit": 6
+  },
+  {
+   "format": "3d_documentary",
+   "fit": 3
+  },
+  {
+   "format": "animated_series",
+   "fit": 4
+  },
+  {
+   "format": "clip_compilation_top10",
+   "fit": 1
+  },
+  {
+   "format": "lofi_music",
+   "fit": 5
+  },
+  {
+   "format": "quiz_trivia",
+   "fit": 4
+  },
+  {
+   "format": "motivation",
+   "fit": 4
+  }
+ ],
+ "recommendation": {
+  "concept": "One 'how the world works' 2D-animated channel (working names: Atlas of Why / WhyWorld)",
+  "series": [
+   "A: What Happens If... (Shorts, 1/day)",
+   "B: Why This Map Looks Like This (Shorts + long-form)",
+   "C: The Money Behind... (long-form + Shorts)"
+  ],
+  "cadence": "14 Shorts/week + 3 long-form/week",
+  "shorts_length_s": "35-50 (estimate)",
+  "longform_min": "9-14 (estimate)",
+  "languages_phase1": [
+   "en",
+   "es",
+   "pt",
+   "hi"
+  ],
+  "languages_phase2": [
+   "de",
+   "ja",
+   "id"
+  ]
+ }
+}

@@ -217,7 +217,8 @@ def captions(c, tl, t, emph, style):
         for (w, ws_, we), txt, wd in zip(cur, texts, widths):
             active = ws_ - 0.02 <= t
             key = re.sub(r"[^a-z0-9']", "", w.lower()) in emph
-            color = skia.Color(255, 70, 70) if (key and active) else (skia.Color(255, 255, 255) if active else skia.Color(200, 200, 200))
+            hl = style.get("hl", (255, 70, 70))
+            color = skia.Color(*hl) if (key and active) else (skia.Color(255, 255, 255) if active else skia.Color(200, 200, 200))
             blob = skia.TextBlob(txt, font)
             sc = 0.92 + 0.08 * pop
             c.save()

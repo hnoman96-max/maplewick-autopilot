@@ -1,0 +1,75 @@
+{
+ "slug": "atlas-002-mongolia-one-city",
+ "title": "Half of Mongolia Lives in ONE City 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Mongolia is more than twice the size of Texas, yet about half of its 3.3 million people live in one city: Ulaanbaatar. Here's why.\n\nSources: CIA World Factbook (Mongolia: population 2024 est., Ulaanbaatar 2023, area); reporting on dzud winters (UN OCHA, IFRC). Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #mongolia #maps #shorts",
+ "tags": [
+  "geography",
+  "maps",
+  "mongolia",
+  "ulaanbaatar",
+  "coldest capital",
+  "dzud",
+  "nomads",
+  "ger",
+  "yurt",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "Half of Mongolia lives in Ulaanbaatar",
+ "hook": "Half of everyone in Mongolia lives in just one city.",
+ "twist": "",
+ "ending": "Would you survive a winter there?",
+ "cover": {
+  "line": 0,
+  "off": 1.6,
+  "text": [
+   "HALF A COUNTRY",
+   "IN ONE CITY"
+  ],
+  "red": 1
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "La mitad de Mongolia vive en UNA sola ciudad 🗺️",
+   "description": "Mongolia es más del doble de grande que Texas, pero la mitad de sus 3,3 millones de habitantes vive en una sola ciudad: Ulán Bator.\n\nFuentes: CIA World Factbook; ONU (dzud). Mapas: Natural Earth.\n#geografia #mongolia #shorts"
+  },
+  "pt": {
+   "title": "Metade da Mongólia vive em UMA única cidade 🗺️",
+   "description": "A Mongólia tem mais do que o dobro do tamanho do Texas, mas metade dos seus 3,3 milhões de habitantes vive numa única cidade: Ulaanbaatar.\n\nFontes: CIA World Factbook; ONU (dzud). Mapas: Natural Earth.\n#geografia #mongolia #shorts"
+  },
+  "hi": {
+   "title": "मंगोलिया की आधी आबादी सिर्फ़ एक शहर में रहती है 🗺️",
+   "description": "मंगोलिया टेक्सास से दोगुने से भी बड़ा है, फिर भी इसकी 33 लाख आबादी में से आधी एक ही शहर — उलानबातर — में रहती है।\n\nस्रोत: CIA World Factbook; UN (dzud). नक्शे: Natural Earth.\n#भूगोल #मंगोलिया #shorts"
+  },
+  "id": {
+   "title": "Separuh Penduduk Mongolia Tinggal di SATU Kota 🗺️",
+   "description": "Mongolia lebih dari dua kali luas Texas, tapi separuh dari 3,3 juta penduduknya tinggal di satu kota: Ulaanbaatar.\n\nSumber: CIA World Factbook; PBB (dzud). Peta: Natural Earth.\n#geografi #mongolia #shorts"
+  },
+  "ar": {
+   "title": "نصف سكان منغوليا يعيشون في مدينة واحدة 🗺️",
+   "description": "منغوليا أكبر من ضعف مساحة تكساس، لكن نصف سكانها البالغين 3.3 مليون يعيشون في مدينة واحدة: أولان باتور.\n#جغرافيا #منغوليا #shorts"
+  },
+  "fr": {
+   "title": "La moitié de la Mongolie vit dans UNE seule ville 🗺️",
+   "description": "La Mongolie fait plus de deux fois la taille du Texas, mais la moitié de ses 3,3 millions d'habitants vit dans une seule ville : Oulan-Bator.\n#geographie #mongolie #shorts"
+  },
+  "de": {
+   "title": "Halb Mongolei lebt in EINER Stadt 🗺️",
+   "description": "Die Mongolei ist mehr als doppelt so groß wie Texas – doch die Hälfte ihrer 3,3 Millionen Einwohner lebt in einer einzigen Stadt: Ulaanbaatar.\n#geografie #mongolei #shorts"
+  },
+  "ja": {
+   "title": "モンゴルの人口の半分が住む、たった一つの都市 🗺️",
+   "description": "モンゴルはテキサス州の2倍以上の広さなのに、人口330万人の約半分が首都ウランバートルに住んでいます。\n#地理 #モンゴル #shorts"
+  }
+ }
+}
