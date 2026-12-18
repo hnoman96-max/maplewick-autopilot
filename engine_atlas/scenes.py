@@ -121,11 +121,29 @@ def render_flat(c, spec, t, T, landscape):
     from flat import FlatCam, draw_flat, lerp_flat
     f = spec["flat"]
     cams = f["cam"] if isinstance(f["cam"], list) else [f["cam"], f["cam"]]
-    a, b = FlatCam(*cams[0], cx=W / 2, cy=H * f.get("cy", 0.5)), FlatCam(*cams[1], cx=W / 2, cy=H * f.get("cy", 0.5))
+    pr = f.get("proj", "merc")
+    mx = f.get("mix", (0.0, 0.0))
+    a = FlatCam(*cams[0], cx=W * f.get("cx", 0.5), cy=H * f.get("cy", 0.5), proj=pr, mix=mx[0])
+    b = FlatCam(*cams[1], cx=W * f.get("cx", 0.5), cy=H * f.get("cy", 0.5), proj=pr, mix=mx[1])
     cam = lerp_flat(a, b, ease(min(1.0, t / max(0.01, f.get("move", T)))))
     cam.scale *= 1 + 0.015 * min(t, 12.0)  # slow push-in
     hl = {k: (v if isinstance(v, tuple) else (v, 255)) for k, v in spec.get("hl", {}).items()}
     draw_flat(c, cam, t, highlight=hl, ghosts=f.get("ghosts", ()))
+    for pts, col, wd, at, dur in spec.get("lines", []):
+        if t >= at:
+            u = ease(min(1.0, (t - at) / max(0.01, dur)))
+            xy = [cam.point(lo, la)[0] for lo, la in pts]
+            n = max(2, int(round(1 + (len(xy) - 1) * u)))
+            pth = skia.Path(); pth.moveTo(*xy[0])
+            for q in xy[1:n]:
+                pth.lineTo(*q)
+            c.drawPath(pth, skia.Paint(AntiAlias=True, Color=C(col), Style=skia.Paint.kStroke_Style, StrokeWidth=wd,
+                                       StrokeCap=skia.Paint.kRound_Cap, StrokeJoin=skia.Paint.kRound_Join))
+    for (lo, la, col, at) in spec.get("dots", []):
+        if t >= at:
+            (x, y), _ = cam.point(lo, la)
+            c.drawCircle(x, y, 17, skia.Paint(AntiAlias=True, Color=C("#ffffff")))
+            c.drawCircle(x, y, 13, skia.Paint(AntiAlias=True, Color=C(col)))
     for lab in spec.get("labels", []):
         lo, la, s, at = lab
         if t >= at:

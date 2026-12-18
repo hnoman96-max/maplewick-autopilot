@@ -1,0 +1,76 @@
+{
+ "slug": "atlas-017-lake-baikal",
+ "title": "One Lake Holds a FIFTH of Earth's Fresh Surface Water 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Lake Baikal in Siberia holds about a fifth of the world's fresh surface water. It's only ~636 km long, but 1,642 m deep, the deepest lake on Earth, and around 25 million years old, holding more water than all five Great Lakes combined.\n\nSources: USGS, 'Lake Baikal from space'; Wikipedia, 'Lake Baikal'; Live Science. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "lake baikal",
+  "siberia",
+  "russia",
+  "deepest lake",
+  "fresh water",
+  "great lakes",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "One Lake Holds a FIFTH of Earth's Fresh Surface Water",
+ "hook": "This one lake holds about a fifth of all the fresh water sitting on Earth's surface.",
+ "twist": "",
+ "ending": "Would you swim in the deepest lake on Earth?",
+ "cover": {
+  "line": 3,
+  "off": 1.6,
+  "text": [
+   "1,642 M DEEP",
+   "1/5 OF SURFACE FRESH WATER"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Un solo lago guarda una QUINTA parte del agua dulce superficial 🗺️",
+   "description": "El lago Baikal, en Siberia, guarda cerca de una quinta parte del agua dulce superficial del mundo: tiene 1.642 m de profundidad.\n\n#shorts"
+  },
+  "pt": {
+   "title": "Um único lago guarda UM QUINTO da água doce de superfície 🗺️",
+   "description": "O Lago Baikal, na Sibéria, guarda cerca de um quinto da água doce de superfície do mundo: tem 1.642 m de profundidade.\n\n#shorts"
+  },
+  "hi": {
+   "title": "एक झील में धरती की सतह के मीठे पानी का पाँचवाँ हिस्सा 🗺️",
+   "description": "साइबेरिया की बैकाल झील में दुनिया की सतह के मीठे पानी का लगभग पाँचवाँ हिस्सा है: यह 1,642 मीटर गहरी है।\n\n#shorts"
+  },
+  "id": {
+   "title": "Satu Danau Menyimpan SEPERLIMA Air Tawar Permukaan Bumi 🗺️",
+   "description": "Danau Baikal di Siberia menyimpan sekitar seperlima air tawar permukaan dunia: kedalamannya 1.642 m.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Un seul lac contient un CINQUIÈME de l'eau douce de surface 🗺️",
+   "description": "Le lac Baïkal, en Sibérie, contient environ un cinquième de l'eau douce de surface du monde : il est profond de 1 642 m.\n\n#shorts"
+  },
+  "de": {
+   "title": "Ein See enthält ein FÜNFTEL des Oberflächen-Süßwassers der Erde 🗺️",
+   "description": "Der Baikalsee in Sibirien enthält etwa ein Fünftel des Oberflächen-Süßwassers der Welt und ist 1.642 m tief.\n\n#shorts"
+  },
+  "ar": {
+   "title": "بحيرة واحدة تحوي خُمس المياه العذبة السطحية على الأرض 🗺️",
+   "description": "تحوي بحيرة بايكال في سيبيريا نحو خُمس المياه العذبة السطحية في العالم، ويبلغ عمقها 1642 مترًا.\n\n#shorts"
+  },
+  "ja": {
+   "title": "地表の淡水の5分の1を蓄える湖 🗺️",
+   "description": "シベリアのバイカル湖は世界の地表淡水の約5分の1を蓄え、深さは1642mに達する。\n\n#shorts"
+  }
+ }
+}

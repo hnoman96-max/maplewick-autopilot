@@ -1,0 +1,76 @@
+{
+ "slug": "atlas-014-greenland-africa",
+ "title": "Greenland Is NOT as Big as Africa 🗺️ #shorts",
+ "category_id": "27",
+ "description": "On Mercator maps Greenland looks about as big as Africa, but Africa is about 14 times bigger: roughly 30.4 million km² vs 2.2 million km². Mercator stretches areas more and more toward the poles, which is great for navigation but terrible for comparing sizes.\n\nSources: Statistics Greenland (2,166,086 km²); Britannica (Africa ~30.37 million km²); Wolfram geodata and NPR on Mercator distortion. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "greenland",
+  "africa",
+  "mercator",
+  "map projection",
+  "true size",
+  "maps lie",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "Greenland Is NOT as Big as Africa",
+ "hook": "On a lot of world maps, Greenland looks almost as big as Africa.",
+ "twist": "",
+ "ending": "Did you know Africa was this big?",
+ "cover": {
+  "line": 5,
+  "off": 2.2,
+  "text": [
+   "GREENLAND",
+   "IS A LIE?"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Groenlandia NO es tan grande como África 🗺️",
+   "description": "En los mapas de Mercator parecen similares, pero África es unas 14 veces más grande: unos 30,4 millones de km² frente a 2,2 millones.\n\n#shorts"
+  },
+  "pt": {
+   "title": "A Groenlândia NÃO é tão grande quanto a África 🗺️",
+   "description": "Nos mapas de Mercator parecem parecidas, mas a África é cerca de 14 vezes maior: uns 30,4 milhões de km² contra 2,2 milhões.\n\n#shorts"
+  },
+  "hi": {
+   "title": "ग्रीनलैंड अफ़्रीका जितना बड़ा नहीं है 🗺️",
+   "description": "मर्केटर नक्शों पर दोनों एक जैसे दिखते हैं, लेकिन अफ़्रीका लगभग 14 गुना बड़ा है: लगभग 3.04 करोड़ वर्ग किमी बनाम 22 लाख वर्ग किमी।\n\n#shorts"
+  },
+  "id": {
+   "title": "Greenland TIDAK Sebesar Afrika 🗺️",
+   "description": "Di peta Mercator keduanya tampak mirip, tetapi Afrika sekitar 14 kali lebih besar: sekitar 30,4 juta km² dibanding 2,2 juta km².\n\n#shorts"
+  },
+  "fr": {
+   "title": "Le Groenland n'est PAS aussi grand que l'Afrique 🗺️",
+   "description": "Sur la projection de Mercator ils semblent comparables, mais l'Afrique est environ 14 fois plus grande.\n\n#shorts"
+  },
+  "de": {
+   "title": "Grönland ist NICHT so groß wie Afrika 🗺️",
+   "description": "Auf der Mercator-Karte wirken sie ähnlich groß, doch Afrika ist etwa 14-mal größer.\n\n#shorts"
+  },
+  "ar": {
+   "title": "غرينلاند ليست بحجم أفريقيا 🗺️",
+   "description": "تبدوان متقاربتين على خرائط مركاتور، لكن أفريقيا أكبر بنحو 14 مرة.\n\n#shorts"
+  },
+  "ja": {
+   "title": "グリーンランドはアフリカほど大きくない 🗺️",
+   "description": "メルカトル図法では同じくらいに見えるが、実際はアフリカの方が約14倍大きい。\n\n#shorts"
+  }
+ }
+}

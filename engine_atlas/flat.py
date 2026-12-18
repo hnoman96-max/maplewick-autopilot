@@ -21,15 +21,27 @@ def merc_y(phi):
     return np.log(np.tan(np.pi / 4 + phi / 2))
 
 
+def gall_y(phi):  # Gall-Peters (equal-area cylindrical, standard parallels 45 deg): x = lam cos45, y = sin(phi) / cos45
+    return 1.41421356 * np.sin(phi)
+
+
 class FlatCam:
-    def __init__(self, lon=0.0, lat=20.0, scale=300.0, cx=W / 2, cy=H / 2):
-        self.lon, self.lat, self.scale, self.cx, self.cy = lon, lat, scale, cx, cy
+    def __init__(self, lon=0.0, lat=20.0, scale=300.0, cx=W / 2, cy=H / 2, proj="merc", mix=0.0):
+        self.lon, self.lat, self.scale, self.cx, self.cy, self.proj, self.mix = lon, lat, scale, cx, cy, proj, mix
+
+    def _y(self, phi):
+        if self.proj == "gall":
+            return gall_y(phi)
+        if self.mix:  # morph Mercator -> Gall-Peters
+            return merc_y(phi) * (1 - self.mix) + gall_y(phi) * self.mix
+        return merc_y(phi)
 
     def project(self, ll):  # ll: (N,2) radians
         lam = ll[:, 0] - math.radians(self.lon)
         lam = (lam + np.pi) % (2 * np.pi) - np.pi
-        x = self.cx + lam * self.scale
-        y = self.cy - (merc_y(ll[:, 1]) - merc_y(np.array([math.radians(self.lat)]))[0]) * self.scale
+        k = 0.7071 if self.proj == "gall" else (1 - 0.2929 * self.mix)
+        x = self.cx + lam * self.scale * k
+        y = self.cy - (self._y(ll[:, 1]) - self._y(np.array([math.radians(self.lat)]))[0]) * self.scale
         return np.stack([x, y], 1)
 
     def point(self, lon, lat):
@@ -40,7 +52,8 @@ class FlatCam:
 def lerp_flat(a, b, u):
     u = u * u * (3 - 2 * u)
     return FlatCam(a.lon + (b.lon - a.lon) * u, a.lat + (b.lat - a.lat) * u,
-                   math.exp(math.log(a.scale) + (math.log(b.scale) - math.log(a.scale)) * u), a.cx, a.cy)
+                   math.exp(math.log(a.scale) + (math.log(b.scale) - math.log(a.scale)) * u), a.cx, a.cy, a.proj,
+                   a.mix + (b.mix - a.mix) * u)
 
 
 def _path(cam, ring):
@@ -87,11 +100,13 @@ def draw_flat(c, cam, t=0.0, highlight=None, ghosts=(), borders=True):
     for la in range(-80, 81, 20):
         (_, y), _ = cam.point(cam.lon, la)
         c.drawLine(0, y, W, y, gp)
+    for lo in range(-180, 181, 30):
+        (x, y0), _ = cam.point(lo, -82)
+        (_, y1), _ = cam.point(lo, 82)
+        c.drawLine(x, y0, x, y1, gp)
     land = skia.Paint(AntiAlias=True, Color=C(PAL["land"]))
     edge = skia.Paint(AntiAlias=True, Color=C(PAL["border"], 160), Style=skia.Paint.kStroke_Style, StrokeWidth=1.2)
     for iso, ctry in g.countries.items():
-        if iso == "ATA":
-            continue
         col = highlight.get(iso)
         paint = land
         if col:

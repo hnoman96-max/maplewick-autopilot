@@ -14,10 +14,12 @@ from short_kit import setup  # noqa: E402
 O, Y, B = PAL["hl"], PAL["hl2"], "#4fb3ff"
 PA = {"PAN": (O, 255)}
 COLON, BALBOA = (-79.90, 9.35), (-79.57, 8.95)
-CANAL = ([COLON, BALBOA, (BALBOA[0] + 0.01, BALBOA[1]), (COLON[0] + 0.01, COLON[1])], Y, None, True)
+ROUTE = [COLON, (-79.92, 9.27), (-79.85, 9.15), (-79.75, 9.10), (-79.68, 9.03), BALBOA]
+CANAL_L = [(ROUTE, "#1f2c4c", 16, 0.3, 1.4), (ROUTE, Y, 9, 0.3, 1.4)]
+CANAL_D = [(*COLON, B, 0.2), (*BALBOA, "#ff4d5e", 0.4)]
 S = [
     ("If you sail through the Panama Canal from the Atlantic to the Pacific, you actually end up further east.",
-     {"cam": [(-80, 15, 1.4), (-79.7, 9.1, 30.0)], "move": 2.8, "hl": PA, "poly": CANAL}),
+     {"cam": [(-80, 15, 1.4), (-79.74, 9.15, 100.0)], "move": 2.8, "hl": PA, "lines": CANAL_L, "dots": CANAL_D}),
     ("That sounds impossible. The Pacific is supposed to be in the west.",
      {"cam": (-85, 10, 2.6), "hl": PA, "labels": [(-75, 15, "Atlantic", 0.4), (-92, 6, "Pacific", 1.2)]}),
     ("But look at Panama. It doesn't run north to south. It curves sideways, like a letter S.",
@@ -25,15 +27,15 @@ S = [
     ("Here, the land runs almost east to west. So the Atlantic side is to the north, and the Pacific side is to the south.",
      {"cam": (-79.7, 9.0, 14.0), "hl": PA, "labels": [(-79.7, 9.85, "Caribbean (Atlantic)", 0.8), (-79.6, 8.3, "Pacific", 2.6)]}),
     ("The canal cuts across this strip, from Colón on the Caribbean, to Panama City on the Pacific.",
-     {"cam": (-79.73, 9.15, 34.0), "hl": PA, "poly": CANAL, "labels": [(-79.90, 9.42, "Colón", 0.4), (-79.52, 8.92, "Panama City", 2.2)]}),
+     {"cam": (-79.74, 9.15, 120.0), "hl": PA, "lines": CANAL_L, "dots": CANAL_D, "labels": [(-79.90, 9.40, "Colón (Atlantic)", 0.4), (-79.55, 8.90, "Panama City (Pacific)", 2.2)]}),
     ("And it runs from northwest to southeast.",
-     {"cam": (-79.73, 9.15, 34.0), "hl": PA, "poly": CANAL, "text": [("pill", "NW \u2192 SE", 0.4, Y)]}),
+     {"cam": (-79.74, 9.15, 120.0), "hl": PA, "lines": CANAL_L, "dots": CANAL_D, "text": [("pill", "NW \u2192 SE", 0.4, Y)]}),
     ("So the Pacific entrance ends up more than thirty kilometers east of the Atlantic entrance.",
-     {"cam": (-79.73, 9.15, 34.0), "hl": PA, "poly": CANAL, "text": [("big", "~36 km", 0.6, Y), ("sub", "further EAST", 0.9, None)]}),
+     {"cam": (-79.74, 9.15, 120.0), "hl": PA, "lines": CANAL_L, "dots": CANAL_D, "text": [("big", "~36 km", 0.6, Y), ("sub", "further EAST", 0.9, None)]}),
     ("Ships heading for the Pacific actually sail southeast.",
-     {"cam": (-79.73, 9.15, 30.0), "hl": PA, "poly": CANAL, "text": [("big", "SOUTHEAST", 0.4, B), ("sub", "to reach the Pacific", 0.7, None)]}),
+     {"cam": (-79.74, 9.15, 110.0), "hl": PA, "lines": CANAL_L, "dots": CANAL_D, "text": [("big", "SOUTHEAST", 0.4, B), ("sub", "to reach the Pacific", 0.7, None)]}),
     ("Would you have guessed that?",
-     {"cam": [(-79.73, 9.15, 30.0), (-80, 15, 1.4)], "move": 2.0, "hl": PA, "text": [("title", "WEST IS EAST", 0.2, Y)]}),
+     {"cam": [(-79.74, 9.15, 110.0), (-80, 15, 1.4)], "move": 2.0, "hl": PA, "text": [("title", "WEST IS EAST", 0.2, Y)]}),
 ]
 META = {"title": "Sail to the Pacific, End Up Further EAST",
         "desc": "Panama curves sideways like an S, and the canal runs northwest to southeast. So the Pacific entrance near Panama City is about 36 km east of the Atlantic entrance at Colón, and ships heading for the Pacific sail southeast.",
