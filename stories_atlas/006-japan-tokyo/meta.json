@@ -1,0 +1,75 @@
+{
+ "slug": "atlas-006-japan-tokyo",
+ "title": "1 in 3 People in Japan Live Around ONE City 🗺️ #shorts",
+ "category_id": "27",
+ "description": "About a third of Japan's 123 million people live in and around Tokyo, an urban area of roughly 37 million. The reason is the land: about three quarters of Japan is mountains, and Tokyo sits on its biggest flat plain.\n\nSources: CIA World Factbook (Japan: population 2024 est., Tokyo urban area 2023, population distribution, terrain); Britannica (Kanto Plain; Edo and the Tokugawa shogunate, 1603). Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #japan #tokyo #maps #shorts",
+ "tags": [
+  "geography",
+  "maps",
+  "japan",
+  "tokyo",
+  "kanto plain",
+  "population",
+  "megacity",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "A third of Japan lives around Tokyo",
+ "hook": "One in three people in Japan lives in and around just one city.",
+ "twist": "",
+ "ending": "Could you live in a city of 37 million people?",
+ "cover": {
+  "line": 1,
+  "off": 2.0,
+  "text": [
+   "1 IN 3 JAPANESE",
+   "LIVE HERE"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "1 de cada 3 japoneses vive alrededor de UNA ciudad 🗺️",
+   "description": "Cerca de un tercio de los 123 millones de japoneses vive en Tokio y sus alrededores, un área urbana de unos 37 millones. La razón es el terreno: cerca de tres cuartas partes de Japón son montañas.\n\n#shorts"
+  },
+  "pt": {
+   "title": "1 em cada 3 japoneses vive em volta de UMA cidade 🗺️",
+   "description": "Cerca de um terço dos 123 milhões de japoneses vive em Tóquio e arredores, uma área urbana de uns 37 milhões. O motivo é o relevo: cerca de três quartos do Japão são montanhas.\n\n#shorts"
+  },
+  "hi": {
+   "title": "जापान के हर 3 में से 1 लोग एक ही शहर के आसपास रहते हैं 🗺️",
+   "description": "जापान के 12.3 करोड़ लोगों में से लगभग एक तिहाई टोक्यो और उसके आसपास रहते हैं, जो लगभग 3.7 करोड़ की शहरी आबादी है। वजह है ज़मीन: जापान का लगभग तीन-चौथाई हिस्सा पहाड़ है।\n\n#shorts"
+  },
+  "id": {
+   "title": "1 dari 3 Orang Jepang Tinggal di Sekitar SATU Kota 🗺️",
+   "description": "Sekitar sepertiga dari 123 juta penduduk Jepang tinggal di Tokyo dan sekitarnya, kawasan perkotaan berpenduduk sekitar 37 juta. Alasannya: sekitar tiga perempat Jepang adalah pegunungan.\n\n#shorts"
+  },
+  "fr": {
+   "title": "1 Japonais sur 3 vit autour d'UNE seule ville 🗺️",
+   "description": "Environ un tiers des 123 millions de Japonais vit à Tokyo et dans ses environs, une agglomération d'environ 37 millions. La raison : les trois quarts du Japon sont montagneux.\n\n#shorts"
+  },
+  "de": {
+   "title": "Jeder 3. Japaner lebt rund um EINE Stadt 🗺️",
+   "description": "Etwa ein Drittel der 123 Millionen Japaner lebt in und um Tokio, einem Ballungsraum mit rund 37 Millionen Menschen. Der Grund: Etwa drei Viertel Japans sind Gebirge.\n\n#shorts"
+  },
+  "ar": {
+   "title": "واحد من كل 3 يابانيين يعيش حول مدينة واحدة 🗺️",
+   "description": "نحو ثلث سكان اليابان البالغ عددهم 123 مليونًا يعيشون في طوكيو وما حولها، وهي منطقة حضرية يسكنها نحو 37 مليونًا. السبب: نحو ثلاثة أرباع اليابان جبال.\n\n#shorts"
+  },
+  "ja": {
+   "title": "日本人の3人に1人が「ひとつの都市」の周りに住んでいる 🗺️",
+   "description": "日本の人口約1億2300万人のおよそ3分の1が、約3700万人が暮らす東京とその周辺に住んでいる。理由は地形にある。日本の約4分の3は山地だ。\n\n#shorts"
+  }
+ }
+}
