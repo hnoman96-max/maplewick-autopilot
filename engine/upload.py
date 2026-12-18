@@ -80,7 +80,7 @@ def access_token():
         if r.status_code == 200:
             return r.json()["access_token"]
         last = r
-    sys.exit(f"AUTH FAILED {last.status_code if last else ''}: {last.text[:300] if last else 'no refresh token'}")
+    sys.exit(f"AUTH FAILED {last.status_code if last is not None else ''}: {last.text[:300] if last is not None else 'no refresh token'}")
 
 
 def set_thumbnail(tok, video_id, slug):
