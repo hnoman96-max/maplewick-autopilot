@@ -19,6 +19,7 @@ import sys
 from multiprocessing import Pool
 
 import numpy as np
+ROOT_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 import requests
 import skia
 
@@ -341,6 +342,54 @@ def reverb(x, wet=0.35):
     return out
 
 
+MOOD_TO_LIB = {"calm": "curious", "mystery": "curious", "reveal": "wonder", "triumph": "wonder", "warm": "wonder",
+               "sad": "somber", "tension": "somber", "dread": "somber", "creep": "somber", "drive": "drive"}
+
+
+def _lib_track(name):
+    """decode + gently compress a library bed once (cached as wav next to the mp3)"""
+    src = os.path.join(ROOT_DIR, "assets", "music_lib", name + ".mp3")
+    wav = os.path.join(ROOT_DIR, "assets", "music_lib", name + ".prepped.wav")
+    if not os.path.exists(wav):
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", src, "-af",
+                        "acompressor=threshold=-24dB:ratio=3:attack=50:release=400,loudnorm=I=-20:TP=-3:LRA=6",
+                        "-ar", str(SR), "-ac", "1", wav], check=True)
+    return decode(wav)
+
+
+def lib_music(story, tl, sections, n):
+    """Music from the pre-made library: MUSIC_LIB = [(line, track), ...] or MUSIC moods mapped to tracks.
+    Each section continues its track where it left off (looping), with 1.5 s crossfades between sections."""
+    if getattr(story, "MUSIC_LIB", None):
+        secs = [{"start": tl["lines"][li]["start"] if li else 0.0, "track": tr} for li, tr in story.MUSIC_LIB]
+    else:
+        secs = [{"start": s["start"], "track": MOOD_TO_LIB.get(s["mood"], "curious")} for s in sections]
+    total = n / SR
+    out = np.zeros(n, np.float32)
+    pos = {}
+    xf = int(1.5 * SR)
+    for k, s in enumerate(secs):
+        a = int(s["start"] * SR)
+        b = int(secs[k + 1]["start"] * SR) if k + 1 < len(secs) else n
+        a0, b1 = max(0, a - (xf if k else 0)), min(n, b + (xf if k + 1 < len(secs) else 0))
+        clip = _lib_track(s["track"])
+        L = b1 - a0
+        p = pos.get(s["track"], 0)
+        idx = (np.arange(L) + p) % len(clip)
+        seg = clip[idx].astype(np.float32)
+        pos[s["track"]] = (p + L) % len(clip)
+        env = np.ones(L, np.float32)
+        if k:
+            env[:xf] = np.linspace(0, 1, xf)
+        if k + 1 < len(secs):
+            env[-xf:] = np.minimum(env[-xf:], np.linspace(1, 0, xf))
+        out[a0:b1] += seg * env
+    fade = int(min(2.5, total / 6) * SR)
+    out[-fade:] *= np.linspace(1, 0, fade)
+    out[:int(0.3 * SR)] *= np.linspace(0, 1, int(0.3 * SR))
+    return out
+
+
 def audio_stage(story, work):
     import make3d
     import music
@@ -381,9 +430,16 @@ def audio_stage(story, work):
     for k, s in enumerate(sections):
         s["dur"] = (sections[k + 1]["start"] if k + 1 < len(sections) else total) - s["start"]
     stingers = [(tl["lines"][li]["start"] + off, kind) for li, off, kind in getattr(story, "STINGERS", [])]
-    music.compose(sections, stingers, total, mwav, seed=getattr(story, "SEED", 1))
-    mus = decode(mwav)[:n]
-    mus = np.pad(mus, (0, n - len(mus)))
+    use_lib = getattr(story, "MUSIC_LIB", None) or (str(getattr(story, "SLUG", "")).startswith("atlas-") and
+                                                     os.path.isdir(os.path.join(ROOT_DIR, "assets", "music_lib")))
+    if use_lib:
+        mus = lib_music(story, tl, sections, n)
+        mus *= 0.22 * (np.sqrt(np.mean(voice[np.abs(voice) > 0.01] ** 2)) if np.any(np.abs(voice) > 0.01) else 0.1) / \
+            max(1e-6, np.sqrt(np.mean(mus ** 2))) / 0.42  # music RMS ~ -13 dB under the voice before ducking
+    else:
+        music.compose(sections, stingers, total, mwav, seed=getattr(story, "SEED", 1))
+        mus = decode(mwav)[:n]
+        mus = np.pad(mus, (0, n - len(mus)))
     # duck music under narration
     env = np.abs(voice)
     win = int(0.25 * SR)
