@@ -117,7 +117,28 @@ def text_block(c, items, t, landscape):
             y += size * 1.7
 
 
+def render_flat(c, spec, t, T, landscape):
+    from flat import FlatCam, draw_flat, lerp_flat
+    f = spec["flat"]
+    cams = f["cam"] if isinstance(f["cam"], list) else [f["cam"], f["cam"]]
+    a, b = FlatCam(*cams[0], cx=W / 2, cy=H * f.get("cy", 0.5)), FlatCam(*cams[1], cx=W / 2, cy=H * f.get("cy", 0.5))
+    cam = lerp_flat(a, b, ease(min(1.0, t / max(0.01, f.get("move", T)))))
+    cam.scale *= 1 + 0.015 * min(t, 12.0)  # slow push-in
+    hl = {k: (v if isinstance(v, tuple) else (v, 255)) for k, v in spec.get("hl", {}).items()}
+    draw_flat(c, cam, t, highlight=hl, ghosts=f.get("ghosts", ()))
+    for lab in spec.get("labels", []):
+        lo, la, s, at = lab
+        if t >= at:
+            (x, y), _ = cam.point(lo, la)
+            pill(c, s, x, y - 30, font(48 if landscape else 56, "Black"), bg="#1f2c4c", alpha=ease(min(1.0, (t - at) / 0.3)))
+    if not os.environ.get("ATLAS_COVER_CLEAN"):
+        text_block(c, spec.get("text", []), t, landscape)
+
+
 def render_spec(c, spec, t, T, frame=0):
+    if "flat" in spec:
+        draw_space(c, t)
+        return render_flat(c, spec, t, T, W > H)
     landscape = W > H
     cam = _cam(spec, t, T)
     draw_space(c, t)
@@ -160,6 +181,23 @@ def render_spec(c, spec, t, T, frame=0):
         c.drawPath(pth, skia.Paint(AntiAlias=True, Color=C(colr, 60)))
         c.drawPath(pth, skia.Paint(AntiAlias=True, Color=C(colr), Style=skia.Paint.kStroke_Style, StrokeWidth=6,
                                    PathEffect=skia.DashPathEffect.Make([22, 14], t * 30)))
+    for ln in spec.get("lines", []):  # (pts[(lon,lat)...], color, width, at, dur): polyline drawn progressively
+        pts, col, wd, at, dur = ln
+        if t >= at:
+            u = ease(min(1.0, (t - at) / max(0.01, dur)))
+            xy = [cam.point(lo, la)[0] for lo, la in pts]
+            seg = [((xy[i], xy[i + 1])) for i in range(len(xy) - 1)]
+            L = [math.dist(a_, b_) for a_, b_ in seg]
+            tot, acc = sum(L) * u, 0.0
+            pth = skia.Path(); pth.moveTo(*xy[0])
+            for (a_, b_), l_ in zip(seg, L):
+                if acc + l_ <= tot:
+                    pth.lineTo(*b_); acc += l_
+                else:
+                    f = (tot - acc) / max(1e-6, l_)
+                    pth.lineTo(a_[0] + (b_[0] - a_[0]) * f, a_[1] + (b_[1] - a_[1]) * f); break
+            c.drawPath(pth, skia.Paint(AntiAlias=True, Color=C(col), Style=skia.Paint.kStroke_Style, StrokeWidth=wd,
+                                       StrokeCap=skia.Paint.kRound_Cap, StrokeJoin=skia.Paint.kRound_Join))
     for (lo, la, col, at) in spec.get("dots", []):  # pulsing marker dots (screen-size), for places too small for the map data
         if t >= at:
             (x, y), vis = cam.point(lo, la)

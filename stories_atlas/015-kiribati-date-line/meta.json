@@ -1,0 +1,76 @@
+{
+ "slug": "atlas-015-kiribati-date-line",
+ "title": "The Country That Moved the Date Line 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Kiribati's islands straddle the equator and the 180th meridian. The International Date Line once split the country so its east was a day behind its west, until on 1 January 1995 Kiribati bent the line east around all its islands. Millennium Island now sees one of the first sunrises of each day.\n\nSources: Wikipedia, 'International Date Line', 'Line Islands', 'Caroline Island'; WorldAtlas; Snopes; R. H. van Gent, 'Recent Adjustments to the International Date Line'. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "kiribati",
+  "international date line",
+  "four hemispheres",
+  "millennium island",
+  "pacific",
+  "time zones",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "The Country That Moved the Date Line",
+ "hook": "This country is spread across all four hemispheres: north and south, east and west.",
+ "twist": "",
+ "ending": "Would you move a line on the map, just to share a calendar?",
+ "cover": {
+  "line": 4,
+  "off": 1.5,
+  "text": [
+   "THEY MOVED",
+   "THE DATE LINE"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "El país que movió la línea de cambio de fecha 🗺️",
+   "description": "Kiribati está a ambos lados del ecuador y del meridiano 180. En 1995 movió la línea de cambio de fecha para que todo el país compartiera el mismo día.\n\n#shorts"
+  },
+  "pt": {
+   "title": "O país que mudou a Linha Internacional de Data 🗺️",
+   "description": "Kiribati fica dos dois lados do equador e do meridiano 180. Em 1995, mudou a linha de data para que todo o país tivesse o mesmo dia.\n\n#shorts"
+  },
+  "hi": {
+   "title": "वह देश जिसने तिथि रेखा ही खिसका दी 🗺️",
+   "description": "किरिबाती भूमध्य रेखा और 180वीं देशांतर रेखा दोनों के आर-पार है। 1995 में उसने तिथि रेखा खिसका दी ताकि पूरे देश में एक ही दिन हो।\n\n#shorts"
+  },
+  "id": {
+   "title": "Negara yang Memindahkan Garis Tanggal 🗺️",
+   "description": "Kiribati melintasi khatulistiwa dan meridian 180. Pada 1995 negara ini memindahkan Garis Tanggal Internasional agar seluruh negeri berada di hari yang sama.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Le pays qui a déplacé la ligne de changement de date 🗺️",
+   "description": "En 1995, Kiribati a déplacé la ligne de changement de date pour que tout le pays vive le même jour.\n\n#shorts"
+  },
+  "de": {
+   "title": "Das Land, das die Datumsgrenze verschob 🗺️",
+   "description": "1995 verschob Kiribati die Datumsgrenze, damit im ganzen Land derselbe Tag gilt.\n\n#shorts"
+  },
+  "ar": {
+   "title": "الدولة التي حرّكت خط التاريخ الدولي 🗺️",
+   "description": "في عام 1995 حرّكت كيريباتي خط التاريخ الدولي ليعيش البلد كله في اليوم نفسه.\n\n#shorts"
+  },
+  "ja": {
+   "title": "日付変更線を動かした国 🗺️",
+   "description": "キリバスは1995年、国全体が同じ日付になるよう日付変更線を東へ動かした。\n\n#shorts"
+  }
+ }
+}

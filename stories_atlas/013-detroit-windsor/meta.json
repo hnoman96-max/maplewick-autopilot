@@ -1,0 +1,77 @@
+{
+ "slug": "atlas-013-detroit-windsor",
+ "title": "Drive SOUTH From Detroit and You Reach Canada 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Windsor, Ontario sits across the Detroit River directly south of downtown Detroit. Southern Ontario dips down between Lakes Huron and Erie, so Windsor is Canada's southernmost city and one of the few places you go south to enter Canada.\n\nSources: The Canadian Encyclopedia, 'Windsor'; Wikipedia, 'Windsor, Ontario' and 'Ambassador Bridge'; Wikivoyage, 'Windsor (Ontario)'. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "detroit",
+  "windsor",
+  "canada",
+  "michigan",
+  "ontario",
+  "ambassador bridge",
+  "map illusion",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "Drive SOUTH From Detroit and You Reach Canada",
+ "hook": "Drive south from Detroit, and you'll end up in Canada.",
+ "twist": "",
+ "ending": "Did you know Canada could be south of the United States?",
+ "cover": {
+  "line": 2,
+  "off": 1.5,
+  "text": [
+   "CANADA IS",
+   "SOUTH OF THE USA?"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Conduce hacia el SUR desde Detroit y llegarás a Canadá 🗺️",
+   "description": "Windsor, Ontario, está al otro lado del río Detroit, justo al sur del centro de Detroit: es la ciudad más austral de Canadá.\n\n#shorts"
+  },
+  "pt": {
+   "title": "Dirija para o SUL a partir de Detroit e chegue ao Canadá 🗺️",
+   "description": "Windsor, Ontário, fica do outro lado do rio Detroit, bem ao sul do centro de Detroit: é a cidade mais ao sul do Canadá.\n\n#shorts"
+  },
+  "hi": {
+   "title": "डेट्रॉइट से दक्षिण जाइए, और पहुँच जाइए कनाडा 🗺️",
+   "description": "विंडसर, ओंटारियो, डेट्रॉइट नदी के उस पार डेट्रॉइट के ठीक दक्षिण में है: यह कनाडा का सबसे दक्षिणी शहर है।\n\n#shorts"
+  },
+  "id": {
+   "title": "Berkendara ke SELATAN dari Detroit, Sampai di Kanada 🗺️",
+   "description": "Windsor, Ontario, berada di seberang Sungai Detroit, tepat di selatan pusat kota Detroit: kota paling selatan di Kanada.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Roulez vers le SUD depuis Detroit… et arrivez au Canada 🗺️",
+   "description": "Windsor (Ontario) se trouve de l'autre côté de la rivière Détroit, juste au sud du centre de Detroit : c'est la ville la plus méridionale du Canada.\n\n#shorts"
+  },
+  "de": {
+   "title": "Von Detroit nach SÜDEN fahren und in Kanada ankommen 🗺️",
+   "description": "Windsor (Ontario) liegt jenseits des Detroit River direkt südlich der Innenstadt von Detroit: Kanadas südlichste Stadt.\n\n#shorts"
+  },
+  "ar": {
+   "title": "اتجه جنوبًا من ديترويت… لتصل إلى كندا 🗺️",
+   "description": "تقع وندسور في أونتاريو على الضفة الأخرى من نهر ديترويت، جنوب وسط ديترويت مباشرة، وهي أقصى مدينة كندية جنوبًا.\n\n#shorts"
+  },
+  "ja": {
+   "title": "デトロイトから南へ行くとカナダに着く 🗺️",
+   "description": "オンタリオ州ウィンザーはデトロイト川を挟んでデトロイト中心部の真南にある。カナダ最南端の都市だ。\n\n#shorts"
+  }
+ }
+}

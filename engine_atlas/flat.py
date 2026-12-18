@@ -1,0 +1,117 @@
+"""Flat (Mercator) world map for map-projection explainers, plus 'true size' ghost overlays.
+
+FlatCam(lon, lat, scale, cx, cy): centre of view and pixels per radian of longitude.
+draw_flat(c, cam, t, highlight, ghosts): ocean, land, borders, highlighted countries, and ghosts:
+  ghost = {"iso": "GRL", "dlon": deg, "dlat": deg, "color": hex, "at": s, "dur": s}
+  The country's outline is shifted on the sphere by (dlon, dlat) over [at, at+dur] and re-projected, so its
+  Mercator size shrinks or grows the way its true size would appear at the new latitude.
+"""
+import math
+
+import numpy as np
+import skia
+
+from maps import C, PAL, Geo, H, W
+
+MAXLAT = math.radians(82.0)
+
+
+def merc_y(phi):
+    phi = np.clip(phi, -MAXLAT, MAXLAT)
+    return np.log(np.tan(np.pi / 4 + phi / 2))
+
+
+class FlatCam:
+    def __init__(self, lon=0.0, lat=20.0, scale=300.0, cx=W / 2, cy=H / 2):
+        self.lon, self.lat, self.scale, self.cx, self.cy = lon, lat, scale, cx, cy
+
+    def project(self, ll):  # ll: (N,2) radians
+        lam = ll[:, 0] - math.radians(self.lon)
+        lam = (lam + np.pi) % (2 * np.pi) - np.pi
+        x = self.cx + lam * self.scale
+        y = self.cy - (merc_y(ll[:, 1]) - merc_y(np.array([math.radians(self.lat)]))[0]) * self.scale
+        return np.stack([x, y], 1)
+
+    def point(self, lon, lat):
+        p = self.project(np.radians(np.array([[lon, lat]])))[0]
+        return (p[0], p[1]), True
+
+
+def lerp_flat(a, b, u):
+    u = u * u * (3 - 2 * u)
+    return FlatCam(a.lon + (b.lon - a.lon) * u, a.lat + (b.lat - a.lat) * u,
+                   math.exp(math.log(a.scale) + (math.log(b.scale) - math.log(a.scale)) * u), a.cx, a.cy)
+
+
+def _path(cam, ring):
+    pts = cam.project(ring)
+    # skip rings that wrap across the map edge (dateline) by breaking big jumps
+    p = skia.Path()
+    started = False
+    prev = None
+    for x, y in pts:
+        if prev is not None and abs(x - prev[0]) > cam.scale * 3:
+            started = False
+        if not started:
+            p.moveTo(x, y)
+            started = True
+        else:
+            p.lineTo(x, y)
+        prev = (x, y)
+    p.close()
+    return p
+
+
+def shift_ring(ring, dlon, dlat):
+    """rotate a ring on the sphere: move it dlat degrees in latitude (around the ring's own meridian) and dlon in longitude"""
+    lon, lat = ring[:, 0], ring[:, 1]
+    x, y, z = np.cos(lat) * np.cos(lon), np.cos(lat) * np.sin(lon), np.sin(lat)
+    lon0 = float(np.mean(lon))
+    # rotate into frame where the ring's mean meridian is 0
+    ca, sa = math.cos(-lon0), math.sin(-lon0)
+    x, y = x * ca - y * sa, x * sa + y * ca
+    # rotate about the y axis by -dlat (moves points along the meridian)
+    a = math.radians(-dlat)
+    x, z = x * math.cos(a) + z * math.sin(a), -x * math.sin(a) + z * math.cos(a)
+    ca, sa = math.cos(lon0 + math.radians(dlon)), math.sin(lon0 + math.radians(dlon))
+    x, y = x * ca - y * sa, x * sa + y * ca
+    return np.stack([np.arctan2(y, x), np.arcsin(np.clip(z, -1, 1))], 1)
+
+
+def draw_flat(c, cam, t=0.0, highlight=None, ghosts=(), borders=True):
+    g = Geo.get()
+    highlight = highlight or {}
+    c.drawRect(skia.Rect(0, 0, W, H), skia.Paint(Color=C(PAL["ocean"])))
+    # graticule
+    gp = skia.Paint(AntiAlias=True, Color=C(PAL["grat"]), StrokeWidth=1.5, Style=skia.Paint.kStroke_Style)
+    for la in range(-80, 81, 20):
+        (_, y), _ = cam.point(cam.lon, la)
+        c.drawLine(0, y, W, y, gp)
+    land = skia.Paint(AntiAlias=True, Color=C(PAL["land"]))
+    edge = skia.Paint(AntiAlias=True, Color=C(PAL["border"], 160), Style=skia.Paint.kStroke_Style, StrokeWidth=1.2)
+    for iso, ctry in g.countries.items():
+        if iso == "ATA":
+            continue
+        col = highlight.get(iso)
+        paint = land
+        if col:
+            hx, a = (col if isinstance(col, tuple) else (col, 255))
+            paint = skia.Paint(AntiAlias=True, Color=C(hx, a))
+        for ring in ctry["rings"]:
+            p = _path(cam, ring)
+            c.drawPath(p, paint)
+            if borders:
+                c.drawPath(p, edge)
+    for gh in ghosts:
+        u = min(1.0, max(0.0, (t - gh.get("at", 0.0)) / gh.get("dur", 2.0)))
+        u = u * u * (3 - 2 * u)
+        col = gh.get("color", PAL["hl"])
+        for ring in g.countries[gh["iso"]]["rings"]:
+            r2 = shift_ring(ring, gh.get("dlon", 0.0) * u, gh.get("dlat", 0.0) * u)
+            p = _path(cam, r2)
+            c.drawPath(p, skia.Paint(AntiAlias=True, Color=C(col, 215)))
+            c.drawPath(p, skia.Paint(AntiAlias=True, Color=C("#ffffff"), Style=skia.Paint.kStroke_Style, StrokeWidth=3))
+
+
+def continent(name):
+    return [iso for iso, v in Geo.get().countries.items() if v.get("continent") == name]
