@@ -21,7 +21,7 @@ long-form ~2,100). Long-forms only after QA PASS. Command:
 | 2026-12-22 | 13:00 | 009-france-time-zones | ready |
 | 2026-12-22 | 22:00 | 010-alaska-east-west | ready |
 | 2026-12-23 | 13:00 | 011-panama-canal | ready |
-| 2026-12-23 | 16:00 | L003-time-zones | rendering |
+| 2026-12-23 | 16:00 | L003-time-zones | ready |
 | 2026-12-23 | 22:00 | 012-reno-los-angeles | ready |
 | 2026-12-24 | 13:00 | 013-detroit-windsor | ready |
 | 2026-12-24 | 22:00 | 014-greenland-africa | ready |
