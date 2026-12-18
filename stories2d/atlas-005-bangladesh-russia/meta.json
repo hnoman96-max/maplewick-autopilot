@@ -1,0 +1,76 @@
+{
+ "slug": "atlas-005-bangladesh-russia",
+ "title": "This Tiny Country Has More People Than Russia 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Bangladesh is about the size of Iowa, under 1% of Russia's land, yet it has over 170 million people, more than Russia's 140 million. The reason: one of the largest river deltas on Earth.\n\nSources: CIA World Factbook (Bangladesh and Russia: population and area, 2024-2025 estimates); US Census Bureau (Iowa, 2020); Britannica (Ganges-Brahmaputra delta); Bangladesh Rice Research Institute (aus, aman and boro rice seasons). Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #bangladesh #maps #shorts",
+ "tags": [
+  "geography",
+  "maps",
+  "bangladesh",
+  "russia",
+  "population density",
+  "ganges",
+  "brahmaputra",
+  "river delta",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "Bangladesh has more people than Russia",
+ "hook": "This tiny country has more people than all of Russia.",
+ "twist": "",
+ "ending": "Would you guess Bangladesh has more people than Russia?",
+ "cover": {
+  "line": 2,
+  "off": 0.4,
+  "text": [
+   "MORE PEOPLE",
+   "THAN RUSSIA"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Este país diminuto tiene más gente que Rusia 🗺️",
+   "description": "Bangladés es del tamaño de Iowa y menos del 1% del territorio de Rusia, pero tiene más de 170 millones de habitantes, más que los 140 millones de Rusia. La razón: uno de los mayores deltas fluviales del mundo.\n\n#shorts"
+  },
+  "pt": {
+   "title": "Este país minúsculo tem mais gente que a Rússia 🗺️",
+   "description": "Bangladesh tem o tamanho de Iowa e menos de 1% da área da Rússia, mas tem mais de 170 milhões de habitantes, mais que os 140 milhões da Rússia. O motivo: um dos maiores deltas fluviais do mundo.\n\n#shorts"
+  },
+  "hi": {
+   "title": "इस छोटे से देश में रूस से ज़्यादा लोग हैं 🗺️",
+   "description": "बांग्लादेश आयोवा जितना बड़ा है और रूस की ज़मीन का 1% से भी कम, फिर भी यहाँ 17 करोड़ से ज़्यादा लोग रहते हैं, रूस के 14 करोड़ से ज़्यादा। वजह: दुनिया के सबसे बड़े नदी डेल्टाओं में से एक।\n\n#shorts"
+  },
+  "id": {
+   "title": "Negara Kecil Ini Punya Penduduk Lebih Banyak dari Rusia 🗺️",
+   "description": "Bangladesh seluas negara bagian Iowa dan kurang dari 1% daratan Rusia, tetapi penduduknya lebih dari 170 juta, lebih banyak dari 140 juta penduduk Rusia. Alasannya: salah satu delta sungai terbesar di dunia.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Ce petit pays compte plus d'habitants que la Russie 🗺️",
+   "description": "Le Bangladesh a la taille de l'Iowa, moins de 1 % du territoire russe, mais plus de 170 millions d'habitants, contre 140 millions en Russie. La raison : l'un des plus grands deltas du monde.\n\n#shorts"
+  },
+  "de": {
+   "title": "Dieses kleine Land hat mehr Einwohner als Russland 🗺️",
+   "description": "Bangladesch ist etwa so groß wie Iowa, weniger als 1 % der Fläche Russlands, hat aber über 170 Millionen Einwohner, mehr als Russlands 140 Millionen. Der Grund: eines der größten Flussdeltas der Welt.\n\n#shorts"
+  },
+  "ar": {
+   "title": "هذه الدولة الصغيرة يسكنها عدد أكبر من روسيا 🗺️",
+   "description": "بنغلاديش بحجم ولاية آيوا، أي أقل من 1% من مساحة روسيا، لكن عدد سكانها يتجاوز 170 مليونًا، أكثر من 140 مليونًا في روسيا. السبب: واحدة من أكبر دلتا الأنهار في العالم.\n\n#shorts"
+  },
+  "ja": {
+   "title": "この小さな国の人口はロシアより多い 🗺️",
+   "description": "バングラデシュの面積はアイオワ州ほどで、ロシアの1%にも満たない。それでも人口は1億7000万人以上で、ロシアの1億4000万人を上回る。理由は世界最大級の河川デルタにある。\n\n#shorts"
+  }
+ }
+}

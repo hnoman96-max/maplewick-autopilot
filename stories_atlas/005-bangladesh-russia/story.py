@@ -72,7 +72,7 @@ SHOTS.insert(1, {"line": 0, "at": 0.5, "draw": _mk({"cam": (90, 24, 5.0), "hl": 
 SFX = [(0, 0.0, "el:deep cinematic whoosh zooming down toward earth from space|1.5", 0.7),
        (3, 0.0, "el:whoosh pulling back into space|1.5", 0.5),
        (7, 0.0, "el:heavy monsoon rain on leaves|3", 0.35),
-       (9, 0.0, "el:whoosh pulling back into space|1.5", 0.6)]
+       (8, 0.0, "el:whoosh pulling back into space|1.5", 0.6)]
 AMBIENCE = []
 MUSIC = [(0, "mystery"), (5, "reveal")]
 STINGERS = []
