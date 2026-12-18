@@ -151,7 +151,8 @@ def upload(story, video_path, publish_at=None, dry_run=False, hold=False):
     v = r.json()
     thumb = set_thumbnail(tok, v["id"], story["slug"])
     rec = {"date": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), "slug": story["slug"],
-           "title": body["snippet"]["title"], "video_id": v["id"], "url": f"https://youtube.com/shorts/{v['id']}",
+           "title": body["snippet"]["title"], "video_id": v["id"], "url": (f"https://youtube.com/shorts/{v['id']}" if "#shorts" in body["snippet"]["title"].lower()
+                   else f"https://youtube.com/watch?v={v['id']}"),
            "publish_at": publish_at, "privacy": v.get("status", {}).get("privacyStatus"), "thumbnail": thumb}
     if hold:
         rec["held"] = True
