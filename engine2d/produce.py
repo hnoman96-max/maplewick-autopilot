@@ -69,7 +69,7 @@ def tts(voice, text, model, work, settings=None):
 
 
 _KOKORO = None
-KOKORO_VOICE = os.environ.get("KOKORO_VOICE", "am_michael")
+KOKORO_VOICE = os.environ.get("KOKORO_VOICE", "af_heart")  # Kokoro's top-rated voice; chosen for the channel
 
 
 def kokoro_tts(text, work, voice=None, speed=None):
