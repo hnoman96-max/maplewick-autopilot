@@ -1,0 +1,76 @@
+{
+ "slug": "atlas-016-chile-long",
+ "title": "Why Is Chile So Long and Thin? 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Chile is about 4,300 km long but averages under 200 km wide. The Andes, which mark most of its border with Argentina, wall it in on the east and the Pacific on the west, so it could only grow north and south: from the Atacama Desert to Patagonia's glaciers.\n\nSources: Wikipedia, 'Geography of Chile'; Guinness World Records (narrowest country); INE Chile 2017 census (Santiago Metropolitan Region 7.11M of 17.57M). Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "chile",
+  "andes",
+  "atacama",
+  "patagonia",
+  "longest country",
+  "south america",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "Why Is Chile So Long and Thin?",
+ "hook": "Chile is more than four thousand kilometers long, but on average less than two hundred kilometers wide.",
+ "twist": "",
+ "ending": "Would you rather live in the desert, or among the glaciers?",
+ "cover": {
+  "line": 0,
+  "off": 3.2,
+  "text": [
+   "4,300 KM LONG",
+   "175 KM WIDE"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Por qué Chile es tan largo y delgado? 🗺️",
+   "description": "Chile mide unos 4.300 km de largo pero en promedio menos de 200 km de ancho, encerrado entre los Andes y el Pacífico.\n\n#shorts"
+  },
+  "pt": {
+   "title": "Por que o Chile é tão longo e estreito? 🗺️",
+   "description": "O Chile tem cerca de 4.300 km de comprimento, mas em média menos de 200 km de largura, preso entre os Andes e o Pacífico.\n\n#shorts"
+  },
+  "hi": {
+   "title": "चिली इतना लंबा और पतला क्यों है? 🗺️",
+   "description": "चिली लगभग 4,300 किमी लंबा है, लेकिन औसतन 200 किमी से भी कम चौड़ा, एंडीज़ और प्रशांत महासागर के बीच दबा हुआ।\n\n#shorts"
+  },
+  "id": {
+   "title": "Kenapa Chile Begitu Panjang dan Ramping? 🗺️",
+   "description": "Chile panjangnya sekitar 4.300 km tetapi rata-rata lebarnya kurang dari 200 km, terjepit di antara Andes dan Pasifik.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Pourquoi le Chili est-il si long et si étroit ? 🗺️",
+   "description": "Le Chili mesure environ 4 300 km de long pour moins de 200 km de large en moyenne, coincé entre les Andes et le Pacifique.\n\n#shorts"
+  },
+  "de": {
+   "title": "Warum ist Chile so lang und schmal? 🗺️",
+   "description": "Chile ist rund 4.300 km lang, aber im Schnitt keine 200 km breit, eingeklemmt zwischen Anden und Pazifik.\n\n#shorts"
+  },
+  "ar": {
+   "title": "لماذا تشيلي طويلة ونحيلة إلى هذا الحد؟ 🗺️",
+   "description": "يبلغ طول تشيلي نحو 4300 كم، بينما يقل عرضها في المتوسط عن 200 كم، محصورة بين جبال الأنديز والمحيط الهادئ.\n\n#shorts"
+  },
+  "ja": {
+   "title": "チリはなぜこんなに細長いのか 🗺️",
+   "description": "チリは長さ約4300kmなのに平均幅は200km未満。アンデス山脈と太平洋に挟まれているためだ。\n\n#shorts"
+  }
+ }
+}

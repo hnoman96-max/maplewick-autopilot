@@ -1,0 +1,76 @@
+{
+ "slug": "atlas-019-indonesia-java",
+ "title": "17,000 Islands, but Half the People Live on ONE 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Indonesia has around 17,000 islands spread over more than 5,000 km, yet fewer than a thousand are permanently inhabited, and more than half of all Indonesians live on Java, an island about the size of England with over 150 million people.\n\nSources: BPS Statistics Indonesia (island count; 2020 census); CIA World Factbook (Indonesia); Wikipedia, 'Java'. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "indonesia",
+  "java",
+  "islands",
+  "most populous island",
+  "borneo",
+  "southeast asia",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "17,000 Islands, but Half the People Live on ONE",
+ "hook": "Indonesia is made up of around seventeen thousand islands.",
+ "twist": "",
+ "ending": "Which Indonesian island would you visit first?",
+ "cover": {
+  "line": 4,
+  "off": 1.8,
+  "text": [
+   "17,000 ISLANDS",
+   "HALF LIVE ON ONE"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "17.000 islas, pero la mitad vive en UNA 🗺️",
+   "description": "Indonesia tiene unas 17.000 islas, pero más de la mitad de su población vive en Java, una isla del tamaño de Inglaterra con más de 150 millones de personas.\n\n#shorts"
+  },
+  "pt": {
+   "title": "17 mil ilhas, mas metade vive em UMA 🗺️",
+   "description": "A Indonésia tem cerca de 17 mil ilhas, mas mais da metade da população vive em Java, uma ilha do tamanho da Inglaterra com mais de 150 milhões de pessoas.\n\n#shorts"
+  },
+  "hi": {
+   "title": "17,000 द्वीप, लेकिन आधे लोग एक ही पर 🗺️",
+   "description": "इंडोनेशिया में लगभग 17,000 द्वीप हैं, लेकिन आधे से ज़्यादा लोग जावा पर रहते हैं, जो इंग्लैंड जितना बड़ा है और जहाँ 15 करोड़ से ज़्यादा लोग हैं।\n\n#shorts"
+  },
+  "id": {
+   "title": "17.000 Pulau, tapi Separuh Penduduk Tinggal di SATU 🗺️",
+   "description": "Indonesia punya sekitar 17.000 pulau, tetapi lebih dari separuh penduduknya tinggal di Jawa, pulau seluas Inggris dengan lebih dari 150 juta orang.\n\n#shorts"
+  },
+  "fr": {
+   "title": "17 000 îles, mais la moitié des habitants sur UNE seule 🗺️",
+   "description": "L'Indonésie compte environ 17 000 îles, mais plus de la moitié de sa population vit à Java, une île grande comme l'Angleterre.\n\n#shorts"
+  },
+  "de": {
+   "title": "17.000 Inseln, aber die Hälfte lebt auf EINER 🗺️",
+   "description": "Indonesien hat rund 17.000 Inseln, doch mehr als die Hälfte der Menschen lebt auf Java, einer Insel so groß wie England.\n\n#shorts"
+  },
+  "ar": {
+   "title": "17 ألف جزيرة… ونصف السكان على جزيرة واحدة 🗺️",
+   "description": "لدى إندونيسيا نحو 17 ألف جزيرة، لكن أكثر من نصف سكانها يعيشون في جاوة، وهي جزيرة بحجم إنجلترا.\n\n#shorts"
+  },
+  "ja": {
+   "title": "1万7000の島、でも半数が住むのは一つの島 🗺️",
+   "description": "インドネシアには約1万7000の島があるが、人口の半分以上はイングランドほどの広さのジャワ島に住む。\n\n#shorts"
+  }
+ }
+}

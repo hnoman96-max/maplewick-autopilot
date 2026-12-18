@@ -22,11 +22,11 @@
  "twist": "",
  "ending": "Did you know Africa was this big?",
  "cover": {
-  "line": 5,
-  "off": 2.2,
+  "line": 0,
+  "off": 2.4,
   "text": [
-   "GREENLAND",
-   "IS A LIE?"
+   "AFRICA IS 14×",
+   "BIGGER THAN THIS"
   ],
   "red": 1,
   "hl_color": "#ffd166",
