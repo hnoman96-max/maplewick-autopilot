@@ -1,0 +1,72 @@
+{
+ "slug": "atlas-L003-time-zones",
+ "title": "Time Zones Are Weirder Than You Think",
+ "category_id": "27",
+ "description": "A country as wide as the US with one clock. A country with 12 time zones. Clocks set by a mountain. A nation that deleted a day from its calendar. Here's why time zones exist, and why they're so strange.\n\n0:00 Time zones are weird\n0:36 Why time zones exist\n2:02 China: one clock for five zones\n2:50 France: 12 time zones\n3:42 Clocks off the hour (Nepal +5:45)\n4:45 Spain: the 'wrong' time zone\n5:34 The date line, Kiribati and Samoa\n6:52 The South Pole\n7:40 Time is a choice\n\nSources: Wikipedia ('Standard time', 'International Meridian Conference', 'Time in China', 'Time in France', 'Nepal Standard Time', 'Time in Spain', 'Time in Samoa', 'International Date Line', 'Amundsen–Scott South Pole Station'); NIST; timeanddate.com; Guinness World Records; NPR (2013) and Euronews (2026) on Spain's time zone. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New Shorts every day, deep dives every week.\n#geography #timezones #maps",
+ "tags": [
+  "time zones",
+  "weird time zones",
+  "geography",
+  "maps",
+  "date line",
+  "china time zone",
+  "nepal time",
+  "samoa skipped a day",
+  "spain time zone",
+  "greenwich",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "Time zones explained",
+ "hook": "Somewhere it's already tomorrow",
+ "twist": "",
+ "ending": "Time is a choice",
+ "cover": {
+  "line": 16,
+  "off": 4.0,
+  "text": [
+   "5 TIME ZONES",
+   "ONE CLOCK"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Los husos horarios son más raros de lo que crees",
+   "description": "Un país tan ancho como EE. UU. con un solo reloj. Un país con 12 husos horarios. Relojes fijados por una montaña. Un país que borró un día de su calendario.\n\n0:00 Time zones are weird\n0:36 Why time zones exist\n2:02 China: one clock for five zones\n2:50 France: 12 time zones\n3:42 Clocks off the hour (Nepal +5:45)\n4:45 Spain: the 'wrong' time zone\n5:34 The date line, Kiribati and Samoa\n6:52 The South Pole\n7:40 Time is a choice"
+  },
+  "pt": {
+   "title": "Os fusos horários são mais estranhos do que você pensa",
+   "description": "Um país tão largo quanto os EUA com um único relógio. Um país com 12 fusos. Relógios definidos por uma montanha. Um país que apagou um dia do calendário.\n\n0:00 Time zones are weird\n0:36 Why time zones exist\n2:02 China: one clock for five zones\n2:50 France: 12 time zones\n3:42 Clocks off the hour (Nepal +5:45)\n4:45 Spain: the 'wrong' time zone\n5:34 The date line, Kiribati and Samoa\n6:52 The South Pole\n7:40 Time is a choice"
+  },
+  "hi": {
+   "title": "टाइम ज़ोन जितने आप सोचते हैं, उससे कहीं ज़्यादा अजीब हैं",
+   "description": "अमेरिका जितना चौड़ा देश, पर एक ही घड़ी। 12 टाइम ज़ोन वाला देश। पहाड़ से तय होती घड़ियाँ। एक देश जिसने अपने कैलेंडर से एक दिन मिटा दिया।\n\n0:00 Time zones are weird\n0:36 Why time zones exist\n2:02 China: one clock for five zones\n2:50 France: 12 time zones\n3:42 Clocks off the hour (Nepal +5:45)\n4:45 Spain: the 'wrong' time zone\n5:34 The date line, Kiribati and Samoa\n6:52 The South Pole\n7:40 Time is a choice"
+  },
+  "ar": {
+   "title": "المناطق الزمنية أغرب مما تظن",
+   "description": "دولة بعرض الولايات المتحدة بساعة واحدة. دولة بـ12 منطقة زمنية. ساعات تُضبط على جبل. ودولة حذفت يومًا من تقويمها.\n\n0:00 Time zones are weird\n0:36 Why time zones exist\n2:02 China: one clock for five zones\n2:50 France: 12 time zones\n3:42 Clocks off the hour (Nepal +5:45)\n4:45 Spain: the 'wrong' time zone\n5:34 The date line, Kiribati and Samoa\n6:52 The South Pole\n7:40 Time is a choice"
+  },
+  "fr": {
+   "title": "Les fuseaux horaires sont plus étranges que vous ne le pensez",
+   "description": "Un pays aussi large que les États-Unis avec une seule heure. Un pays à 12 fuseaux. Des horloges réglées sur une montagne. Un pays qui a supprimé un jour de son calendrier.\n\n0:00 Time zones are weird\n0:36 Why time zones exist\n2:02 China: one clock for five zones\n2:50 France: 12 time zones\n3:42 Clocks off the hour (Nepal +5:45)\n4:45 Spain: the 'wrong' time zone\n5:34 The date line, Kiribati and Samoa\n6:52 The South Pole\n7:40 Time is a choice"
+  },
+  "de": {
+   "title": "Zeitzonen sind seltsamer, als du denkst",
+   "description": "Ein Land so breit wie die USA mit nur einer Uhrzeit. Ein Land mit 12 Zeitzonen. Uhren nach einem Berg gestellt. Ein Land, das einen Tag aus dem Kalender strich.\n\n0:00 Time zones are weird\n0:36 Why time zones exist\n2:02 China: one clock for five zones\n2:50 France: 12 time zones\n3:42 Clocks off the hour (Nepal +5:45)\n4:45 Spain: the 'wrong' time zone\n5:34 The date line, Kiribati and Samoa\n6:52 The South Pole\n7:40 Time is a choice"
+  },
+  "id": {
+   "title": "Zona Waktu Lebih Aneh dari yang Kamu Kira",
+   "description": "Negara selebar AS dengan satu jam. Negara dengan 12 zona waktu. Jam yang diatur oleh gunung. Negara yang menghapus satu hari dari kalendernya.\n\n0:00 Time zones are weird\n0:36 Why time zones exist\n2:02 China: one clock for five zones\n2:50 France: 12 time zones\n3:42 Clocks off the hour (Nepal +5:45)\n4:45 Spain: the 'wrong' time zone\n5:34 The date line, Kiribati and Samoa\n6:52 The South Pole\n7:40 Time is a choice"
+  },
+  "ja": {
+   "title": "時間帯は想像以上に奇妙だ",
+   "description": "アメリカ並みに広いのに時計は一つの国。12の時間帯を持つ国。山で決まる時刻。カレンダーから1日を消した国。\n\n0:00 Time zones are weird\n0:36 Why time zones exist\n2:02 China: one clock for five zones\n2:50 France: 12 time zones\n3:42 Clocks off the hour (Nepal +5:45)\n4:45 Spain: the 'wrong' time zone\n5:34 The date line, Kiribati and Samoa\n6:52 The South Pole\n7:40 Time is a choice"
+  }
+ }
+}

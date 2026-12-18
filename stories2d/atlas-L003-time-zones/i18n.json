@@ -1,0 +1,34 @@
+{
+ "es": {
+  "title": "Los husos horarios son más raros de lo que crees",
+  "description": "Un país tan ancho como EE. UU. con un solo reloj. Un país con 12 husos horarios. Relojes fijados por una montaña. Un país que borró un día de su calendario."
+ },
+ "pt": {
+  "title": "Os fusos horários são mais estranhos do que você pensa",
+  "description": "Um país tão largo quanto os EUA com um único relógio. Um país com 12 fusos. Relógios definidos por uma montanha. Um país que apagou um dia do calendário."
+ },
+ "hi": {
+  "title": "टाइम ज़ोन जितने आप सोचते हैं, उससे कहीं ज़्यादा अजीब हैं",
+  "description": "अमेरिका जितना चौड़ा देश, पर एक ही घड़ी। 12 टाइम ज़ोन वाला देश। पहाड़ से तय होती घड़ियाँ। एक देश जिसने अपने कैलेंडर से एक दिन मिटा दिया।"
+ },
+ "ar": {
+  "title": "المناطق الزمنية أغرب مما تظن",
+  "description": "دولة بعرض الولايات المتحدة بساعة واحدة. دولة بـ12 منطقة زمنية. ساعات تُضبط على جبل. ودولة حذفت يومًا من تقويمها."
+ },
+ "fr": {
+  "title": "Les fuseaux horaires sont plus étranges que vous ne le pensez",
+  "description": "Un pays aussi large que les États-Unis avec une seule heure. Un pays à 12 fuseaux. Des horloges réglées sur une montagne. Un pays qui a supprimé un jour de son calendrier."
+ },
+ "de": {
+  "title": "Zeitzonen sind seltsamer, als du denkst",
+  "description": "Ein Land so breit wie die USA mit nur einer Uhrzeit. Ein Land mit 12 Zeitzonen. Uhren nach einem Berg gestellt. Ein Land, das einen Tag aus dem Kalender strich."
+ },
+ "id": {
+  "title": "Zona Waktu Lebih Aneh dari yang Kamu Kira",
+  "description": "Negara selebar AS dengan satu jam. Negara dengan 12 zona waktu. Jam yang diatur oleh gunung. Negara yang menghapus satu hari dari kalendernya."
+ },
+ "ja": {
+  "title": "時間帯は想像以上に奇妙だ",
+  "description": "アメリカ並みに広いのに時計は一つの国。12の時間帯を持つ国。山で決まる時刻。カレンダーから1日を消した国。"
+ }
+}
