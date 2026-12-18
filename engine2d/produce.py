@@ -56,11 +56,77 @@ def tts(voice, text, model, work, settings=None):
         r = requests.post(f"{EL}/text-to-speech/{voice}/with-timestamps?output_format=mp3_44100_128",
                           headers=ELH, json=body, timeout=180)
         if r.status_code != 200:
-            sys.exit(f"ElevenLabs TTS failed {r.status_code}: {r.text[:300]}")
+            low = r.text.lower()
+            if os.environ.get("NO_KOKORO_FALLBACK") or not (r.status_code in (401, 402, 429) and
+                                                            ("quota" in low or "credit" in low or "limit" in low)):
+                sys.exit(f"ElevenLabs TTS failed {r.status_code}: {r.text[:300]}")
+            print("voice: ElevenLabs credits exhausted -> free Kokoro voice", flush=True)
+            return kokoro_tts(text, work)
         d = r.json()
         open(mp3, "wb").write(base64.b64decode(d["audio_base64"]))
         json.dump(d.get("alignment") or {}, open(js, "w"))
     return mp3, json.load(open(js))
+
+
+_KOKORO = None
+KOKORO_VOICE = os.environ.get("KOKORO_VOICE", "am_michael")
+
+
+def kokoro_tts(text, work, voice=None, speed=None):
+    """Free local narration (Kokoro-82M ONNX). Returns (mp3, alignment) in the ElevenLabs alignment format;
+    character times come from Whisper word timestamps (falls back to proportional timing)."""
+    global _KOKORO
+    voice = voice or KOKORO_VOICE
+    speed = speed or float(os.environ.get("KOKORO_SPEED", "1.0"))
+    key = hashlib.sha1(f"kokoro|{voice}|{speed}|{text}".encode()).hexdigest()[:16]
+    mp3, js = os.path.join(work, f"tts_{key}.mp3"), os.path.join(work, f"tts_{key}.json")
+    if os.path.exists(js):
+        return mp3, json.load(open(js))
+    if "/usr/local/lib/python3.13/dist-packages" not in sys.path:
+        sys.path.append("/usr/local/lib/python3.13/dist-packages")
+    from kokoro_onnx import Kokoro
+    if _KOKORO is None:
+        vd = os.path.join(ROOT_DIR, "voices")
+        _KOKORO = Kokoro(os.path.join(vd, "kokoro-v1.0.onnx"), os.path.join(vd, "voices-v1.0.bin"))
+    audio, sr = _KOKORO.create(text, voice=voice, speed=speed, lang="en-gb" if voice.startswith("b") else "en-us")
+    audio = np.asarray(audio, np.float32)
+    wav = mp3[:-4] + ".wav"
+    import wave
+    with wave.open(wav, "wb") as wf:
+        wf.setnchannels(1); wf.setsampwidth(2); wf.setframerate(sr)
+        wf.writeframes((np.clip(audio, -1, 1) * 32767).astype(np.int16).tobytes())
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", wav, "-b:a", "128k", "-ar", "44100", mp3], check=True)
+    os.remove(wav)
+    words = text.split()
+    times = None
+    try:
+        from faster_whisper import WhisperModel
+        a16 = decode(mp3, 16000)
+        segs, _ = WhisperModel("base.en", device="cpu", compute_type="int8").transcribe(a16, word_timestamps=True)
+        ww = [w for sg in segs for w in sg.words]
+        if len(ww) == len(words):
+            times = [(w.start, w.end) for w in ww]
+    except Exception as e:  # noqa: BLE001
+        print("kokoro align: whisper unavailable", e)
+    if times is None:  # proportional over the voiced span
+        env = np.abs(decode(mp3, 16000))
+        on = np.where(env > 0.02)[0]
+        t0, t1 = (on[0] / 16000, on[-1] / 16000) if len(on) else (0.0, len(audio) / sr)
+        tot = sum(len(w) + 1 for w in words)
+        times, acc = [], 0
+        for w in words:
+            a = t0 + (t1 - t0) * acc / tot
+            acc += len(w) + 1
+            times.append((a, t0 + (t1 - t0) * (acc - 1) / tot))
+    chars, st, en = [], [], []
+    for i, (w, (a, b)) in enumerate(zip(words, times)):
+        for j, ch in enumerate(w):
+            chars.append(ch); st.append(a + (b - a) * j / len(w)); en.append(a + (b - a) * (j + 1) / len(w))
+        if i + 1 < len(words):
+            chars.append(" "); st.append(b); en.append(times[i + 1][0])
+    al = {"characters": chars, "character_start_times_seconds": st, "character_end_times_seconds": en}
+    json.dump(al, open(js, "w"))
+    return mp3, al
 
 
 def decode(path, sr=SR, af=None):
