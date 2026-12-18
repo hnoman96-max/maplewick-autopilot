@@ -1,0 +1,76 @@
+{
+ "slug": "atlas-012-reno-los-angeles",
+ "title": "Reno Is Further WEST Than Los Angeles 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Reno, in the Nevada desert, sits about 140 km further west than Los Angeles on the Pacific coast, because California's coastline bends east as it runs south. Six US state capitals are west of LA, including Carson City.\n\nSources: Coordinates: Reno ~119.81 W, Los Angeles ~118.24 W (Wikipedia; geodatos.net); The Nevada Independent, 'Are there 6 state capitals west of Los Angeles?'. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "reno",
+  "los angeles",
+  "nevada",
+  "california",
+  "map illusion",
+  "geography trivia",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "Reno Is Further WEST Than Los Angeles",
+ "hook": "Which city is further west: Los Angeles, on the Pacific coast, or Reno, out in the Nevada desert?",
+ "twist": "",
+ "ending": "Did you get it right?",
+ "cover": {
+  "line": 2,
+  "off": 2.4,
+  "text": [
+   "WHICH IS",
+   "FURTHER WEST?"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Reno está más al OESTE que Los Ángeles 🗺️",
+   "description": "Reno, en el desierto de Nevada, está unos 140 km más al oeste que Los Ángeles, porque la costa de California se curva hacia el este.\n\n#shorts"
+  },
+  "pt": {
+   "title": "Reno fica mais a OESTE que Los Angeles 🗺️",
+   "description": "Reno, no deserto de Nevada, fica cerca de 140 km mais a oeste que Los Angeles, porque o litoral da Califórnia se curva para o leste.\n\n#shorts"
+  },
+  "hi": {
+   "title": "रेनो लॉस एंजिल्स से ज़्यादा पश्चिम में है 🗺️",
+   "description": "नेवादा के रेगिस्तान में बसा रेनो, प्रशांत तट पर बसे लॉस एंजिल्स से लगभग 140 किमी ज़्यादा पश्चिम में है, क्योंकि कैलिफ़ोर्निया का तट दक्षिण की ओर पूर्व में मुड़ता है।\n\n#shorts"
+  },
+  "id": {
+   "title": "Reno Lebih ke BARAT daripada Los Angeles 🗺️",
+   "description": "Reno di gurun Nevada sekitar 140 km lebih ke barat daripada Los Angeles, karena garis pantai California melengkung ke timur.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Reno est plus à l'OUEST que Los Angeles 🗺️",
+   "description": "Reno, dans le désert du Nevada, est environ 140 km plus à l'ouest que Los Angeles : la côte californienne s'incurve vers l'est.\n\n#shorts"
+  },
+  "de": {
+   "title": "Reno liegt weiter WESTLICH als Los Angeles 🗺️",
+   "description": "Reno in der Wüste Nevadas liegt rund 140 km westlicher als Los Angeles, weil Kaliforniens Küste nach Süden hin nach Osten abbiegt.\n\n#shorts"
+  },
+  "ar": {
+   "title": "رينو تقع غرب لوس أنجلوس 🗺️",
+   "description": "تقع رينو في صحراء نيفادا على بعد نحو 140 كم غرب لوس أنجلوس، لأن ساحل كاليفورنيا ينحني شرقًا كلما اتجه جنوبًا.\n\n#shorts"
+  },
+  "ja": {
+   "title": "リノはロサンゼルスより西にある 🗺️",
+   "description": "ネバダ州の砂漠の町リノは、海沿いのロサンゼルスより約140km西にある。カリフォルニアの海岸線が南へ行くほど東に曲がるためだ。\n\n#shorts"
+  }
+ }
+}

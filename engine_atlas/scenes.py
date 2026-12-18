@@ -160,6 +160,15 @@ def render_spec(c, spec, t, T, frame=0):
         c.drawPath(pth, skia.Paint(AntiAlias=True, Color=C(colr, 60)))
         c.drawPath(pth, skia.Paint(AntiAlias=True, Color=C(colr), Style=skia.Paint.kStroke_Style, StrokeWidth=6,
                                    PathEffect=skia.DashPathEffect.Make([22, 14], t * 30)))
+    for (lo, la, col, at) in spec.get("dots", []):  # pulsing marker dots (screen-size), for places too small for the map data
+        if t >= at:
+            (x, y), vis = cam.point(lo, la)
+            if vis:
+                u = ease(min(1.0, (t - at) / 0.4))
+                r = 14 * u + 3 * math.sin(t * 4.0) * u
+                c.drawCircle(x, y, r + 9, skia.Paint(AntiAlias=True, Color=C(col, 70)))
+                c.drawCircle(x, y, r + 3, skia.Paint(AntiAlias=True, Color=C("#ffffff")))
+                c.drawCircle(x, y, r, skia.Paint(AntiAlias=True, Color=C(col)))
     for iso, minp, nlab in spec.get("cities", []):
         appear = ease(t / spec.get("cities_in", 1.5))
         draw_cities(c, cam, G.cities_of(iso, minp), t, appear=appear, scale=spec.get("city_scale", 0.8),

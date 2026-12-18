@@ -1,0 +1,78 @@
+{
+ "es": {
+  "title": "Reno está más al OESTE que Los Ángeles",
+  "description": "Reno, en el desierto de Nevada, está unos 140 km más al oeste que Los Ángeles, porque la costa de California se curva hacia el este.",
+  "lines": [
+   "¿Qué ciudad está más al oeste: Los Ángeles, en la costa del Pacífico, o Reno, en el desierto de Nevada?",
+   "Casi todos dicen Los Ángeles. Al fin y al cabo, está junto al océano.",
+   "Pero Reno está más al oeste, por más de cien kilómetros.",
+   "La razón es la costa de California. A medida que baja hacia el sur, se curva cada vez más hacia el este.",
+   "Cuando llega a Los Ángeles, la costa ya se ha desplazado mucho hacia el este respecto al norte.",
+   "De hecho, seis capitales estatales están más al oeste que Los Ángeles.",
+   "Entre ellas Carson City, la capital de Nevada, justo al lado de Reno.",
+   "Los mapas pueden engañar de verdad tu sentido de la orientación.",
+   "¿Acertaste?"
+  ]
+ },
+ "pt": {
+  "title": "Reno fica mais a OESTE que Los Angeles",
+  "description": "Reno, no deserto de Nevada, fica cerca de 140 km mais a oeste que Los Angeles, porque o litoral da Califórnia se curva para o leste.",
+  "lines": [
+   "Qual cidade fica mais a oeste: Los Angeles, no litoral do Pacífico, ou Reno, no deserto de Nevada?",
+   "A maioria diz Los Angeles. Afinal, ela fica bem no oceano.",
+   "Mas Reno fica mais a oeste, por mais de cem quilômetros.",
+   "O motivo é o litoral da Califórnia. Conforme desce para o sul, ele se curva cada vez mais para o leste.",
+   "Quando chega a Los Angeles, o litoral já se deslocou bastante para o leste em relação ao norte.",
+   "Na verdade, seis capitais estaduais ficam mais a oeste que Los Angeles.",
+   "Incluindo Carson City, a capital de Nevada, bem ao lado de Reno.",
+   "Os mapas podem enganar mesmo o seu senso de direção.",
+   "Você acertou?"
+  ]
+ },
+ "hi": {
+  "title": "रेनो लॉस एंजिल्स से ज़्यादा पश्चिम में है",
+  "description": "नेवादा के रेगिस्तान में बसा रेनो, प्रशांत तट पर बसे लॉस एंजिल्स से लगभग 140 किमी ज़्यादा पश्चिम में है, क्योंकि कैलिफ़ोर्निया का तट दक्षिण की ओर पूर्व में मुड़ता है।",
+  "lines": [
+   "कौन-सा शहर ज़्यादा पश्चिम में है: प्रशांत तट पर बसा लॉस एंजिल्स, या नेवादा के रेगिस्तान में बसा रेनो?",
+   "ज़्यादातर लोग कहते हैं लॉस एंजिल्स। आख़िर वह समुद्र के किनारे है।",
+   "लेकिन रेनो सौ किलोमीटर से भी ज़्यादा पश्चिम में है।",
+   "वजह है कैलिफ़ोर्निया का तट। दक्षिण की ओर जाते हुए यह और ज़्यादा पूर्व की ओर मुड़ता जाता है।",
+   "लॉस एंजिल्स तक पहुँचते-पहुँचते तट उत्तर की तुलना में काफ़ी पूर्व की ओर खिसक चुका होता है।",
+   "असल में, छह राज्यों की राजधानियाँ लॉस एंजिल्स से ज़्यादा पश्चिम में हैं।",
+   "जिनमें नेवादा की राजधानी कार्सन सिटी भी है, जो रेनो के ठीक पास है।",
+   "नक्शे सच में आपकी दिशा की समझ को धोखा दे सकते हैं।",
+   "क्या आपका जवाब सही था?"
+  ]
+ },
+ "id": {
+  "title": "Reno Lebih ke BARAT daripada Los Angeles",
+  "description": "Reno di gurun Nevada sekitar 140 km lebih ke barat daripada Los Angeles, karena garis pantai California melengkung ke timur.",
+  "lines": [
+   "Kota mana yang lebih ke barat: Los Angeles di pantai Pasifik, atau Reno di gurun Nevada?",
+   "Kebanyakan orang menjawab Los Angeles. Bagaimanapun, kota itu ada di tepi laut.",
+   "Tapi Reno lebih ke barat, lebih dari seratus kilometer.",
+   "Alasannya adalah garis pantai California. Semakin ke selatan, pantainya semakin melengkung ke timur.",
+   "Saat sampai di Los Angeles, pantainya sudah bergeser jauh ke timur dibandingkan di utara.",
+   "Bahkan, enam ibu kota negara bagian berada lebih ke barat daripada Los Angeles.",
+   "Termasuk Carson City, ibu kota Nevada, tepat di sebelah Reno.",
+   "Peta benar-benar bisa menipu rasa arahmu.",
+   "Apakah tebakanmu benar?"
+  ]
+ },
+ "fr": {
+  "title": "Reno est plus à l'OUEST que Los Angeles",
+  "description": "Reno, dans le désert du Nevada, est environ 140 km plus à l'ouest que Los Angeles : la côte californienne s'incurve vers l'est."
+ },
+ "de": {
+  "title": "Reno liegt weiter WESTLICH als Los Angeles",
+  "description": "Reno in der Wüste Nevadas liegt rund 140 km westlicher als Los Angeles, weil Kaliforniens Küste nach Süden hin nach Osten abbiegt."
+ },
+ "ar": {
+  "title": "رينو تقع غرب لوس أنجلوس",
+  "description": "تقع رينو في صحراء نيفادا على بعد نحو 140 كم غرب لوس أنجلوس، لأن ساحل كاليفورنيا ينحني شرقًا كلما اتجه جنوبًا."
+ },
+ "ja": {
+  "title": "リノはロサンゼルスより西にある",
+  "description": "ネバダ州の砂漠の町リノは、海沿いのロサンゼルスより約140km西にある。カリフォルニアの海岸線が南へ行くほど東に曲がるためだ。"
+ }
+}

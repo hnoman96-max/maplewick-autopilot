@@ -1,0 +1,76 @@
+{
+ "slug": "atlas-010-alaska-east-west",
+ "title": "Alaska Is America's Westernmost AND Easternmost State 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Alaska's Aleutian Islands cross the 180th meridian, so by longitude the US's easternmost point (Semisopochnoi Island) and westernmost point (Amatignak Island) are both in Alaska, about 114 km apart. Alaska also has the northernmost point.\n\nSources: Wikipedia, 'Extreme points of the United States' and 'Semisopochnoi Island'; Mental Floss; WorldAtlas. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "alaska",
+  "aleutian islands",
+  "180th meridian",
+  "easternmost point",
+  "westernmost point",
+  "usa",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "Alaska Is America's Westernmost AND Easternmost State",
+ "hook": "The westernmost state in the US is Alaska. And so is the easternmost.",
+ "twist": "",
+ "ending": "Did you know America's east is in the west?",
+ "cover": {
+  "line": 2,
+  "off": 1.5,
+  "text": [
+   "EASTERNMOST",
+   "AND WESTERNMOST"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Alaska es el estado más occidental Y más oriental de EE. UU. 🗺️",
+   "description": "Las islas Aleutianas cruzan el meridiano 180: los puntos más al este y al oeste de EE. UU. están en Alaska.\n\n#shorts"
+  },
+  "pt": {
+   "title": "O Alasca é o estado mais a oeste E mais a leste dos EUA 🗺️",
+   "description": "As Ilhas Aleutas cruzam o meridiano 180: os pontos extremos leste e oeste dos EUA ficam no Alasca.\n\n#shorts"
+  },
+  "hi": {
+   "title": "अलास्का अमेरिका का सबसे पश्चिमी और सबसे पूर्वी राज्य है 🗺️",
+   "description": "अल्यूशियन द्वीप 180वीं देशांतर रेखा पार करते हैं, इसलिए अमेरिका के सबसे पूर्वी और सबसे पश्चिमी बिंदु दोनों अलास्का में हैं।\n\n#shorts"
+  },
+  "id": {
+   "title": "Alaska Adalah Negara Bagian Paling Barat DAN Paling Timur AS 🗺️",
+   "description": "Kepulauan Aleut melintasi meridian 180, sehingga titik paling timur dan paling barat AS sama-sama ada di Alaska.\n\n#shorts"
+  },
+  "fr": {
+   "title": "L'Alaska est l'État le plus à l'ouest ET le plus à l'est des États-Unis 🗺️",
+   "description": "Les îles Aléoutiennes franchissent le 180e méridien : les points extrêmes est et ouest des États-Unis sont tous deux en Alaska.\n\n#shorts"
+  },
+  "de": {
+   "title": "Alaska ist der westlichste UND östlichste US-Bundesstaat 🗺️",
+   "description": "Die Aleuten überqueren den 180. Längengrad: Der östlichste und der westlichste Punkt der USA liegen beide in Alaska.\n\n#shorts"
+  },
+  "ar": {
+   "title": "ألاسكا أقصى ولاية أمريكية غربًا وشرقًا معًا 🗺️",
+   "description": "تعبر جزر ألوشيان خط الطول 180، لذا تقع أقصى نقطة شرقية وأقصى نقطة غربية في الولايات المتحدة كلتاهما في ألاسكا.\n\n#shorts"
+  },
+  "ja": {
+   "title": "アラスカはアメリカ最西端であり最東端でもある 🗺️",
+   "description": "アリューシャン列島は180度経線をまたぐため、経度で見たアメリカの最東端と最西端はどちらもアラスカにある。\n\n#shorts"
+  }
+ }
+}
