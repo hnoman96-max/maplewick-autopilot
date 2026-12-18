@@ -196,18 +196,21 @@ def draw_globe(c, cam, t=0.0, highlight=None, dim_others=0.0, rivers=None, river
         else:
             c.drawPath(path, land)
         c.drawPath(path, bord)
-    if lakes:
-        lp = skia.Paint(AntiAlias=True, Color=C(PAL["ocean"]))
-        for ring in g.lakes:
-            p = ring_path(cam, ring)
-            if p is not None:
-                c.drawPath(p, lp)
     for iso, path, spec in hl_paths:
         colr, a = (spec, 255) if isinstance(spec, str) else spec
         pulse = (0.85 + 0.15 * math.sin(t * 4)) if hl_pulse else 1.0
         c.drawPath(path, skia.Paint(AntiAlias=True, Color=C(colr, int(a * pulse))))
         c.drawPath(path, skia.Paint(AntiAlias=True, Color=C("#ffffff", 230), Style=skia.Paint.kStroke_Style,
                                     StrokeWidth=max(1.5, min(4.5, 1.4 * cam.zoom)), StrokeJoin=skia.Paint.kRound_Join))
+    if lakes:  # after highlights, so lakes inside highlighted countries stay visible
+        lp = skia.Paint(AntiAlias=True, Color=C(PAL["ocean"]))
+        le = skia.Paint(AntiAlias=True, Color=C("#ffffff", 120), Style=skia.Paint.kStroke_Style, StrokeWidth=1.5)
+        for ring in g.lakes:
+            p = ring_path(cam, ring)
+            if p is not None:
+                c.drawPath(p, lp)
+                if cam.zoom > 3:
+                    c.drawPath(p, le)
     if rivers:
         for name, ln in g.rivers:
             if rivers != "all" and name not in rivers:

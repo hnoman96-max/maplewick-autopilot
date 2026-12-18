@@ -1,0 +1,76 @@
+{
+ "slug": "atlas-020-perth-isolated",
+ "title": "Perth: The Loneliest Big City on Earth? 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Perth, home to more than 2 million people, is more than 2,100 km from Adelaide, the nearest city of over half a million, and 2,600+ km by road across the Nullarbor. It's even closer to Bali than to Sydney. Whether it's THE most isolated depends on how you count.\n\nSources: id.com.au, 'Is Perth the most remote city in the world?'; Australian Bureau of Statistics (population); great-circle distances computed from city coordinates. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "perth",
+  "western australia",
+  "most isolated city",
+  "adelaide",
+  "nullarbor",
+  "bali",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "Perth: The Loneliest Big City on Earth?",
+ "hook": "Perth may be the loneliest big city on Earth.",
+ "twist": "",
+ "ending": "Could you live this far from everyone else?",
+ "cover": {
+  "line": 2,
+  "off": 3.2,
+  "text": [
+   "2,100+ KM",
+   "TO THE NEXT BIG CITY"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Perth: ¿la gran ciudad más solitaria del mundo? 🗺️",
+   "description": "Perth, con más de 2 millones de habitantes, está a unos 2.100 km de Adelaida, la ciudad grande más cercana, y está más cerca de Bali que de Sídney.\n\n#shorts"
+  },
+  "pt": {
+   "title": "Perth: a cidade grande mais solitária do mundo? 🗺️",
+   "description": "Perth, com mais de 2 milhões de habitantes, fica a cerca de 2.100 km de Adelaide, a cidade grande mais próxima, e está mais perto de Bali do que de Sydney.\n\n#shorts"
+  },
+  "hi": {
+   "title": "पर्थ: धरती का सबसे अकेला बड़ा शहर? 🗺️",
+   "description": "20 लाख से ज़्यादा आबादी वाला पर्थ सबसे नज़दीकी बड़े शहर एडिलेड से लगभग 2,100 किमी दूर है, और सिडनी से ज़्यादा बाली के पास है।\n\n#shorts"
+  },
+  "id": {
+   "title": "Perth: Kota Besar Paling Terpencil di Bumi? 🗺️",
+   "description": "Perth, berpenduduk lebih dari 2 juta, berjarak sekitar 2.100 km dari Adelaide, kota besar terdekat, dan lebih dekat ke Bali daripada ke Sydney.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Perth : la grande ville la plus isolée du monde ? 🗺️",
+   "description": "Perth (plus de 2 millions d'habitants) est à environ 2 100 km d'Adélaïde et plus proche de Bali que de Sydney.\n\n#shorts"
+  },
+  "de": {
+   "title": "Perth: die einsamste Großstadt der Welt? 🗺️",
+   "description": "Perth (über 2 Millionen Einwohner) liegt rund 2.100 km von Adelaide entfernt und näher an Bali als an Sydney.\n\n#shorts"
+  },
+  "ar": {
+   "title": "بيرث: أكثر مدينة كبيرة عزلة في العالم؟ 🗺️",
+   "description": "تبعد بيرث (أكثر من مليوني نسمة) نحو 2100 كم عن أديلايد، وهي أقرب إلى بالي منها إلى سيدني.\n\n#shorts"
+  },
+  "ja": {
+   "title": "パース：世界で最も孤立した大都市？ 🗺️",
+   "description": "人口200万人超のパースは最寄りの大都市アデレードから約2100km。シドニーよりバリ島の方が近い。\n\n#shorts"
+  }
+ }
+}
