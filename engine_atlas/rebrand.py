@@ -44,25 +44,27 @@ def main():
     if dry:
         print(json.dumps(chs, ensure_ascii=False, indent=1)[:800])
         return
-    # 1) banner
-    banner = os.path.join(ROOT, "brand", "banner.jpg")
-    r = requests.post(f"{API}/upload/youtube/v3/channelBanners/insert", headers={**h, "Content-Type": "image/jpeg"},
-                      data=open(banner, "rb").read(), timeout=120)
-    spend(50, "banner upload")
-    url = r.json().get("url") if r.status_code == 200 else None
-    print("banner:", r.status_code, "ok" if url else r.text[:200])
+    # 1) banner (skip with --no-banner when it was already set in Studio)
+    url = None
+    if "--no-banner" not in sys.argv:
+        banner = os.path.join(ROOT, "brand", "banner.jpg")
+        r = requests.post(f"{API}/upload/youtube/v3/channelBanners/insert", headers={**h, "Content-Type": "image/jpeg"},
+                          data=open(banner, "rb").read(), timeout=120)
+        spend(50, "banner upload")
+        url = r.json().get("url") if r.status_code == 200 else None
+        print("banner:", r.status_code, "ok" if url else r.text[:200])
     body = {"id": ch, "brandingSettings": {"channel": chs}}
     if url:
         body["brandingSettings"]["image"] = {"bannerExternalUrl": url}
     r = requests.put(f"{API}/youtube/v3/channels?part=brandingSettings", headers=h, json=body, timeout=60)
     spend(50, "channel branding update")
     print("branding:", r.status_code, "ok" if r.status_code == 200 else r.text[:300])
-    # 2) hide the old horror playlist
+    # 2) hide every old public playlist that is not part of Atlas of Why
     pls = requests.get(f"{API}/youtube/v3/playlists", params={"part": "snippet,status", "mine": "true", "maxResults": 50}, headers=h).json()
     spend(1, "playlists list")
     for p in pls.get("items", []):
         title = p["snippet"]["title"]
-        if "Horror" in title and p["status"]["privacyStatus"] != "private":
+        if "Atlas" not in title and p["status"]["privacyStatus"] != "private":
             r = requests.put(f"{API}/youtube/v3/playlists?part=snippet,status", headers=h,
                              json={"id": p["id"], "snippet": {"title": title, "description": p["snippet"].get("description", "")},
                                    "status": {"privacyStatus": "private"}}, timeout=60)
