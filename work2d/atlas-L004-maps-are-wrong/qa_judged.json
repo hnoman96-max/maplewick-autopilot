@@ -1,0 +1,42 @@
+{
+ "copyright": [
+  10,
+  "Natural Earth maps (public domain); graphics drawn by code; ElevenLabs voice, SFX and music on a paid plan"
+ ],
+ "monetization": [
+  10,
+  "Educational, sourced facts and chapters in the description; no sensitive content"
+ ],
+ "narration": [
+  8,
+  "ElevenLabs turbo v2.5 narrator at 0.88 speed; Whisper word match 98%; not judged by ear"
+ ],
+ "sound": [
+  8,
+  "Music library beds change per section, ducked; -14.0 LUFS verified; not judged by ear"
+ ],
+ "originality": [
+  9,
+  "Original script with true-size demonstrations built from checked areas"
+ ],
+ "hook": [
+  9,
+  "'This map is lying to you' over the familiar Mercator map in the first 6 s"
+ ],
+ "animation": [
+  9,
+  "Flat Mercator maps, countries sliding to their true size, Mercator-to-Gall-Peters morph, great-circle route, globe/flat contrasts"
+ ],
+ "consistency": [
+  9,
+  "One palette and type system across globe and flat maps"
+ ],
+ "cinematography": [
+  8,
+  "Clear comparisons; a few globe-only shots for projections we can't draw (Robinson, Winkel tripel, AuthaGraph, Dymaxion)"
+ ],
+ "ending": [
+  8,
+  "'A map is a choice' recap and comment question"
+ ]
+}
