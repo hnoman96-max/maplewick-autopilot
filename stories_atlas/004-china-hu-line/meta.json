@@ -1,0 +1,73 @@
+{
+ "slug": "atlas-004-china-hu-line",
+ "title": "94% of China Lives on ONE Side of This Line 🗺️ #shorts",
+ "category_id": "27",
+ "description": "In 1935 a geographer drew one line across China, from Heihe to Tengchong. About 94% of China's people live east of it, on less than half of the land. Almost a century later, it still holds. Here's why.\n\nSources: Hu Huanyong (1935), 'Distribution of China's Population'; National Bureau of Statistics of China census data (2000, 2020) as analysed in published studies of the Hu Line. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #china #maps #shorts",
+ "tags": [
+  "geography",
+  "maps",
+  "china",
+  "hu line",
+  "heihe tengchong line",
+  "population density",
+  "china population",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "The Hu Line splits China's population",
+ "hook": "Draw one line across China, and about 94% of its people live on one side of it.",
+ "twist": "",
+ "ending": "Did you know about this line?",
+ "cover": {
+  "line": 2,
+  "off": 1.5,
+  "text": [
+   "94% ON ONE SIDE"
+  ],
+  "red": 0,
+  "hl_color": "#ffd166"
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "El 94% de China vive a UN lado de esta línea 🗺️",
+   "description": "En 1935 un geógrafo trazó una línea a través de China. Cerca del 94% de su población vive al este, en menos de la mitad del territorio.\n\n#shorts"
+  },
+  "pt": {
+   "title": "94% da China vive de UM lado desta linha 🗺️",
+   "description": "Em 1935 um geógrafo traçou uma linha atravessando a China. Cerca de 94% da população vive a leste, em menos da metade do território.\n\n#shorts"
+  },
+  "hi": {
+   "title": "चीन के 94% लोग इस एक रेखा के एक तरफ़ रहते हैं 🗺️",
+   "description": "1935 में एक भूगोलवेत्ता ने चीन के पार एक रेखा खींची। चीन के लगभग 94% लोग इसके पूर्व में रहते हैं, आधी से भी कम ज़मीन पर।\n\n#shorts"
+  },
+  "id": {
+   "title": "94% Penduduk China Tinggal di SATU Sisi Garis Ini 🗺️",
+   "description": "Pada 1935 seorang ahli geografi menarik satu garis melintasi China. Sekitar 94% penduduknya tinggal di sebelah timur, di kurang dari separuh daratan.\n\n#shorts"
+  },
+  "fr": {
+   "title": "94 % de la Chine vit d'UN côté de cette ligne 🗺️",
+   "description": "En 1935, un géographe a tracé une ligne à travers la Chine. Environ 94 % des habitants vivent à l'est, sur moins de la moitié du territoire.\n\n#shorts"
+  },
+  "de": {
+   "title": "94 % Chinas leben auf EINER Seite dieser Linie 🗺️",
+   "description": "1935 zog ein Geograf eine Linie quer durch China. Etwa 94 % der Menschen leben östlich davon, auf weniger als der Hälfte der Fläche.\n\n#shorts"
+  },
+  "ar": {
+   "title": "94% من سكان الصين يعيشون على جانب واحد من هذا الخط 🗺️",
+   "description": "في عام 1935 رسم جغرافي خطًا عبر الصين. يعيش نحو 94% من السكان شرقه، على أقل من نصف مساحة البلاد.\n\n#shorts"
+  },
+  "ja": {
+   "title": "中国の人口の94%がこの線の片側に住んでいる 🗺️",
+   "description": "1935年、ある地理学者が中国を横切る一本の線を引いた。人口の約94%がその東側、国土の半分以下に住んでいる。\n\n#shorts"
+  }
+ }
+}

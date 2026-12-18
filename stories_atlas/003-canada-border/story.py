@@ -176,7 +176,7 @@ def s_end(c, t, T, ctx):
     cam = lerp_cam(C_SOUTH, C_NA, ease(t / T))
     base(c, cam, t, can="#ff8a3d")
     fill_clipped(c, cam, band_poly(cam, band_top), PAL["hl2"], 230)
-    big_number(c, "THIS EMPTY?", 420, 150, PAL["hl2"], sub="did you know?")
+    big_number(c, "THIS EMPTY?", 420, 128, PAL["hl2"], sub="did you know?")
 
 
 SHOTS = [{"line": i, "draw": f, "grain": 4, "vignette": 0.25} for i, f in

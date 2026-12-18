@@ -1,0 +1,176 @@
+"""Declarative map scenes for long-form (16:9) and Shorts: a shot is a dict, rendered by `render_spec`.
+
+spec keys (all optional except cam):
+  cam: (lon, lat, zoom) or [(lon,lat,zoom), (lon,lat,zoom)] to move between two cameras over the shot
+  cx: horizontal centre of the globe as a fraction of W (long-form puts the map right, text left)
+  hl: {iso: color or (color, alpha)}     colors: {iso: color}   dim: 0..1
+  rivers: [names]  river_glow: 0..1      cities: [(iso, min_pop, labels)]  cities_in: seconds to reveal
+  circle: (lon, lat, radius_km, color)   band: (lat_bottom, lat_top, lon_from, lon_to, color, clip_iso)
+  night: True                            snow: True
+  text: [("big"|"pill"|"title"|"sub", string, at_seconds, color)]
+  counter: (from, to, fmt, at, dur)      -> big animated number
+"""
+import math
+import random
+
+import numpy as np
+import skia
+
+from maps import C, Cam, Geo, PAL, W, H, draw_cities, draw_globe, draw_space, font, label, lerp_cam, pill, ring_path
+
+G = Geo.get()
+
+
+def ease(u):
+    u = max(0.0, min(1.0, u))
+    return u * u * (3 - 2 * u)
+
+
+def _cam(spec, t, T):
+    cx = W * spec.get("cx", 0.62 if W > H else 0.5)
+    cy = H * spec.get("cy", 0.52 if W > H else 0.44)
+    R = spec.get("R", 420 if W > H else 440)
+    cams = spec["cam"]
+    if isinstance(cams, tuple):
+        cams = [cams, cams]
+    a = Cam(*cams[0], cx=cx, cy=cy, R=R)
+    b = Cam(*cams[1], cx=cx, cy=cy, R=R)
+    return lerp_cam(a, b, ease(t / max(0.01, spec.get("move", T))))
+
+
+def great_circle(lon, lat, radius_km, n=120):
+    """points of a small circle of given radius around (lon, lat), in degrees"""
+    R = 6371.0
+    d = radius_km / R
+    la1, lo1 = math.radians(lat), math.radians(lon)
+    pts = []
+    for k in range(n + 1):
+        b = 2 * math.pi * k / n
+        la2 = math.asin(math.sin(la1) * math.cos(d) + math.cos(la1) * math.sin(d) * math.cos(b))
+        lo2 = lo1 + math.atan2(math.sin(b) * math.sin(d) * math.cos(la1), math.cos(d) - math.sin(la1) * math.sin(la2))
+        pts.append((math.degrees(lo2), math.degrees(la2)))
+    return pts
+
+
+def country_path(cam, iso):
+    p = None
+    for ring in G.countries[iso]["rings"]:
+        p = ring_path(cam, ring, p)
+    return p
+
+
+def poly(cam, pts):
+    p = skia.Path()
+    for i, (lo, la) in enumerate(pts):
+        (x, y), _ = cam.point(lo, la)
+        (p.moveTo if i == 0 else p.lineTo)(x, y)
+    p.close()
+    return p
+
+
+def text_block(c, items, t, landscape):
+    """big numbers / titles / pills stacked top-down without overlap; long-form uses the left third"""
+    x = W * 0.24 if landscape else W / 2
+    y = H * 0.16 if landscape else 260  # running TOP edge of the next element
+    for kind, s, at, colr in items:
+        if t < at:
+            continue
+        a = ease((t - at) / 0.35)
+        if kind == "big":
+            size = 140 if landscape else 190
+            f = font(size)
+            w = f.measureText(s)
+            maxw = W * (0.42 if landscape else 0.9)
+            if w > maxw:  # shrink to fit
+                size = int(size * maxw / w)
+                f = font(size)
+                w = f.measureText(s)
+            base = y + size * 0.78 + (1 - a) * 30
+            c.drawString(s, x - w / 2, base, f, skia.Paint(AntiAlias=True, Color=C(PAL["ink"], int(230 * a)), Style=skia.Paint.kStroke_Style,
+                                                         StrokeWidth=size * 0.14, StrokeJoin=skia.Paint.kRound_Join))
+            c.drawString(s, x - w / 2, base, f, skia.Paint(AntiAlias=True, Color=C(colr or PAL["hl2"], int(255 * a))))
+            y += size * 0.95
+        elif kind == "sub":
+            size = 54 if landscape else 64
+            while font(size, "Black").measureText(s) > W * (0.42 if landscape else 0.9) and size > 30:
+                size -= 4
+            label(c, s, x, y + size * 0.8, font(size, "Black"), color=colr or PAL["text"], center=True)
+            y += size * 1.6
+        elif kind == "title":
+            size = 96 if landscape else 110
+            while font(size, "Black").measureText(s) > W * (0.42 if landscape else 0.9) and size > 40:
+                size -= 4
+            label(c, s, x, y + size * 0.8, font(size, "Black"), color=colr or PAL["text"], center=True)
+            y += size * 1.25
+        elif kind == "pill":
+            size = 62 if landscape else 76
+            pill(c, s, x, y + size * 0.85, font(size, "Black"), bg=colr or PAL["hl"], alpha=a)
+            y += size * 1.7
+
+
+def render_spec(c, spec, t, T, frame=0):
+    landscape = W > H
+    cam = _cam(spec, t, T)
+    draw_space(c, t)
+    hl = dict(spec.get("hl", {}))
+    draw_globe(c, cam, t, highlight=hl, rivers=spec.get("rivers"), river_glow=spec.get("river_glow", 0.0),
+               colors=spec.get("colors"), hl_pulse=spec.get("pulse", False), graticule=not spec.get("night"))
+    if spec.get("night"):
+        c.drawRect(skia.Rect(0, 0, W, H), skia.Paint(Color=C("#03040a", 205)))
+    if "band" in spec:
+        lat0, lat1, lo0, lo1, colr, clip_iso = spec["band"]
+        u = ease(t / 1.0)
+        top = lat0 + (lat1 - lat0) * u
+        pts = ([(lo, top) for lo in np.linspace(lo0, lo1, 60)] + [(lo1, la) for la in np.linspace(top, lat0, 12)] +
+               [(lo, lat0) for lo in np.linspace(lo1, lo0, 40)] + [(lo0, la) for la in np.linspace(lat0, top, 12)])
+        c.save()
+        cp = country_path(cam, clip_iso) if clip_iso else None
+        if cp is not None:
+            c.clipPath(cp, doAntiAlias=True)
+        c.drawPath(poly(cam, pts), skia.Paint(AntiAlias=True, Color=C(colr, 215)))
+        c.restore()
+    if "poly" in spec:  # free polygon in lon/lat, optionally clipped to a country, optionally with its first edge drawn as a line
+        pts, colr, clip_iso, edge = spec["poly"]
+        c.save()
+        cp = country_path(cam, clip_iso) if clip_iso else None
+        if cp is not None:
+            c.clipPath(cp, doAntiAlias=True)
+        c.drawPath(poly(cam, pts), skia.Paint(AntiAlias=True, Color=C(colr, int(215 * ease(t / 0.8)))))
+        c.restore()
+        if edge:
+            u = ease(t / 1.0)
+            (x0, y0), _ = cam.point(*pts[0])
+            (x1, y1), _ = cam.point(*pts[1])
+            c.drawLine(x0, y0, x0 + (x1 - x0) * u, y0 + (y1 - y0) * u, skia.Paint(AntiAlias=True, Color=C("#ff4d5e"), StrokeWidth=7,
+                                                                             StrokeCap=skia.Paint.kRound_Cap))
+    if "circle" in spec:
+        lo, la, rkm, colr = spec["circle"]
+        u = ease(t / 1.2)
+        pts = great_circle(lo, la, rkm * u)
+        pth = poly(cam, pts)
+        c.drawPath(pth, skia.Paint(AntiAlias=True, Color=C(colr, 60)))
+        c.drawPath(pth, skia.Paint(AntiAlias=True, Color=C(colr), Style=skia.Paint.kStroke_Style, StrokeWidth=6,
+                                   PathEffect=skia.DashPathEffect.Make([22, 14], t * 30)))
+    for iso, minp, nlab in spec.get("cities", []):
+        appear = ease(t / spec.get("cities_in", 1.5))
+        draw_cities(c, cam, G.cities_of(iso, minp), t, appear=appear, scale=spec.get("city_scale", 0.8),
+                    color="#fff1c8" if spec.get("night") else None, labels=nlab, label_font=font(44 if landscape else 46, "Black"))
+    if spec.get("snow"):
+        rr = random.Random(5)
+        for k in range(160):
+            x = rr.uniform(0, W)
+            y = (rr.uniform(0, H) + t * rr.uniform(80, 220)) % H
+            c.drawCircle(x, y, rr.uniform(2, 5), skia.Paint(AntiAlias=True, Color=C("#ffffff", 200)))
+    for lab in spec.get("labels", []):  # (lon, lat, text, at)
+        lo, la, s, at = lab
+        if t >= at:
+            (x, y), v = cam.point(lo, la)
+            if v:
+                pill(c, s, x, y - 30, font(48 if landscape else 56, "Black"), bg="#1f2c4c", alpha=ease((t - at) / 0.3))
+    if "counter" in spec:
+        a, b, fmt, at, dur = spec["counter"]
+        if t >= at:
+            v = a + (b - a) * ease((t - at) / dur)
+            text_block(c, [("big", fmt.format(v), at, PAL["hl2"])], t, landscape)
+            return
+    text_block(c, spec.get("text", []), t, landscape)
