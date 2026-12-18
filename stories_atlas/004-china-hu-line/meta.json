@@ -21,13 +21,15 @@
  "twist": "",
  "ending": "Did you know about this line?",
  "cover": {
-  "line": 2,
-  "off": 1.5,
+  "line": 1,
+  "off": 3.0,
   "text": [
-   "94% ON ONE SIDE"
+   "94% LIVE ON",
+   "ONE SIDE"
   ],
-  "red": 0,
-  "hl_color": "#ffd166"
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
  },
  "caption_langs": [
   "en",

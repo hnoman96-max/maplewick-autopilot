@@ -13,6 +13,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 def main(slug):
     meta = json.load(open(os.path.join(ROOT, "stories2d", slug, "meta.json")))
     cv = meta["cover"]
+    if cv.get("clean"):
+        os.environ["ATLAS_COVER_CLEAN"] = "1"
     # render the cover frame straight from the scene (no burned-in captions)
     sys.path.insert(0, os.path.join(ROOT, "engine2d"))
     from produce import load_story, render_frame, shot_spans, FPS

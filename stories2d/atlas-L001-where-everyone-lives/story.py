@@ -182,7 +182,7 @@ L("So many moved to the capital, Ulaanbaatar. Today, around 1.7 million people l
 
 # ---------------------------------------------------------------- outro
 L("Around the city, many newcomers still live in their gers, in sprawling neighborhoods known as ger districts. In a city often called the coldest capital in the world.",
-  {"cam": (106.9, 47.9, 12.0), "hl": {"MNG": ("#d8e6f4", 255)}, "cities": [("MNG", 0, 1)], "snow": True, "text": [("pill", "GER DISTRICTS", 0.6, O)]})
+  {"drift": 1.7, "cam": (106.9, 47.9, 12.0), "hl": {"MNG": ("#d8e6f4", 255)}, "cities": [("MNG", 0, 1)], "snow": True, "text": [("pill", "GER DISTRICTS", 0.6, O)]})
 L("Put all six maps together, and a pattern appears.",
   {"cam": [(106.9, 47.9, 2.0), (60, 25, 0.95)], "move": 2.2, "hl": {"EGY": O, "CAN": O, "RUS": O, "AUS": O, "MNG": O, "IND": Y, "CHN": Y}})
 L("People don't spread out evenly. We gather wherever there's water, a livable climate, and land that can feed us.",

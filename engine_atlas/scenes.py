@@ -11,6 +11,7 @@ spec keys (all optional except cam):
   counter: (from, to, fmt, at, dur)      -> big animated number
 """
 import math
+import os
 import random
 
 import numpy as np
@@ -35,7 +36,15 @@ def _cam(spec, t, T):
         cams = [cams, cams]
     a = Cam(*cams[0], cx=cx, cy=cy, R=R)
     b = Cam(*cams[1], cx=cx, cy=cy, R=R)
-    return lerp_cam(a, b, ease(t / max(0.01, spec.get("move", T))))
+    cam = lerp_cam(a, b, ease(t / max(0.01, spec.get("move", T))))
+    # constant slow drift (push-in + pan) so no shot is ever a frozen still;
+    # stronger on shots with no camera move of their own. spec "drift": 0 turns it off.
+    still = cams[0] == cams[1] or t > spec.get("move", T)
+    d = spec.get("drift", 1.0) * (1.0 if still else 0.7)
+    td = min(t, 12.0)
+    cam.zoom *= 1 + 0.02 * d * td
+    cam.lon += 0.5 * d * td / cam.zoom
+    return cam
 
 
 def great_circle(lon, lat, radius_km, n=120):
@@ -173,4 +182,5 @@ def render_spec(c, spec, t, T, frame=0):
             v = a + (b - a) * ease((t - at) / dur)
             text_block(c, [("big", fmt.format(v), at, PAL["hl2"])], t, landscape)
             return
-    text_block(c, spec.get("text", []), t, landscape)
+    if not os.environ.get("ATLAS_COVER_CLEAN"):  # thumbnails can hide in-frame cards
+        text_block(c, spec.get("text", []), t, landscape)
