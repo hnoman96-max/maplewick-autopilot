@@ -1,0 +1,34 @@
+{
+ "es": {
+  "title": "Por qué todos los mapas del mundo están mal",
+  "description": "Groenlandia no es tan grande como África. Alaska no es tan grande como Brasil. Por qué todo mapa plano distorsiona algo, y por qué seguimos usando Mercator."
+ },
+ "pt": {
+  "title": "Por que todo mapa-múndi está errado",
+  "description": "A Groenlândia não é tão grande quanto a África. O Alasca não é do tamanho do Brasil. Por que todo mapa plano distorce algo, e por que ainda usamos Mercator."
+ },
+ "hi": {
+  "title": "दुनिया का हर नक्शा ग़लत क्यों है",
+  "description": "ग्रीनलैंड अफ़्रीका जितना बड़ा नहीं है। अलास्का ब्राज़ील जितना बड़ा नहीं है। हर सपाट नक्शा कुछ न कुछ क्यों बिगाड़ता है, और हम अब भी मर्केटर क्यों इस्तेमाल करते हैं।"
+ },
+ "ar": {
+  "title": "لماذا كل خرائط العالم خاطئة",
+  "description": "غرينلاند ليست بحجم أفريقيا، وألاسكا ليست بحجم البرازيل. لماذا تشوّه كل خريطة مسطحة شيئًا، ولماذا ما زلنا نستخدم إسقاط مركاتور."
+ },
+ "fr": {
+  "title": "Pourquoi toutes les cartes du monde sont fausses",
+  "description": "Le Groenland n'est pas aussi grand que l'Afrique. Pourquoi toute carte plane déforme quelque chose, et pourquoi on utilise encore Mercator."
+ },
+ "de": {
+  "title": "Warum jede Weltkarte falsch ist",
+  "description": "Grönland ist nicht so groß wie Afrika. Warum jede flache Karte etwas verzerrt und warum wir trotzdem Mercator nutzen."
+ },
+ "id": {
+  "title": "Kenapa Semua Peta Dunia Salah",
+  "description": "Greenland tidak sebesar Afrika. Alaska tidak sebesar Brasil. Kenapa setiap peta datar mendistorsi sesuatu, dan kenapa kita masih memakai Mercator."
+ },
+ "ja": {
+  "title": "なぜ世界地図はすべて間違っているのか",
+  "description": "グリーンランドはアフリカほど大きくない。平面の地図が必ず何かを歪める理由と、それでもメルカトル図法が使われる理由。"
+ }
+}

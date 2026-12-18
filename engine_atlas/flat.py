@@ -56,22 +56,32 @@ def lerp_flat(a, b, u):
                    a.mix + (b.mix - a.mix) * u)
 
 
+def _period(cam):
+    k = 0.7071 if cam.proj == "gall" else (1 - 0.2929 * cam.mix)
+    return 2 * np.pi * cam.scale * k
+
+
 def _path(cam, ring):
+    """ring -> skia.Path; rings that cross the 180th meridian are unwrapped and drawn on both sides of the map edge"""
     pts = cam.project(ring)
-    # skip rings that wrap across the map edge (dateline) by breaking big jumps
+    per = _period(cam)
+    x = pts[:, 0].copy()
+    dx = np.diff(x)
+    jumps = np.where(np.abs(dx) > per / 2)[0]
     p = skia.Path()
-    started = False
-    prev = None
-    for x, y in pts:
-        if prev is not None and abs(x - prev[0]) > cam.scale * 3:
-            started = False
-        if not started:
-            p.moveTo(x, y)
-            started = True
-        else:
-            p.lineTo(x, y)
-        prev = (x, y)
-    p.close()
+    if len(jumps):
+        corr = np.zeros_like(x)
+        for j in jumps:
+            corr[j + 1:] -= np.sign(dx[j]) * per
+        x = x + corr
+        shifts = [0.0, per] if x.mean() < cam.cx else [0.0, -per]
+    else:
+        shifts = [0.0]
+    for sh in shifts:
+        p.moveTo(x[0] + sh, pts[0, 1])
+        for xx, yy in zip(x[1:] + sh, pts[1:, 1]):
+            p.lineTo(xx, yy)
+        p.close()
     return p
 
 
