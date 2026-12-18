@@ -1,0 +1,42 @@
+{
+ "copyright": [
+  10,
+  "Natural Earth maps (public domain); graphics drawn by code; ElevenLabs voice, SFX and music on a paid plan"
+ ],
+ "monetization": [
+  10,
+  "Educational, sourced facts cited in the description; no sensitive content"
+ ],
+ "narration": [
+  8,
+  "ElevenLabs turbo v2.5 narrator; Whisper word match >= 94%; not judged by ear"
+ ],
+ "sound": [
+  8,
+  "Music library beds ducked under narration, SFX on moves; -14 LUFS verified; not judged by ear"
+ ],
+ "originality": [
+  9,
+  "Original script and visuals from checked facts"
+ ],
+ "consistency": [
+  9,
+  "Same globe style, palette and type system as the channel"
+ ],
+ "hook": [
+  9,
+  "'4,300 km long, ~175 km wide' card over a fly-in"
+ ],
+ "animation": [
+  8,
+  "Fly-ins, Andes fill, north-south pan from Atacama to Patagonia, city lights"
+ ],
+ "cinematography": [
+  8,
+  "Clear subject; long thin country fits portrait well"
+ ],
+ "ending": [
+  8,
+  "Desert-or-ice question"
+ ]
+}

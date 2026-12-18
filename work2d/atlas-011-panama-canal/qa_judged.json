@@ -1,0 +1,42 @@
+{
+ "copyright": [
+  10,
+  "Natural Earth maps (public domain); graphics drawn by code; ElevenLabs voice, SFX and music on a paid plan"
+ ],
+ "monetization": [
+  10,
+  "Educational, sourced facts cited in the description; no sensitive content"
+ ],
+ "narration": [
+  8,
+  "ElevenLabs turbo v2.5 narrator; Whisper word match >= 94%; not judged by ear"
+ ],
+ "sound": [
+  8,
+  "Music library beds ducked under narration, SFX on moves; -14 LUFS verified; not judged by ear"
+ ],
+ "originality": [
+  9,
+  "Original script and visuals from checked facts"
+ ],
+ "consistency": [
+  9,
+  "Same globe style, palette and type system as the channel"
+ ],
+ "hook": [
+  9,
+  "'Sail to the Pacific, end up further east' paradox up front"
+ ],
+ "animation": [
+  8,
+  "Canal route draws NW to SE, entrance markers, zooms from continent to canal"
+ ],
+ "cinematography": [
+  9,
+  "Close canal framing makes the east-west offset obvious"
+ ],
+ "ending": [
+  8,
+  "'Would you have guessed?' question"
+ ]
+}

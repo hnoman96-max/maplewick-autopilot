@@ -1,0 +1,42 @@
+{
+ "copyright": [
+  10,
+  "Natural Earth maps (public domain); all graphics drawn by code; ElevenLabs voice/SFX on a paid plan"
+ ],
+ "monetization": [
+  10,
+  "Educational, sourced facts listed in the description, with chapters; no sensitive content"
+ ],
+ "narration": [
+  8,
+  "ElevenLabs turbo v2.5 narrator at 0.88 speed; Whisper word match 98%; not judged by ear"
+ ],
+ "sound": [
+  7,
+  "SFX on cuts, score ducked under narration, -14.1 LUFS verified; not judged by ear"
+ ],
+ "originality": [
+  9,
+  "Original 6-map script built from public data"
+ ],
+ "hook": [
+  8,
+  "'8 billion people, most of the planet is almost empty' over a night-lights globe; the circle map arrives within the first minute"
+ ],
+ "animation": [
+  8,
+  "Camera flies between countries, river glows, Hu Line drawn, Russia split, dzud snow, Trans-Siberian cities; a few holds on static maps"
+ ],
+ "consistency": [
+  9,
+  "One globe style, palette and type system throughout"
+ ],
+ "cinematography": [
+  8,
+  "Clear focal points; minor: Novosibirsk label partly under the band, one city label at the frame edge"
+ ],
+ "ending": [
+  8,
+  "Recaps the six maps and teases the next video (strangest borders)"
+ ]
+}
