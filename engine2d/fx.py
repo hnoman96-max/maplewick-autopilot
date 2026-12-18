@@ -1,11 +1,12 @@
 """Lighting, camera and film post for the 2D engine."""
 import math
+import os
 import random
 
 import numpy as np
 import skia
 
-W, H = 1080, 1920
+W, H = (1920, 1080) if os.environ.get("ATLAS_LANDSCAPE") else (1080, 1920)
 
 
 class Cam:

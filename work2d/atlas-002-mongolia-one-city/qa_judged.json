@@ -1,0 +1,42 @@
+{
+ "copyright": [
+  10,
+  "Maps from Natural Earth (public domain); all graphics drawn by code; ElevenLabs voice/SFX on a paid plan; MIT soundfont"
+ ],
+ "monetization": [
+  10,
+  "Educational, sourced facts (CIA World Factbook) cited in the description; no sensitive content"
+ ],
+ "narration": [
+  8,
+  "ElevenLabs v3 narrator; Whisper recovers the script; not judged by ear"
+ ],
+ "sound": [
+  7,
+  "Whooshes, impact, ambience beds, score ducked under narration; -14 LUFS verified; not judged by ear"
+ ],
+ "originality": [
+  9,
+  "Original script and visuals from public data"
+ ],
+ "hook": [
+  9,
+  "'Half of everyone in Mongolia lives in one city' with a 50% card and a pulsing capital"
+ ],
+ "animation": [
+  7,
+  "Zooms, sparse-dot fill, gers spreading and then migrating to the capital, blizzard, people grid; two shots are mostly counters"
+ ],
+ "consistency": [
+  9,
+  "Same map style and type system"
+ ],
+ "cinematography": [
+  8,
+  "Clear focal points; a couple of shots are static wide maps"
+ ],
+ "ending": [
+  8,
+  "Answers the hook (dzud -> migration -> 1.7M in the capital) and ends on a question"
+ ]
+}

@@ -13,7 +13,7 @@ import skia
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 GEO = os.path.join(os.path.dirname(HERE), "assets", "geo")
-W, H = 1080, 1920
+W, H = (1920, 1080) if os.environ.get("ATLAS_LANDSCAPE") else (1080, 1920)
 
 PAL = {
     "space": "#070b1a", "space2": "#101a3a", "ocean": "#13325c", "ocean2": "#0d2648", "land": "#e9dcc0",

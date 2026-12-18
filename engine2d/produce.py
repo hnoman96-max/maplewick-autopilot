@@ -103,8 +103,10 @@ def voice_stage(story, work):
     timeline = []
     for i, ln in enumerate(story.LINES):
         voice = story.VOICES[ln["voice"]]
-        text = (ln.get("tag", "") + " " + ln["text"]).strip()
-        mp3, al = tts(voice, text, ln.get("model", "eleven_v3"), work, ln.get("settings"))
+        model = ln.get("model", getattr(story, "MODEL", "eleven_v3"))
+        # audio tags like [whispers] only work on v3; other models would read them aloud
+        text = (ln.get("tag", "") + " " + ln["text"]).strip() if model == "eleven_v3" else ln["text"]
+        mp3, al = tts(voice, text, model, work, ln.get("settings") or getattr(story, "VOICE_SETTINGS", None))
         sp = getattr(story, "SPEED", 1.0)
         audio = decode(mp3, af=f"atempo={sp}" if sp != 1.0 else None)
         if sp != 1.0:  # alignment follows the tempo change
@@ -435,12 +437,12 @@ def validate(path):
     dur = float(pr["format"]["duration"])
     head = open(path, "rb").read(64 * 1024)
     checks = {
-        "resolution_1080x1920": (v["width"], v["height"]) == (1080, 1920),
+        "resolution_ok": (v["width"], v["height"]) in ((1080, 1920), (1920, 1080)),
         "fps_30": abs(num / den - 30) < 0.01,
         "h264": v["codec_name"] == "h264",
         "yuv420p": v.get("pix_fmt") == "yuv420p",
         "aac_48k": bool(a) and a["codec_name"] == "aac" and a["sample_rate"] == "48000",
-        "duration_25_60": 25 <= dur <= 60,
+        "duration_ok": (25 <= dur <= 60) if v["height"] > v["width"] else (dur >= 480),
         "faststart": head.find(b"moov") != -1 and (head.find(b"mdat") == -1 or head.find(b"moov") < head.find(b"mdat")),
     }
     dec = subprocess.run(["ffmpeg", "-v", "error", "-i", path, "-f", "null", "-"], capture_output=True, text=True)

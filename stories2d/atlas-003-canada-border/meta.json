@@ -1,0 +1,74 @@
+{
+ "slug": "atlas-003-canada-border",
+ "title": "Why Most Canadians Live Near the US Border 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Canada is the second-largest country on Earth, yet most of its 39 million people live within about 300 km of the US border. Here's why.\n\nSources: CIA World Factbook (Canada: population 2025 est., area, population distribution); Statistics Canada (territories). Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #canada #maps #shorts",
+ "tags": [
+  "geography",
+  "maps",
+  "canada",
+  "canada population",
+  "us border",
+  "permafrost",
+  "why canada is empty",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "Most Canadians live within 300 km of the US border",
+ "hook": "Canada is the second biggest country on Earth. But most Canadians live in a thin strip along the US border.",
+ "twist": "",
+ "ending": "Did you know Canada was this empty?",
+ "cover": {
+  "line": 3,
+  "off": 1.8,
+  "text": [
+   "CANADA",
+   "IS EMPTY?"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166"
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "fr"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Por qué casi todos los canadienses viven junto a la frontera con EE. UU. 🗺️",
+   "description": "Canadá es el segundo país más grande del mundo, pero la mayoría de sus 39 millones de habitantes vive a unos 300 km de la frontera con EE. UU.\n\nFuentes: CIA World Factbook; Statistics Canada. Mapas: Natural Earth.\n#geografia #canada #shorts"
+  },
+  "pt": {
+   "title": "Por que quase todos os canadenses vivem perto da fronteira com os EUA 🗺️",
+   "description": "O Canadá é o segundo maior país do mundo, mas a maioria dos seus 39 milhões de habitantes vive a cerca de 300 km da fronteira com os EUA.\n\nFontes: CIA World Factbook; Statistics Canada. Mapas: Natural Earth.\n#geografia #canada #shorts"
+  },
+  "hi": {
+   "title": "ज़्यादातर कनाडाई अमेरिका की सीमा के पास ही क्यों रहते हैं 🗺️",
+   "description": "कनाडा दुनिया का दूसरा सबसे बड़ा देश है, फिर भी इसके 3.9 करोड़ लोगों में से ज़्यादातर अमेरिकी सीमा के करीब 300 किमी के अंदर रहते हैं।\n\nस्रोत: CIA World Factbook; Statistics Canada. नक्शे: Natural Earth.\n#भूगोल #कनाडा #shorts"
+  },
+  "fr": {
+   "title": "Pourquoi la plupart des Canadiens vivent près de la frontière américaine 🗺️",
+   "description": "Le Canada est le deuxième plus grand pays du monde, mais la plupart de ses 39 millions d'habitants vivent à moins de 300 km environ de la frontière américaine.\n\nSources : CIA World Factbook ; Statistique Canada. Cartes : Natural Earth.\n#geographie #canada #shorts"
+  },
+  "id": {
+   "title": "Kenapa Kebanyakan Orang Kanada Tinggal Dekat Perbatasan AS 🗺️",
+   "description": "Kanada negara terbesar kedua di dunia, tapi sebagian besar dari 39 juta penduduknya tinggal sekitar 300 km dari perbatasan AS.\n#geografi #kanada #shorts"
+  },
+  "ar": {
+   "title": "لماذا يعيش معظم الكنديين قرب الحدود الأمريكية؟ 🗺️",
+   "description": "كندا ثاني أكبر دولة في العالم، لكن معظم سكانها البالغين 39 مليونًا يعيشون على بُعد نحو 300 كم من الحدود الأمريكية.\n#جغرافيا #كندا #shorts"
+  },
+  "de": {
+   "title": "Warum fast alle Kanadier an der US-Grenze leben 🗺️",
+   "description": "Kanada ist das zweitgrößte Land der Welt – doch die meisten seiner 39 Millionen Einwohner leben höchstens etwa 300 km von der US-Grenze entfernt.\n#geografie #kanada #shorts"
+  },
+  "ja": {
+   "title": "カナダ人の多くがアメリカ国境の近くに住む理由 🗺️",
+   "description": "カナダは世界で2番目に広い国ですが、3900万人の大半がアメリカとの国境から約300km以内に住んでいます。\n#地理 #カナダ #shorts"
+  }
+ }
+}

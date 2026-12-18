@@ -36,7 +36,9 @@ def main(slug):
         x = (1080 - w) / 2
         c.drawString(line, x, y, f, skia.Paint(AntiAlias=True, Color=0xFF000000, Style=skia.Paint.kStroke_Style, StrokeWidth=22,
                                                StrokeJoin=skia.Paint.kRound_Join))
-        c.drawString(line, x, y, f, skia.Paint(AntiAlias=True, Color=0xFFFF3B3B if i == cv.get("red") else 0xFFFFFFFF))
+        hc = cv.get("hl_color", "#ff3b3b").lstrip("#")
+        hcol = skia.Color(int(hc[0:2], 16), int(hc[2:4], 16), int(hc[4:6], 16))
+        c.drawString(line, x, y, f, skia.Paint(AntiAlias=True, Color=hcol if i == cv.get("red") else 0xFFFFFFFF))
         y += 150
     out = os.path.join(ROOT, "output", f"{slug}_thumb.png")
     s.makeImageSnapshot().save(out)

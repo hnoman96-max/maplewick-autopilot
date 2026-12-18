@@ -23,13 +23,14 @@
  "twist": "",
  "ending": "Would you survive a winter there?",
  "cover": {
-  "line": 0,
-  "off": 1.6,
+  "line": 5,
+  "off": 2.0,
   "text": [
    "HALF A COUNTRY",
    "IN ONE CITY"
   ],
-  "red": 1
+  "red": 1,
+  "hl_color": "#ffd166"
  },
  "caption_langs": [
   "en",

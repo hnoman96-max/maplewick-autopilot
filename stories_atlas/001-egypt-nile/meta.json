@@ -23,13 +23,14 @@
  "twist": "",
  "ending": "Which country should we explain next?",
  "cover": {
-  "line": 0,
-  "off": 3.0,
+  "line": 6,
+  "off": 2.0,
   "text": [
    "95% OF EGYPT",
    "LIVES HERE"
   ],
-  "red": 0
+  "red": 0,
+  "hl_color": "#ffd166"
  },
  "caption_langs": [
   "en",

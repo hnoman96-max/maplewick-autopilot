@@ -1,0 +1,42 @@
+{
+ "copyright": [
+  10,
+  "Maps from Natural Earth (public domain); all graphics drawn by code; ElevenLabs voice/SFX on a paid plan; MIT soundfont"
+ ],
+ "monetization": [
+  10,
+  "Educational, sourced facts (CIA World Factbook) cited in the description; no sensitive content"
+ ],
+ "narration": [
+  8,
+  "ElevenLabs v3 narrator; Whisper recovers the script; not judged by ear"
+ ],
+ "sound": [
+  7,
+  "Whooshes, impact, ambience beds, score ducked under narration; -14 LUFS verified; not judged by ear"
+ ],
+ "originality": [
+  9,
+  "Original script and visuals built from public data; not a re-upload"
+ ],
+ "hook": [
+  9,
+  "Frame 1: globe diving into a glowing Egypt with the Nile lit and a 112M counter; 95% card by 3.1 s"
+ ],
+ "animation": [
+  8,
+  "Continuous camera moves, counters, the farmland bar filling, rain, the Nile drawing itself south to north, cities popping in, night-light reveal, delta zoom"
+ ],
+ "consistency": [
+  9,
+  "One map style, palette and type system throughout"
+ ],
+ "cinematography": [
+  9,
+  "Space-to-street zooms, clear focal point per shot, safe-area text"
+ ],
+ "ending": [
+  8,
+  "Pays off the hook (delta + Cairo) and loops back to the opening frame with a comment prompt"
+ ]
+}
