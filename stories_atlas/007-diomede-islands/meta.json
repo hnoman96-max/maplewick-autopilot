@@ -1,0 +1,76 @@
+{
+ "slug": "atlas-007-diomede-islands",
+ "title": "Two Islands 4 km Apart, but 21 Hours Apart 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Big Diomede (Russia) and Little Diomede (USA) are less than 4 km apart in the Bering Strait, but the International Date Line runs between them, so their clocks are 21 hours apart. That's why they're called Tomorrow Island and Yesterday Island.\n\nSources: Wikipedia 'Diomede Islands' and sources cited; NASA Earth Observatory, 'Yesterday and Tomorrow Islands'. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "geography",
+  "maps",
+  "diomede islands",
+  "date line",
+  "international date line",
+  "bering strait",
+  "russia",
+  "alaska",
+  "time zones",
+  "map explained",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "Two Islands 4 km Apart, but 21 Hours Apart",
+ "hook": "These two islands are less than four kilometers apart, but they're almost a whole day apart in time.",
+ "twist": "",
+ "ending": "Which island would you rather live on?",
+ "cover": {
+  "line": 4,
+  "off": 3.2,
+  "text": [
+   "4 KM APART",
+   "21 HOURS APART"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Dos islas a 4 km, pero a 21 horas de distancia 🗺️",
+   "description": "Big Diomede (Rusia) y Little Diomede (EE. UU.) están a menos de 4 km, pero la línea internacional de cambio de fecha pasa entre ellas: sus relojes están a 21 horas.\n\n#shorts"
+  },
+  "pt": {
+   "title": "Duas ilhas a 4 km, mas a 21 horas de distância 🗺️",
+   "description": "Big Diomede (Rússia) e Little Diomede (EUA) estão a menos de 4 km, mas a Linha Internacional de Data passa entre elas: seus relógios estão a 21 horas.\n\n#shorts"
+  },
+  "hi": {
+   "title": "दो द्वीप, 4 किमी दूर, लेकिन 21 घंटे का फ़ासला 🗺️",
+   "description": "बिग डायोमीड (रूस) और लिटिल डायोमीड (अमेरिका) 4 किमी से कम दूर हैं, लेकिन अंतरराष्ट्रीय तिथि रेखा उनके बीच से गुज़रती है, इसलिए उनकी घड़ियों में 21 घंटे का फ़र्क़ है।\n\n#shorts"
+  },
+  "id": {
+   "title": "Dua Pulau Berjarak 4 km, tetapi Selisih 21 Jam 🗺️",
+   "description": "Big Diomede (Rusia) dan Little Diomede (AS) berjarak kurang dari 4 km, tetapi Garis Tanggal Internasional melintas di antaranya, sehingga jam mereka selisih 21 jam.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Deux îles à 4 km, mais à 21 heures d'écart 🗺️",
+   "description": "Grande Diomède (Russie) et Petite Diomède (États-Unis) sont à moins de 4 km, mais la ligne de changement de date passe entre elles : 21 heures d'écart.\n\n#shorts"
+  },
+  "de": {
+   "title": "Zwei Inseln, 4 km entfernt, aber 21 Stunden auseinander 🗺️",
+   "description": "Die Große Diomedes-Insel (Russland) und die Kleine (USA) liegen keine 4 km auseinander, doch zwischen ihnen verläuft die Datumsgrenze: 21 Stunden Unterschied.\n\n#shorts"
+  },
+  "ar": {
+   "title": "جزيرتان تفصلهما 4 كم و21 ساعة 🗺️",
+   "description": "ديوميد الكبرى (روسيا) وديوميد الصغرى (الولايات المتحدة) تفصلهما أقل من 4 كم، لكن خط التاريخ الدولي يمر بينهما، فالفرق بين ساعتيهما 21 ساعة.\n\n#shorts"
+  },
+  "ja": {
+   "title": "4km先は21時間後：ダイオミード諸島 🗺️",
+   "description": "ロシアのビッグ・ダイオミード島とアメリカのリトル・ダイオミード島は4kmも離れていないが、間を日付変更線が通り、時差は21時間ある。\n\n#shorts"
+  }
+ }
+}

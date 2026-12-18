@@ -1,0 +1,76 @@
+{
+ "slug": "atlas-008-bir-tawil",
+ "title": "The Land No Country Wants 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Bir Tawil is about 2,060 km² of desert between Egypt and Sudan that neither country claims. Two different British lines, from 1899 and 1902, mean whoever claims it would have to give up the much bigger Halaib Triangle on the Red Sea coast.\n\nSources: Wikipedia 'Bir Tawil' and 'Halaib Triangle' and sources cited. Outlines approximate. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "geography",
+  "maps",
+  "bir tawil",
+  "no man's land",
+  "terra nullius",
+  "egypt",
+  "sudan",
+  "halaib triangle",
+  "borders",
+  "map explained",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "The Land No Country Wants",
+ "hook": "This patch of desert is one of the only places on Earth that no country wants.",
+ "twist": "",
+ "ending": "What would you call your new country?",
+ "cover": {
+  "line": 7,
+  "off": 1.5,
+  "text": [
+   "NO COUNTRY",
+   "WANTS THIS LAND"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "La tierra que ningún país quiere 🗺️",
+   "description": "Bir Tawil son unos 2.060 km² de desierto entre Egipto y Sudán que ningún país reclama. Reclamarla obligaría a renunciar al Triángulo de Halaib, mucho mayor y con costa.\n\n#shorts"
+  },
+  "pt": {
+   "title": "A terra que nenhum país quer 🗺️",
+   "description": "Bir Tawil tem cerca de 2.060 km² de deserto entre o Egito e o Sudão, e nenhum país a reivindica. Reivindicá-la significaria abrir mão do Triângulo de Halaib, bem maior e com litoral.\n\n#shorts"
+  },
+  "hi": {
+   "title": "वो ज़मीन जिसे कोई देश नहीं चाहता 🗺️",
+   "description": "बीर तवील मिस्र और सूडान के बीच लगभग 2,060 वर्ग किमी का रेगिस्तान है जिस पर कोई देश दावा नहीं करता। इस पर दावा करने का मतलब होगा लाल सागर तट पर बड़े हलाइब त्रिकोण को छोड़ना।\n\n#shorts"
+  },
+  "id": {
+   "title": "Tanah yang Tidak Diinginkan Negara Mana Pun 🗺️",
+   "description": "Bir Tawil adalah sekitar 2.060 km² gurun antara Mesir dan Sudan yang tidak diklaim negara mana pun. Mengklaimnya berarti melepas Segitiga Halaib yang jauh lebih besar dan punya pantai.\n\n#shorts"
+  },
+  "fr": {
+   "title": "La terre dont aucun pays ne veut 🗺️",
+   "description": "Bir Tawil, environ 2 060 km² de désert entre l'Égypte et le Soudan, n'est revendiqué par aucun pays : le revendiquer obligerait à renoncer au triangle de Halaïb.\n\n#shorts"
+  },
+  "de": {
+   "title": "Das Land, das kein Staat will 🗺️",
+   "description": "Bir Tawil, rund 2.060 km² Wüste zwischen Ägypten und Sudan, wird von keinem Staat beansprucht: Wer es fordert, müsste das viel größere Halaib-Dreieck aufgeben.\n\n#shorts"
+  },
+  "ar": {
+   "title": "الأرض التي لا تريدها أي دولة 🗺️",
+   "description": "بئر طويل نحو 2060 كم² من الصحراء بين مصر والسودان لا تطالب بها أي دولة، لأن المطالبة بها تعني التخلي عن مثلث حلايب الأكبر بكثير.\n\n#shorts"
+  },
+  "ja": {
+   "title": "どの国も欲しがらない土地 🗺️",
+   "description": "ビル・タウィールはエジプトとスーダンの間にある約2060km²の砂漠。どちらも領有を主張しない。主張すれば、より大きなハラーイブ・トライアングルを手放すことになるからだ。\n\n#shorts"
+  }
+ }
+}

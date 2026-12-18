@@ -32,10 +32,10 @@ L1899 = ([(31.0, 22.0), (37.2, 22.0), (37.2, 21.99), (31.0, 21.99)], Y, None, Tr
 
 S = [
     ("This patch of desert is one of the only places on Earth that no country wants.",
-     {"cam": [(30, 20, 1.4), (33.63, 21.86, 85.0)], "move": 2.4, "hl": HL, "poly": (BT, Y, None, False),
+     {"cam": [(30, 20, 1.4), (33.63, 21.86, 85.0)], "move": 2.4, "hl": HL, "poly": (BT, "#ffd400", None, False),
       "text": [("big", "NO COUNTRY", 1.6, Y), ("sub", "claims this land", 1.9, None)]}),
     ("It's called Bir Tawil. About two thousand square kilometers between Egypt and Sudan.",
-     {"cam": (33.63, 21.9, 90.0), "hl": HL, "poly": (BT, Y, None, False), "labels": [(33.63, 21.66, "Bir Tawil", 0.4)],
+     {"cam": (33.63, 21.9, 90.0), "hl": HL, "poly": (BT, "#ffd400", None, False), "labels": [(33.63, 21.66, "Bir Tawil", 0.4)],
       "text": [("big", "2,060 km\u00b2", 1.2, Y)]}),
     ("The problem is that there are two borders. In 1899, the British drew a straight line along the 22nd parallel.",
      {"cam": (34.3, 22.2, 9.0), "hl": HL, "poly": L1899, "text": [("pill", "1899 LINE", 0.4, Y)]}),
@@ -47,11 +47,11 @@ S = [
     ("Halaib is about ten times bigger, and it has the coast. So both countries claim it.",
      {"cam": (35.45, 22.5, 24.0), "hl": HL, "poly": (HAL, O, None, False), "text": [("big", "BOTH", 1.6, O), ("sub", "claim Halaib", 1.9, None)]}),
     ("But whichever line gives you Halaib, gives Bir Tawil to the other side. Claiming the empty desert would mean giving up the coast.",
-     {"cam": (34.6, 22.1, 21.0), "hl": HL, "poly": (BT, Y, None, False)}),
+     {"cam": (34.2, 22.05, 34.0), "hl": HL, "poly": (BT, "#ffd400", None, False)}),
     ("So neither country claims it. Hot, dry and empty, Bir Tawil belongs to nobody at all.",
-     {"cam": (33.63, 21.86, 95.0), "hl": HL, "poly": (BT, Y, None, False), "text": [("title", "NO MAN'S LAND", 0.5, None)]}),
+     {"cam": (33.63, 21.86, 95.0), "hl": HL, "poly": (BT, "#ffd400", None, False), "text": [("title", "NO MAN'S LAND", 0.5, None)]}),
     ("If you could claim it, what would you call your new country?",
-     {"cam": [(33.63, 21.86, 85.0), (30, 20, 1.4)], "move": 2.4, "hl": HL, "poly": (BT, Y, None, False),
+     {"cam": [(33.63, 21.86, 85.0), (30, 20, 1.4)], "move": 2.4, "hl": HL, "poly": (BT, "#ffd400", None, False),
       "text": [("big", "YOUR COUNTRY?", 0.2, Y)]}),
 ]
 LINES = [{"voice": "nar", "text": t, "pause": 0.2} for t, _s in S]

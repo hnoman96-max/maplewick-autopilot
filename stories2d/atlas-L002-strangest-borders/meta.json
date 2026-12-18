@@ -26,11 +26,11 @@
  "twist": "",
  "ending": "Which border would you visit?",
  "cover": {
-  "line": 40,
-  "off": 2.0,
+  "line": 37,
+  "off": 3.0,
   "text": [
-   "THE WORLD'S",
-   "STRANGEST BORDERS"
+   "NO COUNTRY",
+   "WANTS THIS LAND"
   ],
   "red": 1,
   "hl_color": "#ffd166",
