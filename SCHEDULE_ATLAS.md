@@ -11,8 +11,8 @@ long-form ~2,100). Long-forms only after QA PASS. Command:
 | 2026-12-18 | 13:00 | 001-egypt-nile | uploaded |
 | 2026-12-18 | 16:00 | L001-where-everyone-lives | uploaded |
 | 2026-12-18 | 22:00 | 002-mongolia-one-city | uploaded |
-| 2026-12-19 | 13:00 | 003-canada-border | ready |
-| 2026-12-19 | 22:00 | 004-china-hu-line | ready |
+| 2026-12-19 | 13:00 | 003-canada-border | uploaded |
+| 2026-12-19 | 22:00 | 004-china-hu-line | uploaded |
 | 2026-12-20 | 13:00 | 005-bangladesh-russia | ready |
 | 2026-12-20 | 22:00 | 006-japan-tokyo | ready |
 | 2026-12-21 | 13:00 | 007-diomede-islands | ready |

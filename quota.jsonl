@@ -23,3 +23,16 @@
 {"day": "2026-12-18", "units": 100, "what": "captions.list x2 verify", "ts": "2026-12-18T08:12:00+00:00"}
 {"day": "2026-12-18", "units": 1702, "what": "upload atlas-L001-where-everyone-lives", "ts": "2026-12-18T08:19:03+00:00"}
 {"day": "2026-12-18", "units": 400, "what": "caption en atlas-L001-where-everyone-lives", "ts": "2026-12-18T08:19:05+00:00"}
+{"day": "2026-12-19", "units": 1702, "what": "upload atlas-003-canada-border", "ts": "2026-12-19T08:10:04+00:00"}
+{"day": "2026-12-19", "units": 400, "what": "caption en atlas-003-canada-border", "ts": "2026-12-19T08:10:06+00:00"}
+{"day": "2026-12-19", "units": 400, "what": "caption es atlas-003-canada-border", "ts": "2026-12-19T08:10:07+00:00"}
+{"day": "2026-12-19", "units": 400, "what": "caption pt atlas-003-canada-border", "ts": "2026-12-19T08:10:08+00:00"}
+{"day": "2026-12-19", "units": 400, "what": "caption hi atlas-003-canada-border", "ts": "2026-12-19T08:10:09+00:00"}
+{"day": "2026-12-19", "units": 400, "what": "caption fr atlas-003-canada-border", "ts": "2026-12-19T08:10:10+00:00"}
+{"day": "2026-12-19", "units": 1702, "what": "upload atlas-004-china-hu-line", "ts": "2026-12-19T08:10:18+00:00"}
+{"day": "2026-12-19", "units": 400, "what": "caption en atlas-004-china-hu-line", "ts": "2026-12-19T08:10:20+00:00"}
+{"day": "2026-12-19", "units": 400, "what": "caption es atlas-004-china-hu-line", "ts": "2026-12-19T08:10:21+00:00"}
+{"day": "2026-12-19", "units": 400, "what": "caption pt atlas-004-china-hu-line", "ts": "2026-12-19T08:10:22+00:00"}
+{"day": "2026-12-19", "units": 400, "what": "caption hi atlas-004-china-hu-line", "ts": "2026-12-19T08:10:23+00:00"}
+{"day": "2026-12-19", "units": 400, "what": "caption id atlas-004-china-hu-line", "ts": "2026-12-19T08:10:24+00:00"}
+{"day": "2026-12-19", "units": 1, "what": "verify + stats", "ts": "2026-12-19T08:11:00+00:00"}
