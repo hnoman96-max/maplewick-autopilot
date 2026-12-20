@@ -13,10 +13,10 @@ long-form ~2,100). Long-forms only after QA PASS. Command:
 | 2026-12-18 | 22:00 | 002-mongolia-one-city | uploaded |
 | 2026-12-19 | 13:00 | 003-canada-border | uploaded |
 | 2026-12-19 | 22:00 | 004-china-hu-line | uploaded |
-| 2026-12-20 | 13:00 | 005-bangladesh-russia | ready |
-| 2026-12-20 | 22:00 | 006-japan-tokyo | ready |
+| 2026-12-20 | 13:00 | 005-bangladesh-russia | uploaded |
+| 2026-12-20 | 22:00 | 006-japan-tokyo | uploaded |
 | 2026-12-21 | 13:00 | 007-diomede-islands | ready |
-| 2026-12-21 | 16:00 | L002-strangest-borders | ready |
+| 2026-12-21 | 16:00 | L002-strangest-borders | uploaded (video UDtsPiXOwFU); TODO add en captions: python3 engine_atlas/add_captions.py stories_atlas/L002-strangest-borders UDtsPiXOwFU en |
 | 2026-12-21 | 22:00 | 008-bir-tawil | ready |
 | 2026-12-22 | 13:00 | 009-france-time-zones | ready |
 | 2026-12-22 | 22:00 | 010-alaska-east-west | ready |
