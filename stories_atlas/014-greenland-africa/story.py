@@ -54,5 +54,6 @@ I18N = {
  "de": {"title": "Grönland ist NICHT so groß wie Afrika", "desc": "Auf der Mercator-Karte wirken sie ähnlich groß, doch Afrika ist etwa 14-mal größer."},
  "ar": {"title": "غرينلاند ليست بحجم أفريقيا", "desc": "تبدوان متقاربتين على خرائط مركاتور، لكن أفريقيا أكبر بنحو 14 مرة."},
  "ja": {"title": "グリーンランドはアフリカほど大きくない", "desc": "メルカトル図法では同じくらいに見えるが、実際はアフリカの方が約14倍大きい。"}}
+CUT = [2, 3]  # tightened to ~30 s on 2026-12-20 (Shorts completion rate)
 setup(globals(), slug="atlas-014-greenland-africa", title=META["title"], seed=214,
       music=[(0, "curious"), (5, "wonder")], emphasis={"Greenland", "Africa", "fourteen", "Mercator", "equator", "shrinks"})

@@ -53,5 +53,6 @@ I18N = {
  "de": {"title": "Warum ist Chile so lang und schmal?", "desc": "Chile ist rund 4.300 km lang, aber im Schnitt keine 200 km breit, eingeklemmt zwischen Anden und Pazifik."},
  "ar": {"title": "لماذا تشيلي طويلة ونحيلة إلى هذا الحد؟", "desc": "يبلغ طول تشيلي نحو 4300 كم، بينما يقل عرضها في المتوسط عن 200 كم، محصورة بين جبال الأنديز والمحيط الهادئ."},
  "ja": {"title": "チリはなぜこんなに細長いのか", "desc": "チリは長さ約4300kmなのに平均幅は200km未満。アンデス山脈と太平洋に挟まれているためだ。"}}
+CUT = [1, 3, 5]  # tightened to ~30 s on 2026-12-20 (Shorts completion rate)
 setup(globals(), slug="atlas-016-chile-long", title=META["title"], seed=216,
       music=[(0, "curious"), (5, "drive")], emphasis={"Chile", "Andes", "Pacific", "Atacama", "Santiago"})

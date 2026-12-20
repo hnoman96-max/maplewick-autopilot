@@ -15,7 +15,7 @@ Upload scheduled videos 1-2 days ahead, so one missed day never breaks the caden
 ## Make one video
 1. Research: every number needs a primary source (CIA Factbook, UN, national statistics). Put sources in meta.json.
 2. Write `stories_atlas/<NNN-slug>/story.py` (spec-based shots, `engine_atlas/scenes.py`), `meta.json`, `i18n.json`.
-   Shorts 35-50 s. Long-form 8-12 min: set `ATLAS_LANDSCAPE=1`.
+   Shorts 20-30 s (hard max 35 s): hook in line 1, one core fact, payoff, closing question. Completion rate drives Shorts reach. Long-form 8-12 min: set `ATLAS_LANDSCAPE=1`.
 3. `python3 engine2d/produce.py stories_atlas/<dir>/story.py --stage voice`, then `--preview`, and check the frames.
 4. Run the render, audio and final stages. validate() must pass (−14 LUFS, length, resolution).
 5. QA: copy the dir to `stories2d/<slug>/`, run `engine2d/qa.py`, write `work2d/<slug>/qa_judged.json`. You need ≥85 and no critical score below 7.
@@ -26,3 +26,7 @@ Upload scheduled videos 1-2 days ahead, so one missed day never breaks the caden
 - No invented facts. Fiction is never labeled "true".
 - Voice: ElevenLabs eleven_turbo_v2_5 (0.5 credit/char), narrator Eric. Reuse cached SFX.
 - Multi-language audio tracks are Studio-only. Titles, descriptions and captions are localized via the API.
+
+## Engagement
+- After each video goes public, `python3 engine_atlas/comment.py` posts its closing question as a channel comment (50 units).
+  The API cannot pin; the owner pins in Studio.

@@ -56,5 +56,6 @@ I18N = {
  "de": {"title": "Alaska ist der westlichste UND östlichste US-Bundesstaat", "desc": "Die Aleuten überqueren den 180. Längengrad: Der östlichste und der westlichste Punkt der USA liegen beide in Alaska."},
  "ar": {"title": "ألاسكا أقصى ولاية أمريكية غربًا وشرقًا معًا", "desc": "تعبر جزر ألوشيان خط الطول 180، لذا تقع أقصى نقطة شرقية وأقصى نقطة غربية في الولايات المتحدة كلتاهما في ألاسكا."},
  "ja": {"title": "アラスカはアメリカ最西端であり最東端でもある", "desc": "アリューシャン列島は180度経線をまたぐため、経度で見たアメリカの最東端と最西端はどちらもアラスカにある。"}}
+CUT = [5, 6, 7]  # tightened to ~30 s on 2026-12-20 (Shorts completion rate)
 setup(globals(), slug="atlas-010-alaska-east-west", title=META["title"], seed=210,
       music=[(0, "curious"), (6, "wonder")], emphasis={"westernmost", "easternmost", "180th", "three", "Hawaii"})

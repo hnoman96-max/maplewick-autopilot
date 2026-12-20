@@ -56,5 +56,6 @@ I18N = {
  "de": {"title": "Nepals Uhren gehen 45 Minuten neben der vollen Stunde", "desc": "Nepal nutzt UTC+5:45, festgelegt nach dem Meridian des Gauri Shankar: 15 Minuten vor Indien."},
  "ar": {"title": "ساعات نيبال منحرفة بـ45 دقيقة", "desc": "تعتمد نيبال توقيت UTC+5:45 المحدد بخط الطول المار بجبل غوري شانكار، متقدمة 15 دقيقة على الهند."},
  "ja": {"title": "ネパールの時計は45分ずれている", "desc": "ネパールはガウリシャンカール山を通る経線に基づくUTC+5:45を採用し、インドより15分進んでいる。"}}
+CUT = [1, 6, 7]  # tightened to ~30 s on 2026-12-20 (Shorts completion rate)
 setup(globals(), slug="atlas-022-nepal-time-zone", title=META["title"], seed=222,
       music=[(0, "curious"), (4, "wonder")], emphasis={"forty-five", "mountain", "fifteen", "Nepal", "India"})

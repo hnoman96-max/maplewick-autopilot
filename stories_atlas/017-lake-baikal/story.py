@@ -54,5 +54,6 @@ I18N = {
  "de": {"title": "Ein See enthält ein FÜNFTEL des Oberflächen-Süßwassers der Erde", "desc": "Der Baikalsee in Sibirien enthält etwa ein Fünftel des Oberflächen-Süßwassers der Welt und ist 1.642 m tief."},
  "ar": {"title": "بحيرة واحدة تحوي خُمس المياه العذبة السطحية على الأرض", "desc": "تحوي بحيرة بايكال في سيبيريا نحو خُمس المياه العذبة السطحية في العالم، ويبلغ عمقها 1642 مترًا."},
  "ja": {"title": "地表の淡水の5分の1を蓄える湖", "desc": "シベリアのバイカル湖は世界の地表淡水の約5分の1を蓄え、深さは1642mに達する。"}}
+CUT = [2, 5, 7]  # tightened to ~30 s on 2026-12-20 (Shorts completion rate)
 setup(globals(), slug="atlas-017-lake-baikal", title=META["title"], seed=217,
       music=[(0, "curious"), (5, "wonder")], emphasis={"Baikal", "fifth", "deepest", "million", "ice"})

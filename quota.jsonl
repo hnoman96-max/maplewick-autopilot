@@ -53,3 +53,9 @@
 {"day": "2026-12-20", "units": 1, "what": "channel status", "ts": "2026-12-20T08:15:00+00:00"}
 {"day": "2026-12-20", "units": 2, "what": "monetization check", "ts": "2026-12-20T09:00:00+00:00"}
 {"day": "2026-12-20", "units": 1, "what": "stats", "ts": "2026-12-20T12:00:00+00:00"}
+{"day": "2026-12-20", "units": 1, "what": "comment status check", "ts": "2026-12-20T12:19:52+00:00"}
+{"day": "2026-12-20", "units": 50, "what": "comment atlas-001-egypt-nile", "ts": "2026-12-20T12:19:53+00:00"}
+{"day": "2026-12-20", "units": 50, "what": "comment atlas-002-mongolia-one-city", "ts": "2026-12-20T12:19:53+00:00"}
+{"day": "2026-12-20", "units": 50, "what": "comment atlas-L001-where-everyone-lives", "ts": "2026-12-20T12:19:54+00:00"}
+{"day": "2026-12-20", "units": 50, "what": "comment atlas-003-canada-border", "ts": "2026-12-20T12:19:55+00:00"}
+{"day": "2026-12-20", "units": 50, "what": "comment atlas-004-china-hu-line", "ts": "2026-12-20T12:19:56+00:00"}

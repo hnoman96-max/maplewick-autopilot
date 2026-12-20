@@ -56,5 +56,6 @@ I18N = {
  "de": {"title": "Perth: die einsamste Großstadt der Welt?", "desc": "Perth (über 2 Millionen Einwohner) liegt rund 2.100 km von Adelaide entfernt und näher an Bali als an Sydney."},
  "ar": {"title": "بيرث: أكثر مدينة كبيرة عزلة في العالم؟", "desc": "تبعد بيرث (أكثر من مليوني نسمة) نحو 2100 كم عن أديلايد، وهي أقرب إلى بالي منها إلى سيدني."},
  "ja": {"title": "パース：世界で最も孤立した大都市？", "desc": "人口200万人超のパースは最寄りの大都市アデレードから約2100km。シドニーよりバリ島の方が近い。"}}
+CUT = [3, 6]  # tightened to ~30 s on 2026-12-20 (Shorts completion rate)
 setup(globals(), slug="atlas-020-perth-isolated", title=META["title"], seed=220,
       music=[(0, "curious"), (5, "somber"), (7, "wonder")], emphasis={"Perth", "Adelaide", "Bali", "Sydney", "desert"})

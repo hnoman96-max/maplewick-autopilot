@@ -54,6 +54,8 @@ S = [
      {"cam": [(33.63, 21.86, 85.0), (30, 20, 1.4)], "move": 2.4, "hl": HL, "poly": (BT, "#ffd400", None, False),
       "text": [("big", "YOUR COUNTRY?", 0.2, Y)]}),
 ]
+CUT = [1, 5]  # tightened on 2026-12-20
+S = [x for i, x in enumerate(S) if i not in CUT]
 LINES = [{"voice": "nar", "text": t, "pause": 0.2} for t, _s in S]
 
 
@@ -64,11 +66,8 @@ def _mk(spec):
 
 
 SHOTS = [{"line": i, "draw": _mk(sp), "grain": 4, "vignette": 0.25} for i, (_t, sp) in enumerate(S)]
-SFX = [(0, 0.0, "el:deep cinematic whoosh zooming down toward earth from space|1.5", 0.7),
-       (2, 0.3, "el:marker pen drawing a line on paper, quick|1.5", 0.5),
-       (7, 0.0, "el:desert wind blowing over sand|3", 0.4),
-       (8, 0.0, "el:whoosh pulling back into space|1.5", 0.6)]
+SFX = [(0, 0.0, "el:deep cinematic whoosh zooming down toward earth from space|1.5", 0.7), (len(S) - 1, 0.0, "el:whoosh pulling back into space|1.5", 0.6)]
 AMBIENCE = []
 MUSIC = [(0, "mystery")]
-MUSIC_LIB = [(0, "curious"), (6, "somber")]
+MUSIC_LIB = [(0, "curious"), (4, "somber")]
 STINGERS = []

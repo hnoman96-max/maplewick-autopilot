@@ -54,6 +54,8 @@ S = [
     ("Which island would you rather live on: Yesterday, or Tomorrow?",
      {"cam": [(-169.0, 65.77, 16.0), (-170, 62, 2.0)], "move": 2.4, "hl": HL, "text": [("big", "TOMORROW", 0.2, R), ("big", "or YESTERDAY?", 1.0, B)]}),
 ]
+CUT = [1, 7]  # tightened on 2026-12-20
+S = [x for i, x in enumerate(S) if i not in CUT]
 LINES = [{"voice": "nar", "text": t, "pause": 0.2} for t, _s in S]
 
 
@@ -64,11 +66,8 @@ def _mk(spec):
 
 
 SHOTS = [{"line": i, "draw": _mk(sp), "grain": 4, "vignette": 0.25} for i, (_t, sp) in enumerate(S)]
-SFX = [(0, 0.0, "el:deep cinematic whoosh zooming down toward earth from space|1.5", 0.7),
-       (3, 0.2, "el:clock ticking, single soft tick tock|1.5", 0.4),
-       (7, 0.0, "el:arctic wind howling over ice|3", 0.4),
-       (8, 0.0, "el:whoosh pulling back into space|1.5", 0.6)]
+SFX = [(0, 0.0, "el:deep cinematic whoosh zooming down toward earth from space|1.5", 0.7), (len(S) - 1, 0.0, "el:whoosh pulling back into space|1.5", 0.6)]
 AMBIENCE = []
 MUSIC = [(0, "mystery")]
-MUSIC_LIB = [(0, "curious"), (4, "wonder")]
+MUSIC_LIB = [(0, "curious"), (3, "wonder")]
 STINGERS = []

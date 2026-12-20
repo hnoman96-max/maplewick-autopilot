@@ -27,6 +27,10 @@ def setup(g, slug, title, music, sfx=None, inserts=(), seed=200, emphasis=(), sp
             render_spec(c, spec, t, T, ctx.frame)
         return draw
 
+    if g.get("CUT"):  # drop lines (by original index) to tighten the Short; voice is cached per line, so no re-voicing
+        g["S_FULL"] = g["S"]
+        g["S"] = [x for i, x in enumerate(g["S"]) if i not in set(g["CUT"])]
+        music = [(sum(1 for j in range(li) if j not in set(g["CUT"])), tr) for li, tr in music]
     S = g["S"]
     g.update(SLUG=slug, TITLE=title, SEED=seed, MODEL="eleven_turbo_v2_5",
              VOICE_SETTINGS={"stability": 0.5, "similarity_boost": 0.8, "style": 0.3, "use_speaker_boost": True, "speed": speed},
@@ -58,8 +62,11 @@ def write_meta(story_dir):
         meta["localizations"][k] = {"title": v["title"][:95] + " \U0001F5FA\ufe0f", "description": v["desc"] + "\n\n#shorts"}
         i18n[k] = {"title": v["title"], "description": v["desc"]}
         if v.get("lines"):
-            assert len(v["lines"]) == n, (k, len(v["lines"]), n)
-            i18n[k]["lines"] = v["lines"]
+            lines = v["lines"]
+            if getattr(m, "CUT", None):
+                lines = [x for i, x in enumerate(lines) if i not in set(m.CUT)]
+            assert len(lines) == n, (k, len(lines), n)
+            i18n[k]["lines"] = lines
     json.dump(meta, open(os.path.join(story_dir, "meta.json"), "w"), ensure_ascii=False, indent=1)
     json.dump(i18n, open(os.path.join(story_dir, "i18n.json"), "w"), ensure_ascii=False, indent=1)
     print("meta written:", m.SLUG, "captions", meta["caption_langs"])

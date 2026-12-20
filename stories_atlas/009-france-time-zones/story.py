@@ -59,5 +59,6 @@ I18N = {
  "de": {"title": "Das Land mit den meisten Zeitzonen ist nicht Russland", "desc": "Es ist Frankreich: Mit seinen Überseegebieten kommt es auf 12 Zeitzonen, mehr als Russland oder die USA (je 11)."},
  "ar": {"title": "الدولة صاحبة أكبر عدد من المناطق الزمنية ليست روسيا", "desc": "إنها فرنسا: بأقاليمها فيما وراء البحار تمتد عبر 12 منطقة زمنية، أكثر من روسيا أو الولايات المتحدة (11 لكل منهما)."},
  "ja": {"title": "時間帯が最も多い国はロシアではない", "desc": "答えはフランス。海外領土を含めると12の時間帯があり、ロシアやアメリカ（各11）より多い。"}}
+CUT = [1, 3, 4]  # tightened to ~30 s on 2026-12-20 (Shorts completion rate)
 setup(globals(), slug="atlas-009-france-time-zones", title=META["title"], seed=209,
       music=[(0, "curious"), (5, "wonder")], emphasis={"France", "twelve", "eleven", "midnight", "yesterday"})

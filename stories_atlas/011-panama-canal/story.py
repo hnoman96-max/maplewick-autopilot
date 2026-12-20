@@ -55,5 +55,6 @@ I18N = {
  "de": {"title": "Zum Pazifik fahren und weiter im OSTEN ankommen", "desc": "Panama ist S-förmig gekrümmt: Die Pazifik-Einfahrt des Kanals liegt etwa 36 km östlich der Atlantik-Einfahrt."},
  "ar": {"title": "أبحر إلى المحيط الهادئ… فتصل أبعد شرقًا", "desc": "تنحني بنما مثل حرف S، فمدخل القناة على المحيط الهادئ يقع نحو 36 كم شرق مدخلها على الأطلسي."},
  "ja": {"title": "太平洋に向かうと東に着く？パナマ運河の不思議", "desc": "パナマはS字に曲がっているため、運河の太平洋側の入口は大西洋側より約36km東にある。"}}
+CUT = [1, 7]  # tightened to ~30 s on 2026-12-20 (Shorts completion rate)
 setup(globals(), slug="atlas-011-panama-canal", title=META["title"], seed=211,
       music=[(0, "curious"), (5, "wonder")], emphasis={"east", "Pacific", "Atlantic", "southeast", "S"})
