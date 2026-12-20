@@ -58,5 +58,6 @@ I18N = {
  "de": {"title": "Von Detroit nach SÜDEN fahren und in Kanada ankommen", "desc": "Windsor (Ontario) liegt jenseits des Detroit River direkt südlich der Innenstadt von Detroit: Kanadas südlichste Stadt."},
  "ar": {"title": "اتجه جنوبًا من ديترويت… لتصل إلى كندا", "desc": "تقع وندسور في أونتاريو على الضفة الأخرى من نهر ديترويت، جنوب وسط ديترويت مباشرة، وهي أقصى مدينة كندية جنوبًا."},
  "ja": {"title": "デトロイトから南へ行くとカナダに着く", "desc": "オンタリオ州ウィンザーはデトロイト川を挟んでデトロイト中心部の真南にある。カナダ最南端の都市だ。"}}
+CUT = [7]  # tightened to ~30 s on 2026-12-20 (Shorts completion rate)
 setup(globals(), slug="atlas-013-detroit-windsor", title=META["title"], seed=213,
       music=[(0, "curious"), (5, "drive")], emphasis={"south", "Canada", "Windsor", "Detroit"})

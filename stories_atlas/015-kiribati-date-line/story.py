@@ -60,6 +60,6 @@ I18N = {
  "de": {"title": "Das Land, das die Datumsgrenze verschob", "desc": "1995 verschob Kiribati die Datumsgrenze, damit im ganzen Land derselbe Tag gilt."},
  "ar": {"title": "الدولة التي حرّكت خط التاريخ الدولي", "desc": "في عام 1995 حرّكت كيريباتي خط التاريخ الدولي ليعيش البلد كله في اليوم نفسه."},
  "ja": {"title": "日付変更線を動かした国", "desc": "キリバスは1995年、国全体が同じ日付になるよう日付変更線を東へ動かした。"}}
-CUT = [1, 6, 7]  # tightened to ~30 s on 2026-12-20 (Shorts completion rate)
+CUT = [6, 7]  # tightened to ~30 s on 2026-12-20 (Shorts completion rate)
 setup(globals(), slug="atlas-015-kiribati-date-line", title=META["title"], seed=215,
       music=[(0, "curious"), (5, "wonder")], emphasis={"Kiribati", "four", "1995", "day", "Millennium"})

@@ -54,5 +54,6 @@ I18N = {
  "de": {"title": "China ist so breit wie die USA, hat aber EINE Zeitzone", "desc": "Nach dem Sonnenstand umfasst China etwa fünf Zeitzonen, doch seit 1949 gilt im ganzen Land die Pekinger Zeit."},
  "ar": {"title": "الصين بعرض الولايات المتحدة… لكن بمنطقة زمنية واحدة", "desc": "وفق الشمس تمتد الصين عبر نحو خمس مناطق زمنية، لكن منذ 1949 يعتمد البلد كله توقيت بكين."},
  "ja": {"title": "アメリカ並みに広い中国、時間帯はたった一つ", "desc": "太陽の動きで見ると中国は約5つの時間帯にまたがるが、1949年以降は全国で北京時間を使っている。"}}
+CUT = [3, 6]  # tightened to ~30 s on 2026-12-20 (Shorts completion rate)
 setup(globals(), slug="atlas-021-china-one-time-zone", title=META["title"], seed=221,
       music=[(0, "curious"), (4, "somber"), (7, "wonder")], emphasis={"one", "five", "Beijing", "Xinjiang", "ten"})

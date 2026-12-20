@@ -53,5 +53,6 @@ I18N = {
  "de": {"title": "Das größte Land OHNE Küste", "desc": "Kasachstan ist 2,72 Mio. km² groß, größer als Frankreich, Spanien, Deutschland, Italien und Großbritannien zusammen, und hat keine Meeresküste."},
  "ar": {"title": "أكبر دولة بلا ساحل", "desc": "تبلغ مساحة كازاخستان 2.72 مليون كم²، أكبر من فرنسا وإسبانيا وألمانيا وإيطاليا وبريطانيا مجتمعة، ومع ذلك لا ساحل محيطيًا لها."},
  "ja": {"title": "海岸線のない最大の国", "desc": "カザフスタンの面積は272万km²で、仏・西・独・伊・英を合わせたより広いが、海に面した海岸はない。"}}
+CUT = [3, 6, 7]  # tightened to ~30 s on 2026-12-20 (Shorts completion rate)
 setup(globals(), slug="atlas-018-kazakhstan-landlocked", title=META["title"], seed=218,
       music=[(0, "curious"), (5, "drive")], emphasis={"Kazakhstan", "coastline", "Caspian", "ocean", "trains"})

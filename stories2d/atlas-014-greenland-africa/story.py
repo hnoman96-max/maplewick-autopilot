@@ -40,7 +40,7 @@ META = {"title": "Greenland Is NOT as Big as Africa",
         "desc": "On Mercator maps Greenland looks about as big as Africa, but Africa is about 14 times bigger: roughly 30.4 million km² vs 2.2 million km². Mercator stretches areas more and more toward the poles, which is great for navigation but terrible for comparing sizes.",
         "sources": "Statistics Greenland (2,166,086 km²); Britannica (Africa ~30.37 million km²); Wolfram geodata and NPR on Mercator distortion.",
         "tags": ["greenland", "africa", "mercator", "map projection", "true size", "maps lie"],
-        "cover": {"line": 5, "off": 2.2, "text": ["GREENLAND", "IS A LIE?"], "red": 1, "hl_color": "#ffd166", "clean": True}}
+        "cover": {"line": 0, "off": 2.4, "text": ["AFRICA IS 14\u00d7", "BIGGER THAN THIS"], "red": 1, "hl_color": "#ffd166", "clean": True}}
 I18N = {
  "es": {"title": "Groenlandia NO es tan grande como África", "desc": "En los mapas de Mercator parecen similares, pero África es unas 14 veces más grande: unos 30,4 millones de km² frente a 2,2 millones.",
         "lines": ["En muchos mapas del mundo, Groenlandia parece casi tan grande como África.", "En realidad, África es unas catorce veces más grande.", "Groenlandia ocupa unos dos coma dos millones de kilómetros cuadrados. África, más de treinta millones.", "¿Por qué los mapas se equivocan tanto? Porque la Tierra es redonda y el papel es plano.", "El mapa plano más famoso, la proyección de Mercator, estira los lugares cada vez más cuanto más lejos están del ecuador.", "Mira lo que pasa si deslizamos Groenlandia hasta el ecuador. En el mismo mapa, se encoge.", "África está justo sobre el ecuador, así que apenas se estira.", "El mapa de Mercator sigue siendo genial para navegar, porque mantiene las direcciones. Pero es pésimo para comparar tamaños.", "¿Sabías que África era tan grande?"]},
@@ -54,5 +54,6 @@ I18N = {
  "de": {"title": "Grönland ist NICHT so groß wie Afrika", "desc": "Auf der Mercator-Karte wirken sie ähnlich groß, doch Afrika ist etwa 14-mal größer."},
  "ar": {"title": "غرينلاند ليست بحجم أفريقيا", "desc": "تبدوان متقاربتين على خرائط مركاتور، لكن أفريقيا أكبر بنحو 14 مرة."},
  "ja": {"title": "グリーンランドはアフリカほど大きくない", "desc": "メルカトル図法では同じくらいに見えるが、実際はアフリカの方が約14倍大きい。"}}
+CUT = [2, 3]  # tightened to ~30 s on 2026-12-20 (Shorts completion rate)
 setup(globals(), slug="atlas-014-greenland-africa", title=META["title"], seed=214,
       music=[(0, "curious"), (5, "wonder")], emphasis={"Greenland", "Africa", "fourteen", "Mercator", "equator", "shrinks"})

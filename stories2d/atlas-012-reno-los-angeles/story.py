@@ -54,5 +54,6 @@ I18N = {
  "de": {"title": "Reno liegt weiter WESTLICH als Los Angeles", "desc": "Reno in der Wüste Nevadas liegt rund 140 km westlicher als Los Angeles, weil Kaliforniens Küste nach Süden hin nach Osten abbiegt."},
  "ar": {"title": "رينو تقع غرب لوس أنجلوس", "desc": "تقع رينو في صحراء نيفادا على بعد نحو 140 كم غرب لوس أنجلوس، لأن ساحل كاليفورنيا ينحني شرقًا كلما اتجه جنوبًا."},
  "ja": {"title": "リノはロサンゼルスより西にある", "desc": "ネバダ州の砂漠の町リノは、海沿いのロサンゼルスより約140km西にある。カリフォルニアの海岸線が南へ行くほど東に曲がるためだ。"}}
+CUT = [7]  # tightened to ~30 s on 2026-12-20 (Shorts completion rate)
 setup(globals(), slug="atlas-012-reno-los-angeles", title=META["title"], seed=212,
       music=[(0, "curious"), (5, "wonder")], emphasis={"west", "Reno", "east", "six"})

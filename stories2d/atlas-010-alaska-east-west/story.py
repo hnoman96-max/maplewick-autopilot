@@ -42,7 +42,7 @@ META = {"title": "Alaska Is America's Westernmost AND Easternmost State",
         "desc": "Alaska's Aleutian Islands cross the 180th meridian, so by longitude the US's easternmost point (Semisopochnoi Island) and westernmost point (Amatignak Island) are both in Alaska, about 114 km apart. Alaska also has the northernmost point.",
         "sources": "Wikipedia, 'Extreme points of the United States' and 'Semisopochnoi Island'; Mental Floss; WorldAtlas.",
         "tags": ["alaska", "aleutian islands", "180th meridian", "easternmost point", "westernmost point", "usa"],
-        "cover": {"line": 2, "off": 1.5, "text": ["EASTERNMOST", "AND WESTERNMOST"], "red": 1, "hl_color": "#ffd166", "clean": True}}
+        "cover": {"line": 6, "off": 2.2, "text": ["EASTERNMOST", "AND WESTERNMOST"], "red": 1, "hl_color": "#ffd166", "clean": True}}
 I18N = {
  "es": {"title": "Alaska es el estado más occidental Y más oriental de EE. UU.", "desc": "Las islas Aleutianas cruzan el meridiano 180: los puntos más al este y al oeste de EE. UU. están en Alaska.",
         "lines": ["El estado más occidental de Estados Unidos es Alaska. Y el más oriental también.", "Las islas Aleutianas de Alaska llegan tan al oeste que cruzan el meridiano 180, la línea opuesta a Greenwich.", "Al cruzar esa línea, técnicamente estás en el hemisferio oriental.", "Así que una isla de Alaska, Semisopochnoi, es el punto más oriental de Estados Unidos, por longitud.", "Y justo al otro lado de la línea, la isla Amatignak es el más occidental.", "Los dos extremos están a poco más de cien kilómetros.", "Alaska también tiene el punto más al norte del país. Así que tiene tres de los cuatro extremos de Estados Unidos.", "El único que le falta es el sur. Ese le pertenece a Hawái.", "¿Sabías que el este de Estados Unidos está en el oeste?"]},
@@ -56,5 +56,6 @@ I18N = {
  "de": {"title": "Alaska ist der westlichste UND östlichste US-Bundesstaat", "desc": "Die Aleuten überqueren den 180. Längengrad: Der östlichste und der westlichste Punkt der USA liegen beide in Alaska."},
  "ar": {"title": "ألاسكا أقصى ولاية أمريكية غربًا وشرقًا معًا", "desc": "تعبر جزر ألوشيان خط الطول 180، لذا تقع أقصى نقطة شرقية وأقصى نقطة غربية في الولايات المتحدة كلتاهما في ألاسكا."},
  "ja": {"title": "アラスカはアメリカ最西端であり最東端でもある", "desc": "アリューシャン列島は180度経線をまたぐため、経度で見たアメリカの最東端と最西端はどちらもアラスカにある。"}}
+CUT = [5, 6, 7]  # tightened to ~30 s on 2026-12-20 (Shorts completion rate)
 setup(globals(), slug="atlas-010-alaska-east-west", title=META["title"], seed=210,
       music=[(0, "curious"), (6, "wonder")], emphasis={"westernmost", "easternmost", "180th", "three", "Hawaii"})

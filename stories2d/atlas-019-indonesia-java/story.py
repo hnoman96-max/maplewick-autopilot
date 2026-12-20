@@ -54,5 +54,6 @@ I18N = {
  "de": {"title": "17.000 Inseln, aber die Hälfte lebt auf EINER", "desc": "Indonesien hat rund 17.000 Inseln, doch mehr als die Hälfte der Menschen lebt auf Java, einer Insel so groß wie England."},
  "ar": {"title": "17 ألف جزيرة… ونصف السكان على جزيرة واحدة", "desc": "لدى إندونيسيا نحو 17 ألف جزيرة، لكن أكثر من نصف سكانها يعيشون في جاوة، وهي جزيرة بحجم إنجلترا."},
  "ja": {"title": "1万7000の島、でも半数が住むのは一つの島", "desc": "インドネシアには約1万7000の島があるが、人口の半分以上はイングランドほどの広さのジャワ島に住む。"}}
+CUT = [2, 7]  # tightened to ~30 s on 2026-12-20 (Shorts completion rate)
 setup(globals(), slug="atlas-019-indonesia-java", title=META["title"], seed=219,
       music=[(0, "curious"), (5, "wonder")], emphasis={"seventeen", "Java", "half", "volcanic"})

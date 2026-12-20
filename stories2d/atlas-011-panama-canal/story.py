@@ -19,7 +19,7 @@ CANAL_L = [(ROUTE, "#1f2c4c", 16, 0.3, 1.4), (ROUTE, Y, 9, 0.3, 1.4)]
 CANAL_D = [(*COLON, B, 0.2), (*BALBOA, "#ff4d5e", 0.4)]
 S = [
     ("If you sail through the Panama Canal from the Atlantic to the Pacific, you actually end up further east.",
-     {"cam": [(-80, 15, 1.4), (-79.7, 9.1, 30.0)], "move": 2.8, "hl": PA, "lines": CANAL_L, "dots": CANAL_D}),
+     {"cam": [(-80, 15, 1.4), (-79.74, 9.15, 100.0)], "move": 2.8, "hl": PA, "lines": CANAL_L, "dots": CANAL_D}),
     ("That sounds impossible. The Pacific is supposed to be in the west.",
      {"cam": (-85, 10, 2.6), "hl": PA, "labels": [(-75, 15, "Atlantic", 0.4), (-92, 6, "Pacific", 1.2)]}),
     ("But look at Panama. It doesn't run north to south. It curves sideways, like a letter S.",
@@ -27,15 +27,15 @@ S = [
     ("Here, the land runs almost east to west. So the Atlantic side is to the north, and the Pacific side is to the south.",
      {"cam": (-79.7, 9.0, 14.0), "hl": PA, "labels": [(-79.7, 9.85, "Caribbean (Atlantic)", 0.8), (-79.6, 8.3, "Pacific", 2.6)]}),
     ("The canal cuts across this strip, from Colón on the Caribbean, to Panama City on the Pacific.",
-     {"cam": (-79.73, 9.15, 34.0), "hl": PA, "lines": CANAL_L, "dots": CANAL_D, "labels": [(-79.90, 9.42, "Colón", 0.4), (-79.52, 8.92, "Panama City", 2.2)]}),
+     {"cam": (-79.74, 9.15, 120.0), "hl": PA, "lines": CANAL_L, "dots": CANAL_D, "labels": [(-79.90, 9.40, "Colón (Atlantic)", 0.4), (-79.55, 8.90, "Panama City (Pacific)", 2.2)]}),
     ("And it runs from northwest to southeast.",
-     {"cam": (-79.73, 9.15, 34.0), "hl": PA, "lines": CANAL_L, "dots": CANAL_D, "text": [("pill", "NW \u2192 SE", 0.4, Y)]}),
+     {"cam": (-79.74, 9.15, 120.0), "hl": PA, "lines": CANAL_L, "dots": CANAL_D, "text": [("pill", "NW \u2192 SE", 0.4, Y)]}),
     ("So the Pacific entrance ends up more than thirty kilometers east of the Atlantic entrance.",
-     {"cam": (-79.73, 9.15, 34.0), "hl": PA, "lines": CANAL_L, "dots": CANAL_D, "text": [("big", "~36 km", 0.6, Y), ("sub", "further EAST", 0.9, None)]}),
+     {"cam": (-79.74, 9.15, 120.0), "hl": PA, "lines": CANAL_L, "dots": CANAL_D, "text": [("big", "~36 km", 0.6, Y), ("sub", "further EAST", 0.9, None)]}),
     ("Ships heading for the Pacific actually sail southeast.",
-     {"cam": (-79.73, 9.15, 30.0), "hl": PA, "lines": CANAL_L, "dots": CANAL_D, "text": [("big", "SOUTHEAST", 0.4, B), ("sub", "to reach the Pacific", 0.7, None)]}),
+     {"cam": (-79.74, 9.15, 110.0), "hl": PA, "lines": CANAL_L, "dots": CANAL_D, "text": [("big", "SOUTHEAST", 0.4, B), ("sub", "to reach the Pacific", 0.7, None)]}),
     ("Would you have guessed that?",
-     {"cam": [(-79.73, 9.15, 30.0), (-80, 15, 1.4)], "move": 2.0, "hl": PA, "text": [("title", "WEST IS EAST", 0.2, Y)]}),
+     {"cam": [(-79.74, 9.15, 110.0), (-80, 15, 1.4)], "move": 2.0, "hl": PA, "text": [("title", "WEST IS EAST", 0.2, Y)]}),
 ]
 META = {"title": "Sail to the Pacific, End Up Further EAST",
         "desc": "Panama curves sideways like an S, and the canal runs northwest to southeast. So the Pacific entrance near Panama City is about 36 km east of the Atlantic entrance at Colón, and ships heading for the Pacific sail southeast.",
@@ -55,5 +55,6 @@ I18N = {
  "de": {"title": "Zum Pazifik fahren und weiter im OSTEN ankommen", "desc": "Panama ist S-förmig gekrümmt: Die Pazifik-Einfahrt des Kanals liegt etwa 36 km östlich der Atlantik-Einfahrt."},
  "ar": {"title": "أبحر إلى المحيط الهادئ… فتصل أبعد شرقًا", "desc": "تنحني بنما مثل حرف S، فمدخل القناة على المحيط الهادئ يقع نحو 36 كم شرق مدخلها على الأطلسي."},
  "ja": {"title": "太平洋に向かうと東に着く？パナマ運河の不思議", "desc": "パナマはS字に曲がっているため、運河の太平洋側の入口は大西洋側より約36km東にある。"}}
+CUT = [1, 7]  # tightened to ~30 s on 2026-12-20 (Shorts completion rate)
 setup(globals(), slug="atlas-011-panama-canal", title=META["title"], seed=211,
       music=[(0, "curious"), (5, "wonder")], emphasis={"east", "Pacific", "Atlantic", "southeast", "S"})
