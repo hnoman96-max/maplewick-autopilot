@@ -1,0 +1,22 @@
+# order = upload order. 051-064 are added after the ElevenLabs reset (2027-01-04 09:14 UTC).
+034-antarctica-desert short
+035-brazil-borders short
+036-canada-coastline short
+L005-most-remote-places long-el
+037-dead-sea short
+038-everest-border short
+039-caspian-sea short
+040-mariana-trench short
+L006-weird-country-shapes long-free
+041-iceland-rift short
+042-netherlands-below-sea short
+043-oymyakon-coldest short
+044-bolivia-navy short
+045-japan-islands short
+046-canada-lakes short
+047-equator-countries short
+048-null-island short
+049-svalbard-visa short
+050-lake-chad short
+L007-why-russia-is-so-big long-free
+L008-why-sahara-is-a-desert long-free

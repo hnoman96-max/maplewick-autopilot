@@ -1,0 +1,76 @@
+{
+ "slug": "atlas-034-antarctica-desert",
+ "title": "The Biggest Desert Isn't the Sahara 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Deserts are defined by how little rain or snow falls, not by heat. At over 14 million km², Antarctica is the largest desert on Earth; the Sahara is the biggest hot desert. Its ice holds about 70% of Earth's fresh water.\n\nSources: USGS ('What is the largest desert?'); Britannica; US National Science Foundation and Smithsonian Ocean Portal (Antarctic ice and fresh water). Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "antarctica",
+  "largest desert",
+  "sahara",
+  "polar desert",
+  "fresh water",
+  "ice sheet",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "The Biggest Desert Isn't the Sahara",
+ "hook": "The biggest desert on Earth isn't the Sahara. It's covered in ice.",
+ "twist": "",
+ "ending": "Did you know the biggest desert was frozen?",
+ "cover": {
+  "line": 3,
+  "off": 2.4,
+  "text": [
+   "THE BIGGEST",
+   "DESERT IS ICE"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "El desierto más grande no es el Sahara 🗺️",
+   "description": "Los desiertos se definen por la poca lluvia, no por el calor. La Antártida, con más de 14 millones de km², es el mayor desierto del mundo.\n\n#shorts"
+  },
+  "pt": {
+   "title": "O maior deserto não é o Saara 🗺️",
+   "description": "Desertos são definidos pela pouca chuva, não pelo calor. A Antártida, com mais de 14 milhões de km², é o maior deserto do mundo.\n\n#shorts"
+  },
+  "hi": {
+   "title": "सबसे बड़ा रेगिस्तान सहारा नहीं है 🗺️",
+   "description": "रेगिस्तान गर्मी से नहीं, बहुत कम बारिश से तय होता है। 1.4 करोड़ वर्ग किमी से बड़ा अंटार्कटिका दुनिया का सबसे बड़ा रेगिस्तान है।\n\n#shorts"
+  },
+  "id": {
+   "title": "Gurun Terbesar Bukan Sahara 🗺️",
+   "description": "Gurun ditentukan oleh sedikitnya hujan, bukan panas. Antartika, lebih dari 14 juta km², adalah gurun terbesar di Bumi.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Le plus grand désert n'est pas le Sahara 🗺️",
+   "description": "Avec plus de 14 millions de km², l'Antarctique est le plus grand désert du monde ; le Sahara est le plus grand désert chaud.\n\n#shorts"
+  },
+  "de": {
+   "title": "Die größte Wüste ist nicht die Sahara 🗺️",
+   "description": "Mit über 14 Mio. km² ist die Antarktis die größte Wüste der Welt; die Sahara ist die größte heiße Wüste.\n\n#shorts"
+  },
+  "ar": {
+   "title": "أكبر صحراء ليست الصحراء الكبرى 🗺️",
+   "description": "بمساحة تتجاوز 14 مليون كم²، القارة القطبية الجنوبية هي أكبر صحراء في العالم، والصحراء الكبرى أكبر صحراء حارة.\n\n#shorts"
+  },
+  "ja": {
+   "title": "世界最大の砂漠はサハラではない 🗺️",
+   "description": "1400万km²を超える南極大陸こそ世界最大の砂漠。サハラは最大の「暑い」砂漠だ。\n\n#shorts"
+  }
+ }
+}

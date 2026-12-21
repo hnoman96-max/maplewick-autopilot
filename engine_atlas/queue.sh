@@ -1,0 +1,28 @@
+#!/bin/bash
+# Restart-safe render queue for Atlas videos. Re-run any time (e.g. after a container restart):
+#   nohup setsid bash engine_atlas/queue.sh > /tmp/atlas_queue.log 2>&1 < /dev/null &
+# Each line of engine_atlas/queue.txt is "<story dir> <mode>", mode = short | long-el | long-free.
+# A job is skipped when output/atlas-<dir>.mp4 is newer than its story.py. Shorts never fall back to the free voice.
+cd "$(dirname "$0")/.."
+LOCK=/tmp/atlas_queue.lock
+exec 9>"$LOCK"; flock -n 9 || { echo "queue already running"; exit 0; }
+while read -r d mode; do
+  [ -z "$d" ] && continue; case "$d" in \#*) continue;; esac
+  out="output/atlas-$d.mp4"; st="stories_atlas/$d/story.py"
+  if [ -f "$out" ] && [ "$out" -nt "$st" ]; then echo "skip $d (done)"; continue; fi
+  echo "=== $d ($mode) $(date -u +%FT%TZ)"
+  case "$mode" in
+    short) env="NO_KOKORO_FALLBACK=1"; python3 engine_atlas/short_kit.py "stories_atlas/$d" >/dev/null;;
+    long-el) env="NO_KOKORO_FALLBACK=1 ATLAS_LANDSCAPE=1";;
+    long-free) env="FORCE_KOKORO=1 ATLAS_LANDSCAPE=1";;
+  esac
+  ok=1
+  for stage in voice render audio final; do
+    env $env python3 engine2d/produce.py "$st" --stage $stage 2>&1 | grep -E "voice:|\"pass\"|Traceback|failed|Error" || true
+    [ "${PIPESTATUS[0]}" = "0" ] || { ok=0; echo "FAILED $d at $stage"; break; }
+  done
+  [ $ok = 1 ] || continue
+  if [ "$mode" = short ]; then mkdir -p "stories2d/atlas-$d"; cp "stories_atlas/$d"/{story.py,meta.json,i18n.json} "stories2d/atlas-$d/"; fi
+  echo "== $d $(timeout 1200 python3 engine2d/qa.py atlas-$d 2>&1 | grep -E 'TOTAL' | tr -s ' ')"
+done < engine_atlas/queue.txt
+echo QUEUE_DONE
