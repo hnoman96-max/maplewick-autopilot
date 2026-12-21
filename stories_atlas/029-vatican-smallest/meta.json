@@ -1,0 +1,75 @@
+{
+ "slug": "atlas-029-vatican-smallest",
+ "title": "The Smallest Country on Earth 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Vatican City covers less than half a square kilometer and is completely surrounded by Rome. About 800 people live there, yet it has its own government, stamps and a tiny railway station. It became independent in 1929.\n\nSources: Wikipedia ('Vatican City'); CIA World Factbook archives (Holy See); Lateran Treaty (1929). Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "vatican city",
+  "smallest country",
+  "rome",
+  "italy",
+  "microstates",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "The Smallest Country on Earth",
+ "hook": "This is the smallest country in the world. You can walk all the way around it in under an hour.",
+ "twist": "",
+ "ending": "Have you ever been to the smallest country on Earth?",
+ "cover": {
+  "line": 2,
+  "off": 2.0,
+  "text": [
+   "A COUNTRY",
+   "INSIDE A CITY"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "El país más pequeño del mundo 🗺️",
+   "description": "La Ciudad del Vaticano ocupa menos de medio kilómetro cuadrado y está rodeada por Roma.\n\n#shorts"
+  },
+  "pt": {
+   "title": "O menor país do mundo 🗺️",
+   "description": "A Cidade do Vaticano tem menos de meio quilômetro quadrado e é cercada por Roma.\n\n#shorts"
+  },
+  "hi": {
+   "title": "दुनिया का सबसे छोटा देश 🗺️",
+   "description": "वेटिकन सिटी आधे वर्ग किलोमीटर से भी छोटा है और पूरी तरह रोम शहर से घिरा है।\n\n#shorts"
+  },
+  "id": {
+   "title": "Negara Terkecil di Bumi 🗺️",
+   "description": "Kota Vatikan luasnya kurang dari setengah kilometer persegi dan sepenuhnya dikelilingi kota Roma.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Le plus petit pays du monde 🗺️",
+   "description": "La Cité du Vatican fait moins d'un demi-kilomètre carré et est entièrement entourée par Rome.\n\n#shorts"
+  },
+  "de": {
+   "title": "Das kleinste Land der Welt 🗺️",
+   "description": "Die Vatikanstadt ist kleiner als ein halber Quadratkilometer und vollständig von Rom umgeben.\n\n#shorts"
+  },
+  "ar": {
+   "title": "أصغر دولة في العالم 🗺️",
+   "description": "مساحة مدينة الفاتيكان أقل من نصف كيلومتر مربع، وتحيط بها روما بالكامل.\n\n#shorts"
+  },
+  "ja": {
+   "title": "世界で一番小さな国 🗺️",
+   "description": "バチカン市国の面積は0.5平方キロメートル未満で、ローマ市に完全に囲まれている。\n\n#shorts"
+  }
+ }
+}

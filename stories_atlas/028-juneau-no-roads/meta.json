@@ -1,0 +1,76 @@
+{
+ "slug": "atlas-028-juneau-no-roads",
+ "title": "You Can't Drive to Alaska's Capital 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Juneau, the capital of Alaska, has no road connection to the rest of North America: mountains and a huge icefield behind it, the sea in front. You arrive by plane or boat. Honolulu is the only other US state capital you can't drive to.\n\nSources: US National Park Service ('Juneau, Alaska'); Wikipedia ('Juneau, Alaska'); Travel Alaska. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "juneau",
+  "alaska",
+  "capital",
+  "no roads",
+  "state capitals",
+  "usa",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "You Can't Drive to Alaska's Capital",
+ "hook": "There's a state capital in America that you can't drive to.",
+ "twist": "",
+ "ending": "Would you live in a capital with no roads out?",
+ "cover": {
+  "line": 1,
+  "off": 2.0,
+  "text": [
+   "YOU CAN'T",
+   "DRIVE HERE"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "No puedes llegar en coche a la capital de Alaska 🗺️",
+   "description": "Juneau, la capital de Alaska, no tiene conexión por carretera con el resto de Norteamérica: solo se llega en avión o en barco.\n\n#shorts"
+  },
+  "pt": {
+   "title": "Não dá para ir de carro até a capital do Alasca 🗺️",
+   "description": "Juneau, a capital do Alasca, não tem ligação por estrada com o resto da América do Norte: só se chega de avião ou barco.\n\n#shorts"
+  },
+  "hi": {
+   "title": "अलास्का की राजधानी तक गाड़ी से नहीं जा सकते 🗺️",
+   "description": "अलास्का की राजधानी जूनो सड़क से बाकी उत्तरी अमेरिका से जुड़ी नहीं है: वहाँ सिर्फ़ हवाई जहाज़ या नाव से पहुँचते हैं।\n\n#shorts"
+  },
+  "id": {
+   "title": "Ibu Kota Alaska Tidak Bisa Dicapai dengan Mobil 🗺️",
+   "description": "Juneau, ibu kota Alaska, tidak terhubung jalan dengan bagian lain Amerika Utara: hanya bisa dicapai dengan pesawat atau kapal.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Impossible d'aller en voiture à la capitale de l'Alaska 🗺️",
+   "description": "Juneau, capitale de l'Alaska, n'est reliée par aucune route au reste de l'Amérique du Nord : on y arrive en avion ou en bateau.\n\n#shorts"
+  },
+  "de": {
+   "title": "Zur Hauptstadt Alaskas kann man nicht fahren 🗺️",
+   "description": "Juneau, Alaskas Hauptstadt, hat keine Straßenverbindung zum Rest Nordamerikas: Man kommt nur per Flugzeug oder Schiff hin.\n\n#shorts"
+  },
+  "ar": {
+   "title": "لا يمكنك القيادة إلى عاصمة ألاسكا 🗺️",
+   "description": "جونو، عاصمة ألاسكا، لا يربطها أي طريق ببقية أمريكا الشمالية؛ يُصل إليها بالطائرة أو القارب فقط.\n\n#shorts"
+  },
+  "ja": {
+   "title": "車で行けないアラスカの州都 🗺️",
+   "description": "アラスカ州の州都ジュノーは北米の他の地域と道路でつながっておらず、飛行機か船でしか行けない。\n\n#shorts"
+  }
+ }
+}

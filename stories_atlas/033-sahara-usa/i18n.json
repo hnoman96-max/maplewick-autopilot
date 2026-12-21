@@ -1,0 +1,66 @@
+{
+ "es": {
+  "title": "El Sahara es casi tan grande como EE. UU.",
+  "description": "El Sahara ocupa unos 9,2 millones de km², casi lo mismo que Estados Unidos (9,8 millones).",
+  "lines": [
+   "El desierto del Sahara es casi tan grande como todo Estados Unidos.",
+   "Ocupa unos nueve millones de kilómetros cuadrados. Estados Unidos ocupa poco menos de diez millones.",
+   "El Sahara se extiende por una docena de países, desde la costa atlántica hasta el mar Rojo.",
+   "Y la mayor parte no son dunas de arena. Gran parte del Sahara es roca desnuda y llanuras de grava.",
+   "Aun así, en muchos mapas del mundo parece más pequeño que Groenlandia.",
+   "¿Cruzarías el Sahara?"
+  ]
+ },
+ "pt": {
+  "title": "O Saara é quase do tamanho dos EUA",
+  "description": "O Saara ocupa cerca de 9,2 milhões de km², quase o mesmo que os Estados Unidos (9,8 milhões).",
+  "lines": [
+   "O Deserto do Saara é quase do tamanho dos Estados Unidos inteiros.",
+   "Ele ocupa cerca de nove milhões de quilômetros quadrados. Os Estados Unidos ocupam pouco menos de dez milhões.",
+   "O Saara se estende por cerca de uma dúzia de países, da costa do Atlântico até o Mar Vermelho.",
+   "E a maior parte nem é duna de areia. Grande parte do Saara é rocha nua e planícies de cascalho.",
+   "Mesmo assim, em muitos mapas-múndi ele parece menor que a Groenlândia.",
+   "Você atravessaria o Saara?"
+  ]
+ },
+ "hi": {
+  "title": "सहारा लगभग अमेरिका जितना बड़ा है",
+  "description": "सहारा लगभग 92 लाख वर्ग किमी में फैला है, लगभग पूरे अमेरिका (98 लाख वर्ग किमी) जितना।",
+  "lines": [
+   "सहारा रेगिस्तान लगभग पूरे अमेरिका जितना बड़ा है।",
+   "यह लगभग नब्बे लाख वर्ग किलोमीटर में फैला है। अमेरिका एक करोड़ वर्ग किलोमीटर से थोड़ा कम है।",
+   "सहारा लगभग एक दर्जन देशों में फैला है, अटलांटिक तट से लाल सागर तक।",
+   "और इसका ज़्यादातर हिस्सा रेत के टीले है ही नहीं। सहारा का बड़ा हिस्सा नंगी चट्टानें और बजरी के मैदान हैं।",
+   "फिर भी कई विश्व मानचित्रों पर यह ग्रीनलैंड से छोटा दिखता है।",
+   "क्या आप सहारा पार करेंगे?"
+  ]
+ },
+ "id": {
+  "title": "Gurun Sahara Hampir Seluas Amerika Serikat",
+  "description": "Sahara seluas sekitar 9,2 juta km², hampir sama dengan seluruh Amerika Serikat (9,8 juta km²).",
+  "lines": [
+   "Gurun Sahara hampir seluas seluruh Amerika Serikat.",
+   "Luasnya sekitar sembilan juta kilometer persegi. Amerika Serikat sedikit di bawah sepuluh juta.",
+   "Sahara membentang melintasi sekitar selusin negara, dari pantai Atlantik sampai Laut Merah.",
+   "Dan sebagian besar bukan bukit pasir sama sekali. Banyak bagian Sahara adalah batuan gundul dan dataran kerikil.",
+   "Namun di banyak peta dunia, ia tampak lebih kecil dari Greenland.",
+   "Beranikah kamu menyeberangi Sahara?"
+  ]
+ },
+ "fr": {
+  "title": "Le Sahara est presque aussi grand que les États-Unis",
+  "description": "Le Sahara couvre environ 9,2 millions de km², presque autant que les États-Unis (9,8 millions)."
+ },
+ "de": {
+  "title": "Die Sahara ist fast so groß wie die USA",
+  "description": "Die Sahara umfasst rund 9,2 Mio. km², fast so viel wie die gesamten USA (9,8 Mio.)."
+ },
+ "ar": {
+  "title": "الصحراء الكبرى بحجم الولايات المتحدة تقريبًا",
+  "description": "تغطي الصحراء الكبرى نحو 9.2 مليون كم²، أي ما يقارب مساحة الولايات المتحدة كلها (9.8 مليون)."
+ },
+ "ja": {
+  "title": "サハラ砂漠はアメリカとほぼ同じ広さ",
+  "description": "サハラ砂漠の面積は約920万km²で、アメリカ全土（約980万km²）とほぼ同じだ。"
+ }
+}

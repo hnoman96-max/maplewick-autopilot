@@ -1,0 +1,76 @@
+{
+ "slug": "atlas-024-chimborazo-everest",
+ "title": "Everest Isn't the Closest Point to Space 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Everest is the highest mountain above sea level, but because Earth bulges at the equator, the summit of Chimborazo in Ecuador is about 2 km farther from Earth's centre, the point on the surface closest to space.\n\nSources: NOAA Ocean Service ('What is the highest point on Earth as measured from Earth's center?'); Wikipedia ('Chimborazo', 'Summits farthest from the Earth's center'); Guinness World Records. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "chimborazo",
+  "mount everest",
+  "ecuador",
+  "equatorial bulge",
+  "closest point to space",
+  "highest mountain",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "Everest Isn't the Closest Point to Space",
+ "hook": "Mount Everest is the highest mountain on Earth. But it's not the closest point to space.",
+ "twist": "",
+ "ending": "Which one would you rather climb?",
+ "cover": {
+  "line": 4,
+  "off": 1.6,
+  "text": [
+   "NOT EVEREST",
+   "CLOSEST TO SPACE"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "El Everest no es el punto más cercano al espacio 🗺️",
+   "description": "Por el abultamiento ecuatorial, la cima del Chimborazo, en Ecuador, está unos 2 km más lejos del centro de la Tierra que la del Everest.\n\n#shorts"
+  },
+  "pt": {
+   "title": "O Everest não é o ponto mais próximo do espaço 🗺️",
+   "description": "Por causa do achatamento da Terra, o topo do Chimborazo, no Equador, fica cerca de 2 km mais longe do centro da Terra que o do Everest.\n\n#shorts"
+  },
+  "hi": {
+   "title": "एवरेस्ट अंतरिक्ष के सबसे क़रीब नहीं है 🗺️",
+   "description": "धरती भूमध्य रेखा पर फूली हुई है, इसलिए इक्वाडोर के चिम्बोराज़ो की चोटी धरती के केंद्र से एवरेस्ट से लगभग 2 किमी ज़्यादा दूर है।\n\n#shorts"
+  },
+  "id": {
+   "title": "Everest Bukan Titik Terdekat ke Luar Angkasa 🗺️",
+   "description": "Karena Bumi menggembung di khatulistiwa, puncak Chimborazo di Ekuador sekitar 2 km lebih jauh dari pusat Bumi daripada Everest.\n\n#shorts"
+  },
+  "fr": {
+   "title": "L'Everest n'est pas le point le plus proche de l'espace 🗺️",
+   "description": "À cause du renflement équatorial, le sommet du Chimborazo est environ 2 km plus loin du centre de la Terre que celui de l'Everest.\n\n#shorts"
+  },
+  "de": {
+   "title": "Der Everest ist nicht der weltraumnächste Punkt 🗺️",
+   "description": "Wegen der Äquatorwölbung ist der Gipfel des Chimborazo rund 2 km weiter vom Erdmittelpunkt entfernt als der des Everest.\n\n#shorts"
+  },
+  "ar": {
+   "title": "إيفرست ليس أقرب نقطة إلى الفضاء 🗺️",
+   "description": "بسبب انتفاخ الأرض عند خط الاستواء، تبعد قمة تشيمبورازو نحو 2 كم أكثر من قمة إيفرست عن مركز الأرض.\n\n#shorts"
+  },
+  "ja": {
+   "title": "宇宙に一番近いのはエベレストではない 🗺️",
+   "description": "赤道付近の膨らみのため、エクアドルのチンボラソ山頂は地球の中心からエベレストより約2km遠い。\n\n#shorts"
+  }
+ }
+}

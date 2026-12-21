@@ -1,0 +1,75 @@
+{
+ "slug": "atlas-025-australia-moon",
+ "title": "Australia Is Wider Than the Moon 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Mainland Australia is about 4,000 km wide from east to west. The Moon is about 3,474 km across. Edge to edge, Australia wins, though the Moon, being a ball, has far more surface area.\n\nSources: NASA Moon facts (diameter ~3,475 km); Snopes, 'Is Australia wider than the Moon?'; The Conversation, 'How big is the Moon?'. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "australia",
+  "moon",
+  "australia wider than the moon",
+  "size comparison",
+  "geography facts",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "Australia Is Wider Than the Moon",
+ "hook": "Australia is wider than the Moon.",
+ "twist": "",
+ "ending": "Did you know Australia was that big?",
+ "cover": {
+  "line": 3,
+  "off": 1.6,
+  "text": [
+   "AUSTRALIA IS",
+   "WIDER THAN THE MOON"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Australia es más ancha que la Luna 🗺️",
+   "description": "Australia mide unos 4.000 km de este a oeste; la Luna, unos 3.474 km de diámetro.\n\n#shorts"
+  },
+  "pt": {
+   "title": "A Austrália é mais larga que a Lua 🗺️",
+   "description": "A Austrália tem cerca de 4.000 km de leste a oeste; a Lua tem cerca de 3.474 km de diâmetro.\n\n#shorts"
+  },
+  "hi": {
+   "title": "ऑस्ट्रेलिया चाँद से भी चौड़ा है 🗺️",
+   "description": "ऑस्ट्रेलिया पूर्व से पश्चिम लगभग 4,000 किमी चौड़ा है; चाँद का व्यास लगभग 3,474 किमी है।\n\n#shorts"
+  },
+  "id": {
+   "title": "Australia Lebih Lebar dari Bulan 🗺️",
+   "description": "Australia sekitar 4.000 km dari timur ke barat; diameter Bulan sekitar 3.474 km.\n\n#shorts"
+  },
+  "fr": {
+   "title": "L'Australie est plus large que la Lune 🗺️",
+   "description": "L'Australie fait environ 4 000 km d'est en ouest ; la Lune, environ 3 474 km de diamètre.\n\n#shorts"
+  },
+  "de": {
+   "title": "Australien ist breiter als der Mond 🗺️",
+   "description": "Australien ist von Ost nach West rund 4.000 km breit, der Mond hat etwa 3.474 km Durchmesser.\n\n#shorts"
+  },
+  "ar": {
+   "title": "أستراليا أعرض من القمر 🗺️",
+   "description": "يبلغ عرض أستراليا نحو 4000 كم من الشرق إلى الغرب، بينما يبلغ قطر القمر نحو 3474 كم.\n\n#shorts"
+  },
+  "ja": {
+   "title": "オーストラリアは月より幅が広い 🗺️",
+   "description": "オーストラリア本土は東西約4000km、月の直径は約3474km。\n\n#shorts"
+  }
+ }
+}

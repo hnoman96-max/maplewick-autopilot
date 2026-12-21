@@ -1,0 +1,66 @@
+{
+ "es": {
+  "title": "Ningún puente cruza el Amazonas",
+  "description": "El Amazonas es uno de los dos ríos más largos del mundo y ningún puente cruza su cauce principal.",
+  "lines": [
+   "El Amazonas es uno de los dos ríos más largos de la Tierra. Y ni un solo puente lo cruza.",
+   "¿Por qué no? Primero, mira lo que lo rodea. Casi todo selva, con muy pocas carreteras que un puente pueda unir.",
+   "Los pueblos del río ya usan barcos y ferris. Para ellos, el río es la carretera.",
+   "Y construir uno sería difícil. Las orillas son de barro blando, y en la época de lluvias el río se desborda y se ensancha muchísimo.",
+   "Así que, por ahora, si quieres cruzar el Amazonas, tomas un barco.",
+   "¿Lo cruzarías en barco?"
+  ]
+ },
+ "pt": {
+  "title": "Nenhuma ponte atravessa o Amazonas",
+  "description": "O Amazonas é um dos dois rios mais longos do mundo e nenhuma ponte atravessa o seu canal principal.",
+  "lines": [
+   "O Amazonas é um dos dois rios mais longos da Terra. E nenhuma ponte o atravessa.",
+   "Por quê? Primeiro, veja o que há em volta. Quase só floresta, com pouquíssimas estradas para uma ponte ligar.",
+   "As cidades ao longo do rio já usam barcos e balsas. Para elas, o rio é a estrada.",
+   "E construir uma seria difícil. As margens são de lama mole, e na época das chuvas o rio transborda e fica muito mais largo.",
+   "Então, por enquanto, se você quiser atravessar o Amazonas, vai de barco.",
+   "Você atravessaria de barco?"
+  ]
+ },
+ "hi": {
+  "title": "अमेज़न नदी पर एक भी पुल नहीं",
+  "description": "अमेज़न दुनिया की दो सबसे लंबी नदियों में से एक है, फिर भी इसकी मुख्य धारा पर एक भी पुल नहीं है।",
+  "lines": [
+   "अमेज़न धरती की दो सबसे लंबी नदियों में से एक है। और इस पर एक भी पुल नहीं है।",
+   "क्यों नहीं? पहले देखिए आसपास क्या है। ज़्यादातर वर्षावन, और जोड़ने के लिए बहुत कम सड़कें।",
+   "नदी किनारे के शहर पहले से नावों और फ़ेरी से काम चलाते हैं। उनके लिए नदी ही सड़क है।",
+   "और पुल बनाना भी मुश्किल होगा। किनारे नरम कीचड़ के हैं, और बारिश के मौसम में नदी उफनकर कहीं ज़्यादा चौड़ी हो जाती है।",
+   "इसलिए अभी, अगर आपको अमेज़न पार करनी है, तो नाव ही लेनी होगी।",
+   "क्या आप इसे नाव से पार करेंगे?"
+  ]
+ },
+ "id": {
+  "title": "Tak Ada Satu Pun Jembatan di Atas Sungai Amazon",
+  "description": "Amazon adalah salah satu dari dua sungai terpanjang di dunia, tetapi tak ada jembatan yang melintasi alur utamanya.",
+  "lines": [
+   "Amazon adalah salah satu dari dua sungai terpanjang di Bumi. Dan tidak ada satu jembatan pun yang melintasinya.",
+   "Kenapa? Pertama, lihat sekelilingnya. Sebagian besar hutan hujan, dengan sangat sedikit jalan untuk dihubungkan jembatan.",
+   "Kota-kota di sepanjang sungai sudah memakai perahu dan feri. Bagi mereka, sungai adalah jalan.",
+   "Dan membangunnya pun sulit. Tepiannya lumpur lunak, dan saat musim hujan sungai meluap dan melebar jauh.",
+   "Jadi untuk saat ini, kalau mau menyeberangi Amazon, kamu naik perahu.",
+   "Maukah kamu menyeberang dengan perahu?"
+  ]
+ },
+ "fr": {
+  "title": "Aucun pont ne traverse l'Amazone",
+  "description": "L'Amazone est l'un des deux plus longs fleuves du monde, et aucun pont ne franchit son cours principal."
+ },
+ "de": {
+  "title": "Keine einzige Brücke überquert den Amazonas",
+  "description": "Der Amazonas ist einer der zwei längsten Flüsse der Welt, doch keine Brücke überspannt seinen Hauptstrom."
+ },
+ "ar": {
+  "title": "لا يعبر نهر الأمازون أي جسر",
+  "description": "الأمازون من أطول نهرين في العالم، ومع ذلك لا يعبر مجراه الرئيسي أي جسر."
+ },
+ "ja": {
+  "title": "アマゾン川には橋が一本もない",
+  "description": "世界最長級のアマゾン川だが、本流に架かる橋は一本もない。"
+ }
+}

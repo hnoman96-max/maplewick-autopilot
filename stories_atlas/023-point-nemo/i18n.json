@@ -1,0 +1,66 @@
+{
+ "es": {
+  "title": "El lugar más remoto de la Tierra",
+  "description": "El Punto Nemo está a unos 2.688 km de la tierra más cercana. Los humanos más próximos suelen ser los astronautas de la Estación Espacial.",
+  "lines": [
+   "Este punto del Pacífico es el lugar más alejado de tierra firme de todo el planeta.",
+   "Se llama Punto Nemo. La tierra más cercana está a unos dos mil setecientos kilómetros, en todas las direcciones.",
+   "Y esa tierra ni siquiera es un pueblo. Son tres islas diminutas y deshabitadas.",
+   "Así que los humanos más cercanos suelen estar justo encima: los astronautas de la Estación Espacial Internacional, a unos cuatrocientos kilómetros de altura.",
+   "Está tan vacío que las agencias espaciales lo usan como cementerio, y dirigen allí las naves viejas para que caigan al océano.",
+   "¿Navegarías hasta el lugar más solitario de la Tierra?"
+  ]
+ },
+ "pt": {
+  "title": "O lugar mais remoto da Terra",
+  "description": "O Ponto Nemo fica a cerca de 2.688 km da terra mais próxima. Os humanos mais próximos costumam ser os astronautas da Estação Espacial.",
+  "lines": [
+   "Este ponto do Pacífico é o lugar mais distante de terra firme em todo o planeta.",
+   "Chama-se Ponto Nemo. A terra mais próxima fica a cerca de dois mil e setecentos quilômetros, em qualquer direção.",
+   "E essa terra nem é uma cidade. São três ilhas minúsculas e desabitadas.",
+   "Então os humanos mais próximos muitas vezes estão bem acima: os astronautas da Estação Espacial Internacional, a uns quatrocentos quilômetros de altura.",
+   "É tão vazio que as agências espaciais o usam como cemitério, mandando naves antigas cair no oceano ali.",
+   "Você navegaria até o lugar mais solitário da Terra?"
+  ]
+ },
+ "hi": {
+  "title": "धरती की सबसे दूर-दराज़ जगह",
+  "description": "पॉइंट नीमो सबसे नज़दीकी ज़मीन से लगभग 2,688 किमी दूर है। अक्सर सबसे पास के इंसान अंतरिक्ष स्टेशन के अंतरिक्ष यात्री होते हैं।",
+  "lines": [
+   "प्रशांत महासागर का यह बिंदु धरती पर ज़मीन से सबसे दूर की जगह है।",
+   "इसे पॉइंट नीमो कहते हैं। सबसे नज़दीकी ज़मीन हर दिशा में लगभग सत्ताईस सौ किलोमीटर दूर है।",
+   "और वह ज़मीन कोई शहर भी नहीं है। वे तीन छोटे, वीरान द्वीप हैं।",
+   "इसलिए सबसे पास के इंसान अक्सर ठीक आपके ऊपर होते हैं: अंतरराष्ट्रीय अंतरिक्ष स्टेशन के अंतरिक्ष यात्री, लगभग चार सौ किलोमीटर ऊपर।",
+   "यह इतना सुनसान है कि अंतरिक्ष एजेंसियाँ इसे कब्रिस्तान की तरह इस्तेमाल करती हैं और पुराने यान यहीं समुद्र में गिराती हैं।",
+   "क्या आप धरती की सबसे अकेली जगह तक नाव से जाएँगे?"
+  ]
+ },
+ "id": {
+  "title": "Tempat Paling Terpencil di Bumi",
+  "description": "Titik Nemo berjarak sekitar 2.688 km dari daratan terdekat. Manusia terdekat sering kali adalah astronaut di Stasiun Luar Angkasa.",
+  "lines": [
+   "Titik di Pasifik ini adalah tempat terjauh dari daratan di seluruh Bumi.",
+   "Namanya Titik Nemo. Daratan terdekat sekitar dua ribu tujuh ratus kilometer jauhnya, ke segala arah.",
+   "Dan daratan itu bahkan bukan kota. Hanya tiga pulau kecil tak berpenghuni.",
+   "Jadi manusia terdekat sering kali tepat di atasmu: astronaut di Stasiun Luar Angkasa Internasional, sekitar empat ratus kilometer di atas.",
+   "Tempat ini begitu sepi sampai badan antariksa memakainya sebagai kuburan, menjatuhkan wahana tua ke laut di sini.",
+   "Beranikah kamu berlayar ke tempat paling sepi di Bumi?"
+  ]
+ },
+ "fr": {
+  "title": "L'endroit le plus isolé de la Terre",
+  "description": "Le point Nemo est à environ 2 688 km de la terre la plus proche ; les humains les plus proches sont souvent les astronautes de l'ISS."
+ },
+ "de": {
+  "title": "Der abgelegenste Ort der Erde",
+  "description": "Point Nemo liegt rund 2.688 km vom nächsten Land entfernt; die nächsten Menschen sind oft die Astronauten der ISS."
+ },
+ "ar": {
+  "title": "أبعد مكان على وجه الأرض",
+  "description": "تبعد نقطة نيمو نحو 2688 كم عن أقرب يابسة، وغالبًا ما يكون أقرب البشر إليها روّاد محطة الفضاء الدولية."
+ },
+ "ja": {
+  "title": "地球で最も人里離れた場所",
+  "description": "ポイント・ネモは最も近い陸地から約2688km。最も近い人間は国際宇宙ステーションの宇宙飛行士であることが多い。"
+ }
+}

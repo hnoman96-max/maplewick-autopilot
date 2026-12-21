@@ -1,0 +1,76 @@
+{
+ "slug": "atlas-033-sahara-usa",
+ "title": "The Sahara Is Almost as Big as the USA 🗺️ #shorts",
+ "category_id": "27",
+ "description": "The Sahara covers about 9.2 million km², nearly as much as the entire United States (9.8 million km²), across about a dozen countries from the Atlantic to the Red Sea. And most of it is rock and gravel, not sand dunes.\n\nSources: Britannica ('Sahara'); CIA World Factbook (United States total area). Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "sahara",
+  "sahara desert",
+  "africa",
+  "usa",
+  "size comparison",
+  "desert",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "The Sahara Is Almost as Big as the USA",
+ "hook": "The Sahara Desert is almost as big as the entire United States.",
+ "twist": "",
+ "ending": "Would you cross the Sahara?",
+ "cover": {
+  "line": 0,
+  "off": 2.4,
+  "text": [
+   "THIS DESERT",
+   "≈ THE WHOLE USA"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "El Sahara es casi tan grande como EE. UU. 🗺️",
+   "description": "El Sahara ocupa unos 9,2 millones de km², casi lo mismo que Estados Unidos (9,8 millones).\n\n#shorts"
+  },
+  "pt": {
+   "title": "O Saara é quase do tamanho dos EUA 🗺️",
+   "description": "O Saara ocupa cerca de 9,2 milhões de km², quase o mesmo que os Estados Unidos (9,8 milhões).\n\n#shorts"
+  },
+  "hi": {
+   "title": "सहारा लगभग अमेरिका जितना बड़ा है 🗺️",
+   "description": "सहारा लगभग 92 लाख वर्ग किमी में फैला है, लगभग पूरे अमेरिका (98 लाख वर्ग किमी) जितना।\n\n#shorts"
+  },
+  "id": {
+   "title": "Gurun Sahara Hampir Seluas Amerika Serikat 🗺️",
+   "description": "Sahara seluas sekitar 9,2 juta km², hampir sama dengan seluruh Amerika Serikat (9,8 juta km²).\n\n#shorts"
+  },
+  "fr": {
+   "title": "Le Sahara est presque aussi grand que les États-Unis 🗺️",
+   "description": "Le Sahara couvre environ 9,2 millions de km², presque autant que les États-Unis (9,8 millions).\n\n#shorts"
+  },
+  "de": {
+   "title": "Die Sahara ist fast so groß wie die USA 🗺️",
+   "description": "Die Sahara umfasst rund 9,2 Mio. km², fast so viel wie die gesamten USA (9,8 Mio.).\n\n#shorts"
+  },
+  "ar": {
+   "title": "الصحراء الكبرى بحجم الولايات المتحدة تقريبًا 🗺️",
+   "description": "تغطي الصحراء الكبرى نحو 9.2 مليون كم²، أي ما يقارب مساحة الولايات المتحدة كلها (9.8 مليون).\n\n#shorts"
+  },
+  "ja": {
+   "title": "サハラ砂漠はアメリカとほぼ同じ広さ 🗺️",
+   "description": "サハラ砂漠の面積は約920万km²で、アメリカ全土（約980万km²）とほぼ同じだ。\n\n#shorts"
+  }
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "es": {
+  "title": "El país más pequeño del mundo",
+  "description": "La Ciudad del Vaticano ocupa menos de medio kilómetro cuadrado y está rodeada por Roma.",
+  "lines": [
+   "Este es el país más pequeño del mundo. Puedes rodearlo caminando en menos de una hora.",
+   "Es la Ciudad del Vaticano. Ocupa menos de medio kilómetro cuadrado, más o menos lo que un gran parque.",
+   "Y está completamente rodeado por una sola ciudad: Roma, la capital de Italia.",
+   "Solo viven allí unas ochocientas personas. Pero tiene su propio gobierno, sellos e incluso una pequeña estación de tren.",
+   "Se convirtió en país independiente en 1929, gracias a un tratado con Italia.",
+   "¿Has estado alguna vez en el país más pequeño de la Tierra?"
+  ]
+ },
+ "pt": {
+  "title": "O menor país do mundo",
+  "description": "A Cidade do Vaticano tem menos de meio quilômetro quadrado e é cercada por Roma.",
+  "lines": [
+   "Este é o menor país do mundo. Dá para dar a volta nele a pé em menos de uma hora.",
+   "É a Cidade do Vaticano. Ela tem menos de meio quilômetro quadrado, mais ou menos o tamanho de um grande parque.",
+   "E fica totalmente cercada por uma única cidade: Roma, a capital da Itália.",
+   "Só cerca de oitocentas pessoas moram lá. Mas ele tem governo próprio, selos e até uma pequena estação de trem.",
+   "Tornou-se um país independente em 1929, por um tratado com a Itália.",
+   "Você já foi ao menor país da Terra?"
+  ]
+ },
+ "hi": {
+  "title": "दुनिया का सबसे छोटा देश",
+  "description": "वेटिकन सिटी आधे वर्ग किलोमीटर से भी छोटा है और पूरी तरह रोम शहर से घिरा है।",
+  "lines": [
+   "यह दुनिया का सबसे छोटा देश है। आप इसके चारों ओर एक घंटे से भी कम में पैदल घूम सकते हैं।",
+   "यह है वेटिकन सिटी। यह आधे वर्ग किलोमीटर से भी छोटा है, लगभग एक बड़े पार्क जितना।",
+   "और यह पूरी तरह एक ही शहर से घिरा है: इटली की राजधानी रोम।",
+   "यहाँ सिर्फ़ लगभग आठ सौ लोग रहते हैं। लेकिन इसकी अपनी सरकार, डाक टिकट और एक छोटा-सा रेलवे स्टेशन भी है।",
+   "यह 1929 में इटली के साथ एक संधि से स्वतंत्र देश बना।",
+   "क्या आप कभी धरती के सबसे छोटे देश में गए हैं?"
+  ]
+ },
+ "id": {
+  "title": "Negara Terkecil di Bumi",
+  "description": "Kota Vatikan luasnya kurang dari setengah kilometer persegi dan sepenuhnya dikelilingi kota Roma.",
+  "lines": [
+   "Ini negara terkecil di dunia. Kamu bisa berjalan mengelilinginya dalam waktu kurang dari satu jam.",
+   "Inilah Kota Vatikan. Luasnya kurang dari setengah kilometer persegi, kira-kira seluas taman besar.",
+   "Dan negara ini sepenuhnya dikelilingi satu kota: Roma, ibu kota Italia.",
+   "Hanya sekitar delapan ratus orang tinggal di sana. Tapi ia punya pemerintahan sendiri, perangko, bahkan stasiun kereta kecil.",
+   "Negara ini merdeka pada tahun 1929, lewat perjanjian dengan Italia.",
+   "Pernahkah kamu ke negara terkecil di Bumi?"
+  ]
+ },
+ "fr": {
+  "title": "Le plus petit pays du monde",
+  "description": "La Cité du Vatican fait moins d'un demi-kilomètre carré et est entièrement entourée par Rome."
+ },
+ "de": {
+  "title": "Das kleinste Land der Welt",
+  "description": "Die Vatikanstadt ist kleiner als ein halber Quadratkilometer und vollständig von Rom umgeben."
+ },
+ "ar": {
+  "title": "أصغر دولة في العالم",
+  "description": "مساحة مدينة الفاتيكان أقل من نصف كيلومتر مربع، وتحيط بها روما بالكامل."
+ },
+ "ja": {
+  "title": "世界で一番小さな国",
+  "description": "バチカン市国の面積は0.5平方キロメートル未満で、ローマ市に完全に囲まれている。"
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "es": {
+  "title": "Brasil limita con casi todos los países de Sudamérica",
+  "description": "Brasil limita con todos los países sudamericanos excepto Chile y Ecuador.",
+  "lines": [
+   "Brasil limita con casi todos los países de Sudamérica. Con todos menos dos.",
+   "Sus vecinos lo rodean por completo: desde Uruguay y Argentina en el sur hasta Venezuela y las Guayanas en el norte.",
+   "Los únicos dos que no toca son Chile y Ecuador.",
+   "¿Por qué? Brasil es enorme. Ocupa casi la mitad de todo el continente.",
+   "Chile y Ecuador están en el lado del Pacífico, separados por Perú, Bolivia y los Andes.",
+   "¿Qué vecino de Brasil visitarías primero?"
+  ]
+ },
+ "pt": {
+  "title": "O Brasil faz fronteira com quase todo país da América do Sul",
+  "description": "O Brasil faz fronteira com todos os países sul-americanos, exceto Chile e Equador.",
+  "lines": [
+   "O Brasil faz fronteira com quase todos os países da América do Sul. Com todos, menos dois.",
+   "Seus vizinhos estão em toda a volta: do Uruguai e da Argentina no sul até a Venezuela e as Guianas no norte.",
+   "Os únicos dois que ele não toca são o Chile e o Equador.",
+   "Por quê? O Brasil é enorme. Ele ocupa quase metade do continente inteiro.",
+   "Chile e Equador ficam no lado do Pacífico, separados pelo Peru, pela Bolívia e pelos Andes.",
+   "Qual vizinho do Brasil você visitaria primeiro?"
+  ]
+ },
+ "hi": {
+  "title": "ब्राज़ील की सीमा लगभग हर दक्षिण अमेरिकी देश से लगती है",
+  "description": "चिली और इक्वाडोर को छोड़कर ब्राज़ील की सीमा हर दक्षिण अमेरिकी देश से लगती है।",
+  "lines": [
+   "ब्राज़ील की सीमा दक्षिण अमेरिका के लगभग हर देश से लगती है। दो को छोड़कर सबसे।",
+   "इसके पड़ोसी चारों ओर हैं: दक्षिण में उरुग्वे और अर्जेंटीना से लेकर उत्तर में वेनेज़ुएला और गियाना तक।",
+   "सिर्फ़ दो देश ऐसे हैं जिन्हें यह नहीं छूता: चिली और इक्वाडोर।",
+   "क्यों? ब्राज़ील बहुत विशाल है। यह पूरे महाद्वीप का लगभग आधा हिस्सा है।",
+   "चिली और इक्वाडोर दोनों प्रशांत की तरफ़ हैं, पेरू, बोलीविया और एंडीज़ के उस पार।",
+   "आप ब्राज़ील के किस पड़ोसी देश में सबसे पहले जाएँगे?"
+  ]
+ },
+ "id": {
+  "title": "Brasil Berbatasan dengan Hampir Semua Negara Amerika Selatan",
+  "description": "Brasil berbatasan dengan semua negara Amerika Selatan kecuali Chili dan Ekuador.",
+  "lines": [
+   "Brasil berbatasan dengan hampir semua negara di Amerika Selatan. Semuanya kecuali dua.",
+   "Tetangganya ada di sekelilingnya: dari Uruguay dan Argentina di selatan, sampai Venezuela dan Guyana di utara.",
+   "Hanya dua yang tidak disentuhnya: Chili dan Ekuador.",
+   "Kenapa? Brasil sangat besar. Luasnya hampir separuh seluruh benua.",
+   "Chili dan Ekuador sama-sama di sisi Pasifik, terhalang Peru, Bolivia, dan Pegunungan Andes.",
+   "Tetangga Brasil mana yang ingin kamu kunjungi pertama?"
+  ]
+ },
+ "fr": {
+  "title": "Le Brésil touche presque tous les pays d'Amérique du Sud",
+  "description": "Le Brésil borde tous les pays sud-américains sauf le Chili et l'Équateur."
+ },
+ "de": {
+  "title": "Brasilien grenzt an fast jedes Land Südamerikas",
+  "description": "Brasilien grenzt an alle südamerikanischen Länder außer Chile und Ecuador."
+ },
+ "ar": {
+  "title": "البرازيل تحد كل دول أمريكا الجنوبية تقريبًا",
+  "description": "تحد البرازيل كل دول أمريكا الجنوبية ما عدا تشيلي والإكوادور."
+ },
+ "ja": {
+  "title": "ブラジルは南米のほぼすべての国と接している",
+  "description": "ブラジルはチリとエクアドルを除く南米のすべての国と国境を接している。"
+ }
+}

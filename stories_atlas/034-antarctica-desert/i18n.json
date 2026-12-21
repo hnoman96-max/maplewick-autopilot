@@ -1,0 +1,66 @@
+{
+ "es": {
+  "title": "El desierto más grande no es el Sahara",
+  "description": "Los desiertos se definen por la poca lluvia, no por el calor. La Antártida, con más de 14 millones de km², es el mayor desierto del mundo.",
+  "lines": [
+   "El desierto más grande de la Tierra no es el Sahara. Está cubierto de hielo.",
+   "Un desierto no tiene que ver con el calor. Tiene que ver con lo poco que llueve o nieva. Y la Antártida casi no recibe nada.",
+   "En el interior, a menudo recibe menos precipitación en un año que partes del Sahara.",
+   "Con más de catorce millones de kilómetros cuadrados, la Antártida es el mayor desierto del planeta. El Sahara es el mayor desierto cálido.",
+   "Y como la poca nieve que cae casi nunca se derrite, su hielo se ha acumulado hasta guardar cerca del setenta por ciento del agua dulce de la Tierra.",
+   "¿Sabías que el desierto más grande estaba congelado?"
+  ]
+ },
+ "pt": {
+  "title": "O maior deserto não é o Saara",
+  "description": "Desertos são definidos pela pouca chuva, não pelo calor. A Antártida, com mais de 14 milhões de km², é o maior deserto do mundo.",
+  "lines": [
+   "O maior deserto da Terra não é o Saara. Ele é coberto de gelo.",
+   "Um deserto não tem a ver com calor. Tem a ver com o quão pouco chove ou neva. E a Antártida quase não recebe nada.",
+   "No interior, muitas vezes ela recebe menos precipitação em um ano do que partes do Saara.",
+   "Com mais de catorze milhões de quilômetros quadrados, a Antártida é o maior deserto do planeta. O Saara é o maior deserto quente.",
+   "E como a pouca neve que cai quase nunca derrete, o gelo se acumulou até guardar cerca de setenta por cento da água doce da Terra.",
+   "Você sabia que o maior deserto era congelado?"
+  ]
+ },
+ "hi": {
+  "title": "सबसे बड़ा रेगिस्तान सहारा नहीं है",
+  "description": "रेगिस्तान गर्मी से नहीं, बहुत कम बारिश से तय होता है। 1.4 करोड़ वर्ग किमी से बड़ा अंटार्कटिका दुनिया का सबसे बड़ा रेगिस्तान है।",
+  "lines": [
+   "धरती का सबसे बड़ा रेगिस्तान सहारा नहीं है। वह बर्फ़ से ढका है।",
+   "रेगिस्तान का मतलब गर्मी नहीं है। मतलब है कि कितनी कम बारिश या बर्फ़ गिरती है। और अंटार्कटिका में लगभग कुछ नहीं गिरता।",
+   "अंदरूनी हिस्सों में यहाँ एक साल में अक्सर सहारा के कुछ हिस्सों से भी कम वर्षा होती है।",
+   "चौदह करोड़ नहीं, चौदह लाख नहीं, एक करोड़ चालीस लाख वर्ग किलोमीटर से ज़्यादा के साथ अंटार्कटिका धरती का सबसे बड़ा रेगिस्तान है। सहारा सबसे बड़ा गर्म रेगिस्तान है।",
+   "और क्योंकि जो थोड़ी बर्फ़ गिरती है वह लगभग कभी नहीं पिघलती, यहाँ की बर्फ़ में धरती के लगभग सत्तर प्रतिशत मीठे पानी का भंडार जमा हो गया है।",
+   "क्या आप जानते थे कि सबसे बड़ा रेगिस्तान जमा हुआ है?"
+  ]
+ },
+ "id": {
+  "title": "Gurun Terbesar Bukan Sahara",
+  "description": "Gurun ditentukan oleh sedikitnya hujan, bukan panas. Antartika, lebih dari 14 juta km², adalah gurun terbesar di Bumi.",
+  "lines": [
+   "Gurun terbesar di Bumi bukan Sahara. Gurun itu tertutup es.",
+   "Gurun bukan soal panas. Gurun soal seberapa sedikit hujan atau salju yang turun. Dan Antartika hampir tidak mendapat apa-apa.",
+   "Di pedalamannya, curah hujan setahun sering lebih sedikit daripada sebagian wilayah Sahara.",
+   "Dengan luas lebih dari empat belas juta kilometer persegi, Antartika adalah gurun terbesar di planet ini. Sahara adalah gurun panas terbesar.",
+   "Dan karena salju yang sedikit itu hampir tak pernah mencair, esnya menumpuk hingga menyimpan sekitar tujuh puluh persen air tawar Bumi.",
+   "Tahukah kamu gurun terbesar itu membeku?"
+  ]
+ },
+ "fr": {
+  "title": "Le plus grand désert n'est pas le Sahara",
+  "description": "Avec plus de 14 millions de km², l'Antarctique est le plus grand désert du monde ; le Sahara est le plus grand désert chaud."
+ },
+ "de": {
+  "title": "Die größte Wüste ist nicht die Sahara",
+  "description": "Mit über 14 Mio. km² ist die Antarktis die größte Wüste der Welt; die Sahara ist die größte heiße Wüste."
+ },
+ "ar": {
+  "title": "أكبر صحراء ليست الصحراء الكبرى",
+  "description": "بمساحة تتجاوز 14 مليون كم²، القارة القطبية الجنوبية هي أكبر صحراء في العالم، والصحراء الكبرى أكبر صحراء حارة."
+ },
+ "ja": {
+  "title": "世界最大の砂漠はサハラではない",
+  "description": "1400万km²を超える南極大陸こそ世界最大の砂漠。サハラは最大の「暑い」砂漠だ。"
+ }
+}

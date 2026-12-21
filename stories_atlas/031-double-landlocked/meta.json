@@ -1,0 +1,76 @@
+{
+ "slug": "atlas-031-double-landlocked",
+ "title": "Only 2 Countries Are Double-Landlocked 🗺️ #shorts",
+ "category_id": "27",
+ "description": "A double-landlocked country has no coastline and is surrounded only by countries with no coastline. There are just two: Uzbekistan in Central Asia and Liechtenstein in the Alps. From either, you cross at least two borders to reach the sea.\n\nSources: Wikipedia ('Landlocked country'); WorldAtlas ('Doubly landlocked countries'). Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "double landlocked",
+  "uzbekistan",
+  "liechtenstein",
+  "landlocked countries",
+  "central asia",
+  "alps",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "Only 2 Countries Are Double-Landlocked",
+ "hook": "Only two countries in the world are double-landlocked.",
+ "twist": "",
+ "ending": "Did you know there were only two?",
+ "cover": {
+  "line": 0,
+  "off": 2.4,
+  "text": [
+   "ONLY 2 COUNTRIES",
+   "ARE LIKE THIS"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Solo 2 países tienen doble enclaustramiento 🗺️",
+   "description": "Uzbekistán y Liechtenstein no tienen costa y todos sus vecinos tampoco.\n\n#shorts"
+  },
+  "pt": {
+   "title": "Só 2 países são duplamente sem litoral 🗺️",
+   "description": "O Uzbequistão e o Liechtenstein não têm litoral, e nenhum dos seus vizinhos tem.\n\n#shorts"
+  },
+  "hi": {
+   "title": "सिर्फ़ 2 देश दोहरे भू-आबद्ध हैं 🗺️",
+   "description": "उज़्बेकिस्तान और लिकटेंस्टाइन का कोई समुद्र तट नहीं है, और उनके किसी पड़ोसी का भी नहीं।\n\n#shorts"
+  },
+  "id": {
+   "title": "Hanya 2 Negara yang Terkurung Daratan Ganda 🗺️",
+   "description": "Uzbekistan dan Liechtenstein tidak punya pantai, begitu juga semua tetangganya.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Seuls 2 pays sont doublement enclavés 🗺️",
+   "description": "L'Ouzbékistan et le Liechtenstein n'ont pas de côte, et aucun de leurs voisins non plus.\n\n#shorts"
+  },
+  "de": {
+   "title": "Nur 2 Länder sind doppelt binnenländisch 🗺️",
+   "description": "Usbekistan und Liechtenstein haben keine Küste, und auch keiner ihrer Nachbarn.\n\n#shorts"
+  },
+  "ar": {
+   "title": "دولتان فقط محاطتان باليابسة مرتين 🗺️",
+   "description": "أوزبكستان وليختنشتاين بلا سواحل، وكذلك جميع جيرانهما.\n\n#shorts"
+  },
+  "ja": {
+   "title": "二重内陸国はたった2か国 🗺️",
+   "description": "ウズベキスタンとリヒテンシュタインは海岸線がなく、隣国もすべて内陸国だ。\n\n#shorts"
+  }
+ }
+}

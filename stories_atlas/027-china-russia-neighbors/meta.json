@@ -1,0 +1,76 @@
+{
+ "slug": "atlas-027-china-russia-neighbors",
+ "title": "The Two Countries With the Most Neighbors 🗺️ #shorts",
+ "category_id": "27",
+ "description": "China and Russia each share land borders with 14 countries, the most in the world. Both are huge and sit in the middle of Eurasia, surrounded by many smaller states, and they border each other along more than 4,000 km.\n\nSources: WorldAtlas ('Countries bordering the most other countries'); Guinness World Records (most land boundaries); Wikipedia ('Borders of China', 'Borders of Russia'). Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "china",
+  "russia",
+  "most neighbors",
+  "borders",
+  "eurasia",
+  "geography facts",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "The Two Countries With the Most Neighbors",
+ "hook": "Two countries are tied for having the most neighbors in the world. Each one borders fourteen other countries.",
+ "twist": "",
+ "ending": "How many neighbors does your country have?",
+ "cover": {
+  "line": 0,
+  "off": 3.2,
+  "text": [
+   "14 NEIGHBORS",
+   "EACH"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Los dos países con más vecinos del mundo 🗺️",
+   "description": "China y Rusia comparten frontera terrestre con 14 países cada uno, el récord mundial.\n\n#shorts"
+  },
+  "pt": {
+   "title": "Os dois países com mais vizinhos do mundo 🗺️",
+   "description": "China e Rússia fazem fronteira terrestre com 14 países cada, o recorde mundial.\n\n#shorts"
+  },
+  "hi": {
+   "title": "सबसे ज़्यादा पड़ोसी वाले दो देश 🗺️",
+   "description": "चीन और रूस दोनों की 14-14 देशों से ज़मीनी सीमा लगती है, जो दुनिया में सबसे ज़्यादा है।\n\n#shorts"
+  },
+  "id": {
+   "title": "Dua Negara dengan Tetangga Terbanyak 🗺️",
+   "description": "Tiongkok dan Rusia masing-masing berbatasan darat dengan 14 negara, terbanyak di dunia.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Les deux pays qui ont le plus de voisins 🗺️",
+   "description": "La Chine et la Russie partagent chacune une frontière terrestre avec 14 pays, un record mondial.\n\n#shorts"
+  },
+  "de": {
+   "title": "Die zwei Länder mit den meisten Nachbarn 🗺️",
+   "description": "China und Russland grenzen jeweils an 14 Länder, mehr als jedes andere Land.\n\n#shorts"
+  },
+  "ar": {
+   "title": "الدولتان صاحبتا أكبر عدد من الجيران 🗺️",
+   "description": "تشترك الصين وروسيا كل منهما في حدود برية مع 14 دولة، وهو أعلى رقم في العالم.\n\n#shorts"
+  },
+  "ja": {
+   "title": "隣国が最も多い2つの国 🗺️",
+   "description": "中国とロシアはそれぞれ14か国と陸の国境を接しており、世界最多だ。\n\n#shorts"
+  }
+ }
+}

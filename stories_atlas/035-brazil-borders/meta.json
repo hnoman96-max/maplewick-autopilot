@@ -1,0 +1,76 @@
+{
+ "slug": "atlas-035-brazil-borders",
+ "title": "Brazil Borders Almost Every Country in South America 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Brazil touches every South American country except Chile and Ecuador, plus French Guiana. It covers about 47% of the continent, and the two it misses sit on the Pacific side, beyond Peru, Bolivia and the Andes.\n\nSources: CIA World Factbook (Brazil); Wikipedia ('Borders of Brazil'); WorldAtlas. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "brazil",
+  "south america",
+  "borders",
+  "chile",
+  "ecuador",
+  "neighbors",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "Brazil Borders Almost Every Country in South America",
+ "hook": "Brazil borders almost every country in South America. All but two.",
+ "twist": "",
+ "ending": "Which of Brazil's neighbors would you visit first?",
+ "cover": {
+  "line": 2,
+  "off": 2.2,
+  "text": [
+   "ALL BUT",
+   "TWO COUNTRIES"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Brasil limita con casi todos los países de Sudamérica 🗺️",
+   "description": "Brasil limita con todos los países sudamericanos excepto Chile y Ecuador.\n\n#shorts"
+  },
+  "pt": {
+   "title": "O Brasil faz fronteira com quase todo país da América do Sul 🗺️",
+   "description": "O Brasil faz fronteira com todos os países sul-americanos, exceto Chile e Equador.\n\n#shorts"
+  },
+  "hi": {
+   "title": "ब्राज़ील की सीमा लगभग हर दक्षिण अमेरिकी देश से लगती है 🗺️",
+   "description": "चिली और इक्वाडोर को छोड़कर ब्राज़ील की सीमा हर दक्षिण अमेरिकी देश से लगती है।\n\n#shorts"
+  },
+  "id": {
+   "title": "Brasil Berbatasan dengan Hampir Semua Negara Amerika Selatan 🗺️",
+   "description": "Brasil berbatasan dengan semua negara Amerika Selatan kecuali Chili dan Ekuador.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Le Brésil touche presque tous les pays d'Amérique du Sud 🗺️",
+   "description": "Le Brésil borde tous les pays sud-américains sauf le Chili et l'Équateur.\n\n#shorts"
+  },
+  "de": {
+   "title": "Brasilien grenzt an fast jedes Land Südamerikas 🗺️",
+   "description": "Brasilien grenzt an alle südamerikanischen Länder außer Chile und Ecuador.\n\n#shorts"
+  },
+  "ar": {
+   "title": "البرازيل تحد كل دول أمريكا الجنوبية تقريبًا 🗺️",
+   "description": "تحد البرازيل كل دول أمريكا الجنوبية ما عدا تشيلي والإكوادور.\n\n#shorts"
+  },
+  "ja": {
+   "title": "ブラジルは南米のほぼすべての国と接している 🗺️",
+   "description": "ブラジルはチリとエクアドルを除く南米のすべての国と国境を接している。\n\n#shorts"
+  }
+ }
+}
