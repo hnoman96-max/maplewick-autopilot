@@ -1,5 +1,5 @@
 """WHY SOME COUNTRIES HAVE SUCH WEIRD SHAPES. Atlas of Why long-form (16:9). Render with ATLAS_LANDSCAPE=1.
-Voice with ElevenLabs (Eric) after the credit reset on 2027-01-04; do not let it fall back to Kokoro mid-video.
+Narrated entirely with the free Kokoro voice (af_heart): FORCE_KOKORO=1 ATLAS_LANDSCAPE=1. Never mix voices.
 
 Facts (checked 2026-12-21): Chile ~4,300 km long, average width ~177 km; Boundary Treaty of 1881 with Argentina set
 the line along the highest peaks dividing the waters; War of the Pacific 1879-1884 gave Chile Antofagasta (Bolivia)
@@ -86,7 +86,7 @@ L("A country that's a ribbon thousands of kilometers long. A country that's just
 L("These shapes aren't random. Every strange border has a story: a mountain range, a river, a war, or a deal made by people who had never seen the land.",
   {"cam": (20, 10, 1.0), "text": [("pill", "MOUNTAINS", 1.4, B), ("pill", "RIVERS", 2.4, G_), ("pill", "WARS", 3.4, R), ("pill", "DEALS", 4.4, Y)]})
 L("Today, we'll look at seven of the weirdest country shapes in the world, and find out why they look the way they do.",
-  {"cam": (20, 10, 0.95), "text": [("title", "WHY COUNTRIES HAVE WEIRD SHAPES", 0.4, Y)]})
+  {"cam": (20, 10, 0.95), "text": [("title", "WEIRD SHAPES", 0.4, Y)]})
 
 # ---------------------------------------------------------------- 1. Chile
 L("Let's start with the most famous one. Chile.",
@@ -139,21 +139,21 @@ L("Today, its eastern tip is a crossroads. Namibia, Botswana, Zambia and Zimbabw
   {"cam": (25.3, -17.8, 7.0), "hl": {"NAM": (G_, 255), "BWA": (B, 230), "ZMB": (O, 230), "ZWE": (R, 230)}, "dots": [(25.26, -17.79, Y, 1.0)], "text": [("pill", "FOUR COUNTRIES", 2.4, Y)]})
 # ---------------------------------------------------------------- 4. Wakhan
 L("Our fourth shape is another arm, high in the mountains of Central Asia. This is the Wakhan Corridor, in Afghanistan.",
-  {"cam": [(22, -18, 1.4), (70, 36, 2.4)], "move": 3.4, "hl": {"AFG": (O, 255)}, "labels": [(72.6, 38.0, "Wakhan Corridor", 2.6)]})
+  {"cam": [(22, -18, 1.4), (71.5, 36.5, 7.0)], "move": 3.4, "hl": {"AFG": (O, 255)}, "labels": [(72.8, 37.6, "Wakhan Corridor", 2.6)]})
 L("It's around three hundred and fifty kilometers long, and in places only about fifteen kilometers wide. At its far end, it touches China.",
-  {"cam": (72.5, 37, 5.0), "hl": {"AFG": (O, 255), "CHN": (R, 200), "TJK": (B, 200), "PAK": (G_, 200)}, "text": [("big", "~350 km", 0.8, O), ("sub", "long", 1.1, None)]})
+  {"cam": (72.8, 37.0, 16.0), "hl": {"AFG": (O, 255), "CHN": (R, 200), "TJK": (B, 200), "PAK": (G_, 200)}, "text": [("big", "~350 km", 0.8, O), ("sub", "long", 1.1, None)]})
 L("In the late eighteen hundreds, the British Empire in India and the Russian Empire were competing for control of Central Asia. It was called the Great Game.",
   {"cam": (70, 38, 1.8), "hl": {"RUS": (R, 200), "IND": (B, 220), "PAK": (B, 220)}, "text": [("pill", "THE GREAT GAME", 0.8, Y)]})
 L("Neither empire wanted its borders to touch the other's. So in the 1890s, they agreed to leave this narrow strip to Afghanistan, as a buffer between them.",
-  {"cam": (72.5, 37, 4.0), "hl": {"AFG": (O, 255), "TJK": (R, 200), "PAK": (B, 200)}, "text": [("pill", "A BUFFER ZONE", 2.0, O)]})
+  {"cam": (72.5, 37.0, 12.0), "hl": {"AFG": (O, 255), "TJK": (R, 200), "PAK": (B, 200)}, "text": [("pill", "A BUFFER ZONE", 2.0, O)]})
 L("It's still one of the most remote parts of Afghanistan, home to farming and herding communities living thousands of meters above sea level.",
-  {"cam": (72.5, 37, 5.0), "hl": {"AFG": (O, 255)}, "snow": True})
+  {"cam": (72.8, 37.0, 18.0), "hl": {"AFG": (O, 255)}, "snow": True})
 
 # ---------------------------------------------------------------- 5. Vietnam
 L("Some shapes come from nature and history working together. Look at Vietnam.",
   {"cam": [(72, 37, 1.4), (106, 16, 2.2)], "move": 3.4, "hl": {"VNM": (Y, 255)}})
 L("It runs more than fifteen hundred kilometers from north to south, but in the middle, it narrows to only about fifty kilometers across.",
-  {"cam": (106, 16, 2.6), "hl": {"VNM": (Y, 255), "LAO": (B, 200)}, "lines": [([(106.15, 17.45), (106.62, 17.47)], R, 7, 3.6, 1.0)], "text": [("big", "~50 km", 4.4, R), ("sub", "at the narrowest", 4.7, None)]})
+  {"cam": (106.3, 17.0, 7.0), "hl": {"VNM": (Y, 255), "LAO": (B, 200)}, "lines": [([(106.15, 17.45), (106.62, 17.47)], R, 7, 3.6, 1.0)], "text": [("big", "~50 km", 4.4, R), ("sub", "at the narrowest", 4.7, None)]})
 L("To the west are the Annamite Mountains. To the east is the sea. In between is a narrow strip of coastal plain, where people could farm.",
   {"cam": (106, 16, 3.0), "hl": {"VNM": (Y, 255), "LAO": (B, 200)}, "text": [("pill", "MOUNTAINS", 0.8, B), ("pill", "SEA", 2.4, B)]})
 L("Over many centuries, Vietnamese kingdoms expanded south along that coast, one plain after another, until they reached the Mekong Delta. The country's shape follows that path.",
@@ -161,18 +161,18 @@ L("Over many centuries, Vietnamese kingdoms expanded south along that coast, one
 
 # ---------------------------------------------------------------- 6. Croatia and Neum
 L("Our sixth shape is a crescent, wrapped around another country. This is Croatia.",
-  {"cam": [(106, 15, 1.4), (17, 44, 3.4)], "move": 3.4, "hl": {"HRV": (B, 255), "BIH": (O, 230)}, "labels": [(15.5, 45.6, "Croatia", 2.4), (17.9, 44.2, "Bosnia and Herzegovina", 3.0)]})
+  {"cam": [(106, 15, 1.4), (16.5, 44.3, 9.0)], "move": 3.4, "hl": {"HRV": (B, 255), "BIH": (O, 230)}, "labels": [(15.3, 45.9, "Croatia", 2.4), (18.2, 43.7, "Bosnia", 3.0)]})
 L("Its curve follows centuries of history: for a long time, this was the frontier between the Habsburg and Ottoman empires.",
-  {"cam": (17, 44, 3.4), "hl": {"HRV": (B, 255), "BIH": (O, 230)}, "text": [("pill", "HABSBURG", 1.0, B), ("pill", "OTTOMAN", 3.0, O)]})
+  {"cam": (16.5, 44.3, 9.0), "hl": {"HRV": (B, 255), "BIH": (O, 230)}, "text": [("pill", "HABSBURG", 1.0, B), ("pill", "OTTOMAN", 3.0, O)]})
 L("Croatia's long, jagged coast also holds more than a thousand islands and islets, which makes the shape even more complicated.",
-  {"cam": (16, 43.5, 6.0), "hl": {"HRV": (B, 255), "BIH": (O, 230)}, "text": [("big", "1,000+", 1.4, B), ("sub", "islands and islets", 1.7, None)]})
+  {"cam": (16.2, 43.8, 11.0), "hl": {"HRV": (B, 255), "BIH": (O, 230)}, "text": [("big", "1,000+", 1.4, B), ("sub", "islands and islets", 1.7, None)]})
 L("But look closely at the coast. Croatia is cut in two by a tiny strip of Bosnia and Herzegovina, around the town of Neum. It's only about twenty kilometers of coastline.",
-  {"cam": (17.8, 42.95, 14.0), "hl": {"HRV": (B, 255), "BIH": (O, 255)}, "dots": [(*NEUM, Y, 3.0)], "labels": [(17.62, 43.12, "Neum", 3.2)], "text": [("big", "~20 km", 6.0, O), ("sub", "Bosnia's coast", 6.3, None)]})
+  {"cam": (17.7, 42.95, 55.0), "hl": {"HRV": (B, 255), "BIH": (O, 255)}, "dots": [(*NEUM, Y, 3.0)], "labels": [(17.62, 43.0, "Neum", 3.2)], "text": [("big", "~20 km", 6.0, O), ("sub", "Bosnia's coast", 6.3, None)]})
 L("That strip goes back to 1699. The Republic of Ragusa, today's Dubrovnik, handed it to the Ottoman Empire, so its rival Venice could not reach its border.",
-  {"cam": (17.8, 42.85, 12.0), "hl": {"HRV": (B, 255), "BIH": (O, 255)}, "dots": [(*DUBROVNIK, Y, 1.4), (*NEUM, O, 0.0)], "labels": [(18.09, 42.5, "Dubrovnik", 1.6)],
+  {"cam": (17.85, 42.8, 40.0), "hl": {"HRV": (B, 255), "BIH": (O, 255)}, "dots": [(*DUBROVNIK, Y, 1.4), (*NEUM, O, 0.0)], "labels": [(18.09, 42.5, "Dubrovnik", 1.6)],
    "text": [("big", "1699", 0.6, None), ("pill", "A BUFFER AGAINST VENICE", 4.0, Y)]})
 L("For decades, driving to Dubrovnik meant crossing a border twice. In 2022, Croatia opened a bridge to the Pelješac peninsula that skips the Bosnian strip entirely.",
-  {"cam": (17.7, 42.9, 16.0), "hl": {"HRV": (B, 255), "BIH": (O, 255)}, "lines": [([(17.47, 42.99), (17.58, 42.95)], Y, 8, 3.6, 1.6)], "text": [("big", "2022", 3.6, None), ("sub", "the Pelješac Bridge", 4.0, Y)]})
+  {"cam": (17.55, 42.95, 70.0), "hl": {"HRV": (B, 255), "BIH": (O, 255)}, "lines": [([(17.47, 42.99), (17.58, 42.95)], Y, 8, 3.6, 1.6)], "text": [("big", "2022", 3.6, None), ("sub", "the Pelješac Bridge", 4.0, Y)]})
 
 # ---------------------------------------------------------------- 7. panhandles and lines
 L("Our last shapes come from the simplest tool of all: a ruler.",
@@ -196,7 +196,7 @@ L("So that's why some countries look so strange. Chile follows a mountain range.
 L("Vietnam grew along a coast. Neum was a buffer against Venice. And the Oklahoma panhandle was left over by a line about slavery.",
   {"cam": (20, 20, 0.95), "hl": {"VNM": (Y, 255), "HRV": (B, 255), "BIH": (O, 255), "USA": (B, 200)}})
 L("A border looks permanent on a map. But every line was drawn by someone, for a reason.",
-  {"cam": (20, 15, 0.95), "text": [("title", "EVERY LINE HAS A REASON", 0.6, Y)]})
+  {"cam": (20, 15, 0.95), "text": [("title", "EVERY LINE, A REASON", 0.6, Y)]})
 L("Which country's shape do you think is the strangest? Tell us in the comments. And subscribe, to see the rest of the world explained, one map at a time.",
   {"cam": [(20, 20, 0.95), (20, 20, 0.85)], "text": [("title", "ATLAS OF WHY", 0.3, O), ("sub", "the world, explained", 0.8, None)]}, pause=0.2)
 

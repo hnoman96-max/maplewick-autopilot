@@ -1,0 +1,76 @@
+{
+ "slug": "atlas-032-istanbul-two-continents",
+ "title": "The Giant City on Two Continents 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Istanbul, Turkey's largest city, straddles the Bosphorus: Europe on one side, Asia on the other, less than a kilometer apart at the narrowest point. That spot made it the capital of the Byzantine and Ottoman empires.\n\nSources: Britannica ('Bosporus'); Wikipedia ('Istanbul'); TurkStat (population). Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "istanbul",
+  "bosphorus",
+  "two continents",
+  "europe",
+  "asia",
+  "turkey",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "The Giant City on Two Continents",
+ "hook": "This is one of the only big cities in the world that sits on two continents.",
+ "twist": "",
+ "ending": "Would you live on the European side, or the Asian side?",
+ "cover": {
+  "line": 2,
+  "off": 1.6,
+  "text": [
+   "ONE CITY",
+   "TWO CONTINENTS"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "La gran ciudad que está en dos continentes 🗺️",
+   "description": "Estambul está a ambos lados del Bósforo: Europa en una orilla, Asia en la otra.\n\n#shorts"
+  },
+  "pt": {
+   "title": "A cidade gigante em dois continentes 🗺️",
+   "description": "Istambul fica dos dois lados do Bósforo: Europa numa margem, Ásia na outra.\n\n#shorts"
+  },
+  "hi": {
+   "title": "दो महाद्वीपों पर बसा विशाल शहर 🗺️",
+   "description": "इस्तांबुल बोस्पोरस के दोनों ओर बसा है: एक तरफ़ यूरोप, दूसरी तरफ़ एशिया।\n\n#shorts"
+  },
+  "id": {
+   "title": "Kota Raksasa di Dua Benua 🗺️",
+   "description": "Istanbul membentang di kedua sisi Bosporus: Eropa di satu sisi, Asia di sisi lain.\n\n#shorts"
+  },
+  "fr": {
+   "title": "La ville géante sur deux continents 🗺️",
+   "description": "Istanbul s'étend des deux côtés du Bosphore : l'Europe sur une rive, l'Asie sur l'autre.\n\n#shorts"
+  },
+  "de": {
+   "title": "Die Riesenstadt auf zwei Kontinenten 🗺️",
+   "description": "Istanbul liegt an beiden Ufern des Bosporus: Europa auf der einen, Asien auf der anderen Seite.\n\n#shorts"
+  },
+  "ar": {
+   "title": "المدينة العملاقة على قارتين 🗺️",
+   "description": "تمتد إسطنبول على ضفتي البوسفور: أوروبا على ضفة وآسيا على الأخرى.\n\n#shorts"
+  },
+  "ja": {
+   "title": "2つの大陸にまたがる巨大都市 🗺️",
+   "description": "イスタンブールはボスポラス海峡の両岸にあり、片側はヨーロッパ、もう片側はアジアだ。\n\n#shorts"
+  }
+ }
+}

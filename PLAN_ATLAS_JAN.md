@@ -17,9 +17,11 @@ ElevenLabs: 40,000 credits/month, reset on the 4th (09:14 UTC).
 
 That means the current plan covers Shorts plus about **one** long-form a month on the channel narrator (Eric).
 
-More long-forms need one of these:
-- (a) Use the free Kokoro voice for whole long-forms. Never mix voices within one video.
-- (b) A bigger ElevenLabs plan. That is the owner's decision; Claude does not buy plans.
+**Owner's decision (2026-12-21): use the free voice.**
+- Shorts stay on ElevenLabs (Eric).
+- Long-forms beyond the one a month that ElevenLabs credits cover are narrated **entirely** by Kokoro `af_heart`. Run produce with `FORCE_KOKORO=1`.
+- Never mix two voices in one video.
+- Target cadence: 2 long-forms a week.
 
 ## Shorts, Jan 12–31 (two a day, 13:00 and 22:00 UTC)
 

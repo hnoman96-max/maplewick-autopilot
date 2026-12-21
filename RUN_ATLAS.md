@@ -30,3 +30,9 @@ Upload scheduled videos 1-2 days ahead, so one missed day never breaks the caden
 ## Engagement
 - After each video goes public, `python3 engine_atlas/comment.py` posts its closing question as a channel comment (50 units).
   The API cannot pin; the owner pins in Studio.
+
+
+## Voice policy (owner decision 2026-12-21)
+- Shorts: ElevenLabs Eric (`NO_KOKORO_FALLBACK=1`).
+- Long-forms: Eric while the monthly credits allow about one. Any other long-form is narrated **entirely** by the free Kokoro voice: `FORCE_KOKORO=1 ATLAS_LANDSCAPE=1`.
+- Never mix voices inside one video.

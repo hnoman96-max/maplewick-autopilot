@@ -42,6 +42,7 @@ long-form ~2,100). Long-forms only after QA PASS. Command:
 | 2026-12-31 | 13:00 | 027-china-russia-neighbors | ready |
 | 2026-12-31 | 22:00 | 028-juneau-no-roads | ready |
 | 2027-01-01 | 13:00 | 029-vatican-smallest | ready |
+| 2027-01-01 | 16:00 | L006-weird-country-shapes | in production: voiced (free Kokoro voice, FORCE_KOKORO=1); rendering via scratchpad l006.sh after resume.sh; then QA judge + thumb_wide; upload only on PASS |
 | 2027-01-01 | 22:00 | 030-monaco-density | ready |
 | 2027-01-02 | 13:00 | 031-double-landlocked | in production: upload only once QA PASS + cover exist (queue: scratchpad resume.sh) |
 | 2027-01-02 | 22:00 | 032-istanbul-two-continents | in production: upload only once QA PASS + cover exist (queue: scratchpad resume.sh) |
@@ -54,7 +55,6 @@ long-form ~2,100). Long-forms only after QA PASS. Command:
 | 2027-01-06 | 13:00 | 039-caspian-sea | in production: upload only once QA PASS + cover exist (queue: scratchpad resume.sh) |
 | 2027-01-06 | 22:00 | 040-mariana-trench | in production: upload only once QA PASS + cover exist (queue: scratchpad resume.sh) |
 | 2027-01-07 | 13:00 | 041-iceland-rift | in production: upload only once QA PASS + cover exist (queue: scratchpad resume.sh) |
-| 2027-01-07 | 16:00 | L006-weird-country-shapes | TODO voice after ElevenLabs reset (2027-01-04 09:14 UTC) with NO_KOKORO_FALLBACK=1 ATLAS_LANDSCAPE=1, preview, render, QA, thumb, meta (chapters from timeline) |
 | 2027-01-07 | 22:00 | 042-netherlands-below-sea | in production: upload only once QA PASS + cover exist (queue: scratchpad resume.sh) |
 | 2027-01-08 | 13:00 | 043-oymyakon-coldest | in production: upload only once QA PASS + cover exist (queue: scratchpad resume.sh) |
 | 2027-01-08 | 22:00 | 044-bolivia-navy | in production: upload only once QA PASS + cover exist (queue: scratchpad resume.sh) |

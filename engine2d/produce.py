@@ -47,6 +47,8 @@ def load_story(path):
 # ------------------------------------------------------------------ voice
 
 def tts(voice, text, model, work, settings=None):
+    if os.environ.get("FORCE_KOKORO"):  # whole video on the free voice (owner's choice for extra long-forms); never mix
+        return kokoro_tts(text, work)
     key = hashlib.sha1(f"{voice}|{model}|{text}|{settings}".encode()).hexdigest()[:16]
     mp3, js = os.path.join(work, f"tts_{key}.mp3"), os.path.join(work, f"tts_{key}.json")
     if not os.path.exists(js):
