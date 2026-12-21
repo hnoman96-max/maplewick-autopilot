@@ -1,0 +1,77 @@
+{
+ "slug": "atlas-054-hans-island",
+ "title": "The Whisky War Over a Tiny Island 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Canada and Denmark both claimed Hans Island, a bare rock between Ellesmere Island and Greenland. From 1984 each side planted flags and left bottles of whisky or schnapps. In 2022 they split the island, giving the two countries a land border.\n\nSources: Government of Canada (2022 agreement); Wikipedia ('Hans Island', 'Whisky War'). Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "hans island",
+  "whisky war",
+  "canada",
+  "denmark",
+  "greenland",
+  "borders",
+  "geography",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "The Whisky War Over a Tiny Island",
+ "hook": "For almost forty years, Canada and Denmark fought over an island. With whisky.",
+ "twist": "",
+ "ending": "Whisky or schnapps: which would you have left?",
+ "cover": {
+  "line": 3,
+  "off": 3.0,
+  "text": [
+   "A WAR FOUGHT",
+   "WITH WHISKY"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "La 'guerra del whisky' por una isla diminuta 🗺️",
+   "description": "Canadá y Dinamarca se disputaron la isla Hans durante casi 40 años.\n\n#shorts"
+  },
+  "pt": {
+   "title": "A 'guerra do uísque' por uma ilha minúscula 🗺️",
+   "description": "Canadá e Dinamarca disputaram a Ilha Hans por quase 40 anos.\n\n#shorts"
+  },
+  "hi": {
+   "title": "एक छोटे से द्वीप पर 'व्हिस्की युद्ध' 🗺️",
+   "description": "कनाडा और डेनमार्क लगभग 40 साल तक हैंस द्वीप पर दावा करते रहे।\n\n#shorts"
+  },
+  "id": {
+   "title": "Perang Wiski demi Pulau Kecil 🗺️",
+   "description": "Kanada dan Denmark memperebutkan Pulau Hans selama hampir 40 tahun.\n\n#shorts"
+  },
+  "fr": {
+   "title": "La « guerre du whisky » pour une île minuscule 🗺️",
+   "description": "Le Canada et le Danemark se sont disputé l'île Hans pendant près de 40 ans.\n\n#shorts"
+  },
+  "de": {
+   "title": "Der Whisky-Krieg um eine winzige Insel 🗺️",
+   "description": "Kanada und Dänemark stritten fast 40 Jahre um die Hans-Insel.\n\n#shorts"
+  },
+  "ar": {
+   "title": "«حرب الويسكي» على جزيرة صغيرة 🗺️",
+   "description": "تنازعت كندا والدنمارك على جزيرة هانز قرابة 40 عامًا.\n\n#shorts"
+  },
+  "ja": {
+   "title": "小さな島をめぐる「ウイスキー戦争」 🗺️",
+   "description": "カナダとデンマークは約40年間ハンス島の領有を争った。\n\n#shorts"
+  }
+ }
+}

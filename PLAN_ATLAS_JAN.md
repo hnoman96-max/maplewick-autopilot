@@ -23,6 +23,15 @@ That means the current plan covers Shorts plus about **one** long-form a month o
 - Never mix two voices in one video.
 - Target cadence: 2 long-forms a week.
 
+## Produced for Jan 12–18 (2026-12-21)
+- Shorts 051–064 are scripted and their previews reviewed; they get the narrator voice after the Jan 4 credit reset.
+- Long-forms:
+  - L007 *Why Russia Is So Big* (Tue Jan 12).
+  - L008 *Why Is the Sahara a Desert?* (Fri Jan 15).
+  - Both are free voice, voiced and previewed.
+- Topics used from the list below: France–Brazil, Sudan pyramids, Angel Falls, Hans Island, Danube, Pacific, Gibraltar, La Paz, Andorra, Switzerland, Saudi rivers, Kilimanjaro, Hawaii, Galápagos.
+- For Jan 19–31, take the unused rows.
+
 ## Shorts, Jan 12–31 (two a day, 13:00 and 22:00 UTC)
 
 | # | Topic | Core fact to verify (source) |

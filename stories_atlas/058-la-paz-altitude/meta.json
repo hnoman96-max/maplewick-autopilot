@@ -1,0 +1,77 @@
+{
+ "slug": "atlas-058-la-paz-altitude",
+ "title": "The Highest Seat of Government on Earth 🗺️ #shorts",
+ "category_id": "27",
+ "description": "La Paz, Bolivia's seat of government, sits at about 3,640 meters, the highest in the world; Sucre is the constitutional capital. Water boils at about 88 C there, and the city's cable-car network is the largest urban one on Earth.\n\nSources: Britannica ('La Paz', 'Sucre'); Mi Teleferico; Wikipedia ('La Paz', 'Mi Teleferico'). Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "la paz",
+  "bolivia",
+  "highest capital",
+  "el alto",
+  "cable car",
+  "altitude",
+  "geography",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "The Highest Seat of Government on Earth",
+ "hook": "This city is so high that water boils at about eighty-eight degrees instead of a hundred.",
+ "twist": "",
+ "ending": "Could you live this high up?",
+ "cover": {
+  "line": 1,
+  "off": 2.6,
+  "text": [
+   "A CAPITAL",
+   "3,640 M UP"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "La sede de gobierno más alta del mundo 🗺️",
+   "description": "La Paz está a unos 3.640 metros de altura.\n\n#shorts"
+  },
+  "pt": {
+   "title": "A sede de governo mais alta do mundo 🗺️",
+   "description": "La Paz fica a cerca de 3.640 metros de altitude.\n\n#shorts"
+  },
+  "hi": {
+   "title": "दुनिया में सबसे ऊँचाई पर बसी सरकार 🗺️",
+   "description": "ला पाज़ लगभग 3,640 मीटर की ऊँचाई पर है।\n\n#shorts"
+  },
+  "id": {
+   "title": "Pusat Pemerintahan Tertinggi di Dunia 🗺️",
+   "description": "La Paz berada di ketinggian sekitar 3.640 meter.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Le siège de gouvernement le plus haut du monde 🗺️",
+   "description": "La Paz se trouve à environ 3 640 mètres d'altitude.\n\n#shorts"
+  },
+  "de": {
+   "title": "Der höchste Regierungssitz der Welt 🗺️",
+   "description": "La Paz liegt auf rund 3.640 Metern Höhe.\n\n#shorts"
+  },
+  "ar": {
+   "title": "أعلى مقر حكومي في العالم 🗺️",
+   "description": "تقع لاباز على ارتفاع نحو 3640 مترًا.\n\n#shorts"
+  },
+  "ja": {
+   "title": "世界一高い所にある首都機能 🗺️",
+   "description": "ラパスは標高約3640メートルにある。\n\n#shorts"
+  }
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "slug": "atlas-064-galapagos-equator",
+ "title": "Penguins That Live on the Equator 🗺️ #shorts",
+ "category_id": "27",
+ "description": "The Galapagos Islands belong to Ecuador and lie about 1,000 km out in the Pacific, with the equator crossing the largest island, Isabela. Cold currents let penguins live there alongside giant tortoises and marine iguanas. Darwin visited in 1835.\n\nSources: Britannica ('Galapagos Islands'); Galapagos Conservancy; UNESCO World Heritage Centre. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "galapagos",
+  "ecuador",
+  "equator",
+  "penguins",
+  "darwin",
+  "islands",
+  "geography",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "Penguins That Live on the Equator",
+ "hook": "There are penguins that live right on the equator.",
+ "twist": "",
+ "ending": "Would you visit the penguins on the equator?",
+ "cover": {
+  "line": 2,
+  "off": 2.0,
+  "text": [
+   "PENGUINS ON",
+   "THE EQUATOR"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Pingüinos que viven en el ecuador 🗺️",
+   "description": "Las islas Galápagos están sobre el ecuador, a unos 1.000 km de Ecuador.\n\n#shorts"
+  },
+  "pt": {
+   "title": "Pinguins que vivem na linha do Equador 🗺️",
+   "description": "As Ilhas Galápagos ficam sobre a linha do Equador, a cerca de 1.000 km do Equador.\n\n#shorts"
+  },
+  "hi": {
+   "title": "भूमध्य रेखा पर रहने वाले पेंगुइन 🗺️",
+   "description": "गैलापागोस द्वीप भूमध्य रेखा पर हैं, इक्वाडोर से लगभग 1,000 किमी दूर।\n\n#shorts"
+  },
+  "id": {
+   "title": "Penguin yang Hidup di Garis Khatulistiwa 🗺️",
+   "description": "Kepulauan Galápagos berada di khatulistiwa, sekitar 1.000 km dari Ekuador.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Des manchots qui vivent sur l'équateur 🗺️",
+   "description": "Les îles Galápagos sont sur l'équateur, à environ 1 000 km de l'Équateur.\n\n#shorts"
+  },
+  "de": {
+   "title": "Pinguine, die am Äquator leben 🗺️",
+   "description": "Die Galápagosinseln liegen am Äquator, rund 1.000 km vor Ecuador.\n\n#shorts"
+  },
+  "ar": {
+   "title": "بطاريق تعيش على خط الاستواء 🗺️",
+   "description": "تقع جزر غالاباغوس على خط الاستواء، على بعد نحو 1000 كم من الإكوادور.\n\n#shorts"
+  },
+  "ja": {
+   "title": "赤道に住むペンギン 🗺️",
+   "description": "ガラパゴス諸島は赤道上、エクアドルから約1000キロ沖にある。\n\n#shorts"
+  }
+ }
+}

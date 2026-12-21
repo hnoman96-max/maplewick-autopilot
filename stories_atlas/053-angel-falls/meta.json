@@ -1,0 +1,76 @@
+{
+ "slug": "atlas-053-angel-falls",
+ "title": "The Tallest Waterfall on Earth 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Angel Falls in Venezuela drops 979 meters from the edge of a tepui, about 19 times the height of Niagara's Horseshoe Falls. Much of the water turns to mist on the way down. Its local Pemon name is Kerepakupai Meru.\n\nSources: Britannica ('Angel Falls', 'Niagara Falls'); Wikipedia ('Angel Falls'). Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "angel falls",
+  "tallest waterfall",
+  "venezuela",
+  "niagara falls",
+  "tepui",
+  "geography",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "The Tallest Waterfall on Earth",
+ "hook": "The tallest waterfall on Earth is about nineteen times taller than Niagara Falls.",
+ "twist": "",
+ "ending": "Would you stand under the tallest waterfall on Earth?",
+ "cover": {
+  "line": 1,
+  "off": 3.0,
+  "text": [
+   "19× TALLER",
+   "THAN NIAGARA"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "La cascada más alta de la Tierra 🗺️",
+   "description": "El Salto Ángel, en Venezuela, cae 979 metros.\n\n#shorts"
+  },
+  "pt": {
+   "title": "A cachoeira mais alta da Terra 🗺️",
+   "description": "O Salto Ángel, na Venezuela, tem 979 metros de queda.\n\n#shorts"
+  },
+  "hi": {
+   "title": "धरती का सबसे ऊँचा झरना 🗺️",
+   "description": "वेनेज़ुएला का एंजेल फ़ॉल्स 979 मीटर ऊँचा है।\n\n#shorts"
+  },
+  "id": {
+   "title": "Air Terjun Tertinggi di Bumi 🗺️",
+   "description": "Air Terjun Angel di Venezuela tingginya 979 meter.\n\n#shorts"
+  },
+  "fr": {
+   "title": "La plus haute cascade du monde 🗺️",
+   "description": "Le Salto Ángel, au Venezuela, chute de 979 mètres.\n\n#shorts"
+  },
+  "de": {
+   "title": "Der höchste Wasserfall der Erde 🗺️",
+   "description": "Der Salto Ángel in Venezuela stürzt 979 Meter in die Tiefe.\n\n#shorts"
+  },
+  "ar": {
+   "title": "أعلى شلال على وجه الأرض 🗺️",
+   "description": "يسقط شلال آنجل في فنزويلا من ارتفاع 979 مترًا.\n\n#shorts"
+  },
+  "ja": {
+   "title": "世界一高い滝 🗺️",
+   "description": "ベネズエラのエンジェルフォールの落差は979メートル。\n\n#shorts"
+  }
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "slug": "atlas-060-swiss-languages",
+ "title": "Switzerland Has Four National Languages 🗺️ #shorts",
+ "category_id": "27",
+ "description": "There is no single Swiss language. German is the main language of about 62% of people, French about 23%, Italian about 8% and Romansh about 0.5%. Each region speaks the language of the neighbour beside it.\n\nSources: Swiss Federal Statistical Office (languages); Britannica ('Switzerland'). Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "switzerland",
+  "languages",
+  "romansh",
+  "swiss german",
+  "europe",
+  "geography",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "Switzerland Has Four National Languages",
+ "hook": "There's no such thing as the Swiss language. Switzerland has four.",
+ "twist": "",
+ "ending": "How many languages do you speak?",
+ "cover": {
+  "line": 0,
+  "off": 2.4,
+  "text": [
+   "1 COUNTRY",
+   "4 LANGUAGES"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Suiza tiene cuatro idiomas nacionales 🗺️",
+   "description": "En Suiza se hablan alemán, francés, italiano y romanche.\n\n#shorts"
+  },
+  "pt": {
+   "title": "A Suíça tem quatro idiomas nacionais 🗺️",
+   "description": "Na Suíça se fala alemão, francês, italiano e romanche.\n\n#shorts"
+  },
+  "hi": {
+   "title": "स्विट्ज़रलैंड की चार राष्ट्रीय भाषाएँ हैं 🗺️",
+   "description": "स्विट्ज़रलैंड में जर्मन, फ़्रेंच, इतालवी और रोमांश बोली जाती हैं।\n\n#shorts"
+  },
+  "id": {
+   "title": "Swiss Punya Empat Bahasa Nasional 🗺️",
+   "description": "Di Swiss digunakan bahasa Jerman, Prancis, Italia, dan Romansh.\n\n#shorts"
+  },
+  "fr": {
+   "title": "La Suisse a quatre langues nationales 🗺️",
+   "description": "En Suisse, on parle allemand, français, italien et romanche.\n\n#shorts"
+  },
+  "de": {
+   "title": "Die Schweiz hat vier Landessprachen 🗺️",
+   "description": "In der Schweiz spricht man Deutsch, Französisch, Italienisch und Rätoromanisch.\n\n#shorts"
+  },
+  "ar": {
+   "title": "لسويسرا أربع لغات وطنية 🗺️",
+   "description": "يتحدث السويسريون الألمانية والفرنسية والإيطالية والرومانشية.\n\n#shorts"
+  },
+  "ja": {
+   "title": "スイスには国語が4つある 🗺️",
+   "description": "スイスではドイツ語、フランス語、イタリア語、ロマンシュ語が話される。\n\n#shorts"
+  }
+ }
+}
