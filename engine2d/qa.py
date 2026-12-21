@@ -87,7 +87,7 @@ def main(slug):
                              f"script vs Whisper word match {acc:.0%}; captions are timed from ElevenLabs alignment")
     dur = tech["duration"]
     first_cut = spans[1][0] if len(spans) > 1 else dur
-    pace_ok = 25 <= dur <= 45.5 and first_cut <= 6.5
+    pace_ok = 20 <= dur <= 45.5 and first_cut <= 6.5  # Shorts target is 20-30 s (RUN_ATLAS.md)
     measured["pacing"] = (9 if pace_ok else 6, f"{dur:.1f}s, first cut at {first_cut:.1f}s, {len(spans)} shots")
 
     judged_path = os.path.join(work, "qa_judged.json")

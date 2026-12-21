@@ -1,0 +1,66 @@
+{
+ "es": {
+  "title": "El lago más grande del mundo se llama mar",
+  "description": "El mar Caspio cubre unos 371.000 km², más que Alemania.",
+  "lines": [
+   "El lago más grande del mundo se llama mar. El mar Caspio.",
+   "Cubre unos trescientos setenta mil kilómetros cuadrados. Es más grande que toda Alemania.",
+   "Cinco países comparten sus costas: Rusia, Kazajistán, Turkmenistán, Irán y Azerbaiyán.",
+   "No tiene salida al océano, y su agua es solo un tercio de salada que el agua de mar.",
+   "Entonces, ¿es mar o lago? En 2018, los cinco países firmaron un acuerdo que le dio un estatus especial: oficialmente, no es ninguno.",
+   "¿Mar o lago? ¿Cómo lo llamarías tú?"
+  ]
+ },
+ "pt": {
+  "title": "O maior lago do mundo se chama mar",
+  "description": "O Mar Cáspio cobre cerca de 371 mil km², mais que a Alemanha.",
+  "lines": [
+   "O maior lago do mundo se chama mar. O Mar Cáspio.",
+   "Ele cobre cerca de trezentos e setenta mil quilômetros quadrados. É maior que a Alemanha inteira.",
+   "Cinco países dividem suas margens: Rússia, Cazaquistão, Turcomenistão, Irã e Azerbaijão.",
+   "Ele não tem saída para o oceano, e sua água tem só cerca de um terço do sal da água do mar.",
+   "Então é mar ou lago? Em 2018, os cinco países assinaram um acordo que lhe deu um status especial: oficialmente, não é nenhum dos dois.",
+   "Mar ou lago? Como você chamaria?"
+  ]
+ },
+ "hi": {
+  "title": "दुनिया की सबसे बड़ी झील को सागर कहते हैं",
+  "description": "कैस्पियन सागर लगभग 3,71,000 वर्ग किमी में फैला है, जर्मनी से भी बड़ा।",
+  "lines": [
+   "दुनिया की सबसे बड़ी झील को सागर कहा जाता है। कैस्पियन सागर।",
+   "यह लगभग तीन लाख सत्तर हज़ार वर्ग किलोमीटर में फैला है। पूरे जर्मनी से भी बड़ा।",
+   "पाँच देश इसके किनारे साझा करते हैं: रूस, कज़ाख़स्तान, तुर्कमेनिस्तान, ईरान और अज़रबैजान।",
+   "इसका समुद्र तक कोई रास्ता नहीं है, और इसका पानी समुद्र के पानी से लगभग एक तिहाई ही खारा है।",
+   "तो यह सागर है या झील? दो हज़ार अठारह में पाँचों देशों ने एक समझौता किया जिसने इसे एक खास दर्जा दिया: आधिकारिक तौर पर, यह दोनों में से कुछ नहीं।",
+   "सागर या झील? आप इसे क्या कहेंगे?"
+  ]
+ },
+ "id": {
+  "title": "Danau Terbesar di Dunia Disebut Laut",
+  "description": "Laut Kaspia luasnya sekitar 371.000 km², lebih besar dari Jerman.",
+  "lines": [
+   "Danau terbesar di dunia disebut laut. Laut Kaspia.",
+   "Luasnya sekitar tiga ratus tujuh puluh ribu kilometer persegi. Lebih besar dari seluruh Jerman.",
+   "Lima negara berbagi pantainya: Rusia, Kazakhstan, Turkmenistan, Iran, dan Azerbaijan.",
+   "Ia tidak punya jalan keluar ke samudra, dan airnya hanya sekitar sepertiga keasinan air laut.",
+   "Jadi laut atau danau? Pada 2018, kelima negara menandatangani perjanjian yang memberinya status khusus: secara resmi, bukan keduanya.",
+   "Laut atau danau? Kamu sebut apa?"
+  ]
+ },
+ "fr": {
+  "title": "Le plus grand lac du monde s'appelle une mer",
+  "description": "La mer Caspienne couvre environ 371 000 km², plus que l'Allemagne."
+ },
+ "de": {
+  "title": "Der größte See der Welt heißt Meer",
+  "description": "Das Kaspische Meer ist mit rund 371.000 km² größer als Deutschland."
+ },
+ "ar": {
+  "title": "أكبر بحيرة في العالم اسمها بحر",
+  "description": "تبلغ مساحة بحر قزوين نحو 371 ألف كم²، أكبر من ألمانيا."
+ },
+ "ja": {
+  "title": "世界最大の湖は「海」と呼ばれている",
+  "description": "カスピ海の面積は約37万1000平方キロメートルで、ドイツより広い。"
+ }
+}

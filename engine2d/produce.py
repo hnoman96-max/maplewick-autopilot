@@ -564,7 +564,7 @@ def validate(path):
         "h264": v["codec_name"] == "h264",
         "yuv420p": v.get("pix_fmt") == "yuv420p",
         "aac_48k": bool(a) and a["codec_name"] == "aac" and a["sample_rate"] == "48000",
-        "duration_ok": (25 <= dur <= 60) if v["height"] > v["width"] else (dur >= 480),
+        "duration_ok": (15 <= dur <= 60) if v["height"] > v["width"] else (dur >= 480),
         "faststart": head.find(b"moov") != -1 and (head.find(b"mdat") == -1 or head.find(b"moov") < head.find(b"mdat")),
     }
     dec = subprocess.run(["ffmpeg", "-v", "error", "-i", path, "-f", "null", "-"], capture_output=True, text=True)

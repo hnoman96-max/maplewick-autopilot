@@ -1,0 +1,77 @@
+{
+ "slug": "atlas-041-iceland-rift",
+ "title": "Iceland Is Being Pulled Apart 🗺️ #shorts",
+ "category_id": "27",
+ "description": "The boundary between the North American and Eurasian plates runs straight through Iceland, and the plates move apart about 2 cm a year. You can see the rift at Thingvellir and dive between the plates in the Silfra fissure.\n\nSources: Britannica ('Mid-Atlantic Ridge'); Thingvellir National Park; Wikipedia ('Silfra'). Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "iceland",
+  "mid atlantic ridge",
+  "tectonic plates",
+  "silfra",
+  "thingvellir",
+  "geology",
+  "geography",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "Iceland Is Being Pulled Apart",
+ "hook": "Iceland is slowly being pulled in two.",
+ "twist": "",
+ "ending": "Would you swim between two continents?",
+ "cover": {
+  "line": 1,
+  "off": 3.4,
+  "text": [
+   "ICELAND IS",
+   "SPLITTING"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Islandia se está partiendo en dos 🗺️",
+   "description": "La frontera entre las placas norteamericana y euroasiática cruza Islandia.\n\n#shorts"
+  },
+  "pt": {
+   "title": "A Islândia está se partindo ao meio 🗺️",
+   "description": "O limite entre as placas norte-americana e euro-asiática atravessa a Islândia.\n\n#shorts"
+  },
+  "hi": {
+   "title": "आइसलैंड दो हिस्सों में बँट रहा है 🗺️",
+   "description": "उत्तरी अमेरिकी और यूरेशियाई प्लेटों की सीमा आइसलैंड के बीच से गुज़रती है।\n\n#shorts"
+  },
+  "id": {
+   "title": "Islandia Sedang Terbelah Dua 🗺️",
+   "description": "Batas antara lempeng Amerika Utara dan Eurasia melintasi Islandia.\n\n#shorts"
+  },
+  "fr": {
+   "title": "L'Islande se déchire en deux 🗺️",
+   "description": "La limite entre les plaques nord-américaine et eurasienne traverse l'Islande.\n\n#shorts"
+  },
+  "de": {
+   "title": "Island wird auseinandergezogen 🗺️",
+   "description": "Die Grenze zwischen Nordamerikanischer und Eurasischer Platte verläuft mitten durch Island.\n\n#shorts"
+  },
+  "ar": {
+   "title": "آيسلندا تنقسم إلى نصفين 🗺️",
+   "description": "تمر الحدود بين الصفيحتين الأمريكية الشمالية والأوراسية عبر آيسلندا.\n\n#shorts"
+  },
+  "ja": {
+   "title": "アイスランドは二つに裂けつつある 🗺️",
+   "description": "北米プレートとユーラシアプレートの境界がアイスランドを貫いている。\n\n#shorts"
+  }
+ }
+}

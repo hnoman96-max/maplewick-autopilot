@@ -1,0 +1,76 @@
+{
+ "slug": "atlas-023-point-nemo",
+ "title": "The Most Remote Place on Earth 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Point Nemo, in the South Pacific, is about 2,688 km from the nearest land in every direction. The closest humans are often astronauts on the International Space Station passing about 400 km overhead, and old spacecraft are steered to crash into the ocean nearby.\n\nSources: NOAA Ocean Service ('Where is Point Nemo?'); Guinness World Records (remotest spot from land); BBC Sky at Night. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "point nemo",
+  "most remote place",
+  "pacific ocean",
+  "spacecraft cemetery",
+  "iss",
+  "pole of inaccessibility",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "The Most Remote Place on Earth",
+ "hook": "This spot in the Pacific is the farthest you can get from land anywhere on Earth.",
+ "twist": "",
+ "ending": "Would you sail to the loneliest spot on Earth?",
+ "cover": {
+  "line": 1,
+  "off": 2.4,
+  "text": [
+   "2,688 KM",
+   "FROM ANY LAND"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "El lugar más remoto de la Tierra 🗺️",
+   "description": "El Punto Nemo está a unos 2.688 km de la tierra más cercana. Los humanos más próximos suelen ser los astronautas de la Estación Espacial.\n\n#shorts"
+  },
+  "pt": {
+   "title": "O lugar mais remoto da Terra 🗺️",
+   "description": "O Ponto Nemo fica a cerca de 2.688 km da terra mais próxima. Os humanos mais próximos costumam ser os astronautas da Estação Espacial.\n\n#shorts"
+  },
+  "hi": {
+   "title": "धरती की सबसे दूर-दराज़ जगह 🗺️",
+   "description": "पॉइंट नीमो सबसे नज़दीकी ज़मीन से लगभग 2,688 किमी दूर है। अक्सर सबसे पास के इंसान अंतरिक्ष स्टेशन के अंतरिक्ष यात्री होते हैं।\n\n#shorts"
+  },
+  "id": {
+   "title": "Tempat Paling Terpencil di Bumi 🗺️",
+   "description": "Titik Nemo berjarak sekitar 2.688 km dari daratan terdekat. Manusia terdekat sering kali adalah astronaut di Stasiun Luar Angkasa.\n\n#shorts"
+  },
+  "fr": {
+   "title": "L'endroit le plus isolé de la Terre 🗺️",
+   "description": "Le point Nemo est à environ 2 688 km de la terre la plus proche ; les humains les plus proches sont souvent les astronautes de l'ISS.\n\n#shorts"
+  },
+  "de": {
+   "title": "Der abgelegenste Ort der Erde 🗺️",
+   "description": "Point Nemo liegt rund 2.688 km vom nächsten Land entfernt; die nächsten Menschen sind oft die Astronauten der ISS.\n\n#shorts"
+  },
+  "ar": {
+   "title": "أبعد مكان على وجه الأرض 🗺️",
+   "description": "تبعد نقطة نيمو نحو 2688 كم عن أقرب يابسة، وغالبًا ما يكون أقرب البشر إليها روّاد محطة الفضاء الدولية.\n\n#shorts"
+  },
+  "ja": {
+   "title": "地球で最も人里離れた場所 🗺️",
+   "description": "ポイント・ネモは最も近い陸地から約2688km。最も近い人間は国際宇宙ステーションの宇宙飛行士であることが多い。\n\n#shorts"
+  }
+ }
+}

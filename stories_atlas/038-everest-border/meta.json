@@ -1,0 +1,77 @@
+{
+ "slug": "atlas-038-everest-border",
+ "title": "The Top of Everest Is a Border 🗺️ #shorts",
+ "category_id": "27",
+ "description": "The summit of Mount Everest lies on the border between Nepal and China. In 2020 the two countries measured it together at 8,848.86 meters. Climbers reach it from the south in Nepal or the north in Tibet.\n\nSources: Britannica ('Mount Everest'); Wikipedia ('Mount Everest'); Nepal-China joint announcement (2020). Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "mount everest",
+  "nepal",
+  "china",
+  "tibet",
+  "border",
+  "highest mountain",
+  "geography",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "The Top of Everest Is a Border",
+ "hook": "The highest point on Earth is also a border.",
+ "twist": "",
+ "ending": "Which side would you climb from?",
+ "cover": {
+  "line": 1,
+  "off": 2.5,
+  "text": [
+   "THE TOP OF EVEREST",
+   "IS A BORDER"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "La cima del Everest es una frontera 🗺️",
+   "description": "La cumbre del Everest está en la frontera entre Nepal y China.\n\n#shorts"
+  },
+  "pt": {
+   "title": "O topo do Everest é uma fronteira 🗺️",
+   "description": "O cume do Everest fica na fronteira entre o Nepal e a China.\n\n#shorts"
+  },
+  "hi": {
+   "title": "एवरेस्ट की चोटी एक सीमा है 🗺️",
+   "description": "माउंट एवरेस्ट की चोटी नेपाल और चीन की सीमा पर है।\n\n#shorts"
+  },
+  "id": {
+   "title": "Puncak Everest Adalah Perbatasan 🗺️",
+   "description": "Puncak Gunung Everest berada di perbatasan Nepal dan Tiongkok.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Le sommet de l'Everest est une frontière 🗺️",
+   "description": "Le sommet de l'Everest se trouve sur la frontière entre le Népal et la Chine.\n\n#shorts"
+  },
+  "de": {
+   "title": "Der Gipfel des Everest ist eine Grenze 🗺️",
+   "description": "Der Gipfel des Mount Everest liegt auf der Grenze zwischen Nepal und China.\n\n#shorts"
+  },
+  "ar": {
+   "title": "قمة إفرست حدود بين دولتين 🗺️",
+   "description": "تقع قمة جبل إفرست على الحدود بين نيبال والصين.\n\n#shorts"
+  },
+  "ja": {
+   "title": "エベレストの山頂は国境 🗺️",
+   "description": "エベレストの山頂はネパールと中国の国境線上にある。\n\n#shorts"
+  }
+ }
+}

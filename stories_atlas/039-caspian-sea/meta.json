@@ -1,0 +1,77 @@
+{
+ "slug": "atlas-039-caspian-sea",
+ "title": "The Biggest Lake on Earth Is Called a Sea 🗺️ #shorts",
+ "category_id": "27",
+ "description": "The Caspian Sea covers about 371,000 square kilometers, more than Germany, and five countries share its shores. It has no outlet to the ocean, and a 2018 agreement gave it a special legal status: officially neither a sea nor a lake.\n\nSources: Britannica ('Caspian Sea'); Wikipedia ('Caspian Sea', 'Convention on the Legal Status of the Caspian Sea'). Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "caspian sea",
+  "largest lake",
+  "sea or lake",
+  "kazakhstan",
+  "iran",
+  "azerbaijan",
+  "geography",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "The Biggest Lake on Earth Is Called a Sea",
+ "hook": "The biggest lake in the world is called a sea. The Caspian Sea.",
+ "twist": "",
+ "ending": "Sea or lake? What would you call it?",
+ "cover": {
+  "line": 0,
+  "off": 2.4,
+  "text": [
+   "THE BIGGEST LAKE",
+   "IS A \"SEA\""
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "El lago más grande del mundo se llama mar 🗺️",
+   "description": "El mar Caspio cubre unos 371.000 km², más que Alemania.\n\n#shorts"
+  },
+  "pt": {
+   "title": "O maior lago do mundo se chama mar 🗺️",
+   "description": "O Mar Cáspio cobre cerca de 371 mil km², mais que a Alemanha.\n\n#shorts"
+  },
+  "hi": {
+   "title": "दुनिया की सबसे बड़ी झील को सागर कहते हैं 🗺️",
+   "description": "कैस्पियन सागर लगभग 3,71,000 वर्ग किमी में फैला है, जर्मनी से भी बड़ा।\n\n#shorts"
+  },
+  "id": {
+   "title": "Danau Terbesar di Dunia Disebut Laut 🗺️",
+   "description": "Laut Kaspia luasnya sekitar 371.000 km², lebih besar dari Jerman.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Le plus grand lac du monde s'appelle une mer 🗺️",
+   "description": "La mer Caspienne couvre environ 371 000 km², plus que l'Allemagne.\n\n#shorts"
+  },
+  "de": {
+   "title": "Der größte See der Welt heißt Meer 🗺️",
+   "description": "Das Kaspische Meer ist mit rund 371.000 km² größer als Deutschland.\n\n#shorts"
+  },
+  "ar": {
+   "title": "أكبر بحيرة في العالم اسمها بحر 🗺️",
+   "description": "تبلغ مساحة بحر قزوين نحو 371 ألف كم²، أكبر من ألمانيا.\n\n#shorts"
+  },
+  "ja": {
+   "title": "世界最大の湖は「海」と呼ばれている 🗺️",
+   "description": "カスピ海の面積は約37万1000平方キロメートルで、ドイツより広い。\n\n#shorts"
+  }
+ }
+}

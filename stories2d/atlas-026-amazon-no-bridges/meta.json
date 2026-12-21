@@ -1,0 +1,76 @@
+{
+ "slug": "atlas-026-amazon-no-bridges",
+ "title": "Not One Bridge Crosses the Amazon 🗺️ #shorts",
+ "category_id": "27",
+ "description": "The Amazon is one of the two longest rivers on Earth, yet no bridge crosses its main channel. Few roads to connect, towns that already run on boats, and soft banks plus huge seasonal floods all explain why.\n\nSources: Live Science, 'Why are there no bridges over the Amazon River?'; IFLScience. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "amazon river",
+  "amazon",
+  "no bridges",
+  "brazil",
+  "rainforest",
+  "rivers",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "Not One Bridge Crosses the Amazon",
+ "hook": "The Amazon is one of the two longest rivers on Earth. And not a single bridge crosses it.",
+ "twist": "",
+ "ending": "Would you cross it by boat?",
+ "cover": {
+  "line": 0,
+  "off": 3.0,
+  "text": [
+   "ZERO BRIDGES",
+   "CROSS THIS RIVER"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Ningún puente cruza el Amazonas 🗺️",
+   "description": "El Amazonas es uno de los dos ríos más largos del mundo y ningún puente cruza su cauce principal.\n\n#shorts"
+  },
+  "pt": {
+   "title": "Nenhuma ponte atravessa o Amazonas 🗺️",
+   "description": "O Amazonas é um dos dois rios mais longos do mundo e nenhuma ponte atravessa o seu canal principal.\n\n#shorts"
+  },
+  "hi": {
+   "title": "अमेज़न नदी पर एक भी पुल नहीं 🗺️",
+   "description": "अमेज़न दुनिया की दो सबसे लंबी नदियों में से एक है, फिर भी इसकी मुख्य धारा पर एक भी पुल नहीं है।\n\n#shorts"
+  },
+  "id": {
+   "title": "Tak Ada Satu Pun Jembatan di Atas Sungai Amazon 🗺️",
+   "description": "Amazon adalah salah satu dari dua sungai terpanjang di dunia, tetapi tak ada jembatan yang melintasi alur utamanya.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Aucun pont ne traverse l'Amazone 🗺️",
+   "description": "L'Amazone est l'un des deux plus longs fleuves du monde, et aucun pont ne franchit son cours principal.\n\n#shorts"
+  },
+  "de": {
+   "title": "Keine einzige Brücke überquert den Amazonas 🗺️",
+   "description": "Der Amazonas ist einer der zwei längsten Flüsse der Welt, doch keine Brücke überspannt seinen Hauptstrom.\n\n#shorts"
+  },
+  "ar": {
+   "title": "لا يعبر نهر الأمازون أي جسر 🗺️",
+   "description": "الأمازون من أطول نهرين في العالم، ومع ذلك لا يعبر مجراه الرئيسي أي جسر.\n\n#shorts"
+  },
+  "ja": {
+   "title": "アマゾン川には橋が一本もない 🗺️",
+   "description": "世界最長級のアマゾン川だが、本流に架かる橋は一本もない。\n\n#shorts"
+  }
+ }
+}

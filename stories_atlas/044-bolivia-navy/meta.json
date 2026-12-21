@@ -1,0 +1,77 @@
+{
+ "slug": "atlas-044-bolivia-navy",
+ "title": "This Country Has No Coast but Has a Navy 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Bolivia lost its Pacific coast to Chile in the War of the Pacific (1879-1884), but it kept its navy. Its ships patrol rivers and Lake Titicaca, about 3,812 meters up in the Andes, and every 23 March it marks the Day of the Sea.\n\nSources: Wikipedia ('Bolivian Navy', 'Lake Titicaca', 'War of the Pacific'). Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "bolivia",
+  "bolivian navy",
+  "lake titicaca",
+  "landlocked",
+  "war of the pacific",
+  "chile",
+  "geography",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "This Country Has No Coast but Has a Navy",
+ "hook": "Bolivia has no coastline. But it still has a navy.",
+ "twist": "",
+ "ending": "Should a country without a sea have a navy?",
+ "cover": {
+  "line": 2,
+  "off": 3.2,
+  "text": [
+   "NO SEA.",
+   "STILL A NAVY."
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Un país sin costa que tiene armada 🗺️",
+   "description": "Bolivia perdió su costa en 1884, pero mantiene su armada en el lago Titicaca.\n\n#shorts"
+  },
+  "pt": {
+   "title": "Um país sem litoral que tem marinha 🗺️",
+   "description": "A Bolívia perdeu seu litoral em 1884, mas mantém sua marinha no Lago Titicaca.\n\n#shorts"
+  },
+  "hi": {
+   "title": "बिना समुद्र तट वाला देश, जिसके पास नौसेना है 🗺️",
+   "description": "बोलीविया ने 1884 में अपना समुद्र तट खो दिया, पर उसकी नौसेना टिटिकाका झील पर है।\n\n#shorts"
+  },
+  "id": {
+   "title": "Negara Tanpa Pantai yang Punya Angkatan Laut 🗺️",
+   "description": "Bolivia kehilangan pantainya pada 1884, tapi angkatan lautnya tetap ada di Danau Titicaca.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Un pays sans côte qui a une marine 🗺️",
+   "description": "La Bolivie a perdu sa côte en 1884 mais garde une marine sur le lac Titicaca.\n\n#shorts"
+  },
+  "de": {
+   "title": "Ein Land ohne Küste, aber mit Marine 🗺️",
+   "description": "Bolivien verlor 1884 seine Küste, hat aber noch eine Marine auf dem Titicacasee.\n\n#shorts"
+  },
+  "ar": {
+   "title": "دولة بلا ساحل ولديها بحرية 🗺️",
+   "description": "فقدت بوليفيا ساحلها عام 1884 لكنها تحتفظ ببحرية في بحيرة تيتيكاكا.\n\n#shorts"
+  },
+  "ja": {
+   "title": "海がないのに海軍がある国 🗺️",
+   "description": "ボリビアは1884年に海岸線を失ったが、チチカカ湖で海軍を維持している。\n\n#shorts"
+  }
+ }
+}

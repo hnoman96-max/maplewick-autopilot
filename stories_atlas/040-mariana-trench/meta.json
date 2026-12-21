@@ -1,0 +1,76 @@
+{
+ "slug": "atlas-040-mariana-trench",
+ "title": "Everest Would Disappear in the Mariana Trench 🗺️ #shorts",
+ "category_id": "27",
+ "description": "The Challenger Deep in the Mariana Trench is nearly 11 km deep, so Mount Everest (8,849 m) would sit about 2 km under water. The pressure is over a thousand times that at the surface. People first reached it in 1960; the first solo dive came in 2012.\n\nSources: NOAA Ocean Exploration; Wikipedia ('Challenger Deep', 'Mariana Trench'). Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "mariana trench",
+  "challenger deep",
+  "deepest ocean",
+  "mount everest",
+  "ocean",
+  "geography",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "Everest Would Disappear in the Mariana Trench",
+ "hook": "If you dropped Mount Everest into the deepest part of the ocean, it would vanish.",
+ "twist": "",
+ "ending": "Would you dive to the deepest place on Earth?",
+ "cover": {
+  "line": 2,
+  "off": 3.2,
+  "text": [
+   "EVEREST",
+   "WOULD VANISH"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "El Everest desaparecería en la fosa de las Marianas 🗺️",
+   "description": "El abismo Challenger tiene casi 11 km de profundidad.\n\n#shorts"
+  },
+  "pt": {
+   "title": "O Everest sumiria na Fossa das Marianas 🗺️",
+   "description": "O Challenger Deep tem quase 11 km de profundidade.\n\n#shorts"
+  },
+  "hi": {
+   "title": "मारियाना ट्रेंच में एवरेस्ट गायब हो जाएगा 🗺️",
+   "description": "मारियाना ट्रेंच का चैलेंजर डीप लगभग 11 किमी गहरा है।\n\n#shorts"
+  },
+  "id": {
+   "title": "Everest Akan Lenyap di Palung Mariana 🗺️",
+   "description": "Challenger Deep di Palung Mariana dalamnya hampir 11 km.\n\n#shorts"
+  },
+  "fr": {
+   "title": "L'Everest disparaîtrait dans la fosse des Mariannes 🗺️",
+   "description": "Le Challenger Deep atteint près de 11 km de profondeur.\n\n#shorts"
+  },
+  "de": {
+   "title": "Der Everest würde im Marianengraben verschwinden 🗺️",
+   "description": "Das Challengertief im Marianengraben ist fast 11 km tief.\n\n#shorts"
+  },
+  "ar": {
+   "title": "إفرست سيختفي في خندق ماريانا 🗺️",
+   "description": "يبلغ عمق تشالنجر ديب في خندق ماريانا نحو 11 كم.\n\n#shorts"
+  },
+  "ja": {
+   "title": "マリアナ海溝ならエベレストも沈む 🗺️",
+   "description": "マリアナ海溝のチャレンジャー海淵は深さ約11キロメートル。\n\n#shorts"
+  }
+ }
+}

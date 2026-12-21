@@ -1,0 +1,77 @@
+{
+ "slug": "atlas-043-oymyakon-coldest",
+ "title": "The Coldest Town Where People Live 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Oymyakon, in Siberia, recorded -67.7 C in 1933 and is often called the coldest permanently inhabited place on Earth. It is far from any ocean and sits in a valley that traps cold air, yet about 500 people live there year round.\n\nSources: Wikipedia ('Oymyakon', 'Pole of Cold'); Guinness World Records. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "oymyakon",
+  "coldest place on earth",
+  "siberia",
+  "russia",
+  "yakutia",
+  "extreme cold",
+  "geography",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "The Coldest Town Where People Live",
+ "hook": "This is probably the coldest town on Earth where people actually live.",
+ "twist": "",
+ "ending": "Could you survive a winter in Oymyakon?",
+ "cover": {
+  "line": 1,
+  "off": 4.0,
+  "text": [
+   "−67.7°C",
+   "PEOPLE LIVE HERE"
+  ],
+  "red": 0,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "El pueblo habitado más frío de la Tierra 🗺️",
+   "description": "En Oymyakon, Siberia, se registraron -67,7 °C en 1933.\n\n#shorts"
+  },
+  "pt": {
+   "title": "A cidade habitada mais fria da Terra 🗺️",
+   "description": "Em Oymyakon, na Sibéria, foram registrados -67,7 °C em 1933.\n\n#shorts"
+  },
+  "hi": {
+   "title": "धरती का सबसे ठंडा आबाद कस्बा 🗺️",
+   "description": "साइबेरिया के ओइम्याकोन में 1933 में -67.7 डिग्री सेल्सियस दर्ज हुआ।\n\n#shorts"
+  },
+  "id": {
+   "title": "Kota Berpenghuni Terdingin di Bumi 🗺️",
+   "description": "Oymyakon di Siberia mencatat -67,7 °C pada 1933.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Le village habité le plus froid du monde 🗺️",
+   "description": "À Oïmiakon, en Sibérie, on a relevé -67,7 °C en 1933.\n\n#shorts"
+  },
+  "de": {
+   "title": "Der kälteste bewohnte Ort der Erde 🗺️",
+   "description": "In Oimjakon in Sibirien wurden 1933 minus 67,7 °C gemessen.\n\n#shorts"
+  },
+  "ar": {
+   "title": "أبرد بلدة مأهولة على الأرض 🗺️",
+   "description": "سجلت أويمياكون في سيبيريا 67.7 درجة تحت الصفر عام 1933.\n\n#shorts"
+  },
+  "ja": {
+   "title": "人が住む世界一寒い村 🗺️",
+   "description": "シベリアのオイミャコンでは1933年に氷点下67.7度を記録した。\n\n#shorts"
+  }
+ }
+}

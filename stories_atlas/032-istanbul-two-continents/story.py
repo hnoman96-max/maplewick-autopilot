@@ -21,7 +21,7 @@ S = [
     ("It's Istanbul, Turkey's largest city. Right through the middle runs a narrow strait called the Bosphorus.",
      {"cam": (29.0, 41.05, 60.0), "hl": TR, "lines": BOS, "labels": [(29.12, 41.1, "Bosphorus", 1.6)]}),
     ("On one side, Europe. On the other, Asia.",
-     {"cam": (29.0, 41.05, 60.0), "hl": TR, "lines": [(BOS[0][0], B, 8, 0.0, 0.01)], "labels": [(28.85, 41.1, "EUROPE", 0.3), (29.2, 41.0, "ASIA", 1.0)]}),
+     {"cam": (29.0, 41.05, 60.0), "hl": TR, "lines": [(BOS[0][0], B, 8, 0.0, 0.01)], "labels": [(28.72, 41.22, "EUROPE", 0.3), (29.32, 40.94, "ASIA", 1.0)]}),
     ("At its narrowest, the water between the two continents is less than a kilometer wide. Millions of people cross it every day.",
      {"cam": (29.05, 41.08, 90.0), "hl": TR, "lines": [(BOS[0][0], B, 8, 0.0, 0.01)], "text": [("big", "< 1 km", 0.8, Y), ("sub", "Europe to Asia", 1.1, None)]}),
     ("That position made it the capital of two great empires, the Byzantine and the Ottoman.",

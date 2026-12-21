@@ -46,4 +46,5 @@ I18N = {
  "de": {"title": "Die größte Wüste ist nicht die Sahara", "desc": "Mit über 14 Mio. km² ist die Antarktis die größte Wüste der Welt; die Sahara ist die größte heiße Wüste."},
  "ar": {"title": "أكبر صحراء ليست الصحراء الكبرى", "desc": "بمساحة تتجاوز 14 مليون كم²، القارة القطبية الجنوبية هي أكبر صحراء في العالم، والصحراء الكبرى أكبر صحراء حارة."},
  "ja": {"title": "世界最大の砂漠はサハラではない", "desc": "1400万km²を超える南極大陸こそ世界最大の砂漠。サハラは最大の「暑い」砂漠だ。"}}
+CUT = [2]  # keep under ~35 s
 setup(globals(), slug="atlas-034-antarctica-desert", title=META["title"], seed=234, music=[(0, "curious"), (3, "wonder")], emphasis={"desert", "Antarctica", "ice", "seventy"})

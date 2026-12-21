@@ -14,7 +14,7 @@ O, Y, B = PAL["hl"], PAL["hl2"], "#4fb3ff"
 VAT = (12.4534, 41.9029)
 S = [
     ("This is the smallest country in the world. You can walk all the way around it in under an hour.",
-     {"cam": [(15, 45, 1.6), (12.45, 41.9, 60.0)], "move": 2.6, "hl": {"ITA": ("#e9dcc0", 255), "VAT": (Y, 255)}, "dots": [(*VAT, O, 2.2)]}),
+     {"cam": [(15, 45, 1.6), (12.45, 41.9, 60.0)], "move": 2.6, "hl": {"ITA": ("#e9dcc0", 255), "VAT": (Y, 255)}, "dots": [(*VAT, O, 2.2)], "labels": [(12.4534, 42.0, "Vatican City", 2.4)]}),
     ("It's Vatican City. It covers less than half a square kilometer, about the size of a large park.",
      {"cam": (12.45, 41.9, 120.0), "hl": {"ITA": ("#e9dcc0", 255), "VAT": (Y, 255)}, "dots": [(*VAT, O, 0.0)], "labels": [(12.4534, 42.0, "Vatican City", 0.4)],
       "text": [("big", "0.44 km\u00b2", 1.4, Y)]}),
