@@ -6,7 +6,7 @@
 cd "$(dirname "$0")/.."
 LOCK=/tmp/atlas_queue.lock
 exec 9>"$LOCK"; flock -n 9 || { echo "queue already running"; exit 0; }
-while read -r d mode; do
+while read -r d mode <&3; do
   [ -z "$d" ] && continue; case "$d" in \#*) continue;; esac
   out="output/atlas-$d.mp4"; st="stories_atlas/$d/story.py"
   if [ -f "$out" ] && [ "$out" -nt "$st" ]; then echo "skip $d (done)"; continue; fi
@@ -24,5 +24,5 @@ while read -r d mode; do
   [ $ok = 1 ] || continue
   if [ "$mode" = short ]; then mkdir -p "stories2d/atlas-$d"; cp "stories_atlas/$d"/{story.py,meta.json,i18n.json} "stories2d/atlas-$d/"; fi
   echo "== $d $(timeout 1200 python3 engine2d/qa.py atlas-$d 2>&1 | grep -E 'TOTAL' | tr -s ' ')"
-done < engine_atlas/queue.txt
+done 3< engine_atlas/queue.txt
 echo QUEUE_DONE

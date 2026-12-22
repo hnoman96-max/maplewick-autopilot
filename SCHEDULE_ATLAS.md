@@ -18,8 +18,8 @@ long-form ~2,100). Long-forms only after QA PASS. Command:
 | 2026-12-21 | 13:00 | 007-diomede-islands | uploaded (video 3mvi-FdV-p8), scheduled, verified |
 | 2026-12-21 | 16:00 | L002-strangest-borders | uploaded (video UDtsPiXOwFU); en captions added 2026-12-21 |
 | 2026-12-21 | 22:00 | 008-bir-tawil | uploaded (video vJ698sMUQbg), scheduled, verified |
-| 2026-12-22 | 13:00 | 009-france-time-zones | ready |
-| 2026-12-22 | 22:00 | 010-alaska-east-west | ready |
+| 2026-12-22 | 13:00 | 009-france-time-zones | uploaded (video E1cGH8chcmc), scheduled, verified |
+| 2026-12-22 | 22:00 | 010-alaska-east-west | uploaded (video hUw3PhTeAc4), scheduled, verified |
 | 2026-12-23 | 13:00 | 011-panama-canal | ready |
 | 2026-12-23 | 16:00 | L003-time-zones | ready |
 | 2026-12-23 | 22:00 | 012-reno-los-angeles | ready |
@@ -47,7 +47,7 @@ long-form ~2,100). Long-forms only after QA PASS. Command:
 | 2027-01-02 | 13:00 | 031-double-landlocked | ready |
 | 2027-01-02 | 22:00 | 032-istanbul-two-continents | ready |
 | 2027-01-03 | 13:00 | 033-sahara-usa | ready |
-| 2027-01-03 | 22:00 | 034-antarctica-desert | in production: upload only once QA PASS + cover exist (render queue: engine_atlas/queue.sh) |
+| 2027-01-03 | 22:00 | 034-antarctica-desert | ready |
 | 2027-01-04 | 13:00 | 035-brazil-borders | in production: upload only once QA PASS + cover exist (render queue: engine_atlas/queue.sh) |
 | 2027-01-04 | 22:00 | 036-canada-coastline | in production: upload only once QA PASS + cover exist (render queue: engine_atlas/queue.sh) |
 | 2027-01-05 | 13:00 | 037-dead-sea | in production: upload only once QA PASS + cover exist (render queue: engine_atlas/queue.sh) |
@@ -62,7 +62,7 @@ long-form ~2,100). Long-forms only after QA PASS. Command:
 | 2027-01-09 | 22:00 | 046-canada-lakes | in production: upload only once QA PASS + cover exist (render queue: engine_atlas/queue.sh) |
 | 2027-01-10 | 13:00 | 047-equator-countries | in production: upload only once QA PASS + cover exist (render queue: engine_atlas/queue.sh) |
 | 2027-01-10 | 22:00 | 048-null-island | in production: upload only once QA PASS + cover exist (render queue: engine_atlas/queue.sh) |
-| 2027-01-11 | 13:00 | 049-svalbard-visa | in production: upload only once QA PASS + cover exist (render queue: engine_atlas/queue.sh) |
+| 2027-01-11 | 13:00 | 049-svalbard-visa | ready |
 | 2027-01-11 | 22:00 | 050-lake-chad | in production: upload only once QA PASS + cover exist (render queue: engine_atlas/queue.sh) |
 | 2027-01-12 | 13:00 | 051-france-brazil | TODO voice with ElevenLabs after the 2027-01-04 09:14 UTC reset (NO_KOKORO_FALLBACK=1; current timeline is a temporary free-voice preview pass), then render, QA, judge, cover; previews already reviewed |
 | 2027-01-12 | 16:00 | L007-why-russia-is-so-big | in production: voiced (free Kokoro voice), rendering via engine_atlas/queue.sh; then QA judge + thumb_wide; upload only on PASS |

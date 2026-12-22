@@ -1,0 +1,77 @@
+{
+ "slug": "atlas-049-svalbard-visa",
+ "title": "The Arctic Islands Anyone Can Move To 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Under the 1920 Svalbard Treaty, citizens of the signatory countries have equal rights to live and work on Svalbard, and Norway requires no visa or residence permit for the islands themselves. The catch: you must support yourself, and you share the land with polar bears.\n\nSources: Governor of Svalbard (Sysselmesteren); Wikipedia ('Svalbard Treaty', 'Svalbard'). Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "svalbard",
+  "svalbard treaty",
+  "norway",
+  "arctic",
+  "longyearbyen",
+  "polar bears",
+  "geography",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "The Arctic Islands Anyone Can Move To",
+ "hook": "There's a place in the Arctic where people from dozens of countries can move without a visa or a work permit.",
+ "twist": "",
+ "ending": "Would you move to Svalbard?",
+ "cover": {
+  "line": 1,
+  "off": 2.2,
+  "text": [
+   "NO VISA",
+   "NEEDED HERE"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Las islas árticas donde casi cualquiera puede vivir 🗺️",
+   "description": "El Tratado de Svalbard de 1920 da a sus firmantes igual derecho a vivir y trabajar allí.\n\n#shorts"
+  },
+  "pt": {
+   "title": "As ilhas do Ártico onde quase qualquer um pode morar 🗺️",
+   "description": "O Tratado de Svalbard, de 1920, dá aos signatários o mesmo direito de morar e trabalhar lá.\n\n#shorts"
+  },
+  "hi": {
+   "title": "आर्कटिक के द्वीप जहाँ कोई भी जाकर रह सकता है 🗺️",
+   "description": "1920 की स्वालबार्ड संधि हस्ताक्षरकर्ता देशों के लोगों को वहाँ रहने और काम करने का बराबर अधिकार देती है।\n\n#shorts"
+  },
+  "id": {
+   "title": "Pulau Arktik yang Bisa Ditinggali Siapa Saja 🗺️",
+   "description": "Perjanjian Svalbard 1920 memberi warga negara penandatangan hak yang sama untuk tinggal dan bekerja di sana.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Les îles arctiques où l'on peut s'installer sans visa 🗺️",
+   "description": "Le traité du Svalbard (1920) donne aux ressortissants des pays signataires le droit d'y vivre et d'y travailler.\n\n#shorts"
+  },
+  "de": {
+   "title": "Die arktischen Inseln, auf die fast jeder ziehen darf 🗺️",
+   "description": "Der Spitzbergenvertrag von 1920 gibt Bürgern der Vertragsstaaten gleiche Rechte, dort zu leben und zu arbeiten.\n\n#shorts"
+  },
+  "ar": {
+   "title": "جزر القطب الشمالي التي يمكن لأي شخص العيش فيها 🗺️",
+   "description": "تمنح معاهدة سفالبارد لعام 1920 مواطني الدول الموقعة حق العيش والعمل هناك.\n\n#shorts"
+  },
+  "ja": {
+   "title": "ビザなしで住める北極の島々 🗺️",
+   "description": "1920年のスバールバル条約により、締約国の国民は誰でもそこで暮らし働く権利を持つ。\n\n#shorts"
+  }
+ }
+}
