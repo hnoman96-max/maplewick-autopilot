@@ -1,0 +1,76 @@
+{
+ "slug": "atlas-047-equator-countries",
+ "title": "The 13 Countries on the Equator 🗺️ #shorts",
+ "category_id": "27",
+ "description": "The equator passes through 13 countries: Ecuador, Colombia, Brazil, Sao Tome and Principe, Gabon, the Republic of the Congo, DR Congo, Uganda, Kenya, Somalia, the Maldives, Indonesia and Kiribati. Ecuador is named after it.\n\nSources: Wikipedia ('Equator', 'List of countries on the equator'). Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "equator",
+  "countries on the equator",
+  "ecuador",
+  "latitude",
+  "geography quiz",
+  "geography",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "The 13 Countries on the Equator",
+ "hook": "Thirteen countries sit on the equator. One of them is even named after it.",
+ "twist": "",
+ "ending": "How many equator countries could you name?",
+ "cover": {
+  "line": 0,
+  "off": 3.0,
+  "text": [
+   "13 COUNTRIES",
+   "ON ONE LINE"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Los 13 países del ecuador 🗺️",
+   "description": "El ecuador cruza 13 países, y uno de ellos lleva su nombre.\n\n#shorts"
+  },
+  "pt": {
+   "title": "Os 13 países da linha do Equador 🗺️",
+   "description": "A linha do Equador cruza 13 países, e um deles tem o seu nome.\n\n#shorts"
+  },
+  "hi": {
+   "title": "भूमध्य रेखा पर बसे 13 देश 🗺️",
+   "description": "भूमध्य रेखा 13 देशों से होकर गुज़रती है, और एक देश का नाम ही इसी पर है।\n\n#shorts"
+  },
+  "id": {
+   "title": "13 Negara di Garis Khatulistiwa 🗺️",
+   "description": "Garis khatulistiwa melintasi 13 negara, termasuk Indonesia.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Les 13 pays sur l'équateur 🗺️",
+   "description": "L'équateur traverse 13 pays, dont l'un porte son nom.\n\n#shorts"
+  },
+  "de": {
+   "title": "Die 13 Länder am Äquator 🗺️",
+   "description": "Der Äquator verläuft durch 13 Länder, eines davon ist nach ihm benannt.\n\n#shorts"
+  },
+  "ar": {
+   "title": "الدول الـ13 على خط الاستواء 🗺️",
+   "description": "يمر خط الاستواء عبر 13 دولة، وإحداها تحمل اسمه.\n\n#shorts"
+  },
+  "ja": {
+   "title": "赤道が通る13の国 🗺️",
+   "description": "赤道は13か国を通り、その一つは赤道にちなんで名付けられた。\n\n#shorts"
+  }
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "es": {
+  "title": "Los 13 países del ecuador",
+  "description": "El ecuador cruza 13 países, y uno de ellos lleva su nombre.",
+  "lines": [
+   "Trece países están sobre el ecuador. Uno de ellos incluso lleva su nombre.",
+   "En Sudamérica cruza Ecuador, Colombia y Brasil. Ecuador significa literalmente eso: la línea del ecuador.",
+   "En África: Santo Tomé y Príncipe, Gabón, los dos Congos, Uganda, Kenia y Somalia.",
+   "Y en los océanos: Maldivas, Indonesia y Kiribati.",
+   "La mayor parte del ecuador es océano abierto. La tierra ocupa solo una quinta parte de sus cuarenta mil kilómetros.",
+   "¿Cuántos países del ecuador sabrías nombrar?"
+  ]
+ },
+ "pt": {
+  "title": "Os 13 países da linha do Equador",
+  "description": "A linha do Equador cruza 13 países, e um deles tem o seu nome.",
+  "lines": [
+   "Treze países ficam sobre a linha do Equador. Um deles até tem o nome dela.",
+   "Na América do Sul, ela cruza o Equador, a Colômbia e o Brasil. Equador, em espanhol, é o nome da própria linha.",
+   "Na África: São Tomé e Príncipe, Gabão, os dois Congos, Uganda, Quênia e Somália.",
+   "E pelos oceanos: Maldivas, Indonésia e Kiribati.",
+   "A maior parte da linha é oceano aberto. A terra cobre só cerca de um quinto dos seus quarenta mil quilômetros.",
+   "Quantos países da linha do Equador você sabe dizer?"
+  ]
+ },
+ "hi": {
+  "title": "भूमध्य रेखा पर बसे 13 देश",
+  "description": "भूमध्य रेखा 13 देशों से होकर गुज़रती है, और एक देश का नाम ही इसी पर है।",
+  "lines": [
+   "तेरह देश भूमध्य रेखा पर बसे हैं। उनमें से एक का नाम तो इसी रेखा पर रखा गया है।",
+   "दक्षिण अमेरिका में यह इक्वाडोर, कोलंबिया और ब्राज़ील से गुज़रती है। स्पेनिश में इक्वाडोर का मतलब ही भूमध्य रेखा है।",
+   "अफ़्रीका में: साओ टोमे और प्रिंसिपे, गैबॉन, दोनों कांगो, युगांडा, केन्या और सोमालिया।",
+   "और महासागरों के पार: मालदीव, इंडोनेशिया और किरिबाती।",
+   "भूमध्य रेखा का ज़्यादातर हिस्सा खुला समुद्र है। इसके चालीस हज़ार किलोमीटर में से सिर्फ़ लगभग पाँचवाँ हिस्सा ज़मीन पर है।",
+   "आप भूमध्य रेखा वाले कितने देशों के नाम बता सकते हैं?"
+  ]
+ },
+ "id": {
+  "title": "13 Negara di Garis Khatulistiwa",
+  "description": "Garis khatulistiwa melintasi 13 negara, termasuk Indonesia.",
+  "lines": [
+   "Tiga belas negara dilintasi garis khatulistiwa. Salah satunya bahkan dinamai dari garis itu.",
+   "Di Amerika Selatan, ia melintasi Ekuador, Kolombia, dan Brasil. Ekuador dalam bahasa Spanyol berarti khatulistiwa.",
+   "Di Afrika: Sao Tome dan Principe, Gabon, kedua Kongo, Uganda, Kenya, dan Somalia.",
+   "Dan melintasi samudra: Maladewa, Indonesia, dan Kiribati.",
+   "Sebagian besar garis khatulistiwa adalah laut lepas. Daratan hanya sekitar seperlima dari empat puluh ribu kilometernya.",
+   "Berapa negara khatulistiwa yang bisa kamu sebutkan?"
+  ]
+ },
+ "fr": {
+  "title": "Les 13 pays sur l'équateur",
+  "description": "L'équateur traverse 13 pays, dont l'un porte son nom."
+ },
+ "de": {
+  "title": "Die 13 Länder am Äquator",
+  "description": "Der Äquator verläuft durch 13 Länder, eines davon ist nach ihm benannt."
+ },
+ "ar": {
+  "title": "الدول الـ13 على خط الاستواء",
+  "description": "يمر خط الاستواء عبر 13 دولة، وإحداها تحمل اسمه."
+ },
+ "ja": {
+  "title": "赤道が通る13の国",
+  "description": "赤道は13か国を通り、その一つは赤道にちなんで名付けられた。"
+ }
+}

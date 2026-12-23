@@ -1,0 +1,78 @@
+{
+ "slug": "atlas-050-lake-chad",
+ "title": "This Lake Lost 90% of Its Size 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Lake Chad covered about 25,000 square kilometers in the 1960s and has shrunk by about 90% since, after long droughts and heavy use of its river water. Four countries share its shores, and tens of millions of people in the region depend on it.\n\nSources: FAO; UN Environment Programme ('Lake Chad: almost gone'); Wikipedia ('Lake Chad'). Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "lake chad",
+  "shrinking lake",
+  "chad",
+  "nigeria",
+  "cameroon",
+  "niger",
+  "climate",
+  "geography",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "This Lake Lost 90% of Its Size",
+ "hook": "One of Africa's biggest lakes has lost about ninety percent of its size in sixty years.",
+ "twist": "",
+ "ending": "Can a shrinking lake be saved?",
+ "cover": {
+  "line": 2,
+  "off": 1.6,
+  "text": [
+   "THIS LAKE",
+   "LOST 90%"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Este lago perdió el 90 % de su tamaño 🗺️",
+   "description": "El lago Chad se ha reducido cerca de un 90 % desde los años sesenta.\n\n#shorts"
+  },
+  "pt": {
+   "title": "Este lago perdeu 90% do seu tamanho 🗺️",
+   "description": "O Lago Chade encolheu cerca de 90% desde os anos 1960.\n\n#shorts"
+  },
+  "hi": {
+   "title": "इस झील का 90% हिस्सा ग़ायब हो गया 🗺️",
+   "description": "1960 के दशक से चाड झील लगभग 90% सिकुड़ चुकी है।\n\n#shorts"
+  },
+  "id": {
+   "title": "Danau Ini Kehilangan 90% Luasnya 🗺️",
+   "description": "Danau Chad menyusut sekitar 90% sejak 1960-an.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Ce lac a perdu 90 % de sa taille 🗺️",
+   "description": "Le lac Tchad a perdu environ 90 % de sa superficie depuis les années 1960.\n\n#shorts"
+  },
+  "de": {
+   "title": "Dieser See hat 90 % seiner Fläche verloren 🗺️",
+   "description": "Der Tschadsee ist seit den 1960er-Jahren um etwa 90 % geschrumpft.\n\n#shorts"
+  },
+  "ar": {
+   "title": "هذه البحيرة فقدت 90% من مساحتها 🗺️",
+   "description": "تقلصت بحيرة تشاد بنحو 90% منذ ستينيات القرن الماضي.\n\n#shorts"
+  },
+  "ja": {
+   "title": "面積の9割を失った湖 🗺️",
+   "description": "チャド湖は1960年代から面積の約90%を失った。\n\n#shorts"
+  }
+ }
+}

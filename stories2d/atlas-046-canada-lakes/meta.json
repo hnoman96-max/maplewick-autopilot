@@ -1,0 +1,76 @@
+{
+ "slug": "atlas-046-canada-lakes",
+ "title": "Canada Has Most of the World's Lakes 🗺️ #shorts",
+ "category_id": "27",
+ "description": "A global survey of lakes larger than 10 hectares counted about 1.42 million, and roughly 62% of them are in Canada. Ice-age glaciers scraped hollows into the rock, and meltwater filled them.\n\nSources: Messager et al., 'Estimating the volume and age of water stored in global lakes', Nature Communications (2016) - HydroLAKES; Natural Resources Canada. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "canada",
+  "lakes",
+  "canada lakes",
+  "ice age",
+  "canadian shield",
+  "geography",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "Canada Has Most of the World's Lakes",
+ "hook": "More than half of all the lakes on Earth are in one country. Canada.",
+ "twist": "",
+ "ending": "How many lakes have you swum in?",
+ "cover": {
+  "line": 2,
+  "off": 1.6,
+  "text": [
+   "62% OF ALL LAKES",
+   "ARE HERE"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Canadá tiene la mayoría de los lagos del mundo 🗺️",
+   "description": "Cerca del 62 % de los lagos de más de 10 hectáreas están en Canadá.\n\n#shorts"
+  },
+  "pt": {
+   "title": "O Canadá tem a maioria dos lagos do mundo 🗺️",
+   "description": "Cerca de 62% dos lagos com mais de 10 hectares ficam no Canadá.\n\n#shorts"
+  },
+  "hi": {
+   "title": "दुनिया की ज़्यादातर झीलें कनाडा में हैं 🗺️",
+   "description": "10 हेक्टेयर से बड़ी झीलों में से लगभग 62% कनाडा में हैं।\n\n#shorts"
+  },
+  "id": {
+   "title": "Kanada Punya Sebagian Besar Danau di Dunia 🗺️",
+   "description": "Sekitar 62% danau berukuran lebih dari 10 hektare ada di Kanada.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Le Canada possède la plupart des lacs du monde 🗺️",
+   "description": "Environ 62 % des lacs de plus de 10 hectares se trouvent au Canada.\n\n#shorts"
+  },
+  "de": {
+   "title": "Kanada hat die meisten Seen der Welt 🗺️",
+   "description": "Rund 62 % aller Seen über 10 Hektar liegen in Kanada.\n\n#shorts"
+  },
+  "ar": {
+   "title": "كندا تضم معظم بحيرات العالم 🗺️",
+   "description": "نحو 62% من البحيرات التي تزيد على 10 هكتارات تقع في كندا.\n\n#shorts"
+  },
+  "ja": {
+   "title": "世界の湖の大半はカナダにある 🗺️",
+   "description": "10ヘクタール以上の湖の約62%がカナダにある。\n\n#shorts"
+  }
+ }
+}

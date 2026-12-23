@@ -59,11 +59,11 @@ long-form ~2,100). Long-forms only after QA PASS. Command:
 | 2027-01-08 | 13:00 | 043-oymyakon-coldest | ready |
 | 2027-01-08 | 22:00 | 044-bolivia-navy | ready |
 | 2027-01-09 | 13:00 | 045-japan-islands | ready |
-| 2027-01-09 | 22:00 | 046-canada-lakes | in production: upload only once QA PASS + cover exist (render queue: engine_atlas/queue.sh) |
-| 2027-01-10 | 13:00 | 047-equator-countries | in production: upload only once QA PASS + cover exist (render queue: engine_atlas/queue.sh) |
-| 2027-01-10 | 22:00 | 048-null-island | in production: upload only once QA PASS + cover exist (render queue: engine_atlas/queue.sh) |
+| 2027-01-09 | 22:00 | 046-canada-lakes | ready |
+| 2027-01-10 | 13:00 | 047-equator-countries | ready |
+| 2027-01-10 | 22:00 | 048-null-island | ready |
 | 2027-01-11 | 13:00 | 049-svalbard-visa | ready |
-| 2027-01-11 | 22:00 | 050-lake-chad | in production: upload only once QA PASS + cover exist (render queue: engine_atlas/queue.sh) |
+| 2027-01-11 | 22:00 | 050-lake-chad | ready |
 | 2027-01-12 | 13:00 | 051-france-brazil | TODO voice with ElevenLabs after the 2027-01-04 09:14 UTC reset (NO_KOKORO_FALLBACK=1; current timeline is a temporary free-voice preview pass), then render, QA, judge, cover; previews already reviewed |
 | 2027-01-12 | 16:00 | L007-why-russia-is-so-big | in production: voiced (free Kokoro voice), rendering via engine_atlas/queue.sh; then QA judge + thumb_wide; upload only on PASS |
 | 2027-01-12 | 22:00 | 052-sudan-pyramids | TODO voice with ElevenLabs after the 2027-01-04 09:14 UTC reset (NO_KOKORO_FALLBACK=1; current timeline is a temporary free-voice preview pass), then render, QA, judge, cover; previews already reviewed |

@@ -1,0 +1,77 @@
+{
+ "slug": "atlas-048-null-island",
+ "title": "Null Island: The Island That Doesn't Exist 🗺️ #shorts",
+ "category_id": "27",
+ "description": "0 degrees latitude, 0 degrees longitude is open ocean in the Gulf of Guinea, about 600 km off Ghana. Software that can't find a location often fills in 0,0, so lost data piles up there, and mapmakers call it Null Island. The only thing really there is a weather buoy.\n\nSources: Wikipedia ('Null Island'); NOAA PIRATA buoy array. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "null island",
+  "0 0 coordinates",
+  "equator",
+  "prime meridian",
+  "gis",
+  "maps",
+  "geography",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "Null Island: The Island That Doesn't Exist",
+ "hook": "Millions of things on digital maps are in the same impossible place. Null Island.",
+ "twist": "",
+ "ending": "Have you ever been sent to Null Island by a map?",
+ "cover": {
+  "line": 1,
+  "off": 4.4,
+  "text": [
+   "THIS ISLAND",
+   "DOESN'T EXIST"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Isla Nula: la isla que no existe 🗺️",
+   "description": "En 0° de latitud y 0° de longitud solo hay océano, pero los mapas digitales lo llaman Isla Nula.\n\n#shorts"
+  },
+  "pt": {
+   "title": "Ilha Nula: a ilha que não existe 🗺️",
+   "description": "Em 0° de latitude e 0° de longitude só há oceano, mas os mapas digitais chamam de Ilha Nula.\n\n#shorts"
+  },
+  "hi": {
+   "title": "नल आइलैंड: वह द्वीप जो है ही नहीं 🗺️",
+   "description": "0° अक्षांश और 0° देशांतर पर सिर्फ़ समुद्र है, पर डिजिटल नक्शे इसे नल आइलैंड कहते हैं।\n\n#shorts"
+  },
+  "id": {
+   "title": "Null Island: Pulau yang Tidak Ada 🗺️",
+   "description": "Di 0° lintang dan 0° bujur hanya ada laut, tapi peta digital menyebutnya Null Island.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Null Island : l'île qui n'existe pas 🗺️",
+   "description": "Le point 0°, 0° est en pleine mer dans le golfe de Guinée.\n\n#shorts"
+  },
+  "de": {
+   "title": "Null Island: die Insel, die es nicht gibt 🗺️",
+   "description": "Der Punkt 0°, 0° liegt im offenen Golf von Guinea.\n\n#shorts"
+  },
+  "ar": {
+   "title": "جزيرة نَل: الجزيرة غير الموجودة 🗺️",
+   "description": "النقطة 0°، 0° تقع في عرض المحيط في خليج غينيا.\n\n#shorts"
+  },
+  "ja": {
+   "title": "存在しない島「ヌル島」 🗺️",
+   "description": "北緯0度・東経0度はギニア湾の外洋。地図データの迷子が集まる場所。\n\n#shorts"
+  }
+ }
+}
