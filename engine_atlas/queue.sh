@@ -16,6 +16,9 @@ while read -r d mode <&3; do
     long-el) env="NO_KOKORO_FALLBACK=1 ATLAS_LANDSCAPE=1";;
     long-free) env="FORCE_KOKORO=1 ATLAS_LANDSCAPE=1";;
   esac
+  w="work2d/atlas-$d"
+  # segment cache (seg*.done) does not notice story/voice changes: drop it when the story is newer than the cached segments
+  if [ -f "$w/segs.txt" ] && [ "$st" -nt "$w/segs.txt" ]; then echo "story changed: clearing cached segments"; rm -f "$w"/seg*; fi
   ok=1
   for stage in voice render audio final; do
     env $env python3 engine2d/produce.py "$st" --stage $stage 2>&1 | grep -E "voice:|\"pass\"|Traceback|failed|Error" || true
