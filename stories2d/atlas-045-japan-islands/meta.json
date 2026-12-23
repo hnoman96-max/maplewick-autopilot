@@ -1,0 +1,76 @@
+{
+ "slug": "atlas-045-japan-islands",
+ "title": "Japan Found 7,000 New Islands 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Japan's official island count was 6,852 for decades. In 2023 a recount using detailed digital maps found 14,125. Nothing changed on the ground: better maps picked up thousands of small islands. Only about 400 are inhabited.\n\nSources: Geospatial Information Authority of Japan (2023); Japan Coast Guard (1987 count); news reports (Kyodo, The Japan Times). Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "japan",
+  "japan islands",
+  "14125 islands",
+  "maps",
+  "islands",
+  "geography",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "Japan Found 7,000 New Islands",
+ "hook": "Japan suddenly gained more than seven thousand islands. Without anything changing at all.",
+ "twist": "",
+ "ending": "Can you name Japan's four main islands?",
+ "cover": {
+  "line": 2,
+  "off": 4.2,
+  "text": [
+   "7,000 NEW",
+   "ISLANDS?"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Japón encontró 7.000 islas nuevas 🗺️",
+   "description": "En 2023, un nuevo recuento de Japón encontró 14.125 islas, frente a 6.852.\n\n#shorts"
+  },
+  "pt": {
+   "title": "O Japão encontrou 7 mil ilhas novas 🗺️",
+   "description": "Em 2023, uma nova contagem do Japão encontrou 14.125 ilhas, contra 6.852.\n\n#shorts"
+  },
+  "hi": {
+   "title": "जापान को 7,000 नए द्वीप मिले 🗺️",
+   "description": "2023 में जापान की नई गिनती में 6,852 की जगह 14,125 द्वीप निकले।\n\n#shorts"
+  },
+  "id": {
+   "title": "Jepang Menemukan 7.000 Pulau Baru 🗺️",
+   "description": "Pada 2023, penghitungan ulang Jepang menemukan 14.125 pulau, bukan 6.852.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Le Japon a trouvé 7 000 nouvelles îles 🗺️",
+   "description": "En 2023, un nouveau recensement a compté 14 125 îles au Japon, contre 6 852.\n\n#shorts"
+  },
+  "de": {
+   "title": "Japan hat 7.000 neue Inseln gefunden 🗺️",
+   "description": "2023 ergab eine Neuzählung 14.125 Inseln statt 6.852.\n\n#shorts"
+  },
+  "ar": {
+   "title": "اليابان اكتشفت 7000 جزيرة جديدة 🗺️",
+   "description": "في 2023 أحصت اليابان 14125 جزيرة بدلًا من 6852.\n\n#shorts"
+  },
+  "ja": {
+   "title": "日本の島は1万4125島だった 🗺️",
+   "description": "2023年、国土地理院がデジタル地図で数え直し、島の数は6852から14125になった。\n\n#shorts"
+  }
+ }
+}

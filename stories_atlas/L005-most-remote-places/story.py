@@ -117,7 +117,7 @@ L("Norway claimed it in 1927. Today, it's a nature reserve, home mostly to seals
 L("The nearest land is the coast of Antarctica, more than fifteen hundred kilometers to the south. It's often called the most remote island on Earth.",
   {"cam": (3, -62, 2.2), "dots": [(*BOUVET, W, 0.0)], "lines": [seg(BOUVET, QML, W, 0.6, 2.0)], "hl": {"ATA": (W, 255)}, "text": [("big", "1,500+ km", 1.6, B), ("sub", "to the nearest land", 1.9, None)]})
 L("Landing there is so hard that scientists usually arrive by helicopter, from a ship waiting offshore. When it was first spotted, in 1739, its position was recorded so badly that nobody managed to find it again for almost seventy years.",
-  {"cam": (3, -54.5, 4.0), "circle": (*BOUVET, 220, W), "dots": [(*BOUVET, W, 0.0)], "text": [("pill", "SHEER ICE CLIFFS", 1.2, B), ("big", "1739", 6.0, None)]})
+  {"cam": [(1.5, -53.5, 3.0), (3.4, -54.4, 6.0)], "move": 9.0, "circle": (*BOUVET, 220, W), "dots": [(*BOUVET, W, 0.0)], "text": [("pill", "SHEER ICE CLIFFS", 1.2, B), ("big", "1739", 6.0, None)]})
 
 L("Bouvet has a bigger, gloomier cousin in the southern Indian Ocean: the Kerguelen Islands. When Captain James Cook visited in 1776, he called them the Islands of Desolation.",
   {"cam": (69, -49, 3.0), "hl": {"ATF": (B, 255)}, "dots": [(*KERG, B, 0.4)], "labels": [(69.35, -46.8, "Kerguelen", 0.8)], "text": [("big", "1776", 3.4, None), ("sub", "'Islands of Desolation'", 3.8, B)]})
@@ -155,7 +155,7 @@ L("Its nearest inhabited neighbor is Pitcairn Island, around two thousand kilome
   {"cam": (-120, -26, 2.0), "hl": {"PCN": (B, 255)}, "dots": [(*RAPA, Y, 0.0), (*PITC, B, 0.6)], "lines": [seg(RAPA, PITC, B, 0.8, 2.0)],
    "labels": [(-130.1, -22.4, "Pitcairn", 1.2)]})
 L("Pitcairn was settled in 1790 by mutineers from the British ship Bounty, together with people from Tahiti. Today, fewer than fifty people live there, which makes it one of the least populated territories in the world.",
-  {"cam": (-130.1, -25.1, 6.0), "hl": {"PCN": (B, 255)}, "circle": (*PITC, 150, B), "dots": [(*PITC, B, 0.0)], "text": [("big", "1790", 0.6, None), ("sub", "the Bounty mutineers", 1.0, O), ("big", "< 50", 7.4, B), ("sub", "residents", 7.7, None)]})
+  {"cam": [(-127.0, -24.0, 3.2), (-130.1, -25.1, 7.0)], "move": 12.0, "hl": {"PCN": (B, 255)}, "circle": (*PITC, 150, B), "dots": [(*PITC, B, 0.0)], "text": [("big", "1790", 0.6, None), ("sub", "the Bounty mutineers", 1.0, O), ("big", "< 50", 7.4, B), ("sub", "residents", 7.7, None)]})
 
 # ---------------------------------------------------------------- 5. far from the sea
 L("Remote doesn't only mean surrounded by water. Some places are as far from the ocean as you can get.",

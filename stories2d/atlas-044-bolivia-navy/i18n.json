@@ -1,0 +1,66 @@
+{
+ "es": {
+  "title": "Un país sin costa que tiene armada",
+  "description": "Bolivia perdió su costa en 1884, pero mantiene su armada en el lago Titicaca.",
+  "lines": [
+   "Bolivia no tiene costa. Pero aun así tiene una armada.",
+   "Antes sí tenía costa. En una guerra que terminó en 1884, perdió su franja del Pacífico ante Chile.",
+   "Pero mantuvo su armada. Sus barcos navegan por ríos, y por el lago Titicaca, en lo alto de los Andes.",
+   "El Titicaca está a unos tres mil ochocientos metros sobre el nivel del mar. Se le suele llamar el lago navegable más alto del mundo.",
+   "Cada veintitrés de marzo, Bolivia celebra el Día del Mar, y dice que todavía quiere recuperar su costa.",
+   "¿Debería tener armada un país sin mar?"
+  ]
+ },
+ "pt": {
+  "title": "Um país sem litoral que tem marinha",
+  "description": "A Bolívia perdeu seu litoral em 1884, mas mantém sua marinha no Lago Titicaca.",
+  "lines": [
+   "A Bolívia não tem litoral. Mas mesmo assim tem uma marinha.",
+   "Ela já teve litoral. Numa guerra que terminou em 1884, perdeu sua faixa do Pacífico para o Chile.",
+   "Mas manteve a marinha. Seus barcos navegam em rios, e no Lago Titicaca, no alto dos Andes.",
+   "O Titicaca fica a cerca de três mil e oitocentos metros acima do nível do mar. Costuma ser chamado de lago navegável mais alto do mundo.",
+   "Todo dia vinte e três de março, a Bolívia celebra o Dia do Mar, e diz que ainda quer seu litoral de volta.",
+   "Um país sem mar deveria ter marinha?"
+  ]
+ },
+ "hi": {
+  "title": "बिना समुद्र तट वाला देश, जिसके पास नौसेना है",
+  "description": "बोलीविया ने 1884 में अपना समुद्र तट खो दिया, पर उसकी नौसेना टिटिकाका झील पर है।",
+  "lines": [
+   "बोलीविया के पास कोई समुद्र तट नहीं है। फिर भी उसके पास नौसेना है।",
+   "पहले उसके पास समुद्र तट था। अठारह सौ चौरासी में ख़त्म हुए एक युद्ध में उसने प्रशांत का अपना तट चिली के हाथों खो दिया।",
+   "लेकिन उसने अपनी नौसेना रखी। उसके जहाज़ नदियों पर, और एंडीज़ में ऊँचाई पर बसी टिटिकाका झील पर चलते हैं।",
+   "टिटिकाका समुद्र तल से लगभग तीन हज़ार आठ सौ मीटर ऊपर है। इसे अक्सर दुनिया की सबसे ऊँची नौगम्य झील कहा जाता है।",
+   "हर साल तेईस मार्च को बोलीविया समुद्र दिवस मनाता है, और कहता है कि उसे अपना तट वापस चाहिए।",
+   "क्या बिना समुद्र वाले देश के पास नौसेना होनी चाहिए?"
+  ]
+ },
+ "id": {
+  "title": "Negara Tanpa Pantai yang Punya Angkatan Laut",
+  "description": "Bolivia kehilangan pantainya pada 1884, tapi angkatan lautnya tetap ada di Danau Titicaca.",
+  "lines": [
+   "Bolivia tidak punya pantai. Tapi tetap punya angkatan laut.",
+   "Dulu ia punya pantai. Dalam perang yang berakhir pada 1884, ia kehilangan pesisir Pasifiknya kepada Chili.",
+   "Tapi angkatan lautnya tetap ada. Kapalnya berlayar di sungai, dan di Danau Titicaca, tinggi di Pegunungan Andes.",
+   "Titicaca berada sekitar tiga ribu delapan ratus meter di atas permukaan laut. Sering disebut danau yang bisa dilayari tertinggi di dunia.",
+   "Setiap tanggal dua puluh tiga Maret, Bolivia memperingati Hari Laut, dan menyatakan masih ingin pantainya kembali.",
+   "Perlukah negara tanpa laut punya angkatan laut?"
+  ]
+ },
+ "fr": {
+  "title": "Un pays sans côte qui a une marine",
+  "description": "La Bolivie a perdu sa côte en 1884 mais garde une marine sur le lac Titicaca."
+ },
+ "de": {
+  "title": "Ein Land ohne Küste, aber mit Marine",
+  "description": "Bolivien verlor 1884 seine Küste, hat aber noch eine Marine auf dem Titicacasee."
+ },
+ "ar": {
+  "title": "دولة بلا ساحل ولديها بحرية",
+  "description": "فقدت بوليفيا ساحلها عام 1884 لكنها تحتفظ ببحرية في بحيرة تيتيكاكا."
+ },
+ "ja": {
+  "title": "海がないのに海軍がある国",
+  "description": "ボリビアは1884年に海岸線を失ったが、チチカカ湖で海軍を維持している。"
+ }
+}

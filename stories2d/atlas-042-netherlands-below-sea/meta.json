@@ -1,0 +1,77 @@
+{
+ "slug": "atlas-042-netherlands-below-sea",
+ "title": "A Quarter of the Netherlands Is Below Sea Level 🗺️ #shorts",
+ "category_id": "27",
+ "description": "About 26% of the Netherlands lies below sea level; its lowest point, near Rotterdam, is 6.7 meters down. After the 1953 North Sea flood killed more than 1,800 people, the country built the Delta Works.\n\nSources: PBL Netherlands Environmental Assessment Agency (2010); Rijkswaterstaat; Wikipedia ('Delta Works', 'North Sea flood of 1953'). Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "netherlands",
+  "below sea level",
+  "dikes",
+  "delta works",
+  "holland",
+  "flood",
+  "geography",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "A Quarter of the Netherlands Is Below Sea Level",
+ "hook": "About a quarter of the Netherlands is below sea level.",
+ "twist": "",
+ "ending": "Would you live below sea level?",
+ "cover": {
+  "line": 0,
+  "off": 2.6,
+  "text": [
+   "BELOW",
+   "THE SEA"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Una cuarta parte de los Países Bajos está bajo el nivel del mar 🗺️",
+   "description": "Cerca del 26 % de los Países Bajos está bajo el nivel del mar.\n\n#shorts"
+  },
+  "pt": {
+   "title": "Um quarto da Holanda fica abaixo do nível do mar 🗺️",
+   "description": "Cerca de 26% dos Países Baixos ficam abaixo do nível do mar.\n\n#shorts"
+  },
+  "hi": {
+   "title": "नीदरलैंड्स का एक चौथाई हिस्सा समुद्र तल से नीचे है 🗺️",
+   "description": "नीदरलैंड्स का लगभग 26% हिस्सा समुद्र तल से नीचे है।\n\n#shorts"
+  },
+  "id": {
+   "title": "Seperempat Belanda Berada di Bawah Permukaan Laut 🗺️",
+   "description": "Sekitar 26% wilayah Belanda berada di bawah permukaan laut.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Un quart des Pays-Bas est sous le niveau de la mer 🗺️",
+   "description": "Environ 26 % des Pays-Bas se trouvent sous le niveau de la mer.\n\n#shorts"
+  },
+  "de": {
+   "title": "Ein Viertel der Niederlande liegt unter dem Meeresspiegel 🗺️",
+   "description": "Rund 26 % der Niederlande liegen unter dem Meeresspiegel.\n\n#shorts"
+  },
+  "ar": {
+   "title": "ربع هولندا تحت مستوى سطح البحر 🗺️",
+   "description": "نحو 26% من مساحة هولندا تقع تحت مستوى سطح البحر.\n\n#shorts"
+  },
+  "ja": {
+   "title": "オランダの4分の1は海面より低い 🗺️",
+   "description": "オランダの国土の約26%は海面より低い。\n\n#shorts"
+  }
+ }
+}

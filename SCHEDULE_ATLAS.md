@@ -42,7 +42,7 @@ long-form ~2,100). Long-forms only after QA PASS. Command:
 | 2026-12-31 | 13:00 | 027-china-russia-neighbors | ready |
 | 2026-12-31 | 22:00 | 028-juneau-no-roads | ready |
 | 2027-01-01 | 13:00 | 029-vatican-smallest | ready |
-| 2027-01-01 | 16:00 | L006-weird-country-shapes | in production: voiced (free Kokoro voice, FORCE_KOKORO=1); rendering via engine_atlas/queue.sh; then QA judge + thumb_wide; upload only on PASS |
+| 2027-01-01 | 16:00 | L006-weird-country-shapes | ready |
 | 2027-01-01 | 22:00 | 030-monaco-density | ready |
 | 2027-01-02 | 13:00 | 031-double-landlocked | ready |
 | 2027-01-02 | 22:00 | 032-istanbul-two-continents | ready |
@@ -54,11 +54,11 @@ long-form ~2,100). Long-forms only after QA PASS. Command:
 | 2027-01-05 | 22:00 | 038-everest-border | ready |
 | 2027-01-06 | 13:00 | 039-caspian-sea | ready |
 | 2027-01-06 | 22:00 | 040-mariana-trench | ready |
-| 2027-01-07 | 13:00 | 041-iceland-rift | in production: upload only once QA PASS + cover exist (render queue: engine_atlas/queue.sh) |
-| 2027-01-07 | 22:00 | 042-netherlands-below-sea | in production: upload only once QA PASS + cover exist (render queue: engine_atlas/queue.sh) |
-| 2027-01-08 | 13:00 | 043-oymyakon-coldest | in production: upload only once QA PASS + cover exist (render queue: engine_atlas/queue.sh) |
-| 2027-01-08 | 22:00 | 044-bolivia-navy | in production: upload only once QA PASS + cover exist (render queue: engine_atlas/queue.sh) |
-| 2027-01-09 | 13:00 | 045-japan-islands | in production: upload only once QA PASS + cover exist (render queue: engine_atlas/queue.sh) |
+| 2027-01-07 | 13:00 | 041-iceland-rift | ready |
+| 2027-01-07 | 22:00 | 042-netherlands-below-sea | ready |
+| 2027-01-08 | 13:00 | 043-oymyakon-coldest | ready |
+| 2027-01-08 | 22:00 | 044-bolivia-navy | ready |
+| 2027-01-09 | 13:00 | 045-japan-islands | ready |
 | 2027-01-09 | 22:00 | 046-canada-lakes | in production: upload only once QA PASS + cover exist (render queue: engine_atlas/queue.sh) |
 | 2027-01-10 | 13:00 | 047-equator-countries | in production: upload only once QA PASS + cover exist (render queue: engine_atlas/queue.sh) |
 | 2027-01-10 | 22:00 | 048-null-island | in production: upload only once QA PASS + cover exist (render queue: engine_atlas/queue.sh) |
