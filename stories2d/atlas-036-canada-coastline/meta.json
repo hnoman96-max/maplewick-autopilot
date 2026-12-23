@@ -1,0 +1,75 @@
+{
+ "slug": "atlas-036-canada-coastline",
+ "title": "Canada Has the Longest Coastline on Earth 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Canada's coastline is the longest in the world: about 202,000 km by the CIA's count, or 243,000 km including offshore islands by Statistics Canada, enough to circle the equator at least five times. Most of it is in the Arctic islands.\n\nSources: CIA World Factbook (coastline 202,080 km); Statistics Canada (243,042 km incl. offshore islands); Guinness World Records. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "canada",
+  "longest coastline",
+  "arctic archipelago",
+  "coastline paradox",
+  "geography facts",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "Canada Has the Longest Coastline on Earth",
+ "hook": "The country with the longest coastline in the world is Canada, and it's not even close.",
+ "twist": "",
+ "ending": "Did you guess Canada?",
+ "cover": {
+  "line": 3,
+  "off": 2.2,
+  "text": [
+   "LONGEST COASTLINE",
+   "ON EARTH"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Canadá tiene la costa más larga del mundo 🗺️",
+   "description": "La costa de Canadá mide entre unos 202.000 y 243.000 km según el método, la más larga del mundo.\n\n#shorts"
+  },
+  "pt": {
+   "title": "O Canadá tem o maior litoral do mundo 🗺️",
+   "description": "O litoral do Canadá tem entre cerca de 202.000 e 243.000 km, dependendo do método, o maior do mundo.\n\n#shorts"
+  },
+  "hi": {
+   "title": "कनाडा का समुद्र तट दुनिया में सबसे लंबा है 🗺️",
+   "description": "मापने के तरीक़े के हिसाब से कनाडा का समुद्र तट लगभग 2,02,000 से 2,43,000 किमी है, दुनिया में सबसे लंबा।\n\n#shorts"
+  },
+  "id": {
+   "title": "Kanada Punya Garis Pantai Terpanjang di Bumi 🗺️",
+   "description": "Garis pantai Kanada sekitar 202.000 hingga 243.000 km tergantung metodenya, terpanjang di dunia.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Le Canada a le plus long littoral du monde 🗺️",
+   "description": "Le littoral canadien mesure entre environ 202 000 et 243 000 km selon la méthode, le plus long du monde.\n\n#shorts"
+  },
+  "de": {
+   "title": "Kanada hat die längste Küste der Welt 🗺️",
+   "description": "Kanadas Küste misst je nach Methode rund 202.000 bis 243.000 km, die längste der Welt.\n\n#shorts"
+  },
+  "ar": {
+   "title": "كندا تملك أطول ساحل في العالم 🗺️",
+   "description": "يتراوح طول ساحل كندا بين نحو 202 ألف و243 ألف كم حسب طريقة القياس، وهو الأطول في العالم.\n\n#shorts"
+  },
+  "ja": {
+   "title": "世界一長い海岸線を持つ国はカナダ 🗺️",
+   "description": "カナダの海岸線は測り方により約20万2000〜24万3000km、世界最長だ。\n\n#shorts"
+  }
+ }
+}
