@@ -48,8 +48,8 @@ long-form ~2,100). Long-forms only after QA PASS. Command:
 | 2027-01-02 | 22:00 | 032-istanbul-two-continents | ready |
 | 2027-01-03 | 13:00 | 033-sahara-usa | ready |
 | 2027-01-03 | 22:00 | 034-antarctica-desert | ready |
-| 2027-01-04 | 13:00 | 035-brazil-borders | in production: upload only once QA PASS + cover exist (render queue: engine_atlas/queue.sh) |
-| 2027-01-04 | 22:00 | 036-canada-coastline | in production: upload only once QA PASS + cover exist (render queue: engine_atlas/queue.sh) |
+| 2027-01-04 | 13:00 | 035-brazil-borders | ready |
+| 2027-01-04 | 22:00 | 036-canada-coastline | ready |
 | 2027-01-05 | 13:00 | 037-dead-sea | in production: upload only once QA PASS + cover exist (render queue: engine_atlas/queue.sh) |
 | 2027-01-05 | 22:00 | 038-everest-border | in production: upload only once QA PASS + cover exist (render queue: engine_atlas/queue.sh) |
 | 2027-01-06 | 13:00 | 039-caspian-sea | in production: upload only once QA PASS + cover exist (render queue: engine_atlas/queue.sh) |
