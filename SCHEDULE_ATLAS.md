@@ -37,7 +37,7 @@ long-form ~2,100). Long-forms only after QA PASS. Command:
 | 2026-12-29 | 13:00 | 023-point-nemo | ready |
 | 2026-12-29 | 22:00 | 024-chimborazo-everest | ready |
 | 2026-12-30 | 13:00 | 025-australia-moon | ready |
-| 2026-12-30 | 16:00 | L005-most-remote-places | in production: re-rendering after static-shot fix (QA 83.8 FAIL: animation, shots 14 & 29); render queue engine_atlas/queue.sh |
+| 2026-12-30 | 16:00 | L005-most-remote-places | ready |
 | 2026-12-30 | 22:00 | 026-amazon-no-bridges | ready |
 | 2026-12-31 | 13:00 | 027-china-russia-neighbors | ready |
 | 2026-12-31 | 22:00 | 028-juneau-no-roads | ready |
