@@ -1,0 +1,76 @@
+{
+ "slug": "atlas-037-dead-sea",
+ "title": "The Lowest Place on Land 🗺️ #shorts",
+ "category_id": "27",
+ "description": "The shore of the Dead Sea is about 430 meters below sea level, the lowest land on Earth. Its water is about ten times saltier than the ocean, almost nothing lives in it, and it drops by about a meter a year.\n\nSources: Britannica ('Dead Sea'); Wikipedia ('Dead Sea'). Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "dead sea",
+  "lowest place on earth",
+  "below sea level",
+  "salt water",
+  "jordan",
+  "geography",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "The Lowest Place on Land",
+ "hook": "The lowest place you can stand on land is the shore of the Dead Sea.",
+ "twist": "",
+ "ending": "Would you float in the lowest sea on Earth?",
+ "cover": {
+  "line": 1,
+  "off": 2.0,
+  "text": [
+   "430 M",
+   "BELOW THE SEA"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "El lugar más bajo de la Tierra firme 🗺️",
+   "description": "La orilla del mar Muerto está a unos 430 metros bajo el nivel del mar.\n\n#shorts"
+  },
+  "pt": {
+   "title": "O lugar mais baixo em terra firme 🗺️",
+   "description": "A margem do Mar Morto fica cerca de 430 metros abaixo do nível do mar.\n\n#shorts"
+  },
+  "hi": {
+   "title": "ज़मीन पर सबसे नीची जगह 🗺️",
+   "description": "मृत सागर का किनारा समुद्र तल से लगभग 430 मीटर नीचे है।\n\n#shorts"
+  },
+  "id": {
+   "title": "Tempat Terendah di Daratan 🗺️",
+   "description": "Tepi Laut Mati berada sekitar 430 meter di bawah permukaan laut.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Le point le plus bas des terres émergées 🗺️",
+   "description": "La rive de la mer Morte est à environ 430 mètres sous le niveau de la mer.\n\n#shorts"
+  },
+  "de": {
+   "title": "Der tiefste Ort an Land 🗺️",
+   "description": "Das Ufer des Toten Meeres liegt etwa 430 Meter unter dem Meeresspiegel.\n\n#shorts"
+  },
+  "ar": {
+   "title": "أخفض مكان على اليابسة 🗺️",
+   "description": "يقع شاطئ البحر الميت على عمق نحو 430 مترًا تحت مستوى سطح البحر.\n\n#shorts"
+  },
+  "ja": {
+   "title": "陸上で最も低い場所 🗺️",
+   "description": "死海の湖岸は海抜マイナス約430メートル。地球の陸地で最も低い場所。\n\n#shorts"
+  }
+ }
+}

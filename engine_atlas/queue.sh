@@ -22,7 +22,7 @@ while read -r d mode <&3; do
     [ "${PIPESTATUS[0]}" = "0" ] || { ok=0; echo "FAILED $d at $stage"; break; }
   done
   [ $ok = 1 ] || continue
-  if [ "$mode" = short ]; then mkdir -p "stories2d/atlas-$d"; cp "stories_atlas/$d"/{story.py,meta.json,i18n.json} "stories2d/atlas-$d/"; fi
+  mkdir -p "stories2d/atlas-$d"; cp "stories_atlas/$d"/{story.py,meta.json,i18n.json} "stories2d/atlas-$d/"
   echo "== $d $(timeout 1200 python3 engine2d/qa.py atlas-$d 2>&1 | grep -E 'TOTAL' | tr -s ' ')"
 done 3< engine_atlas/queue.txt
 echo QUEUE_DONE

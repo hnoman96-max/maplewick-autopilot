@@ -50,10 +50,10 @@ long-form ~2,100). Long-forms only after QA PASS. Command:
 | 2027-01-03 | 22:00 | 034-antarctica-desert | ready |
 | 2027-01-04 | 13:00 | 035-brazil-borders | ready |
 | 2027-01-04 | 22:00 | 036-canada-coastline | ready |
-| 2027-01-05 | 13:00 | 037-dead-sea | in production: upload only once QA PASS + cover exist (render queue: engine_atlas/queue.sh) |
-| 2027-01-05 | 22:00 | 038-everest-border | in production: upload only once QA PASS + cover exist (render queue: engine_atlas/queue.sh) |
-| 2027-01-06 | 13:00 | 039-caspian-sea | in production: upload only once QA PASS + cover exist (render queue: engine_atlas/queue.sh) |
-| 2027-01-06 | 22:00 | 040-mariana-trench | in production: upload only once QA PASS + cover exist (render queue: engine_atlas/queue.sh) |
+| 2027-01-05 | 13:00 | 037-dead-sea | ready |
+| 2027-01-05 | 22:00 | 038-everest-border | ready |
+| 2027-01-06 | 13:00 | 039-caspian-sea | ready |
+| 2027-01-06 | 22:00 | 040-mariana-trench | ready |
 | 2027-01-07 | 13:00 | 041-iceland-rift | in production: upload only once QA PASS + cover exist (render queue: engine_atlas/queue.sh) |
 | 2027-01-07 | 22:00 | 042-netherlands-below-sea | in production: upload only once QA PASS + cover exist (render queue: engine_atlas/queue.sh) |
 | 2027-01-08 | 13:00 | 043-oymyakon-coldest | in production: upload only once QA PASS + cover exist (render queue: engine_atlas/queue.sh) |
