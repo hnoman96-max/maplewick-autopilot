@@ -37,7 +37,7 @@ long-form ~2,100). Long-forms only after QA PASS. Command:
 | 2026-12-29 | 13:00 | 023-point-nemo | ready |
 | 2026-12-29 | 22:00 | 024-chimborazo-everest | ready |
 | 2026-12-30 | 13:00 | 025-australia-moon | ready |
-| 2026-12-30 | 16:00 | L005-most-remote-places | in production: rendering (engine_atlas/queue.sh); then QA judge + thumb_wide, upload only on PASS |
+| 2026-12-30 | 16:00 | L005-most-remote-places | in production: re-rendering after static-shot fix (QA 83.8 FAIL: animation, shots 14 & 29); render queue engine_atlas/queue.sh |
 | 2026-12-30 | 22:00 | 026-amazon-no-bridges | ready |
 | 2026-12-31 | 13:00 | 027-china-russia-neighbors | ready |
 | 2026-12-31 | 22:00 | 028-juneau-no-roads | ready |
@@ -72,7 +72,7 @@ long-form ~2,100). Long-forms only after QA PASS. Command:
 | 2027-01-14 | 13:00 | 055-danube-countries | TODO voice with ElevenLabs after the 2027-01-04 09:14 UTC reset (NO_KOKORO_FALLBACK=1; current timeline is a temporary free-voice preview pass), then render, QA, judge, cover; previews already reviewed |
 | 2027-01-14 | 22:00 | 056-pacific-vs-land | TODO voice with ElevenLabs after the 2027-01-04 09:14 UTC reset (NO_KOKORO_FALLBACK=1; current timeline is a temporary free-voice preview pass), then render, QA, judge, cover; previews already reviewed |
 | 2027-01-15 | 13:00 | 057-gibraltar-strait | TODO voice with ElevenLabs after the 2027-01-04 09:14 UTC reset (NO_KOKORO_FALLBACK=1; current timeline is a temporary free-voice preview pass), then render, QA, judge, cover; previews already reviewed |
-| 2027-01-15 | 16:00 | L008-why-sahara-is-a-desert | in production: voiced (free Kokoro voice), rendering via engine_atlas/queue.sh; then QA judge + thumb_wide; upload only on PASS |
+| 2027-01-15 | 16:00 | L008-why-sahara-is-a-desert | ready |
 | 2027-01-15 | 22:00 | 058-la-paz-altitude | TODO voice with ElevenLabs after the 2027-01-04 09:14 UTC reset (NO_KOKORO_FALLBACK=1; current timeline is a temporary free-voice preview pass), then render, QA, judge, cover; previews already reviewed |
 | 2027-01-16 | 13:00 | 059-andorra-princes | TODO voice with ElevenLabs after the 2027-01-04 09:14 UTC reset (NO_KOKORO_FALLBACK=1; current timeline is a temporary free-voice preview pass), then render, QA, judge, cover; previews already reviewed |
 | 2027-01-16 | 22:00 | 060-swiss-languages | TODO voice with ElevenLabs after the 2027-01-04 09:14 UTC reset (NO_KOKORO_FALLBACK=1; current timeline is a temporary free-voice preview pass), then render, QA, judge, cover; previews already reviewed |
