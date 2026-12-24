@@ -4,6 +4,7 @@
 # Each line of engine_atlas/queue.txt is "<story dir> <mode>", mode = short | long-el | long-free.
 # A job is skipped when output/atlas-<dir>.mp4 is newer than its story.py. Shorts never fall back to the free voice.
 cd "$(dirname "$0")/.."
+unset ATLAS_LANDSCAPE FORCE_KOKORO NO_KOKORO_FALLBACK  # each job sets its own; a leaked landscape flag rendered Shorts sideways on 2026-12-24
 LOCK=/tmp/atlas_queue.lock
 exec 9>"$LOCK"; flock -n 9 || { echo "queue already running"; exit 0; }
 while read -r d mode <&3; do
