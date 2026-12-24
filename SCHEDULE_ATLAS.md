@@ -22,9 +22,9 @@ long-form ~2,100). Long-forms only after QA PASS. Command:
 | 2026-12-22 | 22:00 | 010-alaska-east-west | uploaded (video hUw3PhTeAc4), scheduled, verified |
 | 2026-12-23 | 13:00 | 011-panama-canal | uploaded (video tSCcjMmjqsY), scheduled, verified |
 | 2026-12-23 | 16:00 | L003-time-zones | uploaded (video dkgyuTm_QKI), scheduled, verified, en captions |
-| 2026-12-23 | 22:00 | 012-reno-los-angeles | uploaded (video jlTG19rWdU8), scheduled, verified; TODO add id captions when quota allows: python3 engine_atlas/add_captions.py stories_atlas/012-reno-los-angeles jlTG19rWdU8 id |
-| 2026-12-24 | 13:00 | 013-detroit-windsor | ready |
-| 2026-12-24 | 22:00 | 014-greenland-africa | ready |
+| 2026-12-23 | 22:00 | 012-reno-los-angeles | uploaded (video jlTG19rWdU8), scheduled, verified; id captions added Dec 24 |
+| 2026-12-24 | 13:00 | 013-detroit-windsor | uploaded (video c2WhWDyr4TU), scheduled, verified |
+| 2026-12-24 | 22:00 | 014-greenland-africa | uploaded (video j06HfqhfbRU), scheduled, verified |
 | 2026-12-25 | 13:00 | 015-kiribati-date-line | ready |
 | 2026-12-25 | 16:00 | L004-maps-are-wrong | ready |
 | 2026-12-25 | 22:00 | 016-chile-long | ready |
