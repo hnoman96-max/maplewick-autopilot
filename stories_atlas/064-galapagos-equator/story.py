@@ -20,7 +20,7 @@ S = [
      {"cam": [(-80, -5, 1.2), (-90.8, -0.5, 7.0)], "move": 2.4, "hl": {"ECU": (Y, 255)}, "lines": [([(-93, 0), (-79, 0)], R, 4, 1.4, 1.6)]}),
     ("They live on the Galápagos Islands, part of Ecuador, almost a thousand kilometers out in the Pacific.",
      {"cam": (-85, -1, 3.6), "hl": {"ECU": (Y, 255)}, "lines": [([(-89.6, -0.9), (-80.5, -1.5)], Y, 6, 1.6, 1.8)], "labels": [(-90.8, 0.9, "Gal\u00e1pagos", 0.6)], "text": [("pill", "~1,000 km OFFSHORE", 2.4, Y)]}),
-    ("The islands are volcanic, and the equator runs straight across the biggest one, Isabela.",
+    ("The islands are volcanic, and the equator crosses the northern tip of the biggest one, Isabela.",
      {"cam": (-91, -0.5, 22.0), "hl": {"ECU": (Y, 255)}, "lines": [([(-92.5, 0), (-89, 0)], R, 4, 0.0, 0.01)], "text": [("pill", "THE EQUATOR CROSSES IT", 1.6, R)]}),
     ("Cold ocean currents keep the water cool enough for penguins, and for animals found nowhere else, like giant tortoises and marine iguanas.",
      {"cam": (-90.8, -0.6, 8.0), "hl": {"ECU": (Y, 255)}, "lines": [([(-84, -12), (-89, -4), (-91, -1)], B, 7, 0.6, 2.0)], "text": [("pill", "COLD CURRENTS", 0.8, B), ("pill", "GIANT TORTOISES", 4.0, G)]}),

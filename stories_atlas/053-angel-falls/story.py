@@ -47,4 +47,5 @@ I18N = {
  "de": {"title": "Der höchste Wasserfall der Erde", "desc": "Der Salto Ángel in Venezuela stürzt 979 Meter in die Tiefe."},
  "ar": {"title": "أعلى شلال على وجه الأرض", "desc": "يسقط شلال آنجل في فنزويلا من ارتفاع 979 مترًا."},
  "ja": {"title": "世界一高い滝", "desc": "ベネズエラのエンジェルフォールの落差は979メートル。"}}
+NARRATOR = "eric"  # voice A/B test
 setup(globals(), slug="atlas-053-angel-falls", title=META["title"], seed=253, music=[(0, "wonder"), (3, "curious")], emphasis={"Angel", "Niagara", "tallest", "Venezuela"})

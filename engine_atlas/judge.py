@@ -10,7 +10,7 @@ import sys
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 BASE = {"copyright": [10, "Natural Earth maps (public domain); graphics drawn by code; ElevenLabs voice, SFX and music on a paid plan"],
         "monetization": [10, "Educational, sourced facts cited in the description; no sensitive content"],
-        "narration": [8, "ElevenLabs turbo v2.5 narrator; Whisper word match >= 94%; not judged by ear"],
+        "narration": [8, "ElevenLabs multilingual v2 narrator (George); Whisper word match >= 94%; not judged by ear"],
         "sound": [8, "Music library beds ducked under narration, SFX on moves; -14 LUFS verified; not judged by ear"],
         "originality": [9, "Original script and visuals from checked facts"],
         "consistency": [9, "Same globe style, palette and type system as the channel"]}

@@ -47,4 +47,5 @@ I18N = {
  "de": {"title": "Der Riesensee, der fast verschwand", "desc": "Der Tschadsee verlor zwischen den 1960er- und 1980er-Jahren über 90 % seiner offenen Wasserfläche."},
  "ar": {"title": "البحيرة العملاقة التي كادت تختفي", "desc": "فقدت بحيرة تشاد أكثر من 90% من مياهها المفتوحة بين الستينيات والثمانينيات."},
  "ja": {"title": "消えかけた巨大な湖", "desc": "チャド湖は1960年代から1980年代にかけて水面の90%以上を失った。"}}
+CUT = [3]
 setup(globals(), slug="atlas-050-lake-chad", title=META["title"], seed=250, music=[(0, "somber"), (4, "curious")], emphasis={"Chad", "ninety", "shrunk", "drought"})

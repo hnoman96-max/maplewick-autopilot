@@ -46,4 +46,5 @@ I18N = {
  "de": {"title": "Gletscher direkt am Äquator", "desc": "Der Kilimandscharo hat noch Gletscher, aber rund 85 % seines Eises verloren."},
  "ar": {"title": "أنهار جليدية قرب خط الاستواء", "desc": "لا يزال على كليمنجارو جليد، لكنه فقد نحو 85% منه."},
  "ja": {"title": "赤道のすぐそばにある氷河", "desc": "キリマンジャロには今も氷河があるが、氷の約85%が失われた。"}}
+NARRATOR = "eric"  # voice A/B test
 setup(globals(), slug="atlas-062-kilimanjaro-ice", title=META["title"], seed=262, music=[(0, "wonder"), (3, "somber")], emphasis={"Kilimanjaro", "ice", "equator", "glaciers"})

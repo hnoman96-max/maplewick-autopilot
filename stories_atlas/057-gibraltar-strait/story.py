@@ -45,4 +45,5 @@ I18N = {
  "de": {"title": "Europa und Afrika trennen nur 14 km", "desc": "Die Straße von Gibraltar ist an der engsten Stelle etwa 14 km breit."},
  "ar": {"title": "أوروبا وأفريقيا تفصلهما 14 كم فقط", "desc": "يبلغ عرض مضيق جبل طارق نحو 14 كم في أضيق نقطة."},
  "ja": {"title": "ヨーロッパとアフリカの距離はわずか14キロ", "desc": "ジブラルタル海峡は最も狭い所で幅約14キロ。"}}
+NARRATOR = "eric"  # voice A/B test
 setup(globals(), slug="atlas-057-gibraltar-strait", title=META["title"], seed=257, music=[(0, "curious"), (3, "wonder")], emphasis={"Europe", "Africa", "fourteen", "Gibraltar"})

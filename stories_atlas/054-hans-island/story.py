@@ -47,4 +47,5 @@ I18N = {
  "de": {"title": "Der Whisky-Krieg um eine winzige Insel", "desc": "Kanada und Dänemark stritten fast 40 Jahre um die Hans-Insel."},
  "ar": {"title": "«حرب الويسكي» على جزيرة صغيرة", "desc": "تنازعت كندا والدنمارك على جزيرة هانز قرابة 40 عامًا."},
  "ja": {"title": "小さな島をめぐる「ウイスキー戦争」", "desc": "カナダとデンマークは約40年間ハンス島の領有を争った。"}}
+NARRATOR = "eric"  # voice A/B test
 setup(globals(), slug="atlas-054-hans-island", title=META["title"], seed=254, music=[(0, "curious"), (4, "drive")], emphasis={"whisky", "Hans", "Canada", "Denmark"})

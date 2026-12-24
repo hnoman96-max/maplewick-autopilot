@@ -19,7 +19,7 @@ WHOOSH_IN = "el:deep cinematic whoosh zooming down toward earth from space|1.5"
 WHOOSH_OUT = "el:whoosh pulling back into space|1.5"
 
 
-def setup(g, slug, title, music, sfx=None, inserts=(), seed=200, emphasis=(), speed=0.95):
+def setup(g, slug, title, music, sfx=None, inserts=(), seed=200, emphasis=(), speed=1.0):
     from scenes import render_spec
 
     def _mk(spec):
@@ -31,11 +31,19 @@ def setup(g, slug, title, music, sfx=None, inserts=(), seed=200, emphasis=(), sp
         g["S_FULL"] = g["S"]
         g["S"] = [x for i, x in enumerate(g["S"]) if i not in set(g["CUT"])]
         music = [(sum(1 for j in range(li) if j not in set(g["CUT"])), tr) for li, tr in music]
+    if g.get("HOOK"):  # headline on screen from the first frame (test on even-numbered Shorts from 048)
+        sp0 = dict(g["S"][0][1])
+        h = g["HOOK"]
+        sp0["text"] = [("title", x, 0.0, "#ffd166" if i == len(h) - 1 else None) for i, x in enumerate(h)]
+        g["S"][0] = (g["S"][0][0], sp0)
     S = g["S"]
-    g.update(SLUG=slug, TITLE=title, SEED=seed, MODEL="eleven_turbo_v2_5",
-             VOICE_SETTINGS={"stability": 0.5, "similarity_boost": 0.8, "style": 0.3, "use_speaker_boost": True, "speed": speed},
-             VOICES={"nar": "cjVigY5qzO86Huf0OWal"}, CAPTION_STYLE={"y": 1560, "hl": (255, 209, 102)},
+    g.update(SLUG=slug, TITLE=title, SEED=seed, MODEL="eleven_multilingual_v2",
+             VOICE_SETTINGS={"stability": 0.5, "similarity_boost": 0.8, "style": 0.1, "use_speaker_boost": True, "speed": speed},
+             VOICES={"nar": "JBFqnCBsd6RMkjVDRZzb"}, CAPTION_STYLE={"y": 1560, "hl": (255, 209, 102)},
              EMPHASIS=set(emphasis), TAIL=0.8, AMBIENCE=[], STINGERS=[], MUSIC=[(0, "mystery")], MUSIC_LIB=list(music))
+    if g.get("NARRATOR") == "eric":  # original channel voice (voice A/B test from 2027-01-12, and the rollback setting)
+        g.update(MODEL="eleven_turbo_v2_5", VOICES={"nar": "cjVigY5qzO86Huf0OWal"},
+                 VOICE_SETTINGS={"stability": 0.5, "similarity_boost": 0.8, "style": 0.3, "use_speaker_boost": True, "speed": 0.95})
     g["LINES"] = [{"voice": "nar", "text": t, "pause": 0.2} for t, _s in S]
     shots = [{"line": i, "draw": _mk(sp), "grain": 4, "vignette": 0.25} for i, (_t, sp) in enumerate(S)]
     for (li, at, sp) in sorted(inserts, key=lambda x: -x[0]):

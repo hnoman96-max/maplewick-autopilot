@@ -45,4 +45,5 @@ I18N = {
  "de": {"title": "Dieses riesige Land hat keinen einzigen Fluss", "desc": "Saudi-Arabien hat keine ständig fließenden Flüsse."},
  "ar": {"title": "هذه الدولة الكبيرة بلا أنهار", "desc": "لا توجد في السعودية أنهار دائمة."},
  "ja": {"title": "この大きな国には川が一本もない", "desc": "サウジアラビアには常に流れる川がない。"}}
+NARRATOR = "eric"  # voice A/B test
 setup(globals(), slug="atlas-061-saudi-no-rivers", title=META["title"], seed=261, music=[(0, "curious"), (3, "drive")], emphasis={"Saudi", "rivers", "desert", "water"})

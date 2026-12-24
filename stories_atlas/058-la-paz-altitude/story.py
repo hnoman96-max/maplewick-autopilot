@@ -47,4 +47,5 @@ I18N = {
  "de": {"title": "Der höchste Regierungssitz der Welt", "desc": "La Paz liegt auf rund 3.640 Metern Höhe."},
  "ar": {"title": "أعلى مقر حكومي في العالم", "desc": "تقع لاباز على ارتفاع نحو 3640 مترًا."},
  "ja": {"title": "世界一高い所にある首都機能", "desc": "ラパスは標高約3640メートルにある。"}}
+NARRATOR = "eric"  # voice A/B test
 setup(globals(), slug="atlas-058-la-paz-altitude", title=META["title"], seed=258, music=[(0, "curious"), (3, "drive")], emphasis={"La Paz", "highest", "boils", "cable"})

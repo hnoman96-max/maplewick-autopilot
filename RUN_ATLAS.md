@@ -32,7 +32,7 @@ Upload scheduled videos 1-2 days ahead, so one missed day never breaks the caden
   The API cannot pin; the owner pins in Studio.
 
 
-## Voice policy (owner decision 2026-12-21)
+## Voice policy (2026-12-21, SUPERSEDED by the narrator test below)
 - Shorts: ElevenLabs Eric (`NO_KOKORO_FALLBACK=1`).
 - Long-forms: Eric while the monthly credits allow about one. Any other long-form is narrated **entirely** by the free Kokoro voice: `FORCE_KOKORO=1 ATLAS_LANDSCAPE=1`.
 - Never mix voices inside one video.
@@ -45,3 +45,11 @@ Upload scheduled videos 1-2 days ahead, so one missed day never breaks the caden
 ## Fact checks
 - Look every claim up online before voicing. Do not write "checked" in a story file from memory.
 - 048 and 050 were corrected on 2026-12-24 after a web check found errors.
+
+## Narrator test and rollback rule (owner, 2026-12-24)
+- New default narrator: George on `eleven_multilingual_v2` (set in `short_kit.py`). `NARRATOR = "eric"` in a story file gives the original voice.
+- Test, Jan 12-18: new voice on Jan 12, 14, 16, 18; original voice on Jan 13, 15, 17. Both daily slots are covered on each side.
+- Run `python3 engine_atlas/track_views.py` daily. From Jan 21, run it with `--ab`.
+- **If views drop with the new voice, change back to the original one.** On REVERT, make `eric` the default and re-voice every unpublished new-voice video.
+- Test one change at a time. Headline from the first frame (`HOOK`) comes after the voice result.
+- Free Kokoro voice: no longer needed for budget. L006, L007 and L008 already use it.
