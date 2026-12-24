@@ -1,0 +1,76 @@
+{
+ "slug": "atlas-061-saudi-no-rivers",
+ "title": "This Huge Country Has No Rivers 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Saudi Arabia covers about 2.15 million square kilometers but has no permanent rivers or lakes. Wadis fill only after rare rains, so water comes from ancient underground aquifers and from desalinating seawater; Saudi Arabia is one of the world's largest producers of desalinated water.\n\nSources: Britannica ('Saudi Arabia'); Wikipedia ('Water supply in Saudi Arabia'). Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "saudi arabia",
+  "no rivers",
+  "desert",
+  "desalination",
+  "water",
+  "geography",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "This Huge Country Has No Rivers",
+ "hook": "This country is bigger than Mexico, but it doesn't have a single permanent river.",
+ "twist": "",
+ "ending": "Could you live in a country without rivers?",
+ "cover": {
+  "line": 0,
+  "off": 2.4,
+  "text": [
+   "BIGGER THAN MEXICO.",
+   "NO RIVERS."
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Este enorme país no tiene ríos 🗺️",
+   "description": "Arabia Saudita no tiene ríos permanentes.\n\n#shorts"
+  },
+  "pt": {
+   "title": "Este país enorme não tem rios 🗺️",
+   "description": "A Arábia Saudita não tem rios permanentes.\n\n#shorts"
+  },
+  "hi": {
+   "title": "इस विशाल देश में एक भी नदी नहीं है 🗺️",
+   "description": "सऊदी अरब में कोई स्थायी नदी नहीं है।\n\n#shorts"
+  },
+  "id": {
+   "title": "Negara Besar Ini Tidak Punya Sungai 🗺️",
+   "description": "Arab Saudi tidak punya sungai permanen.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Ce pays immense n'a aucun fleuve 🗺️",
+   "description": "L'Arabie saoudite n'a aucun cours d'eau permanent.\n\n#shorts"
+  },
+  "de": {
+   "title": "Dieses riesige Land hat keinen einzigen Fluss 🗺️",
+   "description": "Saudi-Arabien hat keine ständig fließenden Flüsse.\n\n#shorts"
+  },
+  "ar": {
+   "title": "هذه الدولة الكبيرة بلا أنهار 🗺️",
+   "description": "لا توجد في السعودية أنهار دائمة.\n\n#shorts"
+  },
+  "ja": {
+   "title": "この大きな国には川が一本もない 🗺️",
+   "description": "サウジアラビアには常に流れる川がない。\n\n#shorts"
+  }
+ }
+}

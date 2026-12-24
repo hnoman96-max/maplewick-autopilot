@@ -1,0 +1,77 @@
+{
+ "slug": "atlas-055-danube-countries",
+ "title": "The River That Flows Through 10 Countries 🗺️ #shorts",
+ "category_id": "27",
+ "description": "The Danube runs about 2,850 km from Germany's Black Forest to the Black Sea, through or along 10 countries, more than any other river, and past four capitals: Vienna, Bratislava, Budapest and Belgrade.\n\nSources: Britannica ('Danube River'); International Commission for the Protection of the Danube River (ICPDR). Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "danube",
+  "rivers",
+  "europe",
+  "vienna",
+  "budapest",
+  "belgrade",
+  "geography",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "The River That Flows Through 10 Countries",
+ "hook": "One river flows through more countries than any other on Earth.",
+ "twist": "",
+ "ending": "How many of the Danube's countries have you been to?",
+ "cover": {
+  "line": 2,
+  "off": 1.6,
+  "text": [
+   "1 RIVER",
+   "10 COUNTRIES"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "El río que cruza 10 países 🗺️",
+   "description": "El Danubio pasa por 10 países y 4 capitales.\n\n#shorts"
+  },
+  "pt": {
+   "title": "O rio que passa por 10 países 🗺️",
+   "description": "O Danúbio passa por 10 países e 4 capitais.\n\n#shorts"
+  },
+  "hi": {
+   "title": "वह नदी जो 10 देशों से होकर बहती है 🗺️",
+   "description": "डेन्यूब नदी 10 देशों और 4 राजधानियों से होकर गुज़रती है।\n\n#shorts"
+  },
+  "id": {
+   "title": "Sungai yang Melintasi 10 Negara 🗺️",
+   "description": "Sungai Danube melintasi 10 negara dan 4 ibu kota.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Le fleuve qui traverse 10 pays 🗺️",
+   "description": "Le Danube traverse 10 pays et 4 capitales.\n\n#shorts"
+  },
+  "de": {
+   "title": "Der Fluss, der durch 10 Länder fließt 🗺️",
+   "description": "Die Donau fließt durch 10 Länder und an 4 Hauptstädten vorbei.\n\n#shorts"
+  },
+  "ar": {
+   "title": "النهر الذي يمر عبر 10 دول 🗺️",
+   "description": "يمر نهر الدانوب عبر 10 دول و4 عواصم.\n\n#shorts"
+  },
+  "ja": {
+   "title": "10か国を流れる川 🗺️",
+   "description": "ドナウ川は10か国と4つの首都を流れる。\n\n#shorts"
+  }
+ }
+}

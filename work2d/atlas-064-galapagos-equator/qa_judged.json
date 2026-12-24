@@ -1,0 +1,42 @@
+{
+ "copyright": [
+  10,
+  "Natural Earth maps (public domain); graphics drawn by code; ElevenLabs voice, SFX and music on a paid plan"
+ ],
+ "monetization": [
+  10,
+  "Educational, sourced facts cited in the description; no sensitive content"
+ ],
+ "narration": [
+  8,
+  "ElevenLabs multilingual v2 narrator (George); Whisper word match >= 94%; not judged by ear"
+ ],
+ "sound": [
+  8,
+  "Music library beds ducked under narration, SFX on moves; -14 LUFS verified; not judged by ear"
+ ],
+ "originality": [
+  9,
+  "Original script and visuals from checked facts"
+ ],
+ "consistency": [
+  9,
+  "Same globe style, palette and type system as the channel"
+ ],
+ "hook": [
+  9,
+  "Penguins on the equator (final frames reviewed)"
+ ],
+ "animation": [
+  8,
+  "Equator line, distance line, current"
+ ],
+ "cinematography": [
+  8,
+  "Islands readable when close"
+ ],
+ "ending": [
+  8,
+  "Short question close"
+ ]
+}

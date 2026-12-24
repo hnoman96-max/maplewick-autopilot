@@ -1,0 +1,76 @@
+{
+ "slug": "atlas-056-pacific-vs-land",
+ "title": "The Pacific Is Bigger Than All the Land on Earth 🗺️ #shorts",
+ "category_id": "27",
+ "description": "The Pacific Ocean covers about 165 million square kilometers, about a third of Earth's surface. All land on Earth, every continent and island together, is about 149 million. Seen from above the Pacific, the planet is almost all water.\n\nSources: NOAA (Pacific Ocean); Britannica ('Pacific Ocean', 'continent'). Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "pacific ocean",
+  "largest ocean",
+  "earth",
+  "oceans",
+  "continents",
+  "geography",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "The Pacific Is Bigger Than All the Land on Earth",
+ "hook": "You could fit every continent on Earth into one ocean, and still have room left over.",
+ "twist": "",
+ "ending": "Did you know the Pacific was this big?",
+ "cover": {
+  "line": 3,
+  "off": 3.4,
+  "text": [
+   "BIGGER THAN",
+   "ALL THE LAND"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "El Pacífico es más grande que toda la tierra firme 🗺️",
+   "description": "El Pacífico cubre unos 165 millones de km²; toda la tierra, unos 149 millones.\n\n#shorts"
+  },
+  "pt": {
+   "title": "O Pacífico é maior que todas as terras do planeta 🗺️",
+   "description": "O Pacífico cobre cerca de 165 milhões de km²; todas as terras, cerca de 149 milhões.\n\n#shorts"
+  },
+  "hi": {
+   "title": "प्रशांत महासागर धरती की सारी ज़मीन से बड़ा है 🗺️",
+   "description": "प्रशांत महासागर लगभग 16.5 करोड़ वर्ग किमी में फैला है; सारी ज़मीन लगभग 14.9 करोड़।\n\n#shorts"
+  },
+  "id": {
+   "title": "Samudra Pasifik Lebih Luas dari Seluruh Daratan 🗺️",
+   "description": "Samudra Pasifik luasnya sekitar 165 juta km²; seluruh daratan sekitar 149 juta.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Le Pacifique est plus grand que toutes les terres émergées 🗺️",
+   "description": "Le Pacifique couvre environ 165 millions de km², toutes les terres environ 149 millions.\n\n#shorts"
+  },
+  "de": {
+   "title": "Der Pazifik ist größer als alle Landflächen zusammen 🗺️",
+   "description": "Der Pazifik bedeckt rund 165 Mio. km², alle Landflächen etwa 149 Mio. km².\n\n#shorts"
+  },
+  "ar": {
+   "title": "المحيط الهادئ أكبر من كل اليابسة على الأرض 🗺️",
+   "description": "تبلغ مساحة المحيط الهادئ نحو 165 مليون كم²، وكل اليابسة نحو 149 مليونًا.\n\n#shorts"
+  },
+  "ja": {
+   "title": "太平洋は地球上の陸地すべてより広い 🗺️",
+   "description": "太平洋の面積は約1億6500万平方キロメートル。全陸地は約1億4900万平方キロメートル。\n\n#shorts"
+  }
+ }
+}

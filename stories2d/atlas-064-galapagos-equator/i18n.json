@@ -1,0 +1,66 @@
+{
+ "es": {
+  "title": "Pingüinos que viven en el ecuador",
+  "description": "Las islas Galápagos están sobre el ecuador, a unos 1.000 km de Ecuador.",
+  "lines": [
+   "Hay pingüinos que viven justo en el ecuador.",
+   "Viven en las islas Galápagos, parte de Ecuador, a casi mil kilómetros mar adentro en el Pacífico.",
+   "Las islas son volcánicas, y el ecuador cruza la más grande, Isabela.",
+   "Las corrientes frías mantienen el agua lo bastante fresca para los pingüinos, y para animales que no existen en ningún otro lugar, como las tortugas gigantes y las iguanas marinas.",
+   "En 1835, Charles Darwin las visitó. Lo que vio aquí ayudó a dar forma a su teoría de la evolución.",
+   "¿Visitarías a los pingüinos del ecuador?"
+  ]
+ },
+ "pt": {
+  "title": "Pinguins que vivem na linha do Equador",
+  "description": "As Ilhas Galápagos ficam sobre a linha do Equador, a cerca de 1.000 km do Equador.",
+  "lines": [
+   "Existem pinguins que vivem bem na linha do Equador.",
+   "Eles vivem nas Ilhas Galápagos, parte do Equador, a quase mil quilômetros mar adentro no Pacífico.",
+   "As ilhas são vulcânicas, e a linha do Equador atravessa a maior delas, Isabela.",
+   "Correntes frias mantêm a água fresca o bastante para pinguins, e para animais que não existem em nenhum outro lugar, como tartarugas gigantes e iguanas-marinhas.",
+   "Em 1835, Charles Darwin visitou as ilhas. O que ele viu aqui ajudou a formar sua teoria da evolução.",
+   "Você visitaria os pinguins da linha do Equador?"
+  ]
+ },
+ "hi": {
+  "title": "भूमध्य रेखा पर रहने वाले पेंगुइन",
+  "description": "गैलापागोस द्वीप भूमध्य रेखा पर हैं, इक्वाडोर से लगभग 1,000 किमी दूर।",
+  "lines": [
+   "कुछ पेंगुइन ठीक भूमध्य रेखा पर रहते हैं।",
+   "वे गैलापागोस द्वीपों पर रहते हैं, जो इक्वाडोर का हिस्सा हैं, प्रशांत महासागर में लगभग एक हज़ार किलोमीटर अंदर।",
+   "ये द्वीप ज्वालामुखी से बने हैं, और भूमध्य रेखा सबसे बड़े द्वीप इसाबेला के बीच से गुज़रती है।",
+   "ठंडी समुद्री धाराएँ पानी को इतना ठंडा रखती हैं कि यहाँ पेंगुइन रह सकें, और ऐसे जानवर भी जो कहीं और नहीं मिलते, जैसे विशाल कछुए और समुद्री इगुआना।",
+   "अठारह सौ पैंतीस में चार्ल्स डार्विन यहाँ आए। यहाँ उन्होंने जो देखा, उसने उनके विकास के सिद्धांत को आकार देने में मदद की।",
+   "क्या आप भूमध्य रेखा के पेंगुइन देखने जाएँगे?"
+  ]
+ },
+ "id": {
+  "title": "Penguin yang Hidup di Garis Khatulistiwa",
+  "description": "Kepulauan Galápagos berada di khatulistiwa, sekitar 1.000 km dari Ekuador.",
+  "lines": [
+   "Ada penguin yang hidup tepat di garis khatulistiwa.",
+   "Mereka tinggal di Kepulauan Galápagos, bagian dari Ekuador, hampir seribu kilometer ke tengah Pasifik.",
+   "Pulau-pulaunya vulkanik, dan garis khatulistiwa melintasi pulau terbesarnya, Isabela.",
+   "Arus laut dingin menjaga airnya cukup sejuk untuk penguin, dan untuk hewan yang tidak ada di tempat lain, seperti kura-kura raksasa dan iguana laut.",
+   "Pada 1835, Charles Darwin berkunjung. Apa yang ia lihat di sini membantu membentuk teori evolusinya.",
+   "Maukah kamu mengunjungi penguin di khatulistiwa?"
+  ]
+ },
+ "fr": {
+  "title": "Des manchots qui vivent sur l'équateur",
+  "description": "Les îles Galápagos sont sur l'équateur, à environ 1 000 km de l'Équateur."
+ },
+ "de": {
+  "title": "Pinguine, die am Äquator leben",
+  "description": "Die Galápagosinseln liegen am Äquator, rund 1.000 km vor Ecuador."
+ },
+ "ar": {
+  "title": "بطاريق تعيش على خط الاستواء",
+  "description": "تقع جزر غالاباغوس على خط الاستواء، على بعد نحو 1000 كم من الإكوادور."
+ },
+ "ja": {
+  "title": "赤道に住むペンギン",
+  "description": "ガラパゴス諸島は赤道上、エクアドルから約1000キロ沖にある。"
+ }
+}

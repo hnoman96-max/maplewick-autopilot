@@ -1,8 +1,8 @@
 {
  "slug": "atlas-050-lake-chad",
- "title": "This Lake Lost 90% of Its Size 🗺️ #shorts",
+ "title": "The Giant Lake That Almost Vanished 🗺️ #shorts",
  "category_id": "27",
- "description": "Lake Chad covered about 25,000 square kilometers in the 1960s and has shrunk by about 90% since, after long droughts and heavy use of its river water. Four countries share its shores, and tens of millions of people in the region depend on it.\n\nSources: FAO; UN Environment Programme ('Lake Chad: almost gone'); Wikipedia ('Lake Chad'). Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "description": "Lake Chad covered about 25,000 square kilometers in the 1960s and less than 2,000 by the 1980s, after long droughts and heavy use of its river water. Satellite studies show it has been roughly stable over the last two decades, but far smaller than before.\n\nSources: Pham-Duc et al., Scientific Reports (2020); UNCCD. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
  "tags": [
   "lake chad",
   "shrinking lake",
@@ -19,10 +19,10 @@
   "atlas of why"
  ],
  "category": "maps",
- "premise": "This Lake Lost 90% of Its Size",
- "hook": "One of Africa's biggest lakes has lost about ninety percent of its size in sixty years.",
+ "premise": "The Giant Lake That Almost Vanished",
+ "hook": "One of Africa's biggest lakes lost about ninety percent of its open water in just a few decades.",
  "twist": "",
- "ending": "Can a shrinking lake be saved?",
+ "ending": "Did you know a lake this big almost vanished?",
  "cover": {
   "line": 2,
   "off": 1.6,
@@ -43,36 +43,36 @@
  ],
  "localizations": {
   "es": {
-   "title": "Este lago perdió el 90 % de su tamaño 🗺️",
-   "description": "El lago Chad se ha reducido cerca de un 90 % desde los años sesenta.\n\n#shorts"
+   "title": "El lago gigante que casi desapareció 🗺️",
+   "description": "El lago Chad perdió más del 90 % de su agua abierta entre los años sesenta y ochenta.\n\n#shorts"
   },
   "pt": {
-   "title": "Este lago perdeu 90% do seu tamanho 🗺️",
-   "description": "O Lago Chade encolheu cerca de 90% desde os anos 1960.\n\n#shorts"
+   "title": "O lago gigante que quase sumiu 🗺️",
+   "description": "O Lago Chade perdeu mais de 90% da sua água aberta entre os anos 1960 e 1980.\n\n#shorts"
   },
   "hi": {
-   "title": "इस झील का 90% हिस्सा ग़ायब हो गया 🗺️",
-   "description": "1960 के दशक से चाड झील लगभग 90% सिकुड़ चुकी है।\n\n#shorts"
+   "title": "वह विशाल झील जो लगभग ग़ायब हो गई 🗺️",
+   "description": "1960 से 1980 के दशक के बीच चाड झील का 90% से ज़्यादा खुला पानी ख़त्म हो गया।\n\n#shorts"
   },
   "id": {
-   "title": "Danau Ini Kehilangan 90% Luasnya 🗺️",
-   "description": "Danau Chad menyusut sekitar 90% sejak 1960-an.\n\n#shorts"
+   "title": "Danau Raksasa yang Hampir Lenyap 🗺️",
+   "description": "Danau Chad kehilangan lebih dari 90% perairan terbukanya antara 1960-an dan 1980-an.\n\n#shorts"
   },
   "fr": {
-   "title": "Ce lac a perdu 90 % de sa taille 🗺️",
-   "description": "Le lac Tchad a perdu environ 90 % de sa superficie depuis les années 1960.\n\n#shorts"
+   "title": "Le lac géant qui a failli disparaître 🗺️",
+   "description": "Le lac Tchad a perdu plus de 90 % de ses eaux libres entre les années 1960 et 1980.\n\n#shorts"
   },
   "de": {
-   "title": "Dieser See hat 90 % seiner Fläche verloren 🗺️",
-   "description": "Der Tschadsee ist seit den 1960er-Jahren um etwa 90 % geschrumpft.\n\n#shorts"
+   "title": "Der Riesensee, der fast verschwand 🗺️",
+   "description": "Der Tschadsee verlor zwischen den 1960er- und 1980er-Jahren über 90 % seiner offenen Wasserfläche.\n\n#shorts"
   },
   "ar": {
-   "title": "هذه البحيرة فقدت 90% من مساحتها 🗺️",
-   "description": "تقلصت بحيرة تشاد بنحو 90% منذ ستينيات القرن الماضي.\n\n#shorts"
+   "title": "البحيرة العملاقة التي كادت تختفي 🗺️",
+   "description": "فقدت بحيرة تشاد أكثر من 90% من مياهها المفتوحة بين الستينيات والثمانينيات.\n\n#shorts"
   },
   "ja": {
-   "title": "面積の9割を失った湖 🗺️",
-   "description": "チャド湖は1960年代から面積の約90%を失った。\n\n#shorts"
+   "title": "消えかけた巨大な湖 🗺️",
+   "description": "チャド湖は1960年代から1980年代にかけて水面の90%以上を失った。\n\n#shorts"
   }
  }
 }

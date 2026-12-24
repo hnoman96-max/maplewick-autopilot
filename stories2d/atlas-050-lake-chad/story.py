@@ -1,7 +1,7 @@
 """LAKE CHAD SHRANK BY ABOUT 90%. Atlas of Why (Short).
 
-Facts: Lake Chad, shared by Chad, Cameroon, Niger and Nigeria, covered about 25,000 km2 in the 1960s and has shrunk by
-about 90% since then (FAO; UNEP); causes include repeated droughts and irrigation that draws water from its rivers,
+Facts: Lake Chad, shared by Chad, Cameroon, Niger and Nigeria, covered about 25,000 km2 in the 1960s and under 2,000 km2 in
+the 1980s; stable over the two decades to 2020 (Pham-Duc et al., Scientific Reports 2020); causes include repeated droughts and irrigation that draws water from its rivers,
 mainly the Chari; around 30 million people live in the wider Lake Chad basin region and depend on it (UNEP, FAO);
 its area varies a lot by season and year.
 """
@@ -16,35 +16,36 @@ W = "#ffffff"
 LC = (14.0, 13.2)
 FOUR = {"TCD": (Y, 230), "CMR": (G, 220), "NER": (O, 220), "NGA": (B, 220)}
 S = [
-    ("One of Africa's biggest lakes has lost about ninety percent of its size in sixty years.",
+    ("One of Africa's biggest lakes lost about ninety percent of its open water in just a few decades.",
      {"cam": [(15, 10, 1.2), (14, 13, 10.0)], "move": 2.2, "hl": FOUR, "dots": [(*LC, B, 2.0)], "labels": [(14.0, 14.6, "Lake Chad", 2.2)]}),
     ("This is Lake Chad. In the 1960s, it covered about twenty-five thousand square kilometers, bigger than some small countries.",
      {"cam": (14, 13, 28.0), "hl": FOUR, "dots": [(*LC, B, 0.0)], "circle": (*LC, 90, B), "text": [("big", "~25,000 km\u00b2", 1.4, B), ("sub", "in the 1960s", 1.7, None)]}),
-    ("Today, its open water is a fraction of that. Long droughts, and farms taking water from its rivers, drained it away.",
-     {"cam": (14, 13, 28.0), "hl": FOUR, "dots": [(*LC, R, 0.0)], "circle": (*LC, 28, R), "rivers": ["Chari"], "river_glow": 0.8, "text": [("big", "\u221290%", 0.8, R)]}),
+    ("By the 1980s, less than two thousand was left. Long droughts, and farms taking water from its rivers, had drained it.",
+     {"cam": (14, 13, 28.0), "hl": FOUR, "dots": [(*LC, R, 0.0)], "circle": (*LC, 25, R), "rivers": ["Chari"], "river_glow": 0.8, "text": [("big", "\u221290%", 0.8, R)]}),
     ("Four countries meet at its shores: Chad, Cameroon, Niger and Nigeria.",
      {"cam": (14, 13, 4.0), "hl": FOUR, "dots": [(*LC, B, 0.0)], "text": [("big", "4", 0.6, Y), ("sub", "countries", 0.9, None)]}),
-    ("And tens of millions of people in the region depend on it for fishing, farming and water.",
-     {"cam": (14, 12, 3.0), "hl": FOUR, "dots": [(*LC, B, 0.0)], "text": [("pill", "MILLIONS DEPEND ON IT", 1.0, O)]}),
-    ("Can a shrinking lake be saved?",
-     {"cam": [(14, 13, 8.0), (15, 10, 1.2)], "move": 2.0, "hl": FOUR, "dots": [(*LC, B, 0.0)], "text": [("title", "THE VANISHING LAKE", 0.2, Y)]}),
+    ("But it stopped shrinking. Satellites show it has been roughly stable for about twenty years, though still far smaller than before.",
+     {"cam": (14, 12, 3.0), "hl": FOUR, "dots": [(*LC, B, 0.0)], "text": [("pill", "STABLE SINCE ~2000", 1.0, O)]}),
+    ("Did you know a lake this big almost vanished?",
+     {"cam": [(14, 13, 8.0), (15, 10, 1.2)], "move": 2.0, "hl": FOUR, "dots": [(*LC, B, 0.0)], "text": [("title", "IT ALMOST VANISHED", 0.2, Y)]}),
 ]
-META = {"title": "This Lake Lost 90% of Its Size",
-        "desc": "Lake Chad covered about 25,000 square kilometers in the 1960s and has shrunk by about 90% since, after long droughts and heavy use of its river water. Four countries share its shores, and tens of millions of people in the region depend on it.",
-        "sources": "FAO; UN Environment Programme ('Lake Chad: almost gone'); Wikipedia ('Lake Chad').",
+META = {"title": "The Giant Lake That Almost Vanished",
+        "desc": "Lake Chad covered about 25,000 square kilometers in the 1960s and less than 2,000 by the 1980s, after long droughts and heavy use of its river water. Satellite studies show it has been roughly stable over the last two decades, but far smaller than before.",
+        "sources": "Pham-Duc et al., Scientific Reports (2020); UNCCD.",
         "tags": ["lake chad", "shrinking lake", "chad", "nigeria", "cameroon", "niger", "climate", "geography"],
         "cover": {"line": 2, "off": 1.6, "text": ["THIS LAKE", "LOST 90%"], "red": 1, "hl_color": "#ffd166", "clean": True}}
 I18N = {
- "es": {"title": "Este lago perdió el 90 % de su tamaño", "desc": "El lago Chad se ha reducido cerca de un 90 % desde los años sesenta.",
-        "lines": ["Uno de los lagos más grandes de África ha perdido cerca del noventa por ciento de su tamaño en sesenta años.", "Este es el lago Chad. En los años sesenta cubría unos veinticinco mil kilómetros cuadrados, más que algunos países pequeños.", "Hoy, su agua abierta es una fracción de eso. Las largas sequías, y los cultivos que toman agua de sus ríos, lo fueron vaciando.", "Cuatro países se reparten sus orillas: Chad, Camerún, Níger y Nigeria.", "Y decenas de millones de personas en la región dependen de él para pescar, cultivar y beber.", "¿Se puede salvar un lago que se encoge?"]},
- "pt": {"title": "Este lago perdeu 90% do seu tamanho", "desc": "O Lago Chade encolheu cerca de 90% desde os anos 1960.",
-        "lines": ["Um dos maiores lagos da África perdeu cerca de noventa por cento do seu tamanho em sessenta anos.", "Este é o Lago Chade. Nos anos sessenta, ele cobria cerca de vinte e cinco mil quilômetros quadrados, mais que alguns países pequenos.", "Hoje, sua água aberta é uma fração disso. Longas secas, e lavouras tirando água dos seus rios, foram secando o lago.", "Quatro países dividem suas margens: Chade, Camarões, Níger e Nigéria.", "E dezenas de milhões de pessoas na região dependem dele para pescar, plantar e ter água.", "Dá para salvar um lago que está encolhendo?"]},
- "hi": {"title": "इस झील का 90% हिस्सा ग़ायब हो गया", "desc": "1960 के दशक से चाड झील लगभग 90% सिकुड़ चुकी है।",
-        "lines": ["अफ़्रीका की सबसे बड़ी झीलों में से एक साठ साल में अपना लगभग नब्बे प्रतिशत आकार खो चुकी है।", "यह है चाड झील। उन्नीस सौ साठ के दशक में यह लगभग पच्चीस हज़ार वर्ग किलोमीटर में फैली थी, कुछ छोटे देशों से भी बड़ी।", "आज इसका खुला पानी उसका एक छोटा-सा हिस्सा है। लंबे सूखे, और इसकी नदियों से पानी लेते खेतों ने इसे सुखा दिया।", "चार देश इसके किनारे साझा करते हैं: चाड, कैमरून, नाइजर और नाइजीरिया।", "और इस इलाक़े के करोड़ों लोग मछली, खेती और पानी के लिए इस पर निर्भर हैं।", "क्या सिकुड़ती झील को बचाया जा सकता है?"]},
- "id": {"title": "Danau Ini Kehilangan 90% Luasnya", "desc": "Danau Chad menyusut sekitar 90% sejak 1960-an.",
-        "lines": ["Salah satu danau terbesar di Afrika telah kehilangan sekitar sembilan puluh persen luasnya dalam enam puluh tahun.", "Inilah Danau Chad. Pada 1960-an, luasnya sekitar dua puluh lima ribu kilometer persegi, lebih besar dari beberapa negara kecil.", "Sekarang, perairan terbukanya hanya sebagian kecil dari itu. Kemarau panjang, dan pertanian yang mengambil air dari sungainya, membuatnya mengering.", "Empat negara berbagi tepiannya: Chad, Kamerun, Niger, dan Nigeria.", "Dan puluhan juta orang di kawasan itu bergantung padanya untuk ikan, pertanian, dan air.", "Bisakah danau yang menyusut diselamatkan?"]},
- "fr": {"title": "Ce lac a perdu 90 % de sa taille", "desc": "Le lac Tchad a perdu environ 90 % de sa superficie depuis les années 1960."},
- "de": {"title": "Dieser See hat 90 % seiner Fläche verloren", "desc": "Der Tschadsee ist seit den 1960er-Jahren um etwa 90 % geschrumpft."},
- "ar": {"title": "هذه البحيرة فقدت 90% من مساحتها", "desc": "تقلصت بحيرة تشاد بنحو 90% منذ ستينيات القرن الماضي."},
- "ja": {"title": "面積の9割を失った湖", "desc": "チャド湖は1960年代から面積の約90%を失った。"}}
+ "es": {"title": "El lago gigante que casi desapareció", "desc": "El lago Chad perdió más del 90 % de su agua abierta entre los años sesenta y ochenta.",
+        "lines": ["Uno de los lagos más grandes de África perdió cerca del noventa por ciento de su agua abierta en pocas décadas.", "Este es el lago Chad. En los años sesenta cubría unos veinticinco mil kilómetros cuadrados, más que algunos países pequeños.", "En los años ochenta quedaban menos de dos mil. Las largas sequías, y los cultivos que toman agua de sus ríos, lo habían vaciado.", "Cuatro países se reparten sus orillas: Chad, Camerún, Níger y Nigeria.", "Pero dejó de encogerse. Los satélites muestran que lleva unos veinte años bastante estable, aunque sigue siendo mucho más pequeño que antes.", "¿Sabías que un lago tan grande casi desapareció?"]},
+ "pt": {"title": "O lago gigante que quase sumiu", "desc": "O Lago Chade perdeu mais de 90% da sua água aberta entre os anos 1960 e 1980.",
+        "lines": ["Um dos maiores lagos da África perdeu cerca de noventa por cento da sua água aberta em poucas décadas.", "Este é o Lago Chade. Nos anos sessenta, ele cobria cerca de vinte e cinco mil quilômetros quadrados, mais que alguns países pequenos.", "Nos anos oitenta, restavam menos de dois mil. Longas secas, e lavouras tirando água dos seus rios, tinham secado o lago.", "Quatro países dividem suas margens: Chade, Camarões, Níger e Nigéria.", "Mas ele parou de encolher. Satélites mostram que está mais ou menos estável há uns vinte anos, embora ainda muito menor do que antes.", "Você sabia que um lago tão grande quase sumiu?"]},
+ "hi": {"title": "वह विशाल झील जो लगभग ग़ायब हो गई", "desc": "1960 से 1980 के दशक के बीच चाड झील का 90% से ज़्यादा खुला पानी ख़त्म हो गया।",
+        "lines": ["अफ़्रीका की सबसे बड़ी झीलों में से एक ने कुछ ही दशकों में अपना लगभग नब्बे प्रतिशत खुला पानी खो दिया।", "यह है चाड झील। उन्नीस सौ साठ के दशक में यह लगभग पच्चीस हज़ार वर्ग किलोमीटर में फैली थी, कुछ छोटे देशों से भी बड़ी।", "उन्नीस सौ अस्सी के दशक तक दो हज़ार से भी कम बचा था। लंबे सूखे, और इसकी नदियों से पानी लेते खेतों ने इसे सुखा दिया था।", "चार देश इसके किनारे साझा करते हैं: चाड, कैमरून, नाइजर और नाइजीरिया।", "लेकिन इसका सिकुड़ना रुक गया। उपग्रह दिखाते हैं कि यह लगभग बीस साल से काफ़ी हद तक स्थिर है, हालाँकि पहले से अब भी बहुत छोटी है।", "क्या आप जानते थे कि इतनी बड़ी झील लगभग ग़ायब हो गई थी?"]},
+ "id": {"title": "Danau Raksasa yang Hampir Lenyap", "desc": "Danau Chad kehilangan lebih dari 90% perairan terbukanya antara 1960-an dan 1980-an.",
+        "lines": ["Salah satu danau terbesar di Afrika kehilangan sekitar sembilan puluh persen perairan terbukanya hanya dalam beberapa dekade.", "Inilah Danau Chad. Pada 1960-an, luasnya sekitar dua puluh lima ribu kilometer persegi, lebih besar dari beberapa negara kecil.", "Pada 1980-an, tersisa kurang dari dua ribu. Kemarau panjang, dan pertanian yang mengambil air dari sungainya, telah mengeringkannya.", "Empat negara berbagi tepiannya: Chad, Kamerun, Niger, dan Nigeria.", "Tapi danau ini berhenti menyusut. Satelit menunjukkan luasnya kurang lebih stabil selama sekitar dua puluh tahun, meski masih jauh lebih kecil dari dulu.", "Tahukah kamu danau sebesar ini hampir lenyap?"]},
+ "fr": {"title": "Le lac géant qui a failli disparaître", "desc": "Le lac Tchad a perdu plus de 90 % de ses eaux libres entre les années 1960 et 1980."},
+ "de": {"title": "Der Riesensee, der fast verschwand", "desc": "Der Tschadsee verlor zwischen den 1960er- und 1980er-Jahren über 90 % seiner offenen Wasserfläche."},
+ "ar": {"title": "البحيرة العملاقة التي كادت تختفي", "desc": "فقدت بحيرة تشاد أكثر من 90% من مياهها المفتوحة بين الستينيات والثمانينيات."},
+ "ja": {"title": "消えかけた巨大な湖", "desc": "チャド湖は1960年代から1980年代にかけて水面の90%以上を失った。"}}
+CUT = [3]
 setup(globals(), slug="atlas-050-lake-chad", title=META["title"], seed=250, music=[(0, "somber"), (4, "curious")], emphasis={"Chad", "ninety", "shrunk", "drought"})

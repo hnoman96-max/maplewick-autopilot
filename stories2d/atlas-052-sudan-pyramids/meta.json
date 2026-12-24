@@ -1,0 +1,78 @@
+{
+ "slug": "atlas-052-sudan-pyramids",
+ "title": "Sudan Has More Pyramids Than Egypt 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Sudan has more than 200 pyramids, more than Egypt's roughly 120. They were built by the Kingdom of Kush along the Nile; Kush's kings once ruled Egypt as its 25th Dynasty. The pyramids of Meroe are a UNESCO World Heritage Site.\n\nSources: UNESCO ('Archaeological Sites of the Island of Meroe'); Britannica ('Meroe', 'Kush'); Wikipedia ('Nubian pyramids'). Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "sudan",
+  "pyramids",
+  "nubian pyramids",
+  "meroe",
+  "kush",
+  "egypt",
+  "history",
+  "geography",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "Sudan Has More Pyramids Than Egypt",
+ "hook": "The country with the most pyramids isn't Egypt. It's Sudan.",
+ "twist": "",
+ "ending": "Had you ever heard of Sudan's pyramids?",
+ "cover": {
+  "line": 1,
+  "off": 3.4,
+  "text": [
+   "MORE PYRAMIDS",
+   "THAN EGYPT"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Sudán tiene más pirámides que Egipto 🗺️",
+   "description": "Sudán tiene unas 200 pirámides, construidas por el reino de Kush.\n\n#shorts"
+  },
+  "pt": {
+   "title": "O Sudão tem mais pirâmides que o Egito 🗺️",
+   "description": "O Sudão tem cerca de 200 pirâmides, construídas pelo reino de Cuxe.\n\n#shorts"
+  },
+  "hi": {
+   "title": "सूडान में मिस्र से ज़्यादा पिरामिड हैं 🗺️",
+   "description": "सूडान में लगभग 200 पिरामिड हैं, जिन्हें कुश राज्य ने बनाया था।\n\n#shorts"
+  },
+  "id": {
+   "title": "Sudan Punya Lebih Banyak Piramida daripada Mesir 🗺️",
+   "description": "Sudan punya sekitar 200 piramida yang dibangun Kerajaan Kush.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Le Soudan compte plus de pyramides que l'Égypte 🗺️",
+   "description": "Le Soudan compte environ 200 pyramides, bâties par le royaume de Koush.\n\n#shorts"
+  },
+  "de": {
+   "title": "Der Sudan hat mehr Pyramiden als Ägypten 🗺️",
+   "description": "Im Sudan stehen rund 200 Pyramiden, erbaut vom Königreich Kusch.\n\n#shorts"
+  },
+  "ar": {
+   "title": "في السودان أهرامات أكثر من مصر 🗺️",
+   "description": "يضم السودان نحو 200 هرم بنتها مملكة كوش.\n\n#shorts"
+  },
+  "ja": {
+   "title": "スーダンにはエジプトより多くのピラミッドがある 🗺️",
+   "description": "スーダンにはクシュ王国が築いた約200基のピラミッドがある。\n\n#shorts"
+  }
+ }
+}

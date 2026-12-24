@@ -1,0 +1,77 @@
+{
+ "slug": "atlas-057-gibraltar-strait",
+ "title": "Europe and Africa Are Only 14 km Apart 🗺️ #shorts",
+ "category_id": "27",
+ "description": "At its narrowest, the Strait of Gibraltar is about 14 km wide, and on clear days you can see Morocco from Spain. It is the only natural gateway between the Mediterranean and the Atlantic. About 6 million years ago it closed and the Mediterranean nearly dried up.\n\nSources: Britannica ('Strait of Gibraltar', 'Messinian salinity crisis'); Wikipedia ('Strait of Gibraltar'). Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "strait of gibraltar",
+  "spain",
+  "morocco",
+  "europe",
+  "africa",
+  "mediterranean",
+  "geography",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "Europe and Africa Are Only 14 km Apart",
+ "hook": "Europe and Africa are only fourteen kilometers apart.",
+ "twist": "",
+ "ending": "Would you swim from Europe to Africa?",
+ "cover": {
+  "line": 1,
+  "off": 3.4,
+  "text": [
+   "EUROPE TO AFRICA:",
+   "14 KM"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Europa y África están a solo 14 km 🗺️",
+   "description": "El estrecho de Gibraltar mide unos 14 km en su punto más estrecho.\n\n#shorts"
+  },
+  "pt": {
+   "title": "Europa e África estão a só 14 km 🗺️",
+   "description": "O Estreito de Gibraltar tem cerca de 14 km no ponto mais estreito.\n\n#shorts"
+  },
+  "hi": {
+   "title": "यूरोप और अफ़्रीका सिर्फ़ 14 किमी दूर हैं 🗺️",
+   "description": "जिब्राल्टर जलडमरूमध्य सबसे संकरी जगह पर लगभग 14 किमी चौड़ा है।\n\n#shorts"
+  },
+  "id": {
+   "title": "Eropa dan Afrika Hanya Berjarak 14 km 🗺️",
+   "description": "Selat Gibraltar lebarnya sekitar 14 km di titik tersempitnya.\n\n#shorts"
+  },
+  "fr": {
+   "title": "L'Europe et l'Afrique ne sont qu'à 14 km 🗺️",
+   "description": "Le détroit de Gibraltar mesure environ 14 km à son point le plus étroit.\n\n#shorts"
+  },
+  "de": {
+   "title": "Europa und Afrika trennen nur 14 km 🗺️",
+   "description": "Die Straße von Gibraltar ist an der engsten Stelle etwa 14 km breit.\n\n#shorts"
+  },
+  "ar": {
+   "title": "أوروبا وأفريقيا تفصلهما 14 كم فقط 🗺️",
+   "description": "يبلغ عرض مضيق جبل طارق نحو 14 كم في أضيق نقطة.\n\n#shorts"
+  },
+  "ja": {
+   "title": "ヨーロッパとアフリカの距離はわずか14キロ 🗺️",
+   "description": "ジブラルタル海峡は最も狭い所で幅約14キロ。\n\n#shorts"
+  }
+ }
+}

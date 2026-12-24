@@ -1,0 +1,77 @@
+{
+ "slug": "atlas-062-kilimanjaro-ice",
+ "title": "Glaciers Next to the Equator 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Mount Kilimanjaro, Africa's highest mountain at 5,895 m, sits only about 3 degrees south of the equator, yet still has glaciers on top. About 85% of its ice disappeared between 1912 and 2007, and scientists expect the rest to vanish within decades.\n\nSources: Thompson et al., PNAS (2009); NASA Earth Observatory; Britannica ('Kilimanjaro'). Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "kilimanjaro",
+  "glaciers",
+  "tanzania",
+  "equator",
+  "climate change",
+  "africa",
+  "geography",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "Glaciers Next to the Equator",
+ "hook": "There's ice just three hundred and fifty kilometers from the equator.",
+ "twist": "",
+ "ending": "Would you climb it before the ice is gone?",
+ "cover": {
+  "line": 3,
+  "off": 3.4,
+  "text": [
+   "ICE ON THE EQUATOR",
+   "85% GONE"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Glaciares junto al ecuador 🗺️",
+   "description": "El Kilimanjaro aún tiene glaciares, pero ha perdido cerca del 85 % de su hielo.\n\n#shorts"
+  },
+  "pt": {
+   "title": "Geleiras ao lado da linha do Equador 🗺️",
+   "description": "O Kilimanjaro ainda tem geleiras, mas perdeu cerca de 85% do gelo.\n\n#shorts"
+  },
+  "hi": {
+   "title": "भूमध्य रेखा के पास ग्लेशियर 🗺️",
+   "description": "किलिमंजारो पर अब भी ग्लेशियर हैं, पर इसकी लगभग 85% बर्फ़ पिघल चुकी है।\n\n#shorts"
+  },
+  "id": {
+   "title": "Gletser di Dekat Khatulistiwa 🗺️",
+   "description": "Kilimanjaro masih punya gletser, tapi sekitar 85% esnya sudah hilang.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Des glaciers à côté de l'équateur 🗺️",
+   "description": "Le Kilimandjaro a encore des glaciers, mais a perdu environ 85 % de sa glace.\n\n#shorts"
+  },
+  "de": {
+   "title": "Gletscher direkt am Äquator 🗺️",
+   "description": "Der Kilimandscharo hat noch Gletscher, aber rund 85 % seines Eises verloren.\n\n#shorts"
+  },
+  "ar": {
+   "title": "أنهار جليدية قرب خط الاستواء 🗺️",
+   "description": "لا يزال على كليمنجارو جليد، لكنه فقد نحو 85% منه.\n\n#shorts"
+  },
+  "ja": {
+   "title": "赤道のすぐそばにある氷河 🗺️",
+   "description": "キリマンジャロには今も氷河があるが、氷の約85%が失われた。\n\n#shorts"
+  }
+ }
+}

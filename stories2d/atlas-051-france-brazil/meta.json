@@ -1,0 +1,76 @@
+{
+ "slug": "atlas-051-france-brazil",
+ "title": "France's Longest Border Is With Brazil 🗺️ #shorts",
+ "category_id": "27",
+ "description": "French Guiana is a full part of France in South America, inside the EU and using the euro. Its border with Brazil is longer than France's border with Spain, which makes it France's longest land border. Europe launches its rockets from Kourou there.\n\nSources: CIA World Factbook (France, Brazil); Wikipedia ('Brazil-France border', 'French Guiana', 'Guiana Space Centre'). Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "france",
+  "brazil",
+  "french guiana",
+  "borders",
+  "european union",
+  "geography",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "France's Longest Border Is With Brazil",
+ "hook": "France's longest land border isn't in Europe. It's with Brazil.",
+ "twist": "",
+ "ending": "Did you know France and Brazil were neighbors?",
+ "cover": {
+  "line": 2,
+  "off": 2.8,
+  "text": [
+   "FRANCE'S LONGEST",
+   "BORDER: BRAZIL"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "La frontera terrestre más larga de Francia es con Brasil 🗺️",
+   "description": "La Guayana Francesa hace que Francia y Brasil sean vecinos.\n\n#shorts"
+  },
+  "pt": {
+   "title": "A maior fronteira terrestre da França é com o Brasil 🗺️",
+   "description": "A Guiana Francesa faz da França vizinha do Brasil.\n\n#shorts"
+  },
+  "hi": {
+   "title": "फ़्रांस की सबसे लंबी ज़मीनी सीमा ब्राज़ील से लगती है 🗺️",
+   "description": "फ़्रेंच गयाना की वजह से फ़्रांस और ब्राज़ील पड़ोसी हैं।\n\n#shorts"
+  },
+  "id": {
+   "title": "Perbatasan Darat Terpanjang Prancis Adalah dengan Brasil 🗺️",
+   "description": "Guyana Prancis membuat Prancis bertetangga dengan Brasil.\n\n#shorts"
+  },
+  "fr": {
+   "title": "La plus longue frontière terrestre de la France est avec le Brésil 🗺️",
+   "description": "Grâce à la Guyane, la France et le Brésil sont voisins.\n\n#shorts"
+  },
+  "de": {
+   "title": "Frankreichs längste Landgrenze ist die zu Brasilien 🗺️",
+   "description": "Durch Französisch-Guayana sind Frankreich und Brasilien Nachbarn.\n\n#shorts"
+  },
+  "ar": {
+   "title": "أطول حدود برية لفرنسا هي مع البرازيل 🗺️",
+   "description": "بفضل غويانا الفرنسية، فرنسا والبرازيل جارتان.\n\n#shorts"
+  },
+  "ja": {
+   "title": "フランス最長の陸の国境はブラジルとの国境 🗺️",
+   "description": "仏領ギアナがあるため、フランスとブラジルは隣国同士。\n\n#shorts"
+  }
+ }
+}

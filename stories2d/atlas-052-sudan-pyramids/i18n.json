@@ -1,0 +1,66 @@
+{
+ "es": {
+  "title": "Sudán tiene más pirámides que Egipto",
+  "description": "Sudán tiene unas 200 pirámides, construidas por el reino de Kush.",
+  "lines": [
+   "El país con más pirámides no es Egipto. Es Sudán.",
+   "Egipto tiene unas ciento veinte. Sudán tiene más de doscientas.",
+   "Las construyó el reino de Kush, a orillas del Nilo, al sur de Egipto.",
+   "Son más pequeñas y mucho más empinadas que las de Guiza. Y durante un tiempo, los reyes de Kush llegaron a gobernar Egipto.",
+   "Hoy, las pirámides de Meroe son Patrimonio de la Humanidad. Pero reciben solo una pequeña parte de los visitantes de Egipto.",
+   "¿Habías oído hablar de las pirámides de Sudán?"
+  ]
+ },
+ "pt": {
+  "title": "O Sudão tem mais pirâmides que o Egito",
+  "description": "O Sudão tem cerca de 200 pirâmides, construídas pelo reino de Cuxe.",
+  "lines": [
+   "O país com mais pirâmides não é o Egito. É o Sudão.",
+   "O Egito tem cerca de cento e vinte. O Sudão tem mais de duzentas.",
+   "Elas foram construídas pelo reino de Cuxe, às margens do Nilo, ao sul do Egito.",
+   "São menores e bem mais inclinadas que as de Gizé. E por um tempo, os reis de Cuxe chegaram a governar o próprio Egito.",
+   "Hoje, as pirâmides de Meroé são Patrimônio Mundial da UNESCO. Mas recebem só uma pequena parte dos visitantes do Egito.",
+   "Você já tinha ouvido falar das pirâmides do Sudão?"
+  ]
+ },
+ "hi": {
+  "title": "सूडान में मिस्र से ज़्यादा पिरामिड हैं",
+  "description": "सूडान में लगभग 200 पिरामिड हैं, जिन्हें कुश राज्य ने बनाया था।",
+  "lines": [
+   "सबसे ज़्यादा पिरामिड वाला देश मिस्र नहीं है। वह है सूडान।",
+   "मिस्र में लगभग एक सौ बीस पिरामिड हैं। सूडान में दो सौ से ज़्यादा।",
+   "इन्हें कुश राज्य ने बनाया था, नील नदी के किनारे, मिस्र के दक्षिण में।",
+   "ये गीज़ा के पिरामिडों से छोटे और कहीं ज़्यादा खड़े हैं। और कुछ समय के लिए कुश के राजाओं ने ख़ुद मिस्र पर भी राज किया।",
+   "आज मेरोए के पिरामिड यूनेस्को विश्व धरोहर हैं। लेकिन यहाँ मिस्र के मुक़ाबले बहुत कम पर्यटक आते हैं।",
+   "क्या आपने सूडान के पिरामिडों के बारे में सुना था?"
+  ]
+ },
+ "id": {
+  "title": "Sudan Punya Lebih Banyak Piramida daripada Mesir",
+  "description": "Sudan punya sekitar 200 piramida yang dibangun Kerajaan Kush.",
+  "lines": [
+   "Negara dengan piramida terbanyak bukan Mesir. Tapi Sudan.",
+   "Mesir punya sekitar seratus dua puluh. Sudan punya lebih dari dua ratus.",
+   "Piramida itu dibangun Kerajaan Kush, di sepanjang Sungai Nil, di selatan Mesir.",
+   "Ukurannya lebih kecil dan jauh lebih curam daripada piramida Giza. Dan untuk sementara waktu, raja-raja Kush bahkan memerintah Mesir.",
+   "Kini, piramida Meroe adalah Situs Warisan Dunia UNESCO. Tapi pengunjungnya hanya sebagian kecil dari pengunjung Mesir.",
+   "Pernahkah kamu mendengar tentang piramida Sudan?"
+  ]
+ },
+ "fr": {
+  "title": "Le Soudan compte plus de pyramides que l'Égypte",
+  "description": "Le Soudan compte environ 200 pyramides, bâties par le royaume de Koush."
+ },
+ "de": {
+  "title": "Der Sudan hat mehr Pyramiden als Ägypten",
+  "description": "Im Sudan stehen rund 200 Pyramiden, erbaut vom Königreich Kusch."
+ },
+ "ar": {
+  "title": "في السودان أهرامات أكثر من مصر",
+  "description": "يضم السودان نحو 200 هرم بنتها مملكة كوش."
+ },
+ "ja": {
+  "title": "スーダンにはエジプトより多くのピラミッドがある",
+  "description": "スーダンにはクシュ王国が築いた約200基のピラミッドがある。"
+ }
+}

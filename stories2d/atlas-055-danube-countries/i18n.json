@@ -1,0 +1,66 @@
+{
+ "es": {
+  "title": "El río que cruza 10 países",
+  "description": "El Danubio pasa por 10 países y 4 capitales.",
+  "lines": [
+   "Un río atraviesa más países que ningún otro en la Tierra.",
+   "El Danubio nace en la Selva Negra de Alemania y termina casi tres mil kilómetros después, en el mar Negro.",
+   "Por el camino toca diez países: desde Alemania y Austria hasta Moldavia y Ucrania.",
+   "También pasa por cuatro capitales: Viena, Bratislava, Budapest y Belgrado.",
+   "Durante siglos fue una de las grandes autopistas de Europa, llevando comerciantes y ejércitos entre los Alpes y el mar Negro.",
+   "¿A cuántos países del Danubio has ido?"
+  ]
+ },
+ "pt": {
+  "title": "O rio que passa por 10 países",
+  "description": "O Danúbio passa por 10 países e 4 capitais.",
+  "lines": [
+   "Um rio passa por mais países do que qualquer outro na Terra.",
+   "O Danúbio nasce na Floresta Negra, na Alemanha, e termina quase três mil quilômetros depois, no Mar Negro.",
+   "No caminho, ele toca dez países: da Alemanha e da Áustria até a Moldávia e a Ucrânia.",
+   "Ele também passa por quatro capitais: Viena, Bratislava, Budapeste e Belgrado.",
+   "Por séculos, foi uma das grandes estradas da Europa, levando comerciantes e exércitos entre os Alpes e o Mar Negro.",
+   "Em quantos países do Danúbio você já foi?"
+  ]
+ },
+ "hi": {
+  "title": "वह नदी जो 10 देशों से होकर बहती है",
+  "description": "डेन्यूब नदी 10 देशों और 4 राजधानियों से होकर गुज़रती है।",
+  "lines": [
+   "एक नदी धरती की किसी भी दूसरी नदी से ज़्यादा देशों से होकर बहती है।",
+   "डेन्यूब जर्मनी के ब्लैक फ़ॉरेस्ट से शुरू होती है, और लगभग तीन हज़ार किलोमीटर बाद काला सागर में मिलती है।",
+   "रास्ते में यह दस देशों को छूती है: जर्मनी और ऑस्ट्रिया से लेकर मोल्दोवा और यूक्रेन तक।",
+   "यह चार राजधानियों से भी गुज़रती है: वियना, ब्रातिस्लावा, बुडापेस्ट और बेलग्रेड।",
+   "सदियों तक यह यूरोप के बड़े रास्तों में से एक थी, जो आल्प्स और काला सागर के बीच व्यापारियों और सेनाओं को ले जाती थी।",
+   "आप डेन्यूब के कितने देशों में गए हैं?"
+  ]
+ },
+ "id": {
+  "title": "Sungai yang Melintasi 10 Negara",
+  "description": "Sungai Danube melintasi 10 negara dan 4 ibu kota.",
+  "lines": [
+   "Ada satu sungai yang melintasi lebih banyak negara daripada sungai lain mana pun di Bumi.",
+   "Sungai Danube berawal di Hutan Hitam Jerman, dan berakhir hampir tiga ribu kilometer kemudian, di Laut Hitam.",
+   "Di sepanjang jalan, ia menyentuh sepuluh negara: dari Jerman dan Austria sampai Moldova dan Ukraina.",
+   "Ia juga melewati empat ibu kota: Wina, Bratislava, Budapest, dan Beograd.",
+   "Selama berabad-abad, sungai ini jadi salah satu jalan raya besar Eropa, membawa pedagang dan pasukan antara Pegunungan Alpen dan Laut Hitam.",
+   "Sudah berapa negara Danube yang pernah kamu kunjungi?"
+  ]
+ },
+ "fr": {
+  "title": "Le fleuve qui traverse 10 pays",
+  "description": "Le Danube traverse 10 pays et 4 capitales."
+ },
+ "de": {
+  "title": "Der Fluss, der durch 10 Länder fließt",
+  "description": "Die Donau fließt durch 10 Länder und an 4 Hauptstädten vorbei."
+ },
+ "ar": {
+  "title": "النهر الذي يمر عبر 10 دول",
+  "description": "يمر نهر الدانوب عبر 10 دول و4 عواصم."
+ },
+ "ja": {
+  "title": "10か国を流れる川",
+  "description": "ドナウ川は10か国と4つの首都を流れる。"
+ }
+}

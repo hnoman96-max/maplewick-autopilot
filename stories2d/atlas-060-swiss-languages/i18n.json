@@ -1,0 +1,66 @@
+{
+ "es": {
+  "title": "Suiza tiene cuatro idiomas nacionales",
+  "description": "En Suiza se hablan alemán, francés, italiano y romanche.",
+  "lines": [
+   "No existe el idioma suizo. Suiza tiene cuatro.",
+   "En el norte y el este, la mayoría habla alemán. Son unos seis de cada diez suizos.",
+   "En el oeste se habla francés, junto a Francia. En el sur, italiano, junto a Italia.",
+   "Y en las montañas del este, un pequeño número de personas habla romanche, una lengua nacida del latín.",
+   "Los cuatro son idiomas nacionales. Hasta los billetes y los pasaportes llevan varios de ellos.",
+   "¿Cuántos idiomas hablas tú?"
+  ]
+ },
+ "pt": {
+  "title": "A Suíça tem quatro idiomas nacionais",
+  "description": "Na Suíça se fala alemão, francês, italiano e romanche.",
+  "lines": [
+   "Não existe língua suíça. A Suíça tem quatro.",
+   "No norte e no leste, a maioria fala alemão. São uns seis em cada dez suíços.",
+   "No oeste, é francês, ao lado da França. No sul, é italiano, ao lado da Itália.",
+   "E nas montanhas do leste, um pequeno número de pessoas fala romanche, uma língua que nasceu do latim.",
+   "As quatro são línguas nacionais. Até as notas de dinheiro e os passaportes trazem várias delas.",
+   "Quantas línguas você fala?"
+  ]
+ },
+ "hi": {
+  "title": "स्विट्ज़रलैंड की चार राष्ट्रीय भाषाएँ हैं",
+  "description": "स्विट्ज़रलैंड में जर्मन, फ़्रेंच, इतालवी और रोमांश बोली जाती हैं।",
+  "lines": [
+   "स्विस भाषा जैसी कोई चीज़ नहीं है। स्विट्ज़रलैंड की चार भाषाएँ हैं।",
+   "उत्तर और पूर्व में ज़्यादातर लोग जर्मन बोलते हैं। यानी हर दस में से लगभग छह स्विस।",
+   "पश्चिम में, फ़्रांस के पास, फ़्रेंच बोली जाती है। दक्षिण में, इटली के पास, इतालवी।",
+   "और पूर्व के पहाड़ों में कुछ ही लोग रोमांश बोलते हैं, जो लैटिन से निकली एक भाषा है।",
+   "चारों राष्ट्रीय भाषाएँ हैं। नोटों और पासपोर्ट पर भी इनमें से कई भाषाएँ लिखी होती हैं।",
+   "आप कितनी भाषाएँ बोलते हैं?"
+  ]
+ },
+ "id": {
+  "title": "Swiss Punya Empat Bahasa Nasional",
+  "description": "Di Swiss digunakan bahasa Jerman, Prancis, Italia, dan Romansh.",
+  "lines": [
+   "Tidak ada yang namanya bahasa Swiss. Swiss punya empat.",
+   "Di utara dan timur, kebanyakan orang berbahasa Jerman. Sekitar enam dari sepuluh orang Swiss.",
+   "Di barat, bahasa Prancis, dekat Prancis. Di selatan, bahasa Italia, dekat Italia.",
+   "Dan di pegunungan timur, sejumlah kecil orang berbahasa Romansh, bahasa yang tumbuh dari bahasa Latin.",
+   "Keempatnya bahasa nasional. Bahkan uang kertas dan paspornya memuat beberapa bahasa itu.",
+   "Berapa bahasa yang kamu kuasai?"
+  ]
+ },
+ "fr": {
+  "title": "La Suisse a quatre langues nationales",
+  "description": "En Suisse, on parle allemand, français, italien et romanche."
+ },
+ "de": {
+  "title": "Die Schweiz hat vier Landessprachen",
+  "description": "In der Schweiz spricht man Deutsch, Französisch, Italienisch und Rätoromanisch."
+ },
+ "ar": {
+  "title": "لسويسرا أربع لغات وطنية",
+  "description": "يتحدث السويسريون الألمانية والفرنسية والإيطالية والرومانشية."
+ },
+ "ja": {
+  "title": "スイスには国語が4つある",
+  "description": "スイスではドイツ語、フランス語、イタリア語、ロマンシュ語が話される。"
+ }
+}

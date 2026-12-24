@@ -1,0 +1,77 @@
+{
+ "slug": "atlas-063-hawaii-moving",
+ "title": "Hawaii Is Moving Toward Japan 🗺️ #shorts",
+ "category_id": "27",
+ "description": "The Hawaiian Islands ride on the Pacific Plate, which moves northwest about 7-10 cm a year over a fixed hotspot, so the islands get older to the northwest while the Big Island keeps growing. They will never reach Japan: the plate sinks into a trench long before.\n\nSources: USGS ('Hawaiian-Emperor seamount chain', Hawaiian Volcano Observatory); Britannica ('Hawaii'). Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "hawaii",
+  "plate tectonics",
+  "pacific plate",
+  "hotspot",
+  "volcano",
+  "japan",
+  "geography",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "Hawaii Is Moving Toward Japan",
+ "hook": "Hawaii is moving toward Japan. A few centimeters every year.",
+ "twist": "",
+ "ending": "Did you know Hawaii was on the move?",
+ "cover": {
+  "line": 1,
+  "off": 3.0,
+  "text": [
+   "HAWAII IS MOVING",
+   "TOWARD JAPAN"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Hawái se mueve hacia Japón 🗺️",
+   "description": "La placa del Pacífico arrastra Hawái hacia el noroeste unos 7-10 cm al año.\n\n#shorts"
+  },
+  "pt": {
+   "title": "O Havaí está se movendo em direção ao Japão 🗺️",
+   "description": "A placa do Pacífico leva o Havaí para noroeste cerca de 7-10 cm por ano.\n\n#shorts"
+  },
+  "hi": {
+   "title": "हवाई जापान की ओर खिसक रहा है 🗺️",
+   "description": "प्रशांत प्लेट हवाई को हर साल लगभग 7-10 सेमी उत्तर-पश्चिम ले जाती है।\n\n#shorts"
+  },
+  "id": {
+   "title": "Hawaii Bergerak Menuju Jepang 🗺️",
+   "description": "Lempeng Pasifik membawa Hawaii ke barat laut sekitar 7-10 cm per tahun.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Hawaï se déplace vers le Japon 🗺️",
+   "description": "La plaque pacifique emporte Hawaï vers le nord-ouest d'environ 7 à 10 cm par an.\n\n#shorts"
+  },
+  "de": {
+   "title": "Hawaii wandert in Richtung Japan 🗺️",
+   "description": "Die Pazifische Platte trägt Hawaii jährlich etwa 7-10 cm nach Nordwesten.\n\n#shorts"
+  },
+  "ar": {
+   "title": "هاواي تتحرك نحو اليابان 🗺️",
+   "description": "تحمل صفيحة المحيط الهادئ هاواي نحو الشمال الغربي بنحو 7-10 سم سنويًا.\n\n#shorts"
+  },
+  "ja": {
+   "title": "ハワイは日本に近づいている 🗺️",
+   "description": "太平洋プレートはハワイを年に約7〜10センチ北西へ運んでいる。\n\n#shorts"
+  }
+ }
+}

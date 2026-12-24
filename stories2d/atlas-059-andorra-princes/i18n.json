@@ -1,0 +1,66 @@
+{
+ "es": {
+  "title": "El príncipe de este país es el presidente de Francia",
+  "description": "Andorra tiene dos copríncipes: el presidente de Francia y el obispo de Urgel.",
+  "lines": [
+   "Hay un país en Europa cuyo jefe de Estado es el presidente de otro país.",
+   "Es Andorra, un pequeño país de montaña en los Pirineos, entre Francia y España.",
+   "Tiene dos jefes de Estado, llamados copríncipes. Uno es el presidente de Francia. El otro es un obispo español, el obispo de Urgel.",
+   "El acuerdo viene de 1278, entre un conde francés y el obispo. Con los siglos, el papel del conde pasó a los reyes de Francia, y luego a sus presidentes.",
+   "Hoy, Andorra se gobierna con su propio parlamento. Los dos príncipes tienen un papel sobre todo ceremonial.",
+   "¿Te gustaría tener dos príncipes?"
+  ]
+ },
+ "pt": {
+  "title": "O príncipe deste país é o presidente da França",
+  "description": "Andorra tem dois copríncipes: o presidente da França e o bispo de Urgell.",
+  "lines": [
+   "Existe um país na Europa cujo chefe de Estado é o presidente de outro país.",
+   "É Andorra, um pequeno país nas montanhas dos Pireneus, espremido entre a França e a Espanha.",
+   "Ele tem dois chefes de Estado, chamados copríncipes. Um é o presidente da França. O outro é um bispo espanhol, o bispo de Urgell.",
+   "O acordo vem de 1278, entre um conde francês e o bispo. Com os séculos, o papel do conde passou aos reis da França, e depois aos seus presidentes.",
+   "Hoje, Andorra se governa com seu próprio parlamento. Os dois príncipes têm um papel quase só cerimonial.",
+   "Você gostaria de ter dois príncipes?"
+  ]
+ },
+ "hi": {
+  "title": "इस देश का राजकुमार फ़्रांस का राष्ट्रपति है",
+  "description": "अंडोरा के दो सह-राजकुमार हैं: फ़्रांस के राष्ट्रपति और उर्जेल के बिशप।",
+  "lines": [
+   "यूरोप में एक देश ऐसा है जिसका राष्ट्राध्यक्ष किसी दूसरे देश का राष्ट्रपति है।",
+   "यह है अंडोरा, पिरेनीज़ पहाड़ों में फ़्रांस और स्पेन के बीच दबा एक छोटा-सा देश।",
+   "इसके दो राष्ट्राध्यक्ष हैं, जिन्हें सह-राजकुमार कहते हैं। एक फ़्रांस के राष्ट्रपति हैं। दूसरे एक स्पेनिश बिशप, उर्जेल के बिशप।",
+   "यह समझौता बारह सौ अठहत्तर का है, एक फ़्रांसीसी काउंट और बिशप के बीच। सदियों में काउंट की भूमिका फ़्रांस के राजाओं को, और फिर उसके राष्ट्रपतियों को मिल गई।",
+   "आज अंडोरा अपनी संसद से ख़ुद चलता है। दोनों राजकुमारों की भूमिका ज़्यादातर औपचारिक है।",
+   "क्या आप दो राजकुमार चाहेंगे?"
+  ]
+ },
+ "id": {
+  "title": "Pangeran Negara Ini adalah Presiden Prancis",
+  "description": "Andorra punya dua pangeran bersama: Presiden Prancis dan Uskup Urgell.",
+  "lines": [
+   "Ada sebuah negara di Eropa yang kepala negaranya adalah presiden negara lain.",
+   "Itulah Andorra, negara pegunungan kecil di Pirenia, terjepit antara Prancis dan Spanyol.",
+   "Negara ini punya dua kepala negara, disebut pangeran bersama. Satu adalah Presiden Prancis. Satunya lagi seorang uskup Spanyol, Uskup Urgell.",
+   "Kesepakatannya berasal dari tahun 1278, antara seorang bangsawan Prancis dan sang uskup. Selama berabad-abad, peran sang bangsawan berpindah ke raja-raja Prancis, lalu ke presidennya.",
+   "Kini, Andorra diatur oleh parlemennya sendiri. Kedua pangeran itu sebagian besar hanya berperan seremonial.",
+   "Maukah kamu punya dua pangeran?"
+  ]
+ },
+ "fr": {
+  "title": "Le prince de ce pays est le président français",
+  "description": "Andorre a deux coprinces : le président de la République française et l'évêque d'Urgell."
+ },
+ "de": {
+  "title": "Der Fürst dieses Landes ist Frankreichs Präsident",
+  "description": "Andorra hat zwei Kofürsten: den französischen Präsidenten und den Bischof von Urgell."
+ },
+ "ar": {
+  "title": "أمير هذه الدولة هو رئيس فرنسا",
+  "description": "لأندورا أميران مشاركان: رئيس فرنسا وأسقف أورخيل."
+ },
+ "ja": {
+  "title": "この国の君主はフランス大統領",
+  "description": "アンドラの元首はフランス大統領とウルジェイ司教の2人の共同大公。"
+ }
+}

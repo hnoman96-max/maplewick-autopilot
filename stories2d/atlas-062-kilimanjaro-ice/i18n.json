@@ -1,0 +1,66 @@
+{
+ "es": {
+  "title": "Glaciares junto al ecuador",
+  "description": "El Kilimanjaro aún tiene glaciares, pero ha perdido cerca del 85 % de su hielo.",
+  "lines": [
+   "Hay hielo a solo trescientos cincuenta kilómetros del ecuador.",
+   "Está en la cima del Kilimanjaro, la montaña más alta de África, a casi cinco mil novecientos metros.",
+   "Es tan alta que, incluso en el trópico, el aire de la cima está helado.",
+   "Pero el hielo está desapareciendo. Entre 1912 y 2007, se derritió cerca del ochenta y cinco por ciento.",
+   "Los científicos esperan que los últimos glaciares del Kilimanjaro desaparezcan en unas décadas.",
+   "¿Lo escalarías antes de que se vaya el hielo?"
+  ]
+ },
+ "pt": {
+  "title": "Geleiras ao lado da linha do Equador",
+  "description": "O Kilimanjaro ainda tem geleiras, mas perdeu cerca de 85% do gelo.",
+  "lines": [
+   "Existe gelo a apenas trezentos e cinquenta quilômetros da linha do Equador.",
+   "Ele fica no topo do Kilimanjaro, a montanha mais alta da África, a quase cinco mil e novecentos metros.",
+   "Ela é tão alta que, mesmo nos trópicos, o ar no topo é congelante.",
+   "Mas o gelo está sumindo. Entre 1912 e 2007, cerca de oitenta e cinco por cento derreteu.",
+   "Os cientistas esperam que as últimas geleiras do Kilimanjaro desapareçam em algumas décadas.",
+   "Você escalaria antes de o gelo acabar?"
+  ]
+ },
+ "hi": {
+  "title": "भूमध्य रेखा के पास ग्लेशियर",
+  "description": "किलिमंजारो पर अब भी ग्लेशियर हैं, पर इसकी लगभग 85% बर्फ़ पिघल चुकी है।",
+  "lines": [
+   "भूमध्य रेखा से सिर्फ़ तीन सौ पचास किलोमीटर दूर बर्फ़ है।",
+   "यह किलिमंजारो की चोटी पर है, अफ़्रीका का सबसे ऊँचा पहाड़, लगभग पाँच हज़ार नौ सौ मीटर ऊँचा।",
+   "यह इतना ऊँचा है कि उष्णकटिबंधीय इलाक़े में होने के बावजूद चोटी पर हवा जमा देने वाली ठंडी है।",
+   "लेकिन बर्फ़ ग़ायब हो रही है। उन्नीस सौ बारह से दो हज़ार सात के बीच इसकी लगभग पचासी प्रतिशत बर्फ़ पिघल गई।",
+   "वैज्ञानिकों का अनुमान है कि किलिमंजारो के आख़िरी ग्लेशियर कुछ दशकों में ख़त्म हो जाएँगे।",
+   "क्या आप बर्फ़ ख़त्म होने से पहले इस पर चढ़ना चाहेंगे?"
+  ]
+ },
+ "id": {
+  "title": "Gletser di Dekat Khatulistiwa",
+  "description": "Kilimanjaro masih punya gletser, tapi sekitar 85% esnya sudah hilang.",
+  "lines": [
+   "Ada es hanya tiga ratus lima puluh kilometer dari khatulistiwa.",
+   "Es itu ada di puncak Gunung Kilimanjaro, gunung tertinggi di Afrika, hampir lima ribu sembilan ratus meter.",
+   "Gunung ini begitu tinggi sehingga meski di daerah tropis, udara di puncaknya membekukan.",
+   "Tapi esnya menghilang. Antara 1912 dan 2007, sekitar delapan puluh lima persennya mencair.",
+   "Para ilmuwan memperkirakan gletser terakhir Kilimanjaro akan lenyap dalam beberapa dekade.",
+   "Maukah kamu mendakinya sebelum esnya habis?"
+  ]
+ },
+ "fr": {
+  "title": "Des glaciers à côté de l'équateur",
+  "description": "Le Kilimandjaro a encore des glaciers, mais a perdu environ 85 % de sa glace."
+ },
+ "de": {
+  "title": "Gletscher direkt am Äquator",
+  "description": "Der Kilimandscharo hat noch Gletscher, aber rund 85 % seines Eises verloren."
+ },
+ "ar": {
+  "title": "أنهار جليدية قرب خط الاستواء",
+  "description": "لا يزال على كليمنجارو جليد، لكنه فقد نحو 85% منه."
+ },
+ "ja": {
+  "title": "赤道のすぐそばにある氷河",
+  "description": "キリマンジャロには今も氷河があるが、氷の約85%が失われた。"
+ }
+}

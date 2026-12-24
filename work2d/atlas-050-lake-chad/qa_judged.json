@@ -9,7 +9,7 @@
  ],
  "narration": [
   8,
-  "ElevenLabs turbo v2.5 narrator; Whisper word match >= 94%; not judged by ear"
+  "ElevenLabs multilingual v2 narrator (George); Whisper word match >= 94%; not judged by ear"
  ],
  "sound": [
   8,
@@ -24,19 +24,19 @@
   "Same globe style, palette and type system as the channel"
  ],
  "hook": [
-  9,
-  "Lost 90% in 60 years"
+  8,
+  "Lost 90% of its water (final frames reviewed)"
  ],
  "animation": [
   8,
-  "Ring shrinks from 1960s extent, river glow"
+  "Ring shrinks from 1960s to 1980s size, river glow"
  ],
  "cinematography": [
   8,
-  "Four-country fills; closer zoom after fix"
+  "Four-country fills; ring sits beside the modern lake"
  ],
  "ending": [
   8,
-  "Save-the-lake question"
+  "Short question close"
  ]
 }

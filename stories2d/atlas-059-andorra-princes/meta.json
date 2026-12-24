@@ -1,0 +1,77 @@
+{
+ "slug": "atlas-059-andorra-princes",
+ "title": "This Country's Prince Is France's President 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Andorra, between France and Spain, has two heads of state: the President of France and the Bishop of Urgell. The arrangement dates back to 1278. Today Andorra governs itself through its own parliament, and the co-princes' roles are mostly ceremonial.\n\nSources: Britannica ('Andorra'); Wikipedia ('Co-princes of Andorra', 'Constitution of Andorra'). Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "andorra",
+  "co-princes",
+  "france",
+  "spain",
+  "pyrenees",
+  "microstates",
+  "geography",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "This Country's Prince Is France's President",
+ "hook": "There's a country in Europe whose head of state is the president of another country.",
+ "twist": "",
+ "ending": "Would you want two princes?",
+ "cover": {
+  "line": 2,
+  "off": 3.0,
+  "text": [
+   "ITS PRINCE IS",
+   "FRANCE'S PRESIDENT"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "El príncipe de este país es el presidente de Francia 🗺️",
+   "description": "Andorra tiene dos copríncipes: el presidente de Francia y el obispo de Urgel.\n\n#shorts"
+  },
+  "pt": {
+   "title": "O príncipe deste país é o presidente da França 🗺️",
+   "description": "Andorra tem dois copríncipes: o presidente da França e o bispo de Urgell.\n\n#shorts"
+  },
+  "hi": {
+   "title": "इस देश का राजकुमार फ़्रांस का राष्ट्रपति है 🗺️",
+   "description": "अंडोरा के दो सह-राजकुमार हैं: फ़्रांस के राष्ट्रपति और उर्जेल के बिशप।\n\n#shorts"
+  },
+  "id": {
+   "title": "Pangeran Negara Ini adalah Presiden Prancis 🗺️",
+   "description": "Andorra punya dua pangeran bersama: Presiden Prancis dan Uskup Urgell.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Le prince de ce pays est le président français 🗺️",
+   "description": "Andorre a deux coprinces : le président de la République française et l'évêque d'Urgell.\n\n#shorts"
+  },
+  "de": {
+   "title": "Der Fürst dieses Landes ist Frankreichs Präsident 🗺️",
+   "description": "Andorra hat zwei Kofürsten: den französischen Präsidenten und den Bischof von Urgell.\n\n#shorts"
+  },
+  "ar": {
+   "title": "أمير هذه الدولة هو رئيس فرنسا 🗺️",
+   "description": "لأندورا أميران مشاركان: رئيس فرنسا وأسقف أورخيل.\n\n#shorts"
+  },
+  "ja": {
+   "title": "この国の君主はフランス大統領 🗺️",
+   "description": "アンドラの元首はフランス大統領とウルジェイ司教の2人の共同大公。\n\n#shorts"
+  }
+ }
+}

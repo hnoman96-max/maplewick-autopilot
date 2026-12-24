@@ -1,0 +1,66 @@
+{
+ "es": {
+  "title": "Este enorme país no tiene ríos",
+  "description": "Arabia Saudita no tiene ríos permanentes.",
+  "lines": [
+   "Este país es más grande que México, pero no tiene ni un solo río permanente.",
+   "Arabia Saudita ocupa más de dos millones de kilómetros cuadrados, y casi todo es desierto.",
+   "Hay cauces de río, llamados uadis. Pero solo se llenan de agua tras lluvias poco frecuentes, y luego se secan otra vez.",
+   "Entonces, ¿de dónde sale el agua? De agua antigua bombeada desde muy hondo, y de agua de mar a la que se le quita la sal.",
+   "Arabia Saudita es uno de los mayores productores de agua desalinizada del mundo.",
+   "¿Podrías vivir en un país sin ríos?"
+  ]
+ },
+ "pt": {
+  "title": "Este país enorme não tem rios",
+  "description": "A Arábia Saudita não tem rios permanentes.",
+  "lines": [
+   "Este país é maior que o México, mas não tem nenhum rio permanente.",
+   "A Arábia Saudita ocupa mais de dois milhões de quilômetros quadrados, e quase tudo é deserto.",
+   "Existem leitos de rio, chamados uádis. Mas eles só enchem depois de chuvas raras, e depois secam de novo.",
+   "Então de onde vem a água? De água antiga bombeada das profundezas, e de água do mar sem o sal.",
+   "A Arábia Saudita é um dos maiores produtores de água dessalinizada do mundo.",
+   "Você conseguiria viver num país sem rios?"
+  ]
+ },
+ "hi": {
+  "title": "इस विशाल देश में एक भी नदी नहीं है",
+  "description": "सऊदी अरब में कोई स्थायी नदी नहीं है।",
+  "lines": [
+   "यह देश मेक्सिको से बड़ा है, लेकिन इसमें एक भी स्थायी नदी नहीं है।",
+   "सऊदी अरब बीस लाख वर्ग किलोमीटर से ज़्यादा में फैला है, और इसका लगभग सारा हिस्सा रेगिस्तान है।",
+   "यहाँ नदी के सूखे रास्ते हैं, जिन्हें वादी कहते हैं। लेकिन ये सिर्फ़ कभी-कभार की बारिश के बाद भरते हैं, और फिर सूख जाते हैं।",
+   "तो पानी आता कहाँ से है? ज़मीन के बहुत नीचे से निकाला गया पुराना पानी, और समुद्र का पानी जिससे नमक निकाल दिया जाता है।",
+   "सऊदी अरब दुनिया में समुद्री पानी को मीठा बनाने वाले सबसे बड़े देशों में से एक है।",
+   "क्या आप बिना नदियों वाले देश में रह पाएँगे?"
+  ]
+ },
+ "id": {
+  "title": "Negara Besar Ini Tidak Punya Sungai",
+  "description": "Arab Saudi tidak punya sungai permanen.",
+  "lines": [
+   "Negara ini lebih besar dari Meksiko, tapi tidak punya satu pun sungai permanen.",
+   "Arab Saudi luasnya lebih dari dua juta kilometer persegi, dan hampir semuanya gurun.",
+   "Ada alur sungai yang disebut wadi. Tapi hanya terisi air setelah hujan yang jarang, lalu kering lagi.",
+   "Jadi dari mana airnya? Dari air purba yang dipompa dari dalam tanah, dan air laut yang dibuang garamnya.",
+   "Arab Saudi adalah salah satu produsen air hasil desalinasi terbesar di dunia.",
+   "Sanggupkah kamu tinggal di negara tanpa sungai?"
+  ]
+ },
+ "fr": {
+  "title": "Ce pays immense n'a aucun fleuve",
+  "description": "L'Arabie saoudite n'a aucun cours d'eau permanent."
+ },
+ "de": {
+  "title": "Dieses riesige Land hat keinen einzigen Fluss",
+  "description": "Saudi-Arabien hat keine ständig fließenden Flüsse."
+ },
+ "ar": {
+  "title": "هذه الدولة الكبيرة بلا أنهار",
+  "description": "لا توجد في السعودية أنهار دائمة."
+ },
+ "ja": {
+  "title": "この大きな国には川が一本もない",
+  "description": "サウジアラビアには常に流れる川がない。"
+ }
+}

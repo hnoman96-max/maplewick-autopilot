@@ -9,7 +9,7 @@
  ],
  "narration": [
   8,
-  "ElevenLabs turbo v2.5 narrator; Whisper word match >= 94%; not judged by ear"
+  "ElevenLabs multilingual v2 narrator (George); Whisper word match >= 94%; not judged by ear"
  ],
  "sound": [
   8,
@@ -25,18 +25,18 @@
  ],
  "hook": [
   9,
-  "An impossible place on every map"
+  "Impossible place on every map (final frames reviewed)"
  ],
  "animation": [
   8,
-  "Equator and meridian draw to 0,0; data dots pile up"
+  "Equator and meridian draw to a cross"
  ],
  "cinematography": [
   8,
-  "Gulf of Guinea framing"
+  "Clear crosshair framing"
  ],
  "ending": [
   8,
-  "Sent-to-Null-Island question"
+  "Short question close"
  ]
 }
