@@ -43,7 +43,7 @@ long-form ~2,100). Long-forms only after QA PASS. Command:
 | 2026-12-31 | 22:00 | 028-juneau-no-roads | ready |
 | 2027-01-01 | 13:00 | 029-vatican-smallest | ready |
 | 2027-01-01 | 16:00 | L006-weird-country-shapes | ready |
-| 2027-01-01 | 22:00 | 030-monaco-density | ready |
+| 2027-01-01 | 22:00 | 030-monaco-density | HOLD: density and reclaimed share corrected 2026-12-24; needs render, review, QA, cover |
 | 2027-01-02 | 13:00 | 031-double-landlocked | ready |
 | 2027-01-02 | 22:00 | 032-istanbul-two-continents | ready |
 | 2027-01-03 | 13:00 | 033-sahara-usa | ready |
