@@ -25,15 +25,15 @@ S = [
     ("The city sits in a deep canyon. Above it is El Alto, even higher, at around four thousand meters.",
      {"cam": (-68.15, -16.5, 20.0), "hl": {"BOL": (Y, 255)}, "dots": [(*LP, O, 0.0), (-68.19, -16.50, R, 1.6)], "text": [("pill", "EL ALTO: ~4,000 m", 2.0, R)]}),
     ("So instead of a subway, hundreds of thousands of people ride cable cars every day, the biggest city cable-car network on Earth.",
-     {"cam": (-68.15, -16.5, 20.0), "hl": {"BOL": (Y, 255)}, "lines": [([(-68.13, -16.50), (-68.17, -16.51), (-68.19, -16.50)], Y, 7, 1.0, 2.0)], "text": [("pill", "CABLE CARS", 1.6, Y)]}),
+     {"cam": (-68.15, -16.5, 20.0), "hl": {"BOL": (Y, 255)}, "lines": [([(-68.13, -16.50), (-68.17, -16.51), (-68.19, -16.50)], Y, 7, 1.0, 2.0)], "text": [("pill", "CABLE CARS", 1.6, B)]}),
     ("Could you live this high up?",
-     {"cam": [(-68.1, -16.5, 8.0), (-60, -15, 1.2)], "move": 2.0, "hl": {"BOL": (Y, 255)}, "text": [("title", "THE HIGHEST CAPITAL", 0.2, Y)]}),
+     {"cam": [(-68.1, -16.5, 8.0), (-60, -15, 1.2)], "move": 2.0, "hl": {"BOL": (Y, 255)}, "text": [("title", "LIFE AT 3,640 m", 0.2, Y)]}),
 ]
 META = {"title": "The Highest Seat of Government on Earth",
         "desc": "La Paz, Bolivia's seat of government, sits at about 3,640 meters, the highest in the world; Sucre is the constitutional capital. Water boils at about 88 C there, and the city's cable-car network is the largest urban one on Earth.",
         "sources": "Britannica ('La Paz', 'Sucre'); Mi Teleferico; Wikipedia ('La Paz', 'Mi Teleferico').",
         "tags": ["la paz", "bolivia", "highest capital", "el alto", "cable car", "altitude", "geography"],
-        "cover": {"line": 1, "off": 2.6, "text": ["A CAPITAL", "3,640 M UP"], "red": 1, "hl_color": "#ffd166", "clean": True}}
+        "cover": {"line": 1, "off": 2.6, "text": ["LIFE AT", "3,640 METERS"], "red": 1, "hl_color": "#ffd166", "clean": True}}
 I18N = {
  "es": {"title": "La sede de gobierno más alta del mundo", "desc": "La Paz está a unos 3.640 metros de altura.",
         "lines": ["Esta ciudad está tan alta que el agua hierve a unos ochenta y ocho grados en lugar de cien.", "Es La Paz, en Bolivia, a unos tres mil seiscientos cuarenta metros sobre el nivel del mar.", "Es la sede de gobierno más alta del mundo. La capital oficial de Bolivia es otra ciudad, Sucre.", "La ciudad está en un cañón profundo. Encima está El Alto, aún más alto, a unos cuatro mil metros.", "Así que en lugar de metro, millones de personas usan teleféricos, la mayor red urbana de teleféricos del mundo.", "¿Podrías vivir tan alto?"]},

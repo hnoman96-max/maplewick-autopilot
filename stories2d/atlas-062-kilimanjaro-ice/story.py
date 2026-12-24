@@ -26,13 +26,13 @@ S = [
     ("Scientists expect the last of Kilimanjaro's glaciers to vanish within decades.",
      {"cam": (37.4, -3.1, 12.0), "hl": {"TZA": (G, 230)}, "dots": [(*KILI, R, 0.0)], "text": [("pill", "GONE WITHIN DECADES", 1.0, R)]}),
     ("Would you climb it before the ice is gone?",
-     {"cam": [(37.4, -3.1, 8.0), (30, 0, 1.2)], "move": 2.0, "hl": {"TZA": (G, 230)}, "dots": [(*KILI, W, 0.0)], "text": [("title", "ICE ON THE EQUATOR", 0.2, Y)]}),
+     {"cam": [(37.4, -3.1, 8.0), (30, 0, 1.2)], "move": 2.0, "hl": {"TZA": (G, 230)}, "dots": [(*KILI, W, 0.0)], "text": [("title", "ICE NEAR THE EQUATOR", 0.2, Y)]}),
 ]
 META = {"title": "Glaciers Next to the Equator",
         "desc": "Mount Kilimanjaro, Africa's highest mountain at 5,895 m, sits only about 3 degrees south of the equator, yet still has glaciers on top. About 85% of its ice disappeared between 1912 and 2007, and scientists expect the rest to vanish within decades.",
         "sources": "Thompson et al., PNAS (2009); NASA Earth Observatory; Britannica ('Kilimanjaro').",
         "tags": ["kilimanjaro", "glaciers", "tanzania", "equator", "climate change", "africa", "geography"],
-        "cover": {"line": 3, "off": 3.4, "text": ["ICE ON THE EQUATOR", "85% GONE"], "red": 1, "hl_color": "#ffd166", "clean": True}}
+        "cover": {"line": 3, "off": 3.4, "text": ["ICE NEAR THE EQUATOR", "85% GONE"], "red": 1, "hl_color": "#ffd166", "clean": True}}
 I18N = {
  "es": {"title": "Glaciares junto al ecuador", "desc": "El Kilimanjaro aún tiene glaciares, pero ha perdido cerca del 85 % de su hielo.",
         "lines": ["Hay hielo a solo trescientos cincuenta kilómetros del ecuador.", "Está en la cima del Kilimanjaro, la montaña más alta de África, a casi cinco mil novecientos metros.", "Es tan alta que, incluso en el trópico, el aire de la cima está helado.", "Pero el hielo está desapareciendo. Entre 1912 y 2007, se derritió cerca del ochenta y cinco por ciento.", "Los científicos esperan que los últimos glaciares del Kilimanjaro desaparezcan en unas décadas.", "¿Lo escalarías antes de que se vaya el hielo?"]},

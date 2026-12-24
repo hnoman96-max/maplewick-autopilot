@@ -43,7 +43,7 @@ long-form ~2,100). Long-forms only after QA PASS. Command:
 | 2026-12-31 | 22:00 | 028-juneau-no-roads | ready |
 | 2027-01-01 | 13:00 | 029-vatican-smallest | ready |
 | 2027-01-01 | 16:00 | L006-weird-country-shapes | ready |
-| 2027-01-01 | 22:00 | 030-monaco-density | HOLD: density and reclaimed share corrected 2026-12-24; needs render, review, QA, cover |
+| 2027-01-01 | 22:00 | 030-monaco-density | ready |
 | 2027-01-02 | 13:00 | 031-double-landlocked | ready |
 | 2027-01-02 | 22:00 | 032-istanbul-two-continents | ready |
 | 2027-01-03 | 13:00 | 033-sahara-usa | ready |
@@ -61,22 +61,22 @@ long-form ~2,100). Long-forms only after QA PASS. Command:
 | 2027-01-09 | 13:00 | 045-japan-islands | ready |
 | 2027-01-09 | 22:00 | 046-canada-lakes | ready |
 | 2027-01-10 | 13:00 | 047-equator-countries | ready |
-| 2027-01-10 | 22:00 | 048-null-island | HOLD: corrected and re-voiced 2026-12-24; needs render, review, QA, new cover before upload |
+| 2027-01-10 | 22:00 | 048-null-island | ready |
 | 2027-01-11 | 13:00 | 049-svalbard-visa | ready |
-| 2027-01-11 | 22:00 | 050-lake-chad | HOLD: corrected and re-voiced 2026-12-24; needs render, review, QA, new cover before upload |
-| 2027-01-12 | 13:00 | 051-france-brazil | voiced 2026-12-24 (narrator test); rendering, then review, QA, cover; upload only when ready |
+| 2027-01-11 | 22:00 | 050-lake-chad | ready |
+| 2027-01-12 | 13:00 | 051-france-brazil | ready |
 | 2027-01-12 | 16:00 | L007-why-russia-is-so-big | ready |
-| 2027-01-12 | 22:00 | 052-sudan-pyramids | voiced 2026-12-24 (narrator test); rendering, then review, QA, cover; upload only when ready |
-| 2027-01-13 | 13:00 | 053-angel-falls | voiced 2026-12-24 (narrator test); rendering, then review, QA, cover; upload only when ready |
-| 2027-01-13 | 22:00 | 054-hans-island | voiced 2026-12-24 (narrator test); rendering, then review, QA, cover; upload only when ready |
-| 2027-01-14 | 13:00 | 055-danube-countries | voiced 2026-12-24 (narrator test); rendering, then review, QA, cover; upload only when ready |
-| 2027-01-14 | 22:00 | 056-pacific-vs-land | voiced 2026-12-24 (narrator test); rendering, then review, QA, cover; upload only when ready |
-| 2027-01-15 | 13:00 | 057-gibraltar-strait | voiced 2026-12-24 (narrator test); rendering, then review, QA, cover; upload only when ready |
+| 2027-01-12 | 22:00 | 052-sudan-pyramids | ready |
+| 2027-01-13 | 13:00 | 053-angel-falls | ready |
+| 2027-01-13 | 22:00 | 054-hans-island | ready |
+| 2027-01-14 | 13:00 | 055-danube-countries | ready |
+| 2027-01-14 | 22:00 | 056-pacific-vs-land | ready |
+| 2027-01-15 | 13:00 | 057-gibraltar-strait | ready |
 | 2027-01-15 | 16:00 | L008-why-sahara-is-a-desert | ready |
-| 2027-01-15 | 22:00 | 058-la-paz-altitude | voiced 2026-12-24 (narrator test); rendering, then review, QA, cover; upload only when ready |
-| 2027-01-16 | 13:00 | 059-andorra-princes | voiced 2026-12-24 (narrator test); rendering, then review, QA, cover; upload only when ready |
-| 2027-01-16 | 22:00 | 060-swiss-languages | voiced 2026-12-24 (narrator test); rendering, then review, QA, cover; upload only when ready |
-| 2027-01-17 | 13:00 | 061-saudi-no-rivers | voiced 2026-12-24 (narrator test); rendering, then review, QA, cover; upload only when ready |
-| 2027-01-17 | 22:00 | 062-kilimanjaro-ice | voiced 2026-12-24 (narrator test); rendering, then review, QA, cover; upload only when ready |
-| 2027-01-18 | 13:00 | 063-hawaii-moving | voiced 2026-12-24 (narrator test); rendering, then review, QA, cover; upload only when ready |
-| 2027-01-18 | 22:00 | 064-galapagos-equator | voiced 2026-12-24 (narrator test); rendering, then review, QA, cover; upload only when ready |
+| 2027-01-15 | 22:00 | 058-la-paz-altitude | ready |
+| 2027-01-16 | 13:00 | 059-andorra-princes | ready |
+| 2027-01-16 | 22:00 | 060-swiss-languages | ready |
+| 2027-01-17 | 13:00 | 061-saudi-no-rivers | ready |
+| 2027-01-17 | 22:00 | 062-kilimanjaro-ice | ready |
+| 2027-01-18 | 13:00 | 063-hawaii-moving | ready |
+| 2027-01-18 | 22:00 | 064-galapagos-equator | ready |
