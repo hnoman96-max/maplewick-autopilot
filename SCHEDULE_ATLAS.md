@@ -61,9 +61,9 @@ long-form ~2,100). Long-forms only after QA PASS. Command:
 | 2027-01-09 | 13:00 | 045-japan-islands | ready |
 | 2027-01-09 | 22:00 | 046-canada-lakes | ready |
 | 2027-01-10 | 13:00 | 047-equator-countries | ready |
-| 2027-01-10 | 22:00 | 048-null-island | ready |
+| 2027-01-10 | 22:00 | 048-null-island | HOLD: script corrected 2026-12-24 (fact error); re-voice, re-render, QA and cover before upload |
 | 2027-01-11 | 13:00 | 049-svalbard-visa | ready |
-| 2027-01-11 | 22:00 | 050-lake-chad | ready |
+| 2027-01-11 | 22:00 | 050-lake-chad | HOLD: script corrected 2026-12-24 (fact error); re-voice, re-render, QA and cover before upload |
 | 2027-01-12 | 13:00 | 051-france-brazil | TODO voice with ElevenLabs after the 2027-01-04 09:14 UTC reset (NO_KOKORO_FALLBACK=1; current timeline is a temporary free-voice preview pass), then render, QA, judge, cover; previews already reviewed |
 | 2027-01-12 | 16:00 | L007-why-russia-is-so-big | ready |
 | 2027-01-12 | 22:00 | 052-sudan-pyramids | TODO voice with ElevenLabs after the 2027-01-04 09:14 UTC reset (NO_KOKORO_FALLBACK=1; current timeline is a temporary free-voice preview pass), then render, QA, judge, cover; previews already reviewed |

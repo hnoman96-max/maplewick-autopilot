@@ -36,3 +36,12 @@ Upload scheduled videos 1-2 days ahead, so one missed day never breaks the caden
 - Shorts: ElevenLabs Eric (`NO_KOKORO_FALLBACK=1`).
 - Long-forms: Eric while the monthly credits allow about one. Any other long-form is narrated **entirely** by the free Kokoro voice: `FORCE_KOKORO=1 ATLAS_LANDSCAPE=1`.
 - Never mix voices inside one video.
+
+## Measured voice cost (2026-12-24, corrects earlier estimates)
+- `eleven_turbo_v2_5`: ~0.2 credits/character, so ~100 per Short and ~1,400 per 8-minute long-form.
+- `eleven_multilingual_v2`: ~0.4 credits/character, so ~200 per Short and ~2,800 per long-form.
+- 60 Shorts + 8 long-forms a month on the better model is ~34,000 of 40,000 credits. The free voice is not needed for budget reasons.
+
+## Fact checks
+- Look every claim up online before voicing. Do not write "checked" in a story file from memory.
+- 048 and 050 were corrected on 2026-12-24 after a web check found errors.
