@@ -172,7 +172,7 @@ L("These maps get nothing perfectly right, but they keep everything only a littl
   {"cam": (20, 10, 0.95), "hl": dict(AF, **GRL), "text": [("title", "A LITTLE WRONG, EVERYWHERE", 0.6, Y)]})
 L("And in Japan, an architect called Hajime Narukawa designed a map called the AuthaGraph, which folds the globe into triangles and keeps areas remarkably close to the truth. It won one of Japan's top design awards in 2016.",
   {"cam": [(20, 10, 0.95), (138, 36, 2.2)], "move": 3.0, "hl": {"JPN": (R, 255)}, "text": [("pill", "AUTHAGRAPH", 3.2, R), ("big", "2016", 5.0, None)]})
-L("Others went even further. In 1943, the American inventor Buckminster Fuller unfolded the globe onto a twenty-sided shape, creating the Dymaxion map, with no up or down at all.",
+L("Others went even further. In 1943, the American inventor Buckminster Fuller unfolded the globe onto a many-sided shape, creating the Dymaxion map, with no up or down at all.",
   {"cam": [(-100, 40, 1.4), (20, 60, 0.9)], "move": 3.6, "text": [("big", "1943", 0.6, None), ("sub", "Fuller's Dymaxion map", 1.0, Y)]})
 L("The only truly accurate map of the world is a globe.",
   {"cam": [(138, 36, 1.2), (20, 20, 0.95)], "move": 3.0, "hl": dict(AF, **GRL), "text": [("title", "ONLY A GLOBE IS TRUE", 2.0, Y)]})
@@ -184,7 +184,7 @@ L("Because when you zoom in, it's brilliant. Mercator keeps local shapes and ang
   {"flat": flat((-3.5, 54.0, 3200)), "hl": {"GBR": (B, 230), "IRL": (G_, 230)}, "text": [("pill", "SHAPES CORRECT UP CLOSE", 0.8, G_)]})
 L("That's why online maps use a version of it. For finding your way around a town, it's nearly perfect.",
   {"flat": flat((-1.5, 52.5, 5200)), "hl": {"GBR": (B, 230)}, "dots": [(-0.13, 51.5, Y, 0.6), (-2.24, 53.48, Y, 1.0), (-1.9, 52.48, Y, 1.4)]})
-L("When Google Maps launched in 2005, it used this kind of Mercator map, and most web maps followed.",
+L("In 2005, Google Maps adopted this kind of Mercator map, and most web maps followed.",
   {"flat": flat((-100, 40, 900)), "hl": {"USA": (B, 220)}, "text": [("big", "2005", 0.6, None), ("sub", "web maps go Mercator", 1.0, Y)]})
 L("Mercator also fits neatly into square tiles, with north always pointing up. That makes the map fast to load as you scroll and zoom.",
   {"flat": flat((-100, 40, 900)), "hl": {"USA": (B, 220)}, "text": [("pill", "SQUARE TILES, NORTH UP", 0.6, B)]})

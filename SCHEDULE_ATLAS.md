@@ -26,7 +26,7 @@ long-form ~2,100). Long-forms only after QA PASS. Command:
 | 2026-12-24 | 13:00 | 013-detroit-windsor | uploaded (video c2WhWDyr4TU), scheduled, verified |
 | 2026-12-24 | 22:00 | 014-greenland-africa | uploaded (video j06HfqhfbRU), scheduled, verified |
 | 2026-12-25 | 13:00 | 015-kiribati-date-line | ready |
-| 2026-12-25 | 16:00 | L004-maps-are-wrong | ready |
+| 2026-12-25 | 16:00 | L004-maps-are-wrong | HOLD until re-rendered: two lines corrected 2026-12-24 (Dymaxion shape, Google Maps wording) |
 | 2026-12-25 | 22:00 | 016-chile-long | ready |
 | 2026-12-26 | 13:00 | 017-lake-baikal | ready |
 | 2026-12-26 | 22:00 | 018-kazakhstan-landlocked | ready |
