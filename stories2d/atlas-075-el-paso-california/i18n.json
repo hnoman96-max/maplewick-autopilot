@@ -1,0 +1,62 @@
+{
+ "es": {
+  "title": "Esta ciudad de Texas está más cerca de CALIFORNIA que de Houston",
+  "description": "El Paso está a unos 1.010 km de San Diego y a unos 1.085 de Houston.",
+  "lines": [
+   "Esta ciudad de Texas está más cerca de la costa de California que de Houston.",
+   "Es El Paso, en el extremo oeste del estado.",
+   "En línea recta, San Diego está a unos mil kilómetros, en la costa del Pacífico.",
+   "Pero Houston, en el mismo estado, está a casi mil cien.",
+   "Texas es así de grande. ¿Tu país es más grande o más pequeño?"
+  ]
+ },
+ "pt": {
+  "title": "Esta cidade do Texas fica mais perto da CALIFÓRNIA que de Houston",
+  "description": "El Paso fica a uns 1.010 km de San Diego e a uns 1.085 de Houston.",
+  "lines": [
+   "Esta cidade do Texas fica mais perto do litoral da Califórnia do que de Houston.",
+   "É El Paso, no extremo oeste do estado.",
+   "Em linha reta, San Diego fica a cerca de mil quilômetros, no litoral do Pacífico.",
+   "Mas Houston, no mesmo estado, fica a quase mil e cem.",
+   "O Texas é mesmo enorme. O seu país é maior ou menor?"
+  ]
+ },
+ "hi": {
+  "title": "टेक्सस का यह शहर ह्यूस्टन से ज़्यादा कैलिफ़ोर्निया के पास है",
+  "description": "एल पासो सैन डिएगो से लगभग 1,010 किमी और ह्यूस्टन से लगभग 1,085 किमी दूर है।",
+  "lines": [
+   "टेक्सस का यह शहर ह्यूस्टन से ज़्यादा कैलिफ़ोर्निया के तट के पास है।",
+   "यह है एल पासो, राज्य के सबसे पश्चिमी छोर पर।",
+   "सीधी रेखा में प्रशांत तट पर बसा सैन डिएगो लगभग एक हज़ार किलोमीटर दूर है।",
+   "लेकिन उसी राज्य का ह्यूस्टन लगभग ग्यारह सौ किलोमीटर दूर है।",
+   "टेक्सस सच में इतना बड़ा है। आपका देश इससे बड़ा है या छोटा?"
+  ]
+ },
+ "id": {
+  "title": "Kota Texas Ini Lebih Dekat ke CALIFORNIA daripada ke Houston",
+  "description": "El Paso sekitar 1.010 km dari San Diego dan 1.085 km dari Houston.",
+  "lines": [
+   "Kota di Texas ini lebih dekat ke pesisir California daripada ke Houston.",
+   "Inilah El Paso, di tepi paling barat negara bagian itu.",
+   "Dalam garis lurus, San Diego di pesisir Pasifik berjarak sekitar seribu kilometer.",
+   "Tapi Houston, di negara bagian yang sama, hampir seribu seratus.",
+   "Texas memang sebesar itu. Negaramu lebih besar atau lebih kecil?"
+  ]
+ },
+ "fr": {
+  "title": "Cette ville du Texas est plus proche de la CALIFORNIE que de Houston",
+  "description": "Cette ville du Texas est plus proche de la CALIFORNIE que de Houston."
+ },
+ "de": {
+  "title": "Diese texanische Stadt liegt näher an KALIFORNIEN als an Houston",
+  "description": "Diese texanische Stadt liegt näher an KALIFORNIEN als an Houston."
+ },
+ "ar": {
+  "title": "هذه المدينة في تكساس أقرب إلى كاليفورنيا من هيوستن",
+  "description": "هذه المدينة في تكساس أقرب إلى كاليفورنيا من هيوستن."
+ },
+ "ja": {
+  "title": "このテキサスの街はヒューストンよりカリフォルニアに近い",
+  "description": "このテキサスの街はヒューストンよりカリフォルニアに近い."
+ }
+}

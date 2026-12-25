@@ -1,0 +1,76 @@
+{
+ "slug": "atlas-073-africa-north-europe",
+ "title": "Part of AFRICA Is Further North Than Part of Europe 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Tunis, in North Africa, is further north than Malta, the Greek island of Crete and the southern tip of Spain. Africa's northernmost point is in Tunisia, at about 37.3 degrees north.\n\nSources: City and coastline coordinates (Natural Earth); Britannica ('Tunisia'). Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "africa",
+  "europe",
+  "tunisia",
+  "malta",
+  "crete",
+  "map facts",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "Part of AFRICA Is Further North Than Part of Europe",
+ "hook": "Part of Africa is further north than part of Europe.",
+ "twist": "",
+ "ending": "Where did you think Africa began?",
+ "cover": {
+  "line": 2,
+  "off": 3.0,
+  "text": [
+   "AFRICA IS NORTH",
+   "OF EUROPE?"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Parte de ÁFRICA está más al norte que parte de Europa 🗺️",
+   "description": "Túnez está más al norte que Malta, Creta y el extremo sur de España.\n\n#shorts"
+  },
+  "pt": {
+   "title": "Parte da ÁFRICA fica mais ao norte que parte da Europa 🗺️",
+   "description": "Túnis fica mais ao norte que Malta, Creta e a ponta sul da Espanha.\n\n#shorts"
+  },
+  "hi": {
+   "title": "अफ़्रीका का एक हिस्सा यूरोप के एक हिस्से से ज़्यादा उत्तर में है 🗺️",
+   "description": "ट्यूनिस माल्टा, क्रीट और स्पेन के दक्षिणी सिरे से ज़्यादा उत्तर में है।\n\n#shorts"
+  },
+  "id": {
+   "title": "Sebagian AFRIKA Lebih ke Utara daripada Sebagian Eropa 🗺️",
+   "description": "Tunis lebih utara daripada Malta, Kreta, dan ujung selatan Spanyol.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Une partie de l'AFRIQUE est plus au nord qu'une partie de l'Europe 🗺️",
+   "description": "Une partie de l'AFRIQUE est plus au nord qu'une partie de l'Europe.\n\n#shorts"
+  },
+  "de": {
+   "title": "Ein Teil AFRIKAS liegt nördlicher als ein Teil Europas 🗺️",
+   "description": "Ein Teil AFRIKAS liegt nördlicher als ein Teil Europas.\n\n#shorts"
+  },
+  "ar": {
+   "title": "جزء من أفريقيا أبعد شمالًا من جزء من أوروبا 🗺️",
+   "description": "جزء من أفريقيا أبعد شمالًا من جزء من أوروبا.\n\n#shorts"
+  },
+  "ja": {
+   "title": "アフリカの一部はヨーロッパの一部より北にある 🗺️",
+   "description": "アフリカの一部はヨーロッパの一部より北にある.\n\n#shorts"
+  }
+ }
+}

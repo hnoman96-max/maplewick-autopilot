@@ -1,0 +1,76 @@
+{
+ "slug": "atlas-071-brazil-africa",
+ "title": "Brazil's East Coast Is Closer to AFRICA Than to West Brazil 🗺️ #shorts",
+ "category_id": "27",
+ "description": "From Brazil's eastern tip near Joao Pessoa, West Africa is about 2,900 km away, while Brazil's own western edge is more than 4,300 km away. The two continents were joined more than 100 million years ago.\n\nSources: Great-circle distances calculated from Natural Earth coastlines; USGS and Britannica on the opening of the South Atlantic. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "brazil",
+  "africa",
+  "distance",
+  "atlantic",
+  "amazon",
+  "map facts",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "Brazil's East Coast Is Closer to AFRICA Than to West Brazil",
+ "hook": "The eastern tip of Brazil is closer to Africa than it is to western Brazil.",
+ "twist": "",
+ "ending": "Did you know Brazil was this wide?",
+ "cover": {
+  "line": 1,
+  "off": 3.6,
+  "text": [
+   "CLOSER TO AFRICA",
+   "THAN TO BRAZIL?"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "La punta de Brasil está más cerca de ÁFRICA que del oeste de Brasil 🗺️",
+   "description": "África queda a unos 2.900 km; el oeste de Brasil, a más de 4.300.\n\n#shorts"
+  },
+  "pt": {
+   "title": "A ponta do Brasil fica mais perto da ÁFRICA que do oeste do Brasil 🗺️",
+   "description": "A África fica a uns 2.900 km; o oeste do Brasil, a mais de 4.300.\n\n#shorts"
+  },
+  "hi": {
+   "title": "ब्राज़ील का पूर्वी सिरा पश्चिमी ब्राज़ील से ज़्यादा अफ़्रीका के पास है 🗺️",
+   "description": "अफ़्रीका लगभग 2,900 किमी दूर है; पश्चिमी ब्राज़ील 4,300 किमी से ज़्यादा।\n\n#shorts"
+  },
+  "id": {
+   "title": "Ujung Timur Brasil Lebih Dekat ke AFRIKA daripada ke Brasil Barat 🗺️",
+   "description": "Afrika sekitar 2.900 km; Brasil barat lebih dari 4.300 km.\n\n#shorts"
+  },
+  "fr": {
+   "title": "La pointe du Brésil est plus proche de l'AFRIQUE que de l'ouest du Brésil 🗺️",
+   "description": "La pointe du Brésil est plus proche de l'AFRIQUE que de l'ouest du Brésil.\n\n#shorts"
+  },
+  "de": {
+   "title": "Brasiliens Ostspitze liegt näher an AFRIKA als an Westbrasilien 🗺️",
+   "description": "Brasiliens Ostspitze liegt näher an AFRIKA als an Westbrasilien.\n\n#shorts"
+  },
+  "ar": {
+   "title": "شرق البرازيل أقرب إلى أفريقيا من غرب البرازيل 🗺️",
+   "description": "شرق البرازيل أقرب إلى أفريقيا من غرب البرازيل.\n\n#shorts"
+  },
+  "ja": {
+   "title": "ブラジル東端は西ブラジルよりアフリカに近い 🗺️",
+   "description": "ブラジル東端は西ブラジルよりアフリカに近い.\n\n#shorts"
+  }
+ }
+}

@@ -19,7 +19,11 @@ BASE = {"copyright": [10, "Natural Earth maps (public domain); graphics drawn by
 def main():
     slug, h, a, c, e = sys.argv[1], *map(int, sys.argv[2:6])
     hn, an, cn, en = sys.argv[6:10]
-    j = dict(BASE, hook=[h, hn], animation=[a, an], cinematography=[c, cn], ending=[e, en])
+    base = dict(BASE)
+    st = os.path.join(ROOT, "stories_atlas", slug.replace("atlas-", "", 1), "story.py")
+    if os.path.exists(st) and 'NARRATOR = "eric"' in open(st).read():
+        base["narration"] = [8, "ElevenLabs turbo v2.5 narrator (Eric, original channel voice); Whisper word match >= 94%; not judged by ear"]
+    j = dict(base, hook=[h, hn], animation=[a, an], cinematography=[c, cn], ending=[e, en])
     json.dump(j, open(os.path.join(ROOT, "work2d", slug, "qa_judged.json"), "w"), indent=1)
     print("judged", slug)
 

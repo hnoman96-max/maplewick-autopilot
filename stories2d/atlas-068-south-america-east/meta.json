@@ -1,0 +1,76 @@
+{
+ "slug": "atlas-068-south-america-east",
+ "title": "Almost ALL of South America Is East of Miami 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Draw a line straight south from Miami and it only clips the edge of Ecuador and Peru. Nearly all of South America lies further east, and Santiago, on the Pacific side, is further east than New York.\n\nSources: City coordinates; Natural Earth coastlines (westernmost mainland point near 81.3 W in Peru). Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "south america",
+  "miami",
+  "longitude",
+  "chile",
+  "peru",
+  "map facts",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "Almost ALL of South America Is East of Miami",
+ "hook": "Almost all of South America is further east than Miami.",
+ "twist": "",
+ "ending": "Did your mental map get this right?",
+ "cover": {
+  "line": 0,
+  "off": 2.4,
+  "text": [
+   "SOUTH AMERICA?",
+   "EAST OF MIAMI"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Casi TODA Sudamérica está al este de Miami 🗺️",
+   "description": "Una línea al sur desde Miami apenas toca Ecuador y Perú.\n\n#shorts"
+  },
+  "pt": {
+   "title": "Quase TODA a América do Sul fica a leste de Miami 🗺️",
+   "description": "Uma linha ao sul de Miami mal toca o Equador e o Peru.\n\n#shorts"
+  },
+  "hi": {
+   "title": "लगभग पूरा दक्षिण अमेरिका मियामी के पूर्व में है 🗺️",
+   "description": "मियामी से सीधी दक्षिण की रेखा इक्वाडोर और पेरू को मुश्किल से छूती है।\n\n#shorts"
+  },
+  "id": {
+   "title": "Hampir SELURUH Amerika Selatan Ada di Timur Miami 🗺️",
+   "description": "Garis lurus ke selatan dari Miami hanya menyentuh tepi Ekuador dan Peru.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Presque TOUTE l'Amérique du Sud est à l'est de Miami 🗺️",
+   "description": "Presque TOUTE l'Amérique du Sud est à l'est de Miami.\n\n#shorts"
+  },
+  "de": {
+   "title": "Fast GANZ Südamerika liegt östlich von Miami 🗺️",
+   "description": "Fast GANZ Südamerika liegt östlich von Miami.\n\n#shorts"
+  },
+  "ar": {
+   "title": "أمريكا الجنوبية كلها تقريبًا شرق ميامي 🗺️",
+   "description": "أمريكا الجنوبية كلها تقريبًا شرق ميامي.\n\n#shorts"
+  },
+  "ja": {
+   "title": "南米のほぼ全域はマイアミより東にある 🗺️",
+   "description": "南米のほぼ全域はマイアミより東にある.\n\n#shorts"
+  }
+ }
+}

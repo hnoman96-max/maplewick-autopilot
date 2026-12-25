@@ -26,7 +26,7 @@ from flat import continent  # noqa: E402
 SA = {k: (G, 230) for k in continent("South America")}
 MIA = (-80.23, 25.79)
 S = [
- ("Almost all of South America is further east than Miami.", {"flat": {"cam": (-62, -8, 720)}, "hl": SA, "dots": [(*MIA, O, 0.0)], "labels": [(*MIA, "Miami", 0.1)], "lines": [lon(-80.23, 25.8, -56, 0.5, 1.8)]}),
+ ("Almost all of South America is further east than Miami.", {"flat": {"cam": (-62, 2, 620)}, "hl": SA, "dots": [(*MIA, O, 0.0)], "labels": [(*MIA, "Miami", 0.1)], "lines": [lon(-80.23, 25.8, -56, 0.5, 1.8)]}),
  ("Draw a line straight south from Miami, and you barely clip the coast of Ecuador and Peru.", {"flat": {"cam": [(-80, 18, 1300), (-79, -3, 2200)], "move": 4.5}, "hl": dict(SA, ECU=(Y, 255), PER=(O, 255)), "lines": [lon(-80.23, 25.8, -20, 0.0, 3.6, W)]}),
  ("Even Santiago, in Chile, on the Pacific side, is further east than New York.", {"flat": {"cam": (-72, 4, 640)}, "hl": {"CHL": (R, 255)}, "dots": [(-70.67, -33.45, Y, 0.0), (-73.98, 40.75, B, 0.6)], "labels": [(-70.67, -33.45, "Santiago", 0.1), (-73.98, 40.75, "New York", 0.7)], "lines": [lon(-73.98, 40.7, -40, 1.0, 1.4, B)]}),
  ("We call it South America, but southeast America would be closer to the truth.", {"flat": {"cam": (-80, 5, 420)}, "hl": dict(SA, USA=(B, 200)), "text": [("pill", "MORE LIKE SOUTHEAST", 1.6, O)]}),

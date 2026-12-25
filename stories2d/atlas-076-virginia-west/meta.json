@@ -1,0 +1,76 @@
+{
+ "slug": "atlas-076-virginia-west",
+ "title": "Virginia Goes Further WEST Than Detroit 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Virginia's far southwestern tip, at the Cumberland Gap, lies at about 83.7 degrees west, further west than Detroit and west of every part of West Virginia.\n\nSources: Wikipedia ('Lee County, Virginia', 'Cumberland Gap'); Howder Family (Virginia, West of West Virginia). Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "virginia",
+  "west virginia",
+  "detroit",
+  "cumberland gap",
+  "longitude",
+  "map facts",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "Virginia Goes Further WEST Than Detroit",
+ "hook": "Virginia, on the Atlantic coast, stretches further west than Detroit.",
+ "twist": "",
+ "ending": "So which Virginia is really the western one?",
+ "cover": {
+  "line": 0,
+  "off": 2.6,
+  "text": [
+   "VIRGINIA IS WEST",
+   "OF DETROIT"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Virginia llega más al OESTE que Detroit 🗺️",
+   "description": "La punta de Virginia está al oeste de Detroit y de toda Virginia Occidental.\n\n#shorts"
+  },
+  "pt": {
+   "title": "A Virgínia vai mais a OESTE que Detroit 🗺️",
+   "description": "A ponta da Virgínia fica a oeste de Detroit e de toda a Virgínia Ocidental.\n\n#shorts"
+  },
+  "hi": {
+   "title": "वर्जीनिया डेट्रॉइट से भी ज़्यादा पश्चिम तक जाता है 🗺️",
+   "description": "वर्जीनिया का सिरा डेट्रॉइट और पूरे वेस्ट वर्जीनिया से पश्चिम में है।\n\n#shorts"
+  },
+  "id": {
+   "title": "Virginia Membentang Lebih ke BARAT daripada Detroit 🗺️",
+   "description": "Ujung Virginia ada di barat Detroit dan seluruh Virginia Barat.\n\n#shorts"
+  },
+  "fr": {
+   "title": "La Virginie va plus à l'OUEST que Detroit 🗺️",
+   "description": "La Virginie va plus à l'OUEST que Detroit.\n\n#shorts"
+  },
+  "de": {
+   "title": "Virginia reicht weiter nach WESTEN als Detroit 🗺️",
+   "description": "Virginia reicht weiter nach WESTEN als Detroit.\n\n#shorts"
+  },
+  "ar": {
+   "title": "فرجينيا تمتد غربًا أبعد من ديترويت 🗺️",
+   "description": "فرجينيا تمتد غربًا أبعد من ديترويت.\n\n#shorts"
+  },
+  "ja": {
+   "title": "バージニア州はデトロイトより西まで伸びている 🗺️",
+   "description": "バージニア州はデトロイトより西まで伸びている.\n\n#shorts"
+  }
+ }
+}

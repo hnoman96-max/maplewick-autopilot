@@ -1,0 +1,62 @@
+{
+ "es": {
+  "title": "Casi TODA Sudamérica está al este de Miami",
+  "description": "Una línea al sur desde Miami apenas toca Ecuador y Perú.",
+  "lines": [
+   "Casi toda Sudamérica está más al este que Miami.",
+   "Traza una línea recta hacia el sur desde Miami, y apenas rozas la costa de Ecuador y Perú.",
+   "Incluso Santiago de Chile, del lado del Pacífico, está más al este que Nueva York.",
+   "La llamamos América del Sur, pero América del Sureste se acercaría más a la verdad.",
+   "¿Tu mapa mental lo tenía bien?"
+  ]
+ },
+ "pt": {
+  "title": "Quase TODA a América do Sul fica a leste de Miami",
+  "description": "Uma linha ao sul de Miami mal toca o Equador e o Peru.",
+  "lines": [
+   "Quase toda a América do Sul fica mais a leste que Miami.",
+   "Trace uma linha reta para o sul a partir de Miami, e você mal encosta no litoral do Equador e do Peru.",
+   "Até Santiago, no Chile, do lado do Pacífico, fica mais a leste que Nova York.",
+   "Chamamos de América do Sul, mas América do Sudeste estaria mais perto da verdade.",
+   "Seu mapa mental acertou?"
+  ]
+ },
+ "hi": {
+  "title": "लगभग पूरा दक्षिण अमेरिका मियामी के पूर्व में है",
+  "description": "मियामी से सीधी दक्षिण की रेखा इक्वाडोर और पेरू को मुश्किल से छूती है।",
+  "lines": [
+   "लगभग पूरा दक्षिण अमेरिका मियामी से ज़्यादा पूर्व में है।",
+   "मियामी से सीधे दक्षिण की ओर रेखा खींचें, तो वह इक्वाडोर और पेरू के तट को मुश्किल से छूती है।",
+   "प्रशांत के किनारे वाले चिली का सैंटियागो भी न्यूयॉर्क से ज़्यादा पूर्व में है।",
+   "हम इसे दक्षिण अमेरिका कहते हैं, लेकिन दक्षिण-पूर्व अमेरिका कहना सच के ज़्यादा क़रीब होगा।",
+   "क्या आपके मन का नक्शा सही था?"
+  ]
+ },
+ "id": {
+  "title": "Hampir SELURUH Amerika Selatan Ada di Timur Miami",
+  "description": "Garis lurus ke selatan dari Miami hanya menyentuh tepi Ekuador dan Peru.",
+  "lines": [
+   "Hampir seluruh Amerika Selatan terletak lebih ke timur daripada Miami.",
+   "Tarik garis lurus ke selatan dari Miami, dan garis itu hanya menyentuh pesisir Ekuador dan Peru.",
+   "Bahkan Santiago di Chili, di sisi Pasifik, lebih ke timur daripada New York.",
+   "Kita menyebutnya Amerika Selatan, tapi Amerika Tenggara sebenarnya lebih tepat.",
+   "Apakah peta di kepalamu sudah benar?"
+  ]
+ },
+ "fr": {
+  "title": "Presque TOUTE l'Amérique du Sud est à l'est de Miami",
+  "description": "Presque TOUTE l'Amérique du Sud est à l'est de Miami."
+ },
+ "de": {
+  "title": "Fast GANZ Südamerika liegt östlich von Miami",
+  "description": "Fast GANZ Südamerika liegt östlich von Miami."
+ },
+ "ar": {
+  "title": "أمريكا الجنوبية كلها تقريبًا شرق ميامي",
+  "description": "أمريكا الجنوبية كلها تقريبًا شرق ميامي."
+ },
+ "ja": {
+  "title": "南米のほぼ全域はマイアミより東にある",
+  "description": "南米のほぼ全域はマイアミより東にある."
+ }
+}

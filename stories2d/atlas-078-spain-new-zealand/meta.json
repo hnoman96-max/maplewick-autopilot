@@ -1,0 +1,76 @@
+{
+ "slug": "atlas-078-spain-new-zealand",
+ "title": "Dig Through the Earth From Spain and You Reach NEW ZEALAND 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Parts of Spain and New Zealand sit on exactly opposite sides of the Earth. Madrid's antipode is near the southern end of New Zealand's North Island. For most places on land, the opposite point is ocean.\n\nSources: Wikipedia ('Antipodes'); antipode positions calculated from city coordinates. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "antipodes",
+  "spain",
+  "new zealand",
+  "madrid",
+  "earth",
+  "map facts",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "Dig Through the Earth From Spain and You Reach NEW ZEALAND",
+ "hook": "If you could dig straight through the Earth from Spain, you'd come out in New Zealand.",
+ "twist": "",
+ "ending": "Do you know what's opposite you?",
+ "cover": {
+  "line": 2,
+  "off": 3.6,
+  "text": [
+   "DIG FROM SPAIN,",
+   "REACH NEW ZEALAND"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Si cavas desde España, llegas a NUEVA ZELANDA 🗺️",
+   "description": "Partes de España y Nueva Zelanda están en lados opuestos de la Tierra.\n\n#shorts"
+  },
+  "pt": {
+   "title": "Cave a partir da Espanha e chegue à NOVA ZELÂNDIA 🗺️",
+   "description": "Partes da Espanha e da Nova Zelândia ficam em lados opostos da Terra.\n\n#shorts"
+  },
+  "hi": {
+   "title": "स्पेन से धरती के आर-पार खोदें तो न्यूज़ीलैंड पहुँचेंगे 🗺️",
+   "description": "स्पेन और न्यूज़ीलैंड के कुछ हिस्से धरती के ठीक उलटे छोरों पर हैं।\n\n#shorts"
+  },
+  "id": {
+   "title": "Gali dari Spanyol, Tembus ke SELANDIA BARU 🗺️",
+   "description": "Sebagian Spanyol dan Selandia Baru berada di sisi Bumi yang berlawanan.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Creusez depuis l'Espagne et vous arrivez en NOUVELLE-ZÉLANDE 🗺️",
+   "description": "Creusez depuis l'Espagne et vous arrivez en NOUVELLE-ZÉLANDE.\n\n#shorts"
+  },
+  "de": {
+   "title": "Grab dich von Spanien durch die Erde und lande in NEUSEELAND 🗺️",
+   "description": "Grab dich von Spanien durch die Erde und lande in NEUSEELAND.\n\n#shorts"
+  },
+  "ar": {
+   "title": "احفر من إسبانيا عبر الأرض لتصل إلى نيوزيلندا 🗺️",
+   "description": "احفر من إسبانيا عبر الأرض لتصل إلى نيوزيلندا.\n\n#shorts"
+  },
+  "ja": {
+   "title": "スペインから地球を掘り抜くとニュージーランドに出る 🗺️",
+   "description": "スペインから地球を掘り抜くとニュージーランドに出る.\n\n#shorts"
+  }
+ }
+}

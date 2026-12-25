@@ -1,0 +1,76 @@
+{
+ "slug": "atlas-066-london-canada",
+ "title": "London Is Further NORTH Than Most Big Canadian Cities 🗺️ #shorts",
+ "category_id": "27",
+ "description": "London sits at 51.5 degrees north, further north than Vancouver, Calgary, Toronto and Montreal. Edmonton is the big exception. London's winters are far milder because of air warmed by the Atlantic.\n\nSources: City coordinates; Seager et al. (2002) on Europe's mild winters; Environment Canada (Winnipeg climate). Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "london",
+  "canada",
+  "latitude",
+  "toronto",
+  "vancouver",
+  "map facts",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "London Is Further NORTH Than Most Big Canadian Cities",
+ "hook": "London is further north than almost every big city in Canada.",
+ "twist": "",
+ "ending": "Which city surprised you?",
+ "cover": {
+  "line": 1,
+  "off": 2.6,
+  "text": [
+   "LONDON IS NORTH",
+   "OF TORONTO"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Londres está más al NORTE que casi todo Canadá urbano 🗺️",
+   "description": "Londres está más al norte que Vancouver, Calgary, Toronto y Montreal.\n\n#shorts"
+  },
+  "pt": {
+   "title": "Londres fica mais ao NORTE que as grandes cidades do Canadá 🗺️",
+   "description": "Londres fica mais ao norte que Vancouver, Calgary, Toronto e Montreal.\n\n#shorts"
+  },
+  "hi": {
+   "title": "लंदन कनाडा के ज़्यादातर बड़े शहरों से उत्तर में है 🗺️",
+   "description": "लंदन वैंकूवर, कैलगरी, टोरंटो और मॉन्ट्रियल से ज़्यादा उत्तर में है।\n\n#shorts"
+  },
+  "id": {
+   "title": "London Lebih ke UTARA daripada Kota Besar Kanada 🗺️",
+   "description": "London lebih utara daripada Vancouver, Calgary, Toronto, dan Montreal.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Londres est plus au NORD que Toronto et Vancouver 🗺️",
+   "description": "Londres est plus au NORD que Toronto et Vancouver.\n\n#shorts"
+  },
+  "de": {
+   "title": "London liegt NÖRDLICHER als Toronto und Vancouver 🗺️",
+   "description": "London liegt NÖRDLICHER als Toronto und Vancouver.\n\n#shorts"
+  },
+  "ar": {
+   "title": "لندن أبعد شمالًا من تورونتو وفانكوفر 🗺️",
+   "description": "لندن أبعد شمالًا من تورونتو وفانكوفر.\n\n#shorts"
+  },
+  "ja": {
+   "title": "ロンドンはトロントやバンクーバーより北にある 🗺️",
+   "description": "ロンドンはトロントやバンクーバーより北にある.\n\n#shorts"
+  }
+ }
+}

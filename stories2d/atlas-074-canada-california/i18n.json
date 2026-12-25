@@ -1,0 +1,62 @@
+{
+ "es": {
+  "title": "Parte de CANADÁ está más al sur que parte de California",
+  "description": "La isla Middle, en el lago Erie, está al sur de los 42° norte.",
+  "lines": [
+   "Parte de Canadá está más al sur que parte de California.",
+   "La frontera norte de California es una línea recta a cuarenta y dos grados norte.",
+   "Pero en el lago Erie, una diminuta isla canadiense llamada Middle Island queda por debajo de esa línea.",
+   "Nadie vive allí. Es la tierra más al sur de Canadá, y está más al sur que el centro de Chicago.",
+   "¿Lo habrías creído sin un mapa?"
+  ]
+ },
+ "pt": {
+  "title": "Parte do CANADÁ fica mais ao sul que parte da Califórnia",
+  "description": "A Middle Island, no lago Erie, fica ao sul dos 42° norte.",
+  "lines": [
+   "Parte do Canadá fica mais ao sul que parte da Califórnia.",
+   "A fronteira norte da Califórnia é uma linha reta em quarenta e dois graus norte.",
+   "Mas no lago Erie, uma minúscula ilha canadense chamada Middle Island fica abaixo dessa linha.",
+   "Ninguém mora lá. É a terra mais ao sul do Canadá, e fica mais ao sul que o centro de Chicago.",
+   "Você acreditaria sem um mapa?"
+  ]
+ },
+ "hi": {
+  "title": "कनाडा का एक हिस्सा कैलिफ़ोर्निया के एक हिस्से से दक्षिण में है",
+  "description": "एरी झील का मिडिल आइलैंड 42° उत्तर से दक्षिण में है।",
+  "lines": [
+   "कनाडा का एक हिस्सा कैलिफ़ोर्निया के एक हिस्से से ज़्यादा दक्षिण में है।",
+   "कैलिफ़ोर्निया की उत्तरी सीमा बयालीस डिग्री उत्तर पर एक सीधी रेखा है।",
+   "लेकिन एरी झील में मिडिल आइलैंड नाम का एक छोटा कनाडाई द्वीप इस रेखा से नीचे तक पहुँचता है।",
+   "वहाँ कोई नहीं रहता। यह कनाडा की सबसे दक्षिणी ज़मीन है, और शिकागो के मुख्य इलाक़े से भी दक्षिण में है।",
+   "क्या आप नक्शे के बिना यह मानते?"
+  ]
+ },
+ "id": {
+  "title": "Sebagian KANADA Lebih ke Selatan daripada Sebagian California",
+  "description": "Middle Island di Danau Erie berada di selatan 42° utara.",
+  "lines": [
+   "Sebagian Kanada terletak lebih ke selatan daripada sebagian California.",
+   "Perbatasan utara California adalah garis lurus di empat puluh dua derajat utara.",
+   "Tapi di Danau Erie, pulau kecil Kanada bernama Middle Island berada di bawah garis itu.",
+   "Tidak ada yang tinggal di sana. Itu daratan paling selatan di Kanada, dan lebih selatan daripada pusat kota Chicago.",
+   "Apakah kamu percaya tanpa melihat peta?"
+  ]
+ },
+ "fr": {
+  "title": "Une partie du CANADA est plus au sud que la Californie du Nord",
+  "description": "Une partie du CANADA est plus au sud que la Californie du Nord."
+ },
+ "de": {
+  "title": "Ein Teil KANADAS liegt südlicher als ein Teil Kaliforniens",
+  "description": "Ein Teil KANADAS liegt südlicher als ein Teil Kaliforniens."
+ },
+ "ar": {
+  "title": "جزء من كندا أبعد جنوبًا من جزء من كاليفورنيا",
+  "description": "جزء من كندا أبعد جنوبًا من جزء من كاليفورنيا."
+ },
+ "ja": {
+  "title": "カナダの一部はカリフォルニアの一部より南にある",
+  "description": "カナダの一部はカリフォルニアの一部より南にある."
+ }
+}
