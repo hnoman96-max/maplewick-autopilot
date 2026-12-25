@@ -35,7 +35,7 @@ S = [
      {"cam": [(-60, 0, 1.0), (0, 10, 0.9)], "move": 2.0, "hl": EQ, "text": [("title", "13 COUNTRIES", 0.2, Y)]}),
 ]
 META = {"title": "The 13 Countries on the Equator",
-        "desc": "The equator passes through 13 countries: Ecuador, Colombia, Brazil, Sao Tome and Principe, Gabon, the Republic of the Congo, DR Congo, Uganda, Kenya, Somalia, the Maldives, Indonesia and Kiribati. Ecuador is named after it.",
+        "desc": "The equator passes through 13 countries: Ecuador, Colombia, Brazil, Sao Tome and Principe, Gabon, the Republic of the Congo, DR Congo, Uganda, Kenya, Somalia, the Maldives, Indonesia and Kiribati. Ecuador is named after it. (The count includes the Maldives and Kiribati, where it crosses only their waters.)",
         "sources": "Wikipedia ('Equator', 'List of countries on the equator').",
         "tags": ["equator", "countries on the equator", "ecuador", "latitude", "geography quiz", "geography"],
         "cover": {"line": 0, "off": 3.0, "text": ["13 COUNTRIES", "ON ONE LINE"], "red": 1, "hl_color": "#ffd166", "clean": True}}
