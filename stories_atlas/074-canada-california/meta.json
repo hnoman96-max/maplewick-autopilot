@@ -1,0 +1,76 @@
+{
+ "slug": "atlas-074-canada-california",
+ "title": "Part of CANADA Is Further South Than California's Border 🗺️ #shorts",
+ "category_id": "27",
+ "description": "California's northern border is at 42 degrees north. Middle Island, in Lake Erie, is Canada's southernmost land at about 41.7 degrees north, further south than downtown Chicago.\n\nSources: Wikipedia ('Middle Island (Lake Erie)', 'Extreme points of Canada'); Canadian Geographic. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "canada",
+  "california",
+  "middle island",
+  "lake erie",
+  "latitude",
+  "map facts",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "Part of CANADA Is Further South Than California's Border",
+ "hook": "Part of Canada is further south than part of California.",
+ "twist": "",
+ "ending": "Would you have believed it without a map?",
+ "cover": {
+  "line": 0,
+  "off": 3.0,
+  "text": [
+   "CANADA IS SOUTH",
+   "OF CALIFORNIA?"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Parte de CANADÁ está más al sur que parte de California 🗺️",
+   "description": "La isla Middle, en el lago Erie, está al sur de los 42° norte.\n\n#shorts"
+  },
+  "pt": {
+   "title": "Parte do CANADÁ fica mais ao sul que parte da Califórnia 🗺️",
+   "description": "A Middle Island, no lago Erie, fica ao sul dos 42° norte.\n\n#shorts"
+  },
+  "hi": {
+   "title": "कनाडा का एक हिस्सा कैलिफ़ोर्निया के एक हिस्से से दक्षिण में है 🗺️",
+   "description": "एरी झील का मिडिल आइलैंड 42° उत्तर से दक्षिण में है।\n\n#shorts"
+  },
+  "id": {
+   "title": "Sebagian KANADA Lebih ke Selatan daripada Sebagian California 🗺️",
+   "description": "Middle Island di Danau Erie berada di selatan 42° utara.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Une partie du CANADA est plus au sud que la Californie du Nord 🗺️",
+   "description": "Une partie du CANADA est plus au sud que la Californie du Nord.\n\n#shorts"
+  },
+  "de": {
+   "title": "Ein Teil KANADAS liegt südlicher als ein Teil Kaliforniens 🗺️",
+   "description": "Ein Teil KANADAS liegt südlicher als ein Teil Kaliforniens.\n\n#shorts"
+  },
+  "ar": {
+   "title": "جزء من كندا أبعد جنوبًا من جزء من كاليفورنيا 🗺️",
+   "description": "جزء من كندا أبعد جنوبًا من جزء من كاليفورنيا.\n\n#shorts"
+  },
+  "ja": {
+   "title": "カナダの一部はカリフォルニアの一部より南にある 🗺️",
+   "description": "カナダの一部はカリフォルニアの一部より南にある.\n\n#shorts"
+  }
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "slug": "atlas-072-toronto-minneapolis",
+ "title": "Canada's Biggest City Is SOUTH of Minneapolis 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Toronto, at 43.7 degrees north, is further south than Minneapolis, Portland and Seattle. At the Great Lakes, Canada dips down between Michigan and New York, and that is where a large share of Canadians live.\n\nSources: City coordinates; Statistics Canada (population of southern Ontario). Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "toronto",
+  "canada",
+  "minneapolis",
+  "seattle",
+  "latitude",
+  "map facts",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "Canada's Biggest City Is SOUTH of Minneapolis",
+ "hook": "Canada's biggest city is further south than Minneapolis.",
+ "twist": "",
+ "ending": "Did you picture Canada further north?",
+ "cover": {
+  "line": 0,
+  "off": 2.0,
+  "text": [
+   "TORONTO IS SOUTH",
+   "OF MINNEAPOLIS"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "La ciudad más grande de Canadá está al SUR de Mineápolis 🗺️",
+   "description": "Toronto está más al sur que Mineápolis, Portland y Seattle.\n\n#shorts"
+  },
+  "pt": {
+   "title": "A maior cidade do Canadá fica ao SUL de Minneapolis 🗺️",
+   "description": "Toronto fica mais ao sul que Minneapolis, Portland e Seattle.\n\n#shorts"
+  },
+  "hi": {
+   "title": "कनाडा का सबसे बड़ा शहर मिनियापोलिस के दक्षिण में है 🗺️",
+   "description": "टोरंटो मिनियापोलिस, पोर्टलैंड और सिएटल से ज़्यादा दक्षिण में है।\n\n#shorts"
+  },
+  "id": {
+   "title": "Kota Terbesar Kanada Ada di SELATAN Minneapolis 🗺️",
+   "description": "Toronto lebih selatan daripada Minneapolis, Portland, dan Seattle.\n\n#shorts"
+  },
+  "fr": {
+   "title": "La plus grande ville du Canada est au SUD de Minneapolis 🗺️",
+   "description": "La plus grande ville du Canada est au SUD de Minneapolis.\n\n#shorts"
+  },
+  "de": {
+   "title": "Kanadas größte Stadt liegt SÜDLICH von Minneapolis 🗺️",
+   "description": "Kanadas größte Stadt liegt SÜDLICH von Minneapolis.\n\n#shorts"
+  },
+  "ar": {
+   "title": "أكبر مدينة في كندا تقع جنوب مينيابوليس 🗺️",
+   "description": "أكبر مدينة في كندا تقع جنوب مينيابوليس.\n\n#shorts"
+  },
+  "ja": {
+   "title": "カナダ最大の都市はミネアポリスより南にある 🗺️",
+   "description": "カナダ最大の都市はミネアポリスより南にある.\n\n#shorts"
+  }
+ }
+}

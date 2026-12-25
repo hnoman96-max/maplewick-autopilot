@@ -1,0 +1,62 @@
+{
+ "es": {
+  "title": "Londres está más al NORTE que casi todo Canadá urbano",
+  "description": "Londres está más al norte que Vancouver, Calgary, Toronto y Montreal.",
+  "lines": [
+   "Londres está más al norte que casi todas las grandes ciudades de Canadá.",
+   "Vancouver, Calgary, Toronto y Montreal están más al sur.",
+   "La gran excepción es Edmonton.",
+   "Pero en Winnipeg el invierno puede bajar de treinta bajo cero, mientras que la nieve en Londres es noticia. La diferencia es el aire suave del Atlántico.",
+   "¿Qué ciudad te sorprendió?"
+  ]
+ },
+ "pt": {
+  "title": "Londres fica mais ao NORTE que as grandes cidades do Canadá",
+  "description": "Londres fica mais ao norte que Vancouver, Calgary, Toronto e Montreal.",
+  "lines": [
+   "Londres fica mais ao norte que quase todas as grandes cidades do Canadá.",
+   "Vancouver, Calgary, Toronto e Montreal ficam mais ao sul.",
+   "A grande exceção é Edmonton.",
+   "Mas o inverno em Winnipeg pode passar de trinta graus negativos, enquanto neve em Londres vira notícia. A diferença é o ar ameno do Atlântico.",
+   "Qual cidade surpreendeu você?"
+  ]
+ },
+ "hi": {
+  "title": "लंदन कनाडा के ज़्यादातर बड़े शहरों से उत्तर में है",
+  "description": "लंदन वैंकूवर, कैलगरी, टोरंटो और मॉन्ट्रियल से ज़्यादा उत्तर में है।",
+  "lines": [
+   "लंदन कनाडा के लगभग हर बड़े शहर से ज़्यादा उत्तर में है।",
+   "वैंकूवर, कैलगरी, टोरंटो और मॉन्ट्रियल सभी इससे दक्षिण में हैं।",
+   "बड़ा अपवाद है एडमंटन।",
+   "लेकिन विनिपेग में सर्दियों में तापमान शून्य से तीस डिग्री नीचे जा सकता है, जबकि लंदन में बर्फ़ गिरना ख़बर बन जाती है। फ़र्क है अटलांटिक से आने वाली हल्की हवा का।",
+   "किस शहर ने आपको चौंकाया?"
+  ]
+ },
+ "id": {
+  "title": "London Lebih ke UTARA daripada Kota Besar Kanada",
+  "description": "London lebih utara daripada Vancouver, Calgary, Toronto, dan Montreal.",
+  "lines": [
+   "London terletak lebih ke utara daripada hampir semua kota besar di Kanada.",
+   "Vancouver, Calgary, Toronto, dan Montreal semuanya lebih ke selatan.",
+   "Pengecualian besarnya adalah Edmonton.",
+   "Tapi musim dingin di Winnipeg bisa turun di bawah minus tiga puluh, sementara salju di London jadi berita. Bedanya adalah udara lembut dari Atlantik.",
+   "Kota mana yang mengejutkanmu?"
+  ]
+ },
+ "fr": {
+  "title": "Londres est plus au NORD que Toronto et Vancouver",
+  "description": "Londres est plus au NORD que Toronto et Vancouver."
+ },
+ "de": {
+  "title": "London liegt NÖRDLICHER als Toronto und Vancouver",
+  "description": "London liegt NÖRDLICHER als Toronto und Vancouver."
+ },
+ "ar": {
+  "title": "لندن أبعد شمالًا من تورونتو وفانكوفر",
+  "description": "لندن أبعد شمالًا من تورونتو وفانكوفر."
+ },
+ "ja": {
+  "title": "ロンドンはトロントやバンクーバーより北にある",
+  "description": "ロンドンはトロントやバンクーバーより北にある."
+ }
+}

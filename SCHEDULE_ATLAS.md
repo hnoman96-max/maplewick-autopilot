@@ -80,3 +80,17 @@ long-form ~2,100). Long-forms only after QA PASS. Command:
 | 2027-01-17 | 22:00 | 062-kilimanjaro-ice | ready |
 | 2027-01-18 | 13:00 | 063-hawaii-moving | ready |
 | 2027-01-18 | 22:00 | 064-galapagos-equator | ready |
+| 2027-01-19 | 13:00 | 065-rome-new-york | rendering web-checked, voiced (original narrator), needs final review, QA and cover |
+| 2027-01-19 | 22:00 | 070-norway-north-korea | rendering web-checked, voiced (original narrator), needs final review, QA and cover |
+| 2027-01-20 | 13:00 | 073-africa-north-europe | rendering web-checked, voiced (original narrator), needs final review, QA and cover |
+| 2027-01-20 | 22:00 | 069-maine-africa | rendering web-checked, voiced (original narrator), needs final review, QA and cover |
+| 2027-01-21 | 13:00 | 078-spain-new-zealand | rendering web-checked, voiced (original narrator), needs final review, QA and cover |
+| 2027-01-21 | 22:00 | 066-london-canada | rendering web-checked, voiced (original narrator), needs final review, QA and cover |
+| 2027-01-22 | 13:00 | 077-prague-vienna | rendering web-checked, voiced (original narrator), needs final review, QA and cover |
+| 2027-01-22 | 22:00 | 068-south-america-east | rendering web-checked, voiced (original narrator), needs final review, QA and cover |
+| 2027-01-23 | 13:00 | 071-brazil-africa | rendering web-checked, voiced (original narrator), needs final review, QA and cover |
+| 2027-01-23 | 22:00 | 074-canada-california | rendering web-checked, voiced (original narrator), needs final review, QA and cover |
+| 2027-01-24 | 13:00 | 067-africa-hemispheres | rendering web-checked, voiced (original narrator), needs final review, QA and cover |
+| 2027-01-24 | 22:00 | 075-el-paso-california | rendering web-checked, voiced (original narrator), needs final review, QA and cover |
+| 2027-01-25 | 13:00 | 072-toronto-minneapolis | rendering web-checked, voiced (original narrator), needs final review, QA and cover |
+| 2027-01-25 | 22:00 | 076-virginia-west | rendering web-checked, voiced (original narrator), needs final review, QA and cover |

@@ -1,0 +1,62 @@
+{
+ "es": {
+  "title": "El único continente en los CUATRO hemisferios",
+  "description": "África tiene tierra en los cuatro hemisferios.",
+  "lines": [
+   "Solo un continente toca los cuatro hemisferios. ¿Adivinas cuál?",
+   "Es África. El ecuador la atraviesa de lado a lado.",
+   "Y también el meridiano de Greenwich, la línea que separa el este del oeste. Cruza Argelia, Malí y Ghana.",
+   "Así que África está en el norte y el sur, y en el este y el oeste, todo a la vez.",
+   "¿Lo adivinaste?"
+  ]
+ },
+ "pt": {
+  "title": "O único continente nos QUATRO hemisférios",
+  "description": "A África tem terra nos quatro hemisférios.",
+  "lines": [
+   "Só um continente toca os quatro hemisférios. Consegue adivinhar qual?",
+   "É a África. A linha do Equador passa bem no meio dela.",
+   "E o meridiano de Greenwich também, a linha que separa leste e oeste. Ele cruza a Argélia, o Mali e Gana.",
+   "Então a África está no norte e no sul, no leste e no oeste, tudo ao mesmo tempo.",
+   "Você acertou?"
+  ]
+ },
+ "hi": {
+  "title": "चारों गोलार्धों में फैला इकलौता महाद्वीप",
+  "description": "अफ़्रीका की ज़मीन चारों गोलार्धों में है।",
+  "lines": [
+   "सिर्फ़ एक महाद्वीप चारों गोलार्धों को छूता है। क्या आप बता सकते हैं कौन-सा?",
+   "वह है अफ़्रीका। भूमध्य रेखा इसके बीच से गुज़रती है।",
+   "और प्रधान मध्याह्न रेखा भी, जो पूर्व को पश्चिम से अलग करती है। यह अल्जीरिया, माली और घाना से गुज़रती है।",
+   "यानी अफ़्रीका उत्तर और दक्षिण, पूर्व और पश्चिम, सब में एक साथ है।",
+   "क्या आपका अनुमान सही था?"
+  ]
+ },
+ "id": {
+  "title": "Satu-satunya Benua di EMPAT Belahan Bumi",
+  "description": "Afrika punya daratan di keempat belahan Bumi.",
+  "lines": [
+   "Hanya satu benua yang menyentuh keempat belahan Bumi. Bisa menebaknya?",
+   "Jawabannya Afrika. Garis khatulistiwa melintas tepat di tengahnya.",
+   "Begitu juga meridian utama, garis yang memisahkan timur dan barat. Garis itu melintasi Aljazair, Mali, dan Ghana.",
+   "Jadi Afrika ada di utara dan selatan, timur dan barat, sekaligus.",
+   "Tebakanmu benar?"
+  ]
+ },
+ "fr": {
+  "title": "Le seul continent dans les QUATRE hémisphères",
+  "description": "Le seul continent dans les QUATRE hémisphères."
+ },
+ "de": {
+  "title": "Der einzige Kontinent auf allen VIER Halbkugeln",
+  "description": "Der einzige Kontinent auf allen VIER Halbkugeln."
+ },
+ "ar": {
+  "title": "القارة الوحيدة في أنصاف الكرة الأربعة",
+  "description": "القارة الوحيدة في أنصاف الكرة الأربعة."
+ },
+ "ja": {
+  "title": "4つの半球すべてにまたがる唯一の大陸",
+  "description": "4つの半球すべてにまたがる唯一の大陸."
+ }
+}

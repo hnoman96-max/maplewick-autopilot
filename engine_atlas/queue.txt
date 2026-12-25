@@ -37,3 +37,17 @@ L005-most-remote-places long-el
 062-kilimanjaro-ice short
 063-hawaii-moving short
 064-galapagos-equator short
+065-rome-new-york short
+070-norway-north-korea short
+073-africa-north-europe short
+069-maine-africa short
+078-spain-new-zealand short
+066-london-canada short
+077-prague-vienna short
+068-south-america-east short
+071-brazil-africa short
+074-canada-california short
+067-africa-hemispheres short
+075-el-paso-california short
+072-toronto-minneapolis short
+076-virginia-west short

@@ -1,0 +1,76 @@
+{
+ "slug": "atlas-065-rome-new-york",
+ "title": "Rome Is Further NORTH Than New York 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Rome sits at 41.9 degrees north, New York at 40.7. Follow New York's latitude across the Atlantic and you arrive near Naples. Rome lines up with Chicago; its winters are milder because westerly winds bring stored ocean warmth into Europe.\n\nSources: City coordinates; Seager et al. (2002), Quarterly Journal of the Royal Meteorological Society. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "rome",
+  "new york",
+  "latitude",
+  "chicago",
+  "italy",
+  "map facts",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "Rome Is Further NORTH Than New York",
+ "hook": "Rome is further north than New York City.",
+ "twist": "",
+ "ending": "Would you have guessed that?",
+ "cover": {
+  "line": 0,
+  "off": 2.2,
+  "text": [
+   "ROME IS NORTH",
+   "OF NEW YORK"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Roma está más al NORTE que Nueva York 🗺️",
+   "description": "Roma está a 41,9° norte; Nueva York, a 40,7°.\n\n#shorts"
+  },
+  "pt": {
+   "title": "Roma fica mais ao NORTE que Nova York 🗺️",
+   "description": "Roma fica a 41,9° norte; Nova York, a 40,7°.\n\n#shorts"
+  },
+  "hi": {
+   "title": "रोम न्यूयॉर्क से ज़्यादा उत्तर में है 🗺️",
+   "description": "रोम 41.9° उत्तर पर है और न्यूयॉर्क 40.7° पर।\n\n#shorts"
+  },
+  "id": {
+   "title": "Roma Lebih ke UTARA daripada New York 🗺️",
+   "description": "Roma berada di 41,9° utara; New York di 40,7°.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Rome est plus au NORD que New York 🗺️",
+   "description": "Rome est plus au NORD que New York.\n\n#shorts"
+  },
+  "de": {
+   "title": "Rom liegt NÖRDLICHER als New York 🗺️",
+   "description": "Rom liegt NÖRDLICHER als New York.\n\n#shorts"
+  },
+  "ar": {
+   "title": "روما أبعد شمالًا من نيويورك 🗺️",
+   "description": "روما أبعد شمالًا من نيويورك.\n\n#shorts"
+  },
+  "ja": {
+   "title": "ローマはニューヨークより北にある 🗺️",
+   "description": "ローマはニューヨークより北にある.\n\n#shorts"
+  }
+ }
+}

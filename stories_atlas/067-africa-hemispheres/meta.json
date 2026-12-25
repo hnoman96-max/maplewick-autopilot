@@ -1,0 +1,76 @@
+{
+ "slug": "atlas-067-africa-hemispheres",
+ "title": "The Only Continent in All FOUR Hemispheres 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Africa is the only continent with land in the northern, southern, eastern and western hemispheres. The equator and the prime meridian both cross it.\n\nSources: Geography Realm; WorldAtlas. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "africa",
+  "hemispheres",
+  "equator",
+  "prime meridian",
+  "continents",
+  "geography quiz",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "The Only Continent in All FOUR Hemispheres",
+ "hook": "Only one continent touches all four hemispheres. Can you guess which?",
+ "twist": "",
+ "ending": "Did you guess it?",
+ "cover": {
+  "line": 3,
+  "off": 2.0,
+  "text": [
+   "1 CONTINENT",
+   "4 HEMISPHERES"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "El único continente en los CUATRO hemisferios 🗺️",
+   "description": "África tiene tierra en los cuatro hemisferios.\n\n#shorts"
+  },
+  "pt": {
+   "title": "O único continente nos QUATRO hemisférios 🗺️",
+   "description": "A África tem terra nos quatro hemisférios.\n\n#shorts"
+  },
+  "hi": {
+   "title": "चारों गोलार्धों में फैला इकलौता महाद्वीप 🗺️",
+   "description": "अफ़्रीका की ज़मीन चारों गोलार्धों में है।\n\n#shorts"
+  },
+  "id": {
+   "title": "Satu-satunya Benua di EMPAT Belahan Bumi 🗺️",
+   "description": "Afrika punya daratan di keempat belahan Bumi.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Le seul continent dans les QUATRE hémisphères 🗺️",
+   "description": "Le seul continent dans les QUATRE hémisphères.\n\n#shorts"
+  },
+  "de": {
+   "title": "Der einzige Kontinent auf allen VIER Halbkugeln 🗺️",
+   "description": "Der einzige Kontinent auf allen VIER Halbkugeln.\n\n#shorts"
+  },
+  "ar": {
+   "title": "القارة الوحيدة في أنصاف الكرة الأربعة 🗺️",
+   "description": "القارة الوحيدة في أنصاف الكرة الأربعة.\n\n#shorts"
+  },
+  "ja": {
+   "title": "4つの半球すべてにまたがる唯一の大陸 🗺️",
+   "description": "4つの半球すべてにまたがる唯一の大陸.\n\n#shorts"
+  }
+ }
+}

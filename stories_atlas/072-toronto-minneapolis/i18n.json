@@ -1,0 +1,62 @@
+{
+ "es": {
+  "title": "La ciudad más grande de Canadá está al SUR de Mineápolis",
+  "description": "Toronto está más al sur que Mineápolis, Portland y Seattle.",
+  "lines": [
+   "La ciudad más grande de Canadá está más al sur que Mineápolis.",
+   "Toronto también está al sur de Portland y Seattle, al otro lado de Estados Unidos.",
+   "En el oeste la frontera es una línea recta. Pero en los Grandes Lagos, Canadá baja como una cuña entre Míchigan y Nueva York.",
+   "En esa cuña del sur vive una enorme parte de los canadienses.",
+   "¿Te imaginabas Canadá más al norte?"
+  ]
+ },
+ "pt": {
+  "title": "A maior cidade do Canadá fica ao SUL de Minneapolis",
+  "description": "Toronto fica mais ao sul que Minneapolis, Portland e Seattle.",
+  "lines": [
+   "A maior cidade do Canadá fica mais ao sul que Minneapolis.",
+   "Toronto também fica ao sul de Portland e Seattle, do outro lado dos Estados Unidos.",
+   "No oeste, a fronteira é uma linha reta. Mas nos Grandes Lagos, o Canadá desce como uma cunha entre Michigan e Nova York.",
+   "É nessa cunha do sul que vive uma enorme parte dos canadenses.",
+   "Você imaginava o Canadá mais ao norte?"
+  ]
+ },
+ "hi": {
+  "title": "कनाडा का सबसे बड़ा शहर मिनियापोलिस के दक्षिण में है",
+  "description": "टोरंटो मिनियापोलिस, पोर्टलैंड और सिएटल से ज़्यादा दक्षिण में है।",
+  "lines": [
+   "कनाडा का सबसे बड़ा शहर मिनियापोलिस से ज़्यादा दक्षिण में है।",
+   "टोरंटो अमेरिका के दूसरे छोर पर बसे पोर्टलैंड और सिएटल से भी दक्षिण में है।",
+   "पश्चिम में सीमा एक सीधी रेखा है। लेकिन ग्रेट लेक्स पर कनाडा मिशिगन और न्यूयॉर्क के बीच एक कील की तरह नीचे उतरता है।",
+   "इसी दक्षिणी हिस्से में कनाडा के बहुत सारे लोग रहते हैं।",
+   "क्या आपने कनाडा को और उत्तर में सोचा था?"
+  ]
+ },
+ "id": {
+  "title": "Kota Terbesar Kanada Ada di SELATAN Minneapolis",
+  "description": "Toronto lebih selatan daripada Minneapolis, Portland, dan Seattle.",
+  "lines": [
+   "Kota terbesar di Kanada terletak lebih ke selatan daripada Minneapolis.",
+   "Toronto juga lebih selatan daripada Portland dan Seattle, di sisi lain Amerika Serikat.",
+   "Di barat, perbatasannya garis lurus. Tapi di Danau-Danau Besar, Kanada menjorok ke bawah seperti baji di antara Michigan dan New York.",
+   "Di baji selatan itulah sebagian besar warga Kanada tinggal.",
+   "Apakah kamu membayangkan Kanada lebih ke utara?"
+  ]
+ },
+ "fr": {
+  "title": "La plus grande ville du Canada est au SUD de Minneapolis",
+  "description": "La plus grande ville du Canada est au SUD de Minneapolis."
+ },
+ "de": {
+  "title": "Kanadas größte Stadt liegt SÜDLICH von Minneapolis",
+  "description": "Kanadas größte Stadt liegt SÜDLICH von Minneapolis."
+ },
+ "ar": {
+  "title": "أكبر مدينة في كندا تقع جنوب مينيابوليس",
+  "description": "أكبر مدينة في كندا تقع جنوب مينيابوليس."
+ },
+ "ja": {
+  "title": "カナダ最大の都市はミネアポリスより南にある",
+  "description": "カナダ最大の都市はミネアポリスより南にある."
+ }
+}

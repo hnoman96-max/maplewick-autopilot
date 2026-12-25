@@ -60,3 +60,8 @@ Upload scheduled videos 1-2 days ahead, so one missed day never breaks the caden
 - Partly checked: L005 (Point Nemo, Bouvet, Tristan, Lenin bust).
 - Checked 2026-12-25, held up: 018, 025, 028, 029, 031-033, 039 (salinity share not confirmed), 040 (pressure not confirmed), 044, 047 (11 countries by land, 13 with territorial waters).
 - Still to check before upload: 035, 038, 041, 043, 056, 061, L005 (rest), L006, L007, L008.
+
+## Batch 065-078 (Jan 19-25), made 2026-12-25
+- All facts looked up or calculated from map data before writing. Original narrator.
+- New look: flat map, comparison line drawn at once, headline from the first frame (`HOOK`). Runs after the narrator test, so compare it with 051-064 as a separate change.
+- If the narrator test says KEEP new voice, future batches switch; these can stay as they are.

@@ -1,0 +1,62 @@
+{
+ "es": {
+  "title": "Praga está más al OESTE que Viena",
+  "description": "Praga está a 14,4° este; Viena, a 16,4°.",
+  "lines": [
+   "Praga está más al oeste que Viena.",
+   "Suena mal, porque durante cuarenta años Praga fue parte del bloque del Este, y Viena pertenecía a Occidente.",
+   "La frontera entre ellas se llamaba el Telón de Acero. Seguía la política, no la brújula.",
+   "Y hay algo más raro. Atenas, en Occidente, está más al este que Varsovia.",
+   "¿Cómo llamas a Praga: este, oeste o centro?"
+  ]
+ },
+ "pt": {
+  "title": "Praga fica mais a OESTE que Viena",
+  "description": "Praga fica a 14,4° leste; Viena, a 16,4°.",
+  "lines": [
+   "Praga fica mais a oeste que Viena.",
+   "Parece errado, porque por quarenta anos Praga fez parte do Bloco Oriental, e Viena pertencia ao Ocidente.",
+   "A fronteira entre elas se chamava Cortina de Ferro. Ela seguia a política, não a bússola.",
+   "E fica mais estranho. Atenas, no Ocidente, fica mais a leste que Varsóvia.",
+   "Como você chama Praga: leste, oeste ou centro?"
+  ]
+ },
+ "hi": {
+  "title": "प्राग वियना से ज़्यादा पश्चिम में है",
+  "description": "प्राग 14.4° पूर्व पर है और वियना 16.4° पर।",
+  "lines": [
+   "प्राग वियना से ज़्यादा पश्चिम में है।",
+   "यह ग़लत लगता है, क्योंकि चालीस साल तक प्राग पूर्वी गुट का हिस्सा था, और वियना पश्चिम का।",
+   "इनके बीच की सीमा को लौह परदा कहा जाता था। यह राजनीति के हिसाब से थी, दिशा के हिसाब से नहीं।",
+   "इससे भी अजीब बात। पश्चिम का माना जाने वाला एथेंस वारसॉ से ज़्यादा पूर्व में है।",
+   "आप प्राग को क्या कहेंगे: पूर्व, पश्चिम या मध्य?"
+  ]
+ },
+ "id": {
+  "title": "Praha Lebih ke BARAT daripada Wina",
+  "description": "Praha berada di 14,4° timur; Wina di 16,4°.",
+  "lines": [
+   "Praha terletak lebih ke barat daripada Wina.",
+   "Rasanya salah, karena selama empat puluh tahun Praha termasuk Blok Timur, dan Wina termasuk Barat.",
+   "Perbatasan di antara keduanya disebut Tirai Besi. Garisnya mengikuti politik, bukan kompas.",
+   "Ada yang lebih aneh. Athena, yang termasuk Barat, lebih ke timur daripada Warsawa.",
+   "Kamu menyebut Praha apa: timur, barat, atau tengah?"
+  ]
+ },
+ "fr": {
+  "title": "Prague est plus à l'OUEST que Vienne",
+  "description": "Prague est plus à l'OUEST que Vienne."
+ },
+ "de": {
+  "title": "Prag liegt WESTLICHER als Wien",
+  "description": "Prag liegt WESTLICHER als Wien."
+ },
+ "ar": {
+  "title": "براغ أبعد غربًا من فيينا",
+  "description": "براغ أبعد غربًا من فيينا."
+ },
+ "ja": {
+  "title": "プラハはウィーンより西にある",
+  "description": "プラハはウィーンより西にある."
+ }
+}

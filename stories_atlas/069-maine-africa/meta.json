@@ -1,0 +1,76 @@
+{
+ "slug": "atlas-069-maine-africa",
+ "title": "The US State Closest to Africa Isn't Florida 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Maine's eastern tip is about 5,100 km from Morocco. Florida's nearest point is about 6,350 km from Africa, because the US East Coast leans far to the east as you go north.\n\nSources: ScienceAlert (2016) on Quoddy Head to El Beddouza; great-circle distances calculated from Natural Earth coastlines. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "maine",
+  "florida",
+  "africa",
+  "morocco",
+  "distance",
+  "map facts",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "The US State Closest to Africa Isn't Florida",
+ "hook": "Which US state is closest to Africa? It's not Florida.",
+ "twist": "",
+ "ending": "Flat maps hide it, because North America leans east as you go up the coast. Which state did you guess?",
+ "cover": {
+  "line": 3,
+  "off": 2.4,
+  "text": [
+   "CLOSEST TO AFRICA:",
+   "NOT FLORIDA"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "El estado de EE. UU. más cercano a África no es Florida 🗺️",
+   "description": "Maine está a unos 5.100 km de Marruecos; Florida, a unos 6.350 km de África.\n\n#shorts"
+  },
+  "pt": {
+   "title": "O estado dos EUA mais perto da África não é a Flórida 🗺️",
+   "description": "O Maine fica a uns 5.100 km do Marrocos; a Flórida, a uns 6.350 km da África.\n\n#shorts"
+  },
+  "hi": {
+   "title": "अफ़्रीका के सबसे पास का अमेरिकी राज्य फ़्लोरिडा नहीं है 🗺️",
+   "description": "मेन मोरक्को से लगभग 5,100 किमी दूर है; फ़्लोरिडा अफ़्रीका से लगभग 6,350 किमी।\n\n#shorts"
+  },
+  "id": {
+   "title": "Negara Bagian AS Terdekat ke Afrika Bukan Florida 🗺️",
+   "description": "Maine sekitar 5.100 km dari Maroko; Florida sekitar 6.350 km dari Afrika.\n\n#shorts"
+  },
+  "fr": {
+   "title": "L'État américain le plus proche de l'Afrique n'est pas la Floride 🗺️",
+   "description": "L'État américain le plus proche de l'Afrique n'est pas la Floride.\n\n#shorts"
+  },
+  "de": {
+   "title": "Der US-Staat, der Afrika am nächsten liegt, ist nicht Florida 🗺️",
+   "description": "Der US-Staat, der Afrika am nächsten liegt, ist nicht Florida.\n\n#shorts"
+  },
+  "ar": {
+   "title": "أقرب ولاية أمريكية إلى أفريقيا ليست فلوريدا 🗺️",
+   "description": "أقرب ولاية أمريكية إلى أفريقيا ليست فلوريدا.\n\n#shorts"
+  },
+  "ja": {
+   "title": "アフリカに最も近い米国の州はフロリダではない 🗺️",
+   "description": "アフリカに最も近い米国の州はフロリダではない.\n\n#shorts"
+  }
+ }
+}

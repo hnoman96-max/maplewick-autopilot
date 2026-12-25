@@ -1,0 +1,76 @@
+{
+ "slug": "atlas-075-el-paso-california",
+ "title": "This Texas City Is Closer to CALIFORNIA Than to Houston 🗺️ #shorts",
+ "category_id": "27",
+ "description": "El Paso sits at the far western edge of Texas. In a straight line it is about 1,010 km from San Diego, California, but about 1,085 km from Houston, in its own state.\n\nSources: Great-circle distances calculated from city coordinates. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "texas",
+  "el paso",
+  "california",
+  "houston",
+  "san diego",
+  "map facts",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "This Texas City Is Closer to CALIFORNIA Than to Houston",
+ "hook": "This city in Texas is closer to the coast of California than it is to Houston.",
+ "twist": "",
+ "ending": "Texas really is that big. Is your country bigger or smaller?",
+ "cover": {
+  "line": 3,
+  "off": 2.6,
+  "text": [
+   "TEXAS IS",
+   "THIS BIG"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Esta ciudad de Texas está más cerca de CALIFORNIA que de Houston 🗺️",
+   "description": "El Paso está a unos 1.010 km de San Diego y a unos 1.085 de Houston.\n\n#shorts"
+  },
+  "pt": {
+   "title": "Esta cidade do Texas fica mais perto da CALIFÓRNIA que de Houston 🗺️",
+   "description": "El Paso fica a uns 1.010 km de San Diego e a uns 1.085 de Houston.\n\n#shorts"
+  },
+  "hi": {
+   "title": "टेक्सस का यह शहर ह्यूस्टन से ज़्यादा कैलिफ़ोर्निया के पास है 🗺️",
+   "description": "एल पासो सैन डिएगो से लगभग 1,010 किमी और ह्यूस्टन से लगभग 1,085 किमी दूर है।\n\n#shorts"
+  },
+  "id": {
+   "title": "Kota Texas Ini Lebih Dekat ke CALIFORNIA daripada ke Houston 🗺️",
+   "description": "El Paso sekitar 1.010 km dari San Diego dan 1.085 km dari Houston.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Cette ville du Texas est plus proche de la CALIFORNIE que de Houston 🗺️",
+   "description": "Cette ville du Texas est plus proche de la CALIFORNIE que de Houston.\n\n#shorts"
+  },
+  "de": {
+   "title": "Diese texanische Stadt liegt näher an KALIFORNIEN als an Houston 🗺️",
+   "description": "Diese texanische Stadt liegt näher an KALIFORNIEN als an Houston.\n\n#shorts"
+  },
+  "ar": {
+   "title": "هذه المدينة في تكساس أقرب إلى كاليفورنيا من هيوستن 🗺️",
+   "description": "هذه المدينة في تكساس أقرب إلى كاليفورنيا من هيوستن.\n\n#shorts"
+  },
+  "ja": {
+   "title": "このテキサスの街はヒューストンよりカリフォルニアに近い 🗺️",
+   "description": "このテキサスの街はヒューストンよりカリフォルニアに近い.\n\n#shorts"
+  }
+ }
+}

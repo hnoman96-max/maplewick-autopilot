@@ -1,0 +1,62 @@
+{
+ "es": {
+  "title": "Roma está más al NORTE que Nueva York",
+  "description": "Roma está a 41,9° norte; Nueva York, a 40,7°.",
+  "lines": [
+   "Roma está más al norte que la ciudad de Nueva York.",
+   "Sigue la latitud de Nueva York a través del Atlántico y llegas al sur de Roma, cerca de Nápoles.",
+   "Roma coincide casi exactamente con Chicago.",
+   "¿Y por qué los inviernos romanos son tan suaves? Los vientos del oeste llevan el calor del Atlántico hacia Europa.",
+   "¿Lo habrías adivinado?"
+  ]
+ },
+ "pt": {
+  "title": "Roma fica mais ao NORTE que Nova York",
+  "description": "Roma fica a 41,9° norte; Nova York, a 40,7°.",
+  "lines": [
+   "Roma fica mais ao norte que a cidade de Nova York.",
+   "Siga a latitude de Nova York pelo Atlântico e você chega ao sul de Roma, perto de Nápoles.",
+   "Roma se alinha quase exatamente com Chicago.",
+   "Então por que o inverno romano é tão ameno? Ventos do oeste levam o calor do Atlântico para a Europa.",
+   "Você teria adivinhado?"
+  ]
+ },
+ "hi": {
+  "title": "रोम न्यूयॉर्क से ज़्यादा उत्तर में है",
+  "description": "रोम 41.9° उत्तर पर है और न्यूयॉर्क 40.7° पर।",
+  "lines": [
+   "रोम न्यूयॉर्क शहर से ज़्यादा उत्तर में है।",
+   "न्यूयॉर्क के अक्षांश पर अटलांटिक पार करें, तो आप रोम के दक्षिण में, नेपल्स के पास पहुँचेंगे।",
+   "रोम लगभग ठीक शिकागो की सीध में है।",
+   "तो रोम की सर्दियाँ इतनी हल्की क्यों हैं? पश्चिमी हवाएँ अटलांटिक की गर्मी यूरोप तक लाती हैं।",
+   "क्या आपने यह सोचा था?"
+  ]
+ },
+ "id": {
+  "title": "Roma Lebih ke UTARA daripada New York",
+  "description": "Roma berada di 41,9° utara; New York di 40,7°.",
+  "lines": [
+   "Roma terletak lebih ke utara daripada Kota New York.",
+   "Ikuti garis lintang New York menyeberangi Atlantik, dan kamu tiba di selatan Roma, dekat Napoli.",
+   "Roma hampir sejajar persis dengan Chicago.",
+   "Lalu kenapa musim dingin di Roma begitu lembut? Angin dari barat membawa kehangatan Atlantik ke Eropa.",
+   "Apakah kamu sudah menduganya?"
+  ]
+ },
+ "fr": {
+  "title": "Rome est plus au NORD que New York",
+  "description": "Rome est plus au NORD que New York."
+ },
+ "de": {
+  "title": "Rom liegt NÖRDLICHER als New York",
+  "description": "Rom liegt NÖRDLICHER als New York."
+ },
+ "ar": {
+  "title": "روما أبعد شمالًا من نيويورك",
+  "description": "روما أبعد شمالًا من نيويورك."
+ },
+ "ja": {
+  "title": "ローマはニューヨークより北にある",
+  "description": "ローマはニューヨークより北にある."
+ }
+}

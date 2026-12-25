@@ -1,0 +1,62 @@
+{
+ "es": {
+  "title": "Parte de ÁFRICA está más al norte que parte de Europa",
+  "description": "Túnez está más al norte que Malta, Creta y el extremo sur de España.",
+  "lines": [
+   "Parte de África está más al norte que parte de Europa.",
+   "Esta es la ciudad de Túnez, en el norte de África. Está más al norte que todo Malta.",
+   "También está al norte de la isla griega de Creta, y del extremo sur de España.",
+   "Y desde la costa de Túnez hasta Sicilia hay solo unos ciento cincuenta kilómetros.",
+   "¿Dónde creías que empezaba África?"
+  ]
+ },
+ "pt": {
+  "title": "Parte da ÁFRICA fica mais ao norte que parte da Europa",
+  "description": "Túnis fica mais ao norte que Malta, Creta e a ponta sul da Espanha.",
+  "lines": [
+   "Parte da África fica mais ao norte que parte da Europa.",
+   "Esta é Túnis, no norte da África. Ela fica mais ao norte que Malta inteira.",
+   "Ela também fica ao norte da ilha grega de Creta, e da ponta sul da Espanha.",
+   "E do litoral da Tunísia até a Sicília são só uns cento e cinquenta quilômetros.",
+   "Onde você achava que a África começava?"
+  ]
+ },
+ "hi": {
+  "title": "अफ़्रीका का एक हिस्सा यूरोप के एक हिस्से से ज़्यादा उत्तर में है",
+  "description": "ट्यूनिस माल्टा, क्रीट और स्पेन के दक्षिणी सिरे से ज़्यादा उत्तर में है।",
+  "lines": [
+   "अफ़्रीका का एक हिस्सा यूरोप के एक हिस्से से ज़्यादा उत्तर में है।",
+   "यह है उत्तरी अफ़्रीका का ट्यूनिस। यह पूरे माल्टा देश से ज़्यादा उत्तर में है।",
+   "यह यूनान के क्रीट द्वीप और स्पेन के दक्षिणी सिरे से भी उत्तर में है।",
+   "और ट्यूनीशिया के तट से सिसिली सिर्फ़ लगभग डेढ़ सौ किलोमीटर दूर है।",
+   "आपके हिसाब से अफ़्रीका कहाँ से शुरू होता था?"
+  ]
+ },
+ "id": {
+  "title": "Sebagian AFRIKA Lebih ke Utara daripada Sebagian Eropa",
+  "description": "Tunis lebih utara daripada Malta, Kreta, dan ujung selatan Spanyol.",
+  "lines": [
+   "Sebagian Afrika terletak lebih ke utara daripada sebagian Eropa.",
+   "Ini Tunis, di Afrika Utara. Letaknya lebih utara daripada seluruh negara Malta.",
+   "Tunis juga lebih utara daripada Pulau Kreta di Yunani, dan ujung selatan Spanyol.",
+   "Dan dari pesisir Tunisia ke Sisilia hanya sekitar seratus lima puluh kilometer.",
+   "Menurutmu, di mana Afrika dimulai?"
+  ]
+ },
+ "fr": {
+  "title": "Une partie de l'AFRIQUE est plus au nord qu'une partie de l'Europe",
+  "description": "Une partie de l'AFRIQUE est plus au nord qu'une partie de l'Europe."
+ },
+ "de": {
+  "title": "Ein Teil AFRIKAS liegt nördlicher als ein Teil Europas",
+  "description": "Ein Teil AFRIKAS liegt nördlicher als ein Teil Europas."
+ },
+ "ar": {
+  "title": "جزء من أفريقيا أبعد شمالًا من جزء من أوروبا",
+  "description": "جزء من أفريقيا أبعد شمالًا من جزء من أوروبا."
+ },
+ "ja": {
+  "title": "アフリカの一部はヨーロッパの一部より北にある",
+  "description": "アフリカの一部はヨーロッパの一部より北にある."
+ }
+}
