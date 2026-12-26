@@ -1,0 +1,62 @@
+{
+ "es": {
+  "title": "TOKIO y Teherán están en la misma latitud",
+  "description": "Ambas están a unos 35,7° norte.",
+  "lines": [
+   "Tokio y Teherán están casi exactamente en la misma latitud.",
+   "Las separan más de siete mil kilómetros, pero la diferencia de norte a sur es de solo un kilómetro, más o menos.",
+   "Sigue esa línea hacia el oeste y pasas al sur de Atenas, Roma y Madrid.",
+   "Así que Tokio está más al sur que todas esas soleadas capitales europeas.",
+   "¿Te lo esperabas?"
+  ]
+ },
+ "pt": {
+  "title": "TÓQUIO e Teerã ficam na mesma latitude",
+  "description": "As duas ficam a cerca de 35,7° norte.",
+  "lines": [
+   "Tóquio e Teerã ficam quase exatamente na mesma latitude.",
+   "Elas estão a mais de sete mil quilômetros uma da outra, mas a diferença de norte a sul é de apenas cerca de um quilômetro.",
+   "Siga essa linha para oeste e você passa ao sul de Atenas, Roma e Madri.",
+   "Então Tóquio fica mais ao sul que todas essas capitais europeias ensolaradas.",
+   "Você esperava por isso?"
+  ]
+ },
+ "hi": {
+  "title": "टोक्यो और तेहरान एक ही अक्षांश पर हैं",
+  "description": "दोनों लगभग 35.7° उत्तर पर हैं।",
+  "lines": [
+   "टोक्यो और तेहरान लगभग ठीक एक ही अक्षांश पर हैं।",
+   "वे सात हज़ार किलोमीटर से ज़्यादा दूर हैं, लेकिन उत्तर-दक्षिण का अंतर सिर्फ़ लगभग एक किलोमीटर है।",
+   "उस रेखा पर पश्चिम की ओर चलते रहें, तो आप एथेंस, रोम और मैड्रिड के दक्षिण से गुज़रेंगे।",
+   "यानी टोक्यो यूरोप की उन सभी धूप वाली राजधानियों से दक्षिण में है।",
+   "क्या आपको इसकी उम्मीद थी?"
+  ]
+ },
+ "id": {
+  "title": "TOKYO dan Teheran Berada di Garis Lintang yang Sama",
+  "description": "Keduanya sekitar 35,7° utara.",
+  "lines": [
+   "Tokyo dan Teheran berada hampir tepat di garis lintang yang sama.",
+   "Jarak keduanya lebih dari tujuh ribu kilometer, tapi selisih utara-selatannya hanya sekitar satu kilometer.",
+   "Ikuti garis itu ke barat, dan kamu melewati selatan Athena, Roma, dan Madrid.",
+   "Jadi Tokyo lebih ke selatan daripada semua ibu kota Eropa yang cerah itu.",
+   "Apakah kamu menduganya?"
+  ]
+ },
+ "fr": {
+  "title": "TOKYO et Téhéran sont à la même latitude",
+  "description": "TOKYO et Téhéran sont à la même latitude."
+ },
+ "de": {
+  "title": "TOKIO und Teheran liegen auf demselben Breitengrad",
+  "description": "TOKIO und Teheran liegen auf demselben Breitengrad."
+ },
+ "ar": {
+  "title": "طوكيو وطهران على خط العرض نفسه",
+  "description": "طوكيو وطهران على خط العرض نفسه."
+ },
+ "ja": {
+  "title": "東京とテヘランは同じ緯度にある",
+  "description": "東京とテヘランは同じ緯度にある."
+ }
+}

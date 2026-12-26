@@ -1,0 +1,62 @@
+{
+ "es": {
+  "title": "Un pueblo de NORUEGA está más al este que Estambul",
+  "description": "Vardø está a 31° este, más al este que Estambul y Kiev.",
+  "lines": [
+   "Noruega tiene un pueblo que está más al este que Estambul.",
+   "Se llama Vardø y está en una isla al borde del océano Ártico.",
+   "También está más al este que San Petersburgo, en Rusia, y Kiev, en Ucrania.",
+   "Noruega se curva por encima de Suecia y Finlandia, hasta la frontera rusa.",
+   "¿Imaginabas que Noruega llegaba tan al este?"
+  ]
+ },
+ "pt": {
+  "title": "Uma cidade da NORUEGA fica mais a leste que Istambul",
+  "description": "Vardø fica a 31° leste, mais a leste que Istambul e Kiev.",
+  "lines": [
+   "A Noruega tem uma cidade que fica mais a leste que Istambul.",
+   "Ela se chama Vardø e fica numa ilha à beira do oceano Ártico.",
+   "Também fica mais a leste que São Petersburgo, na Rússia, e Kiev, na Ucrânia.",
+   "A Noruega se curva por cima da Suécia e da Finlândia, até a fronteira russa.",
+   "Você imaginava a Noruega tão a leste?"
+  ]
+ },
+ "hi": {
+  "title": "नॉर्वे का एक शहर इस्तांबुल से भी पूर्व में है",
+  "description": "वार्डो 31° पूर्व पर है, इस्तांबुल और कीव से भी पूर्व में।",
+  "lines": [
+   "नॉर्वे में एक ऐसा शहर है जो इस्तांबुल से भी ज़्यादा पूर्व में है।",
+   "इसका नाम वार्डो है, और यह आर्कटिक महासागर के किनारे एक द्वीप पर बसा है।",
+   "यह रूस के सेंट पीटर्सबर्ग और यूक्रेन के कीव से भी पूर्व में है।",
+   "नॉर्वे स्वीडन और फ़िनलैंड के ऊपर से मुड़कर रूस की सीमा तक जाता है।",
+   "क्या आपने सोचा था कि नॉर्वे इतना पूर्व तक जाता है?"
+  ]
+ },
+ "id": {
+  "title": "Kota di NORWEGIA Ini Lebih ke Timur daripada Istanbul",
+  "description": "Vardø berada di 31° timur, lebih timur daripada Istanbul dan Kyiv.",
+  "lines": [
+   "Norwegia punya kota yang letaknya lebih ke timur daripada Istanbul.",
+   "Namanya Vardø, di sebuah pulau di tepi Samudra Arktik.",
+   "Kota ini juga lebih timur daripada Saint Petersburg di Rusia dan Kyiv di Ukraina.",
+   "Norwegia melengkung di atas Swedia dan Finlandia, sampai ke perbatasan Rusia.",
+   "Pernah membayangkan Norwegia sejauh ini ke timur?"
+  ]
+ },
+ "fr": {
+  "title": "Une ville de NORVÈGE est plus à l'est qu'Istanbul",
+  "description": "Une ville de NORVÈGE est plus à l'est qu'Istanbul."
+ },
+ "de": {
+  "title": "Eine Stadt in NORWEGEN liegt östlicher als Istanbul",
+  "description": "Eine Stadt in NORWEGEN liegt östlicher als Istanbul."
+ },
+ "ar": {
+  "title": "بلدة في النرويج أبعد شرقًا من إسطنبول",
+  "description": "بلدة في النرويج أبعد شرقًا من إسطنبول."
+ },
+ "ja": {
+  "title": "ノルウェーのある町はイスタンブールより東にある",
+  "description": "ノルウェーのある町はイスタンブールより東にある."
+ }
+}

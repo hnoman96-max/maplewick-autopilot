@@ -1,0 +1,76 @@
+{
+ "slug": "atlas-086-edinburgh-bristol",
+ "title": "Edinburgh Is Further WEST Than Bristol 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Edinburgh sits on Scotland's east coast, but at 3.2 degrees west it is further west than Bristol and Liverpool, because Great Britain leans to the west as you go north.\n\nSources: City coordinates. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "edinburgh",
+  "bristol",
+  "liverpool",
+  "britain",
+  "longitude",
+  "map facts",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "Edinburgh Is Further WEST Than Bristol",
+ "hook": "Edinburgh is on Scotland's east coast. Bristol is in the west of England. So which one is further west?",
+ "twist": "",
+ "ending": "Did you get it right?",
+ "cover": {
+  "line": 1,
+  "off": 1.2,
+  "text": [
+   "EDINBURGH IS WEST",
+   "OF BRISTOL?"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Edimburgo está más al OESTE que Bristol 🗺️",
+   "description": "Gran Bretaña se inclina hacia el oeste al subir al norte.\n\n#shorts"
+  },
+  "pt": {
+   "title": "Edimburgo fica mais a OESTE que Bristol 🗺️",
+   "description": "A Grã-Bretanha se inclina para oeste conforme sobe ao norte.\n\n#shorts"
+  },
+  "hi": {
+   "title": "एडिनबर्ग ब्रिस्टल से ज़्यादा पश्चिम में है 🗺️",
+   "description": "उत्तर की ओर जाते हुए ब्रिटेन पश्चिम की तरफ़ झुकता है।\n\n#shorts"
+  },
+  "id": {
+   "title": "Edinburgh Lebih ke BARAT daripada Bristol 🗺️",
+   "description": "Pulau Britania miring ke barat makin ke utara.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Édimbourg est plus à l'OUEST que Bristol 🗺️",
+   "description": "Édimbourg est plus à l'OUEST que Bristol.\n\n#shorts"
+  },
+  "de": {
+   "title": "Edinburgh liegt WESTLICHER als Bristol 🗺️",
+   "description": "Edinburgh liegt WESTLICHER als Bristol.\n\n#shorts"
+  },
+  "ar": {
+   "title": "إدنبرة أبعد غربًا من بريستول 🗺️",
+   "description": "إدنبرة أبعد غربًا من بريستول.\n\n#shorts"
+  },
+  "ja": {
+   "title": "エディンバラはブリストルより西にある 🗺️",
+   "description": "エディンバラはブリストルより西にある.\n\n#shorts"
+  }
+ }
+}

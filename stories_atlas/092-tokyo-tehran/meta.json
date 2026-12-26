@@ -1,0 +1,76 @@
+{
+ "slug": "atlas-092-tokyo-tehran",
+ "title": "TOKYO and Tehran Are on the Same Latitude 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Tokyo and Tehran both sit at about 35.7 degrees north. Follow that line west and it passes south of Athens, Rome and Madrid, so Tokyo is further south than all three.\n\nSources: City coordinates. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "tokyo",
+  "tehran",
+  "latitude",
+  "japan",
+  "iran",
+  "map facts",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "TOKYO and Tehran Are on the Same Latitude",
+ "hook": "Tokyo and Tehran are on almost exactly the same latitude.",
+ "twist": "",
+ "ending": "Did you expect that?",
+ "cover": {
+  "line": 1,
+  "off": 2.0,
+  "text": [
+   "TOKYO = TEHRAN",
+   "SAME LATITUDE"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "TOKIO y Teherán están en la misma latitud 🗺️",
+   "description": "Ambas están a unos 35,7° norte.\n\n#shorts"
+  },
+  "pt": {
+   "title": "TÓQUIO e Teerã ficam na mesma latitude 🗺️",
+   "description": "As duas ficam a cerca de 35,7° norte.\n\n#shorts"
+  },
+  "hi": {
+   "title": "टोक्यो और तेहरान एक ही अक्षांश पर हैं 🗺️",
+   "description": "दोनों लगभग 35.7° उत्तर पर हैं।\n\n#shorts"
+  },
+  "id": {
+   "title": "TOKYO dan Teheran Berada di Garis Lintang yang Sama 🗺️",
+   "description": "Keduanya sekitar 35,7° utara.\n\n#shorts"
+  },
+  "fr": {
+   "title": "TOKYO et Téhéran sont à la même latitude 🗺️",
+   "description": "TOKYO et Téhéran sont à la même latitude.\n\n#shorts"
+  },
+  "de": {
+   "title": "TOKIO und Teheran liegen auf demselben Breitengrad 🗺️",
+   "description": "TOKIO und Teheran liegen auf demselben Breitengrad.\n\n#shorts"
+  },
+  "ar": {
+   "title": "طوكيو وطهران على خط العرض نفسه 🗺️",
+   "description": "طوكيو وطهران على خط العرض نفسه.\n\n#shorts"
+  },
+  "ja": {
+   "title": "東京とテヘランは同じ緯度にある 🗺️",
+   "description": "東京とテヘランは同じ緯度にある.\n\n#shorts"
+  }
+ }
+}

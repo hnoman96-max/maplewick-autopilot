@@ -1,5 +1,19 @@
 # Atlas of Why: production runbook
 
+## Upload everything ahead (owner's request, 2026-12-26) - READ FIRST
+The owner wants every finished video uploaded and scheduled now, not on its release day. This replaces the older "upload today's two" step.
+Daily run order:
+1. `python3 engine_atlas/upload_all.py` - uploads all rows marked `ready`, each at its own row's time (skips nothing else; hold a video with `--skip <dir>`).
+2. `python3 engine_atlas/caption_queue.py` - adds missing subtitle tracks, earliest release first, with what is left of the 10,000 daily units (400 each, about 23 a day). On days with more than 10 uploads, run uploads first.
+3. Channel comments (50 units) on videos that went public since the last run; keep units for them with `--keep 150` in step 2.
+4. Views log, viewer comments, notes, commit, push.
+Uploads have their own limit (100 a day) and no longer use the 10,000 units; each upload still costs about 102 for cover, playlist and checks.
+- Not to be uploaded before their re-render passes: L006 (bridge line reworded), 066, 072, 074 (Great Lakes now drawn). Mark `ready` only after final frames are reviewed.
+- 079-087 (Jan 26-30): voiced and rendered 2026-12-26 onwards; review final frames, judge.py, qa.py, cover, then mark `ready`.
+- 088-092 (Jan 30-Feb 1): scripted and previewed. After the credit reset (2027-01-04 09:14 UTC) add them to queue.txt as `<dir> short`, render, review, mark `ready`.
+- An uploaded video's picture and sound cannot be changed. If the Jan 21 voice verdict is REVERT, nothing scheduled needs changing: everything after Jan 18 already uses the original narrator.
+- L007 and L008 facts confirmed 2026-12-26 (permafrost ~65%, railway 9,289 km, Siberia ~77%, Gobero ~200 graves, WMO 2012, NASA 27.7 Mt dust).
+
 Channel UCuKGjBZCQPHlf1iKFh-iNAw ("Atlas of Why", the world explained with maps).
 Target cadence: 2 Shorts a day (13:00 and 22:00 UTC) and 3 long-form videos a week (Mon/Wed/Fri 16:00 UTC).
 

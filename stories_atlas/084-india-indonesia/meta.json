@@ -1,0 +1,76 @@
+{
+ "slug": "atlas-084-india-indonesia",
+ "title": "India Is Less Than 200 km From INDONESIA 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Great Nicobar, India's southernmost island, lies less than 200 km from Sumatra in Indonesia. Mainland India is about 1,600 km away.\n\nSources: Wikipedia ('Indira Point', 'Great Nicobar Island'); distances calculated from Natural Earth coastlines. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "india",
+  "indonesia",
+  "nicobar",
+  "sumatra",
+  "islands",
+  "map facts",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "India Is Less Than 200 km From INDONESIA",
+ "hook": "India is less than two hundred kilometers from Indonesia.",
+ "twist": "",
+ "ending": "Did you know they were almost neighbors?",
+ "cover": {
+  "line": 0,
+  "off": 2.4,
+  "text": [
+   "INDIA IS NEXT TO",
+   "INDONESIA?"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "India está a menos de 200 km de INDONESIA 🗺️",
+   "description": "La isla Gran Nicobar está muy cerca de Sumatra.\n\n#shorts"
+  },
+  "pt": {
+   "title": "A Índia fica a menos de 200 km da INDONÉSIA 🗺️",
+   "description": "A ilha Grande Nicobar fica bem perto de Sumatra.\n\n#shorts"
+  },
+  "hi": {
+   "title": "भारत इंडोनेशिया से 200 किमी से भी कम दूर है 🗺️",
+   "description": "ग्रेट निकोबार द्वीप सुमात्रा के बहुत पास है।\n\n#shorts"
+  },
+  "id": {
+   "title": "India Berjarak Kurang dari 200 km dari INDONESIA 🗺️",
+   "description": "Pulau Nikobar Besar sangat dekat dengan Sumatra.\n\n#shorts"
+  },
+  "fr": {
+   "title": "L'Inde est à moins de 200 km de l'INDONÉSIE 🗺️",
+   "description": "L'Inde est à moins de 200 km de l'INDONÉSIE.\n\n#shorts"
+  },
+  "de": {
+   "title": "Indien ist weniger als 200 km von INDONESIEN entfernt 🗺️",
+   "description": "Indien ist weniger als 200 km von INDONESIEN entfernt.\n\n#shorts"
+  },
+  "ar": {
+   "title": "الهند تبعد أقل من 200 كم عن إندونيسيا 🗺️",
+   "description": "الهند تبعد أقل من 200 كم عن إندونيسيا.\n\n#shorts"
+  },
+  "ja": {
+   "title": "インドはインドネシアから200km未満 🗺️",
+   "description": "インドはインドネシアから200km未満.\n\n#shorts"
+  }
+ }
+}

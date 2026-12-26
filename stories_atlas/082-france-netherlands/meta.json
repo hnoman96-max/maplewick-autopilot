@@ -1,0 +1,76 @@
+{
+ "slug": "atlas-082-france-netherlands",
+ "title": "France and the Netherlands Share a Border, But NOT in Europe 🗺️ #shorts",
+ "category_id": "27",
+ "description": "On the Caribbean island of Saint Martin, the north is French and the south belongs to the Kingdom of the Netherlands. They agreed to divide it in 1648, and the border is open.\n\nSources: Wikipedia ('Saint Martin-Sint Maarten border', 'Treaty of Concordia'). Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "france",
+  "netherlands",
+  "saint martin",
+  "caribbean",
+  "borders",
+  "map facts",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "France and the Netherlands Share a Border, But NOT in Europe",
+ "hook": "France shares a land border with the Netherlands, but not in Europe.",
+ "twist": "",
+ "ending": "Which side would you stay on?",
+ "cover": {
+  "line": 0,
+  "off": 2.4,
+  "text": [
+   "FRANCE BORDERS",
+   "THE NETHERLANDS?"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Francia y Países Bajos comparten frontera, pero NO en Europa 🗺️",
+   "description": "Está en la isla caribeña de San Martín.\n\n#shorts"
+  },
+  "pt": {
+   "title": "França e Holanda têm uma fronteira, mas NÃO na Europa 🗺️",
+   "description": "Ela fica na ilha caribenha de São Martinho.\n\n#shorts"
+  },
+  "hi": {
+   "title": "फ़्रांस और नीदरलैंड की सीमा मिलती है, पर यूरोप में नहीं 🗺️",
+   "description": "यह कैरिबियाई द्वीप सेंट मार्टिन पर है।\n\n#shorts"
+  },
+  "id": {
+   "title": "Prancis dan Belanda Berbatasan Darat, tapi BUKAN di Eropa 🗺️",
+   "description": "Letaknya di pulau Saint Martin, Karibia.\n\n#shorts"
+  },
+  "fr": {
+   "title": "La France et les Pays-Bas ont une frontière, mais PAS en Europe 🗺️",
+   "description": "La France et les Pays-Bas ont une frontière, mais PAS en Europe.\n\n#shorts"
+  },
+  "de": {
+   "title": "Frankreich grenzt an die Niederlande, aber NICHT in Europa 🗺️",
+   "description": "Frankreich grenzt an die Niederlande, aber NICHT in Europa.\n\n#shorts"
+  },
+  "ar": {
+   "title": "لفرنسا حدود برية مع هولندا لكن ليس في أوروبا 🗺️",
+   "description": "لفرنسا حدود برية مع هولندا لكن ليس في أوروبا.\n\n#shorts"
+  },
+  "ja": {
+   "title": "フランスとオランダの国境はヨーロッパにはない 🗺️",
+   "description": "フランスとオランダの国境はヨーロッパにはない.\n\n#shorts"
+  }
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "slug": "atlas-091-atlanta-detroit",
+ "title": "ATLANTA Is Further West Than Detroit 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Atlanta sits at 84.4 degrees west, Detroit at 83. The US East Coast leans to the west as you go south, so Atlanta is also further west than Cleveland and Pittsburgh.\n\nSources: City coordinates. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "atlanta",
+  "detroit",
+  "cleveland",
+  "usa",
+  "longitude",
+  "map facts",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "ATLANTA Is Further West Than Detroit",
+ "hook": "Atlanta is further west than Detroit.",
+ "twist": "",
+ "ending": "Did you get that one right?",
+ "cover": {
+  "line": 0,
+  "off": 2.4,
+  "text": [
+   "ATLANTA IS WEST",
+   "OF DETROIT"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "ATLANTA está más al oeste que Detroit 🗺️",
+   "description": "La costa este de EE. UU. se inclina hacia el oeste al bajar.\n\n#shorts"
+  },
+  "pt": {
+   "title": "ATLANTA fica mais a oeste que Detroit 🗺️",
+   "description": "A costa leste dos EUA se inclina para oeste ao descer.\n\n#shorts"
+  },
+  "hi": {
+   "title": "अटलांटा डेट्रॉइट से ज़्यादा पश्चिम में है 🗺️",
+   "description": "दक्षिण जाते हुए अमेरिका का पूर्वी तट पश्चिम की ओर झुकता है।\n\n#shorts"
+  },
+  "id": {
+   "title": "ATLANTA Lebih ke Barat daripada Detroit 🗺️",
+   "description": "Pesisir timur AS condong ke barat makin ke selatan.\n\n#shorts"
+  },
+  "fr": {
+   "title": "ATLANTA est plus à l'ouest que Detroit 🗺️",
+   "description": "ATLANTA est plus à l'ouest que Detroit.\n\n#shorts"
+  },
+  "de": {
+   "title": "ATLANTA liegt westlicher als Detroit 🗺️",
+   "description": "ATLANTA liegt westlicher als Detroit.\n\n#shorts"
+  },
+  "ar": {
+   "title": "أتلانتا أبعد غربًا من ديترويت 🗺️",
+   "description": "أتلانتا أبعد غربًا من ديترويت.\n\n#shorts"
+  },
+  "ja": {
+   "title": "アトランタはデトロイトより西にある 🗺️",
+   "description": "アトランタはデトロイトより西にある.\n\n#shorts"
+  }
+ }
+}

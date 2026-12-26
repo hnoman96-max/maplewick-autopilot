@@ -52,6 +52,15 @@ class Geo:
                     rings.append(np.radians(np.array(ring, dtype=np.float64)))
             self.countries[iso] = {"name": p.get("NAME"), "rings": rings, "pop": p.get("POP_EST"),
                                    "continent": p.get("CONTINENT"), "label": (p.get("LABEL_X"), p.get("LABEL_Y"))}
+        # small places from Natural Earth 10m: Saint Martin, Ceuta, Melilla, Saibai, Boigu
+        x = json.load(open(os.path.join(GEO, "extra_10m.json")))
+        for iso, rs in x.get("new", {}).items():  # ESX = Ceuta and Melilla, drawn after Morocco
+            self.countries[iso] = {"name": iso, "rings": [np.radians(np.array(r, dtype=np.float64)[:, :2]) for r in rs],
+                                   "pop": 0, "continent": None, "label": (None, None)}
+        for iso, rs in x["replace"].items():
+            self.countries[iso]["rings"] = [np.radians(np.array(r, dtype=np.float64)[:, :2]) for r in rs]
+        for iso, rs in x["add"].items():
+            self.countries[iso]["rings"] += [np.radians(np.array(r, dtype=np.float64)[:, :2]) for r in rs]
         self.rivers = []
         d = json.load(open(os.path.join(GEO, "ne_50m_rivers_lake_centerlines.geojson")))
         for f in d["features"]:

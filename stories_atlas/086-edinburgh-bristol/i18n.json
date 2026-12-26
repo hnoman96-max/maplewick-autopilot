@@ -1,0 +1,62 @@
+{
+ "es": {
+  "title": "Edimburgo está más al OESTE que Bristol",
+  "description": "Gran Bretaña se inclina hacia el oeste al subir al norte.",
+  "lines": [
+   "Edimburgo está en la costa este de Escocia. Bristol está en el oeste de Inglaterra. ¿Cuál está más al oeste?",
+   "Es Edimburgo.",
+   "Está incluso más al oeste que Liverpool, que mira al mar de Irlanda.",
+   "Imaginamos Gran Bretaña en posición vertical. En realidad, se inclina hacia el oeste a medida que subes.",
+   "¿Acertaste?"
+  ]
+ },
+ "pt": {
+  "title": "Edimburgo fica mais a OESTE que Bristol",
+  "description": "A Grã-Bretanha se inclina para oeste conforme sobe ao norte.",
+  "lines": [
+   "Edimburgo fica na costa leste da Escócia. Bristol fica no oeste da Inglaterra. Qual delas fica mais a oeste?",
+   "É Edimburgo.",
+   "Ela fica mais a oeste até que Liverpool, que dá para o mar da Irlanda.",
+   "Imaginamos a Grã-Bretanha em pé, bem reta. Na verdade, ela se inclina para oeste conforme você sobe.",
+   "Você acertou?"
+  ]
+ },
+ "hi": {
+  "title": "एडिनबर्ग ब्रिस्टल से ज़्यादा पश्चिम में है",
+  "description": "उत्तर की ओर जाते हुए ब्रिटेन पश्चिम की तरफ़ झुकता है।",
+  "lines": [
+   "एडिनबर्ग स्कॉटलैंड के पूर्वी तट पर है। ब्रिस्टल इंग्लैंड के पश्चिम में है। तो कौन ज़्यादा पश्चिम में है?",
+   "एडिनबर्ग।",
+   "यह लिवरपूल से भी पश्चिम में है, जो आयरिश सागर के सामने है।",
+   "हम ब्रिटेन को सीधा खड़ा सोचते हैं। असल में, उत्तर की ओर जाते हुए यह पश्चिम की तरफ़ झुकता है।",
+   "क्या आपका जवाब सही था?"
+  ]
+ },
+ "id": {
+  "title": "Edinburgh Lebih ke BARAT daripada Bristol",
+  "description": "Pulau Britania miring ke barat makin ke utara.",
+  "lines": [
+   "Edinburgh ada di pesisir timur Skotlandia. Bristol ada di barat Inggris. Jadi, mana yang lebih ke barat?",
+   "Edinburgh.",
+   "Kota ini bahkan lebih barat daripada Liverpool, yang menghadap Laut Irlandia.",
+   "Kita membayangkan Britania berdiri tegak. Kenyataannya, pulau ini miring ke barat makin ke utara.",
+   "Apakah tebakanmu benar?"
+  ]
+ },
+ "fr": {
+  "title": "Édimbourg est plus à l'OUEST que Bristol",
+  "description": "Édimbourg est plus à l'OUEST que Bristol."
+ },
+ "de": {
+  "title": "Edinburgh liegt WESTLICHER als Bristol",
+  "description": "Edinburgh liegt WESTLICHER als Bristol."
+ },
+ "ar": {
+  "title": "إدنبرة أبعد غربًا من بريستول",
+  "description": "إدنبرة أبعد غربًا من بريستول."
+ },
+ "ja": {
+  "title": "エディンバラはブリストルより西にある",
+  "description": "エディンバラはブリストルより西にある."
+ }
+}

@@ -118,7 +118,7 @@ L("In the nineteenth century, Britain controlled trade along the river, while Fr
 L("There's a popular story that the border was set by how far a British gunboat's cannon could fire from the river. It's a great story, but there's no real evidence for it.",
   {"cam": (-15.3, 13.5, 6.5), "hl": {"GMB": (O, 255), "SEN": (B, 200)}, "text": [("pill", "THE CANNON STORY?", 0.8, O), ("pill", "NO EVIDENCE", 6.0, B)]})
 
-L("Today, The Gambia and Senegal work closely together. In 2019, they opened the Senegambia Bridge, the first bridge across the Gambia River inside the country.",
+L("Today, The Gambia and Senegal work closely together. In 2019, they opened the Senegambia Bridge across the Gambia River, replacing a slow ferry crossing.",
   {"cam": (-15.5, 13.4, 8.0), "hl": {"GMB": (O, 255), "SEN": (B, 200)}, "dots": [(-15.62, 13.43, Y, 1.0)], "text": [("big", "2019", 1.6, None), ("sub", "the Senegambia Bridge", 2.0, Y)]})
 # ---------------------------------------------------------------- 3. Caprivi
 L("Our third shape is an arm. Look at the top of Namibia, in southern Africa. There's a long, thin strip reaching east.",

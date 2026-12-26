@@ -1,0 +1,62 @@
+{
+ "es": {
+  "title": "Francia y Países Bajos comparten frontera, pero NO en Europa",
+  "description": "Está en la isla caribeña de San Martín.",
+  "lines": [
+   "Francia comparte una frontera terrestre con los Países Bajos, pero no en Europa.",
+   "Está en el Caribe, en una pequeña isla llamada San Martín.",
+   "El norte es francés. El sur pertenece al Reino de los Países Bajos.",
+   "Acordaron dividirla en mil seiscientos cuarenta y ocho. Hoy la frontera está abierta y puedes cruzarla caminando.",
+   "¿En qué lado te quedarías?"
+  ]
+ },
+ "pt": {
+  "title": "França e Holanda têm uma fronteira, mas NÃO na Europa",
+  "description": "Ela fica na ilha caribenha de São Martinho.",
+  "lines": [
+   "A França tem uma fronteira terrestre com os Países Baixos, mas não na Europa.",
+   "Ela fica no Caribe, numa pequena ilha chamada São Martinho.",
+   "O norte é francês. O sul pertence ao Reino dos Países Baixos.",
+   "Eles concordaram em dividi-la em mil seiscentos e quarenta e oito. Hoje a fronteira é aberta, e dá para atravessar a pé.",
+   "De que lado você ficaria?"
+  ]
+ },
+ "hi": {
+  "title": "फ़्रांस और नीदरलैंड की सीमा मिलती है, पर यूरोप में नहीं",
+  "description": "यह कैरिबियाई द्वीप सेंट मार्टिन पर है।",
+  "lines": [
+   "फ़्रांस की नीदरलैंड के साथ ज़मीनी सीमा है, लेकिन यूरोप में नहीं।",
+   "यह कैरिबियन में है, सेंट मार्टिन नाम के एक छोटे द्वीप पर।",
+   "उत्तर फ़्रांसीसी है। दक्षिण नीदरलैंड के राजशाही का हिस्सा है।",
+   "सन सोलह सौ अड़तालीस में वे इसे बाँटने पर सहमत हुए। आज सीमा खुली है, और आप पैदल पार कर सकते हैं।",
+   "आप किस तरफ़ रुकना चाहेंगे?"
+  ]
+ },
+ "id": {
+  "title": "Prancis dan Belanda Berbatasan Darat, tapi BUKAN di Eropa",
+  "description": "Letaknya di pulau Saint Martin, Karibia.",
+  "lines": [
+   "Prancis punya perbatasan darat dengan Belanda, tapi bukan di Eropa.",
+   "Letaknya di Karibia, di pulau kecil bernama Saint Martin.",
+   "Bagian utara milik Prancis. Bagian selatan milik Kerajaan Belanda.",
+   "Mereka sepakat membaginya pada tahun seribu enam ratus empat puluh delapan. Kini perbatasannya terbuka, dan kamu bisa menyeberang dengan berjalan kaki.",
+   "Kamu mau tinggal di sisi mana?"
+  ]
+ },
+ "fr": {
+  "title": "La France et les Pays-Bas ont une frontière, mais PAS en Europe",
+  "description": "La France et les Pays-Bas ont une frontière, mais PAS en Europe."
+ },
+ "de": {
+  "title": "Frankreich grenzt an die Niederlande, aber NICHT in Europa",
+  "description": "Frankreich grenzt an die Niederlande, aber NICHT in Europa."
+ },
+ "ar": {
+  "title": "لفرنسا حدود برية مع هولندا لكن ليس في أوروبا",
+  "description": "لفرنسا حدود برية مع هولندا لكن ليس في أوروبا."
+ },
+ "ja": {
+  "title": "フランスとオランダの国境はヨーロッパにはない",
+  "description": "フランスとオランダの国境はヨーロッパにはない."
+ }
+}

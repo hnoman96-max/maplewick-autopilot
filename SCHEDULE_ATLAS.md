@@ -30,54 +30,54 @@ long-form ~2,100). Long-forms only after QA PASS. Command:
 | 2026-12-25 | 22:00 | 016-chile-long | uploaded (video 8haaqvm9q44), scheduled, verified (all 5 caption languages) |
 | 2026-12-26 | 13:00 | 017-lake-baikal | uploaded (video q_qmnCvAqWs), scheduled, verified, 5 caption languages |
 | 2026-12-26 | 22:00 | 018-kazakhstan-landlocked | uploaded (video UsDRnvw0mQM), scheduled, verified, 5 caption languages |
-| 2026-12-27 | 13:00 | 019-indonesia-java | ready |
-| 2026-12-27 | 22:00 | 020-perth-isolated | ready |
-| 2026-12-28 | 13:00 | 021-china-one-time-zone | ready |
-| 2026-12-28 | 22:00 | 022-nepal-time-zone | ready |
-| 2026-12-29 | 13:00 | 023-point-nemo | ready |
-| 2026-12-29 | 22:00 | 024-chimborazo-everest | ready |
-| 2026-12-30 | 13:00 | 025-australia-moon | ready |
-| 2026-12-30 | 16:00 | L005-most-remote-places | ready |
-| 2026-12-30 | 22:00 | 026-amazon-no-bridges | ready |
-| 2026-12-31 | 13:00 | 027-china-russia-neighbors | ready |
-| 2026-12-31 | 22:00 | 028-juneau-no-roads | ready |
-| 2027-01-01 | 13:00 | 029-vatican-smallest | ready |
+| 2026-12-27 | 13:00 | 019-indonesia-java | uploaded (video AGD1RFgOYoI), scheduled, verified, captions queued |
+| 2026-12-27 | 22:00 | 020-perth-isolated | uploaded (video aq9fli9h3Dk), scheduled, verified, captions queued |
+| 2026-12-28 | 13:00 | 021-china-one-time-zone | uploaded (video 3txbbY2xS7k), scheduled, verified, captions queued |
+| 2026-12-28 | 22:00 | 022-nepal-time-zone | uploaded (video 3HYPHcm5iQg), scheduled, verified, captions queued |
+| 2026-12-29 | 13:00 | 023-point-nemo | uploaded (video PBsDmVrVOIk), scheduled, verified, captions queued |
+| 2026-12-29 | 22:00 | 024-chimborazo-everest | uploaded (video MKFkZLxgLhQ), scheduled, verified, captions queued |
+| 2026-12-30 | 13:00 | 025-australia-moon | uploaded (video DFsOlBHj43k), scheduled, verified, captions queued |
+| 2026-12-30 | 16:00 | L005-most-remote-places | uploaded (video FTAQR6vrpA0), scheduled, verified, captions queued |
+| 2026-12-30 | 22:00 | 026-amazon-no-bridges | uploaded (video AZEMk2lsc6o), scheduled, verified, captions queued |
+| 2026-12-31 | 13:00 | 027-china-russia-neighbors | uploaded (video Uw7fGYrC80A), scheduled, verified, captions queued |
+| 2026-12-31 | 22:00 | 028-juneau-no-roads | uploaded (video 6ZeZjV9cVXw), scheduled, verified, captions queued |
+| 2027-01-01 | 13:00 | 029-vatican-smallest | uploaded (video cFhiCVv3IGQ), scheduled, verified, captions queued |
 | 2027-01-01 | 16:00 | L006-weird-country-shapes | ready |
-| 2027-01-01 | 22:00 | 030-monaco-density | ready |
-| 2027-01-02 | 13:00 | 031-double-landlocked | ready |
-| 2027-01-02 | 22:00 | 032-istanbul-two-continents | ready |
-| 2027-01-03 | 13:00 | 033-sahara-usa | ready |
-| 2027-01-03 | 22:00 | 034-antarctica-desert | ready |
-| 2027-01-04 | 13:00 | 035-brazil-borders | ready |
-| 2027-01-04 | 22:00 | 036-canada-coastline | ready |
-| 2027-01-05 | 13:00 | 037-dead-sea | ready |
-| 2027-01-05 | 22:00 | 038-everest-border | ready |
-| 2027-01-06 | 13:00 | 039-caspian-sea | ready |
-| 2027-01-06 | 22:00 | 040-mariana-trench | ready |
-| 2027-01-07 | 13:00 | 041-iceland-rift | ready |
-| 2027-01-07 | 22:00 | 042-netherlands-below-sea | ready |
-| 2027-01-08 | 13:00 | 043-oymyakon-coldest | ready |
-| 2027-01-08 | 22:00 | 044-bolivia-navy | ready |
-| 2027-01-09 | 13:00 | 045-japan-islands | ready |
-| 2027-01-09 | 22:00 | 046-canada-lakes | ready |
-| 2027-01-10 | 13:00 | 047-equator-countries | ready |
-| 2027-01-10 | 22:00 | 048-null-island | ready |
-| 2027-01-11 | 13:00 | 049-svalbard-visa | ready |
-| 2027-01-11 | 22:00 | 050-lake-chad | ready |
-| 2027-01-12 | 13:00 | 051-france-brazil | ready |
+| 2027-01-01 | 22:00 | 030-monaco-density | uploaded (video lZYFOFPQ3bE), scheduled, verified, captions queued |
+| 2027-01-02 | 13:00 | 031-double-landlocked | uploaded (video gmnSDd3Nvck), scheduled, verified, captions queued |
+| 2027-01-02 | 22:00 | 032-istanbul-two-continents | uploaded (video Ywf8zXPzxu0), scheduled, verified, captions queued |
+| 2027-01-03 | 13:00 | 033-sahara-usa | uploaded (video IEQGx72UJAY), scheduled, verified, captions queued |
+| 2027-01-03 | 22:00 | 034-antarctica-desert | uploaded (video iCuaYBQk3PU), scheduled, verified, captions queued |
+| 2027-01-04 | 13:00 | 035-brazil-borders | uploaded (video Qlc5Pixv6M0), scheduled, verified, captions queued |
+| 2027-01-04 | 22:00 | 036-canada-coastline | uploaded (video U0z_lwd1Ltg), scheduled, verified, captions queued |
+| 2027-01-05 | 13:00 | 037-dead-sea | uploaded (video l0c3NagwN5Y), scheduled, verified, captions queued |
+| 2027-01-05 | 22:00 | 038-everest-border | uploaded (video nmXpoB1tmVY), scheduled, verified, captions queued |
+| 2027-01-06 | 13:00 | 039-caspian-sea | uploaded (video w5hhOQu_32Y), scheduled, verified, captions queued |
+| 2027-01-06 | 22:00 | 040-mariana-trench | uploaded (video OIqOHb9KR3c), scheduled, verified, captions queued |
+| 2027-01-07 | 13:00 | 041-iceland-rift | uploaded (video rPQi98-eAww), scheduled, verified, captions queued |
+| 2027-01-07 | 22:00 | 042-netherlands-below-sea | uploaded (video kJEvb_TDH90), scheduled, verified, captions queued |
+| 2027-01-08 | 13:00 | 043-oymyakon-coldest | uploaded (video rvOyqlCjj8k), scheduled, verified, captions queued |
+| 2027-01-08 | 22:00 | 044-bolivia-navy | uploaded (video FDUAyhj5RaY), scheduled, verified, captions queued |
+| 2027-01-09 | 13:00 | 045-japan-islands | uploaded (video fu3ob6iultI), scheduled, verified, captions queued |
+| 2027-01-09 | 22:00 | 046-canada-lakes | uploaded (video Q3tjBMd1cl4), scheduled, verified, captions queued |
+| 2027-01-10 | 13:00 | 047-equator-countries | uploaded (video HhFAd3q_UR8), scheduled, verified, captions queued |
+| 2027-01-10 | 22:00 | 048-null-island | uploaded (video KxZnOr0KzbM), scheduled, verified, captions queued |
+| 2027-01-11 | 13:00 | 049-svalbard-visa | uploaded (video mBUYVTdkH_s), scheduled, verified, captions queued |
+| 2027-01-11 | 22:00 | 050-lake-chad | uploaded (video j2dBa4xb7uk), scheduled, verified, captions queued |
+| 2027-01-12 | 13:00 | 051-france-brazil | uploaded (video fgKlngh7MuI), scheduled, verified, captions queued |
 | 2027-01-12 | 16:00 | L007-why-russia-is-so-big | ready |
-| 2027-01-12 | 22:00 | 052-sudan-pyramids | ready |
-| 2027-01-13 | 13:00 | 053-angel-falls | ready |
-| 2027-01-13 | 22:00 | 054-hans-island | ready |
-| 2027-01-14 | 13:00 | 055-danube-countries | ready |
-| 2027-01-14 | 22:00 | 056-pacific-vs-land | ready |
-| 2027-01-15 | 13:00 | 057-gibraltar-strait | ready |
+| 2027-01-12 | 22:00 | 052-sudan-pyramids | uploaded (video AK458u3dDvc), scheduled, verified, captions queued |
+| 2027-01-13 | 13:00 | 053-angel-falls | uploaded (video oSs8auFVKLk), scheduled, verified, captions queued |
+| 2027-01-13 | 22:00 | 054-hans-island | uploaded (video ubuynJ6pK5I), scheduled, verified, captions queued |
+| 2027-01-14 | 13:00 | 055-danube-countries | uploaded (video S4Wsx4mVryM), scheduled, verified, captions queued |
+| 2027-01-14 | 22:00 | 056-pacific-vs-land | uploaded (video tcPjQXUXS-0), scheduled, verified, captions queued |
+| 2027-01-15 | 13:00 | 057-gibraltar-strait | uploaded (video wc0rufwo0GI), scheduled, verified, captions queued |
 | 2027-01-15 | 16:00 | L008-why-sahara-is-a-desert | ready |
-| 2027-01-15 | 22:00 | 058-la-paz-altitude | ready |
-| 2027-01-16 | 13:00 | 059-andorra-princes | ready |
-| 2027-01-16 | 22:00 | 060-swiss-languages | ready |
-| 2027-01-17 | 13:00 | 061-saudi-no-rivers | ready |
-| 2027-01-17 | 22:00 | 062-kilimanjaro-ice | ready |
+| 2027-01-15 | 22:00 | 058-la-paz-altitude | uploaded (video YddzDHW1vJI), scheduled, verified, captions queued |
+| 2027-01-16 | 13:00 | 059-andorra-princes | uploaded (video Rlt7OZgLFFA), scheduled, verified, captions queued |
+| 2027-01-16 | 22:00 | 060-swiss-languages | uploaded (video cWPDOtZSqfs), scheduled, verified, captions queued |
+| 2027-01-17 | 13:00 | 061-saudi-no-rivers | uploaded (video 6cmd0vyf1g8), scheduled, verified, captions queued |
+| 2027-01-17 | 22:00 | 062-kilimanjaro-ice | uploaded (video NK25ioFTx-A), scheduled, verified, captions queued |
 | 2027-01-18 | 13:00 | 063-hawaii-moving | ready |
 | 2027-01-18 | 22:00 | 064-galapagos-equator | ready |
 | 2027-01-19 | 13:00 | 065-rome-new-york | ready (web-checked or map-calculated facts; original narrator; QA passed from final frames; cover done) |
@@ -94,3 +94,17 @@ long-form ~2,100). Long-forms only after QA PASS. Command:
 | 2027-01-24 | 22:00 | 075-el-paso-california | ready (web-checked or map-calculated facts; original narrator; QA passed from final frames; cover done) |
 | 2027-01-25 | 13:00 | 072-toronto-minneapolis | ready (web-checked or map-calculated facts; original narrator; QA passed from final frames; cover done) |
 | 2027-01-25 | 22:00 | 076-virginia-west | ready (web-checked or map-calculated facts; original narrator; QA passed from final frames; cover done) |
+| 2027-01-26 | 13:00 | 084-india-indonesia | rendering |
+| 2027-01-26 | 22:00 | 081-eu-africa-border | rendering |
+| 2027-01-27 | 13:00 | 083-longest-sail | rendering |
+| 2027-01-27 | 22:00 | 079-norway-istanbul | rendering |
+| 2027-01-28 | 13:00 | 085-australia-png | rendering |
+| 2027-01-28 | 22:00 | 082-france-netherlands | rendering |
+| 2027-01-29 | 13:00 | 087-cape-agulhas | rendering |
+| 2027-01-29 | 22:00 | 080-ireland-north | rendering |
+| 2027-01-30 | 13:00 | 086-edinburgh-bristol | rendering |
+| 2027-01-30 | 22:00 | 092-tokyo-tehran | scripted (voice after the Jan 4 credit reset) |
+| 2027-01-31 | 13:00 | 088-madagascar-size | scripted (voice after the Jan 4 credit reset) |
+| 2027-01-31 | 22:00 | 091-atlanta-detroit | scripted (voice after the Jan 4 credit reset) |
+| 2027-02-01 | 13:00 | 089-kaliningrad-warsaw | scripted (voice after the Jan 4 credit reset) |
+| 2027-02-01 | 22:00 | 090-cuba-length | scripted (voice after the Jan 4 credit reset) |

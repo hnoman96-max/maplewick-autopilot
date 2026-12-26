@@ -1,0 +1,62 @@
+{
+ "es": {
+  "title": "El punto más al norte de Irlanda NO está en Irlanda del Norte",
+  "description": "Malin Head está en la República de Irlanda.",
+  "lines": [
+   "El punto más al norte de Irlanda no está en Irlanda del Norte.",
+   "Está aquí, en Malin Head, en la República de Irlanda.",
+   "El punto más alto en el mapa de Irlanda del Norte, la isla de Rathlin, queda unos kilómetros más al sur.",
+   "La frontera siguió antiguos límites de condados, y el condado de Donegal, en el noroeste, se quedó con el sur.",
+   "Entonces, ¿cuál es realmente el norte?"
+  ]
+ },
+ "pt": {
+  "title": "O ponto mais ao norte da Irlanda NÃO fica na Irlanda do Norte",
+  "description": "Malin Head fica na República da Irlanda.",
+  "lines": [
+   "O ponto mais ao norte da Irlanda não fica na Irlanda do Norte.",
+   "Fica aqui, em Malin Head, na República da Irlanda.",
+   "O ponto mais alto no mapa da Irlanda do Norte, a ilha de Rathlin, fica alguns quilômetros mais ao sul.",
+   "A fronteira seguiu antigas divisas de condados, e o condado de Donegal, no noroeste, ficou com o sul.",
+   "Então qual deles é o norte de verdade?"
+  ]
+ },
+ "hi": {
+  "title": "आयरलैंड का सबसे उत्तरी बिंदु उत्तरी आयरलैंड में नहीं है",
+  "description": "मैलिन हेड आयरलैंड गणराज्य में है।",
+  "lines": [
+   "आयरलैंड का सबसे उत्तरी बिंदु उत्तरी आयरलैंड में नहीं है।",
+   "वह यहाँ है, मैलिन हेड पर, आयरलैंड गणराज्य में।",
+   "नक्शे पर उत्तरी आयरलैंड का सबसे ऊपरी बिंदु, रैथलिन द्वीप, कुछ किलोमीटर दक्षिण में है।",
+   "सीमा पुरानी काउंटी रेखाओं पर खींची गई, और उत्तर-पश्चिम की काउंटी डोनेगल दक्षिण के साथ रही।",
+   "तो असली उत्तर कौन-सा है?"
+  ]
+ },
+ "id": {
+  "title": "Titik Paling Utara Irlandia BUKAN di Irlandia Utara",
+  "description": "Malin Head berada di Republik Irlandia.",
+  "lines": [
+   "Titik paling utara di Irlandia tidak berada di Irlandia Utara.",
+   "Titik itu di sini, di Malin Head, di Republik Irlandia.",
+   "Titik teratas Irlandia Utara di peta, Pulau Rathlin, letaknya beberapa kilometer lebih ke selatan.",
+   "Perbatasannya mengikuti batas county lama, dan County Donegal di barat laut tetap bersama selatan.",
+   "Jadi, mana yang sebenarnya utara?"
+  ]
+ },
+ "fr": {
+  "title": "Le point le plus au nord de l'Irlande n'est pas en Irlande du NORD",
+  "description": "Le point le plus au nord de l'Irlande n'est pas en Irlande du NORD."
+ },
+ "de": {
+  "title": "Irlands nördlichster Punkt liegt nicht in NORDIRLAND",
+  "description": "Irlands nördlichster Punkt liegt nicht in NORDIRLAND."
+ },
+ "ar": {
+  "title": "أقصى نقطة شمال أيرلندا ليست في أيرلندا الشمالية",
+  "description": "أقصى نقطة شمال أيرلندا ليست في أيرلندا الشمالية."
+ },
+ "ja": {
+  "title": "アイルランド最北端は北アイルランドではない",
+  "description": "アイルランド最北端は北アイルランドではない."
+ }
+}

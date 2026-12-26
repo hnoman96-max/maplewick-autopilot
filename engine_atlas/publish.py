@@ -3,8 +3,9 @@ playlist, verification, and an API-unit ledger so the channel never exceeds the 
 
     python3 engine_atlas/publish.py stories_atlas/<slug> [--publish-at ISO] [--dry-run]
 
-Unit costs (YouTube Data API): videos.insert 1600, captions.insert 400, thumbnails.set 50,
-playlistItems.insert 50, videos.list 1, channels.list 1.
+Unit costs (YouTube Data API docs, checked 2026-12-26): videos.insert has its own bucket (100 uploads a day) and
+no longer draws on the 10,000 units; captions.insert 400, thumbnails.set 50, playlistItems.insert 50, lists 1.
+--no-captions uploads without subtitle tracks; engine_atlas/caption_queue.py adds them later.
 """
 import argparse
 import datetime as dt
@@ -48,13 +49,16 @@ def main():
     ap.add_argument("story_dir")
     ap.add_argument("--publish-at")
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--no-captions", action="store_true")
     a = ap.parse_args()
     meta = json.load(open(os.path.join(a.story_dir, "meta.json"), encoding="utf-8"))
     tr = json.load(open(os.path.join(a.story_dir, "i18n.json"), encoding="utf-8")) if os.path.exists(os.path.join(a.story_dir, "i18n.json")) else {}
     slug = meta["slug"]
     mp4 = os.path.join(ROOT, "output", f"{slug}.mp4")
     langs = [l for l in meta.get("caption_langs", ["en"]) if l == "en" or tr.get(l, {}).get("lines")]
-    need = 1600 + 50 + 50 + 400 * len(langs) + 5
+    if a.no_captions:
+        langs = []
+    need = 50 + 50 + 400 * len(langs) + 5
     have = DAILY - RESERVE - used_today()
     if need > have:
         # drop caption tracks until it fits; captions can be added on a later day
@@ -67,7 +71,7 @@ def main():
     if a.dry_run:
         return
     rec = up.upload(meta, mp4, publish_at=a.publish_at)
-    spend(1600 + 50 + 50 + 1 + 1, f"upload {slug}")
+    spend(50 + 50 + 1 + 1, f"upload {slug}")
     tok = up.access_token()
     vid = rec["video_id"]
     # subtitle tracks: English from the script, others from i18n.json

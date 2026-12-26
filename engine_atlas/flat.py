@@ -127,6 +127,17 @@ def draw_flat(c, cam, t=0.0, highlight=None, ghosts=(), borders=True):
             c.drawPath(p, paint)
             if borders:
                 c.drawPath(p, edge)
+    # lakes after the countries, so the Great Lakes, Victoria etc. read as water
+    lp = skia.Paint(AntiAlias=True, Color=C(PAL["ocean"]))
+    le = skia.Paint(AntiAlias=True, Color=C(PAL["border"], 160), Style=skia.Paint.kStroke_Style, StrokeWidth=1.2)
+    for ring in g.lakes:
+        p = _path(cam, ring)
+        b = p.getBounds()
+        if b.right() < 0 or b.left() > W or b.bottom() < 0 or b.top() > H or max(b.width(), b.height()) < 4:
+            continue
+        c.drawPath(p, lp)
+        if borders:
+            c.drawPath(p, le)
     for gh in ghosts:
         u = min(1.0, max(0.0, (t - gh.get("at", 0.0)) / gh.get("dur", 2.0)))
         u = u * u * (3 - 2 * u)

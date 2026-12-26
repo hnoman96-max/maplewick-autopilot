@@ -1,0 +1,62 @@
+{
+ "es": {
+  "title": "ATLANTA está más al oeste que Detroit",
+  "description": "La costa este de EE. UU. se inclina hacia el oeste al bajar.",
+  "lines": [
+   "Atlanta está más al oeste que Detroit.",
+   "Atlanta parece una ciudad de la costa este, y Detroit suena al Medio Oeste.",
+   "Pero la costa se inclina. Al bajar desde Nueva York, el litoral gira cientos de kilómetros hacia el oeste.",
+   "Cleveland y Pittsburgh también están más al este que Atlanta.",
+   "¿Acertaste esta?"
+  ]
+ },
+ "pt": {
+  "title": "ATLANTA fica mais a oeste que Detroit",
+  "description": "A costa leste dos EUA se inclina para oeste ao descer.",
+  "lines": [
+   "Atlanta fica mais a oeste que Detroit.",
+   "Atlanta parece uma cidade da costa leste, e Detroit soa como Meio-Oeste.",
+   "Mas a costa se inclina. Descendo de Nova York, o litoral vira centenas de quilômetros para oeste.",
+   "Cleveland e Pittsburgh também ficam mais a leste que Atlanta.",
+   "Você acertou essa?"
+  ]
+ },
+ "hi": {
+  "title": "अटलांटा डेट्रॉइट से ज़्यादा पश्चिम में है",
+  "description": "दक्षिण जाते हुए अमेरिका का पूर्वी तट पश्चिम की ओर झुकता है।",
+  "lines": [
+   "अटलांटा डेट्रॉइट से ज़्यादा पश्चिम में है।",
+   "अटलांटा पूर्वी तट का शहर लगता है, और डेट्रॉइट मिडवेस्ट का।",
+   "लेकिन तट झुका हुआ है। न्यूयॉर्क से दक्षिण जाते हुए तटरेखा सैकड़ों किलोमीटर पश्चिम की ओर मुड़ती है।",
+   "क्लीवलैंड और पिट्सबर्ग भी अटलांटा से पूर्व में हैं।",
+   "क्या आपका जवाब सही था?"
+  ]
+ },
+ "id": {
+  "title": "ATLANTA Lebih ke Barat daripada Detroit",
+  "description": "Pesisir timur AS condong ke barat makin ke selatan.",
+  "lines": [
+   "Atlanta terletak lebih ke barat daripada Detroit.",
+   "Atlanta terasa seperti kota pesisir timur, dan Detroit terdengar seperti Midwest.",
+   "Tapi pesisirnya miring. Makin ke selatan dari New York, garis pantainya bergeser ratusan kilometer ke barat.",
+   "Cleveland dan Pittsburgh juga lebih timur daripada Atlanta.",
+   "Apakah tebakanmu benar?"
+  ]
+ },
+ "fr": {
+  "title": "ATLANTA est plus à l'ouest que Detroit",
+  "description": "ATLANTA est plus à l'ouest que Detroit."
+ },
+ "de": {
+  "title": "ATLANTA liegt westlicher als Detroit",
+  "description": "ATLANTA liegt westlicher als Detroit."
+ },
+ "ar": {
+  "title": "أتلانتا أبعد غربًا من ديترويت",
+  "description": "أتلانتا أبعد غربًا من ديترويت."
+ },
+ "ja": {
+  "title": "アトランタはデトロイトより西にある",
+  "description": "アトランタはデトロイトより西にある."
+ }
+}
