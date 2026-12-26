@@ -22,8 +22,8 @@
  "twist": "",
  "ending": "Did you get it right?",
  "cover": {
-  "line": 1,
-  "off": 1.2,
+  "line": 0,
+  "off": 3.0,
   "text": [
    "EDINBURGH IS WEST",
    "OF BRISTOL?"
