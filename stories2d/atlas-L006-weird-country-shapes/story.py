@@ -110,7 +110,7 @@ L("That desert was rich in minerals. And it left Bolivia without a coastline, wh
 L("Our second shape is in West Africa. This is The Gambia.",
   {"cam": [(-68, -22, 1.4), (-15.5, 13.5, 1.6)], "move": 3.4, "hl": {"GMB": (O, 255), "SEN": (B, 200)}, "labels": [(-15.3, 14.6, "The Gambia", 2.4)]})
 L("It's a thin strip of land, almost completely surrounded by Senegal, and it follows one river, the Gambia River, from the Atlantic deep into the continent.",
-  {"cam": (-15.3, 13.5, 6.0), "hl": {"GMB": (O, 255), "SEN": (B, 200)}, "text": [("pill", "ONE RIVER, ONE COUNTRY", 2.4, O)]})
+  {"cam": [(-15.3, 13.5, 6.0), (-15.3, 13.5, 9.6)], "move": 8.0, "hl": {"GMB": (O, 255), "SEN": (B, 200)}, "text": [("pill", "ONE RIVER, ONE COUNTRY", 2.4, O)]})
 L("At its widest, it's less than fifty kilometers across. It's the smallest country on mainland Africa.",
   {"cam": (-15.3, 13.5, 7.0), "hl": {"GMB": (O, 255), "SEN": (B, 200)}, "text": [("big", "< 50 km", 0.8, Y), ("sub", "at its widest", 1.1, None)]})
 L("In the nineteenth century, Britain controlled trade along the river, while France held the land all around it. In 1889, the two empires agreed a border that hugged the river on both banks.",
@@ -119,7 +119,7 @@ L("There's a popular story that the border was set by how far a British gunboat'
   {"cam": (-15.3, 13.5, 6.5), "hl": {"GMB": (O, 255), "SEN": (B, 200)}, "text": [("pill", "THE CANNON STORY?", 0.8, O), ("pill", "NO EVIDENCE", 6.0, B)]})
 
 L("Today, The Gambia and Senegal work closely together. In 2019, they opened the Senegambia Bridge across the Gambia River, replacing a slow ferry crossing.",
-  {"cam": (-15.5, 13.4, 8.0), "hl": {"GMB": (O, 255), "SEN": (B, 200)}, "dots": [(-15.62, 13.43, Y, 1.0)], "text": [("big", "2019", 1.6, None), ("sub", "the Senegambia Bridge", 2.0, Y)]})
+  {"cam": [(-15.5, 13.4, 8.0), (-15.6, 13.4, 16.0)], "move": 8.5, "hl": {"GMB": (O, 255), "SEN": (B, 200)}, "dots": [(-15.62, 13.43, Y, 1.0)], "text": [("big", "2019", 1.6, None), ("sub", "the Senegambia Bridge", 2.0, Y)]})
 # ---------------------------------------------------------------- 3. Caprivi
 L("Our third shape is an arm. Look at the top of Namibia, in southern Africa. There's a long, thin strip reaching east.",
   {"cam": [(-15, 13, 1.4), (20, -20, 2.0)], "move": 3.4, "hl": {"NAM": (G_, 255)}, "dots": [(*CAPRIVI, Y, 4.0)]})

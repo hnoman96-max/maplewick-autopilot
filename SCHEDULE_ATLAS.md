@@ -42,7 +42,7 @@ long-form ~2,100). Long-forms only after QA PASS. Command:
 | 2026-12-31 | 13:00 | 027-china-russia-neighbors | uploaded (video Uw7fGYrC80A), scheduled, verified, captions queued |
 | 2026-12-31 | 22:00 | 028-juneau-no-roads | uploaded (video 6ZeZjV9cVXw), scheduled, verified, captions queued |
 | 2027-01-01 | 13:00 | 029-vatican-smallest | uploaded (video cFhiCVv3IGQ), scheduled, verified, captions queued |
-| 2027-01-01 | 16:00 | L006-weird-country-shapes | HOLD: re-rendering 2026-12-26, mark ready after review; was ready |
+| 2027-01-01 | 16:00 | L006-weird-country-shapes | ready (facts checked; bridge line corrected; QA 85.4 from final frames) |
 | 2027-01-01 | 22:00 | 030-monaco-density | uploaded (video lZYFOFPQ3bE), scheduled, verified, captions queued |
 | 2027-01-02 | 13:00 | 031-double-landlocked | uploaded (video gmnSDd3Nvck), scheduled, verified, captions queued |
 | 2027-01-02 | 22:00 | 032-istanbul-two-continents | uploaded (video Ywf8zXPzxu0), scheduled, verified, captions queued |

@@ -8,8 +8,8 @@ Daily run order:
 3. Channel comments (50 units) on videos that went public since the last run; keep units for them with `--keep 150` in step 2.
 4. Views log, viewer comments, notes, commit, push.
 Uploads have their own limit (100 a day) and no longer use the 10,000 units; each upload still costs about 102 for cover, playlist and checks.
-- Not to be uploaded before their re-render passes: L006 (bridge line reworded), 066, 072, 074 (Great Lakes now drawn). Mark `ready` only after final frames are reviewed.
-- 079-087 (Jan 26-30): voiced and rendered 2026-12-26 onwards; review final frames, judge.py, qa.py, cover, then mark `ready`.
+- L006, 066, 072, 074 and 079-087 passed review 2026-12-26 and are `ready`.
+
 - 088-092 (Jan 30-Feb 1): scripted and previewed. After the credit reset (2027-01-04 09:14 UTC) add them to queue.txt as `<dir> short`, render, review, mark `ready`.
 - An uploaded video's picture and sound cannot be changed. If the Jan 21 voice verdict is REVERT, nothing scheduled needs changing: everything after Jan 18 already uses the original narrator.
 - L007 and L008 facts confirmed 2026-12-26 (permafrost ~65%, railway 9,289 km, Siberia ~77%, Gobero ~200 graves, WMO 2012, NASA 27.7 Mt dust).
