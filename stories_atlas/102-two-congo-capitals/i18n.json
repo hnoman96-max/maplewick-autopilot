@@ -1,0 +1,62 @@
+{
+ "es": {
+  "title": "Dos CAPITALES, un río y ningún puente",
+  "description": "Kinsasa y Brazzaville están frente a frente en el río Congo.",
+  "lines": [
+   "Dos capitales se miran de frente, separadas por un río.",
+   "Esta es Kinsasa, y esta es Brazzaville. Aparte de Roma y Ciudad del Vaticano, no hay dos capitales más cercanas.",
+   "Pertenecen a dos países distintos con casi el mismo nombre: la República Democrática del Congo y la República del Congo.",
+   "Aquí viven más de quince millones de personas. Pero aún no hay puente, así que la mayoría cruza en barco.",
+   "¿Sabías que hay dos Congos?"
+  ]
+ },
+ "pt": {
+  "title": "Duas CAPITAIS, um rio e nenhuma ponte",
+  "description": "Kinshasa e Brazzaville ficam frente a frente no rio Congo.",
+  "lines": [
+   "Duas capitais ficam frente a frente, separadas por um rio.",
+   "Esta é Kinshasa, e esta é Brazzaville. Tirando Roma e a Cidade do Vaticano, não há duas capitais mais próximas.",
+   "Elas pertencem a dois países diferentes com quase o mesmo nome: a República Democrática do Congo e a República do Congo.",
+   "Mais de quinze milhões de pessoas moram aqui. Mas ainda não há ponte, então a maioria atravessa de barco.",
+   "Você sabia que existem dois Congos?"
+  ]
+ },
+ "hi": {
+  "title": "दो राजधानियाँ, एक नदी, और कोई पुल नहीं",
+  "description": "किंशासा और ब्राज़ाविल कांगो नदी के आर-पार आमने-सामने हैं।",
+  "lines": [
+   "दो राजधानियाँ एक ही नदी के आर-पार आमने-सामने हैं।",
+   "यह किंशासा है, और यह ब्राज़ाविल। रोम और वेटिकन सिटी को छोड़कर, कोई दो राजधानियाँ इससे ज़्यादा पास नहीं हैं।",
+   "ये लगभग एक जैसे नाम वाले दो अलग देशों की हैं: कांगो लोकतांत्रिक गणराज्य और कांगो गणराज्य।",
+   "यहाँ डेढ़ करोड़ से ज़्यादा लोग रहते हैं। लेकिन अभी भी कोई पुल नहीं है, इसलिए ज़्यादातर लोग नाव से पार करते हैं।",
+   "क्या आप जानते थे कि कांगो दो हैं?"
+  ]
+ },
+ "id": {
+  "title": "Dua IBU KOTA, Satu Sungai, Tanpa Jembatan",
+  "description": "Kinshasa dan Brazzaville saling berhadapan di Sungai Kongo.",
+  "lines": [
+   "Dua ibu kota saling berhadapan di seberang satu sungai.",
+   "Ini Kinshasa, dan ini Brazzaville. Selain Roma dan Kota Vatikan, tidak ada dua ibu kota yang lebih dekat.",
+   "Keduanya milik dua negara berbeda dengan nama hampir sama: Republik Demokratik Kongo dan Republik Kongo.",
+   "Lebih dari lima belas juta orang tinggal di sini. Tapi belum ada jembatan, jadi kebanyakan orang menyeberang dengan perahu.",
+   "Tahukah kamu ada dua Kongo?"
+  ]
+ },
+ "fr": {
+  "title": "Deux CAPITALES, un fleuve, aucun pont",
+  "description": "Deux CAPITALES, un fleuve, aucun pont."
+ },
+ "de": {
+  "title": "Zwei HAUPTSTÄDTE, ein Fluss, keine Brücke",
+  "description": "Zwei HAUPTSTÄDTE, ein Fluss, keine Brücke."
+ },
+ "ar": {
+  "title": "عاصمتان ونهر واحد بلا جسر",
+  "description": "عاصمتان ونهر واحد بلا جسر."
+ },
+ "ja": {
+  "title": "2つの首都、1つの川、橋はなし",
+  "description": "2つの首都、1つの川、橋はなし."
+ }
+}

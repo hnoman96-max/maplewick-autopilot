@@ -1,0 +1,75 @@
+{
+ "slug": "atlas-101-sundaland",
+ "title": "You Could Once WALK From Thailand to Borneo 🗺️ #shorts",
+ "category_id": "27",
+ "description": "In the last ice age, Borneo, Java and Sumatra were joined to mainland Asia in one land called Sundaland. The shading shows sea that is less than 200 m deep today; it is a guide, not an exact ancient coastline.\n\nSources: Wikipedia ('Sundaland', 'Sunda Shelf'); PMC3145692. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "sundaland",
+  "borneo",
+  "indonesia",
+  "thailand",
+  "ice age",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "You Could Once WALK From Thailand to Borneo",
+ "hook": "You could once walk from Thailand to Borneo.",
+ "twist": "",
+ "ending": "Which island would you have walked to?",
+ "cover": {
+  "line": 2,
+  "off": 3.6,
+  "text": [
+   "WALK FROM",
+   "THAILAND TO BORNEO"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Antes podías CAMINAR de Tailandia a Borneo 🗺️",
+   "description": "Borneo, Java y Sumatra estuvieron unidas a Asia.\n\n#shorts"
+  },
+  "pt": {
+   "title": "Já deu para ANDAR da Tailândia até Bornéu 🗺️",
+   "description": "Bornéu, Java e Sumatra já foram ligadas à Ásia.\n\n#shorts"
+  },
+  "hi": {
+   "title": "कभी थाईलैंड से बोर्नियो पैदल जाया जा सकता था 🗺️",
+   "description": "बोर्नियो, जावा और सुमात्रा कभी एशिया से जुड़े थे।\n\n#shorts"
+  },
+  "id": {
+   "title": "Dulu Orang Bisa BERJALAN KAKI dari Thailand ke Kalimantan 🗺️",
+   "description": "Kalimantan, Jawa, dan Sumatra pernah menyatu dengan Asia.\n\n#shorts"
+  },
+  "fr": {
+   "title": "On pouvait autrefois MARCHER de la Thaïlande à Bornéo 🗺️",
+   "description": "On pouvait autrefois MARCHER de la Thaïlande à Bornéo.\n\n#shorts"
+  },
+  "de": {
+   "title": "Früher konnte man von Thailand nach Borneo LAUFEN 🗺️",
+   "description": "Früher konnte man von Thailand nach Borneo LAUFEN.\n\n#shorts"
+  },
+  "ar": {
+   "title": "كان بالإمكان السير من تايلاند إلى بورنيو 🗺️",
+   "description": "كان بالإمكان السير من تايلاند إلى بورنيو.\n\n#shorts"
+  },
+  "ja": {
+   "title": "昔はタイからボルネオまで歩けた 🗺️",
+   "description": "昔はタイからボルネオまで歩けた.\n\n#shorts"
+  }
+ }
+}

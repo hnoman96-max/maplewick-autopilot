@@ -1,0 +1,76 @@
+{
+ "slug": "atlas-090-cuba-length",
+ "title": "CUBA Is as Long as New York to Chicago 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Cuba stretches more than 1,100 km from tip to tip, about the distance from New York to Chicago. It is the longest island in the Caribbean and lies about 150 km from Key West, Florida.\n\nSources: Wikipedia ('Geography of Cuba'); distances calculated from Natural Earth coastlines. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "cuba",
+  "new york",
+  "chicago",
+  "caribbean",
+  "florida",
+  "map facts",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "CUBA Is as Long as New York to Chicago",
+ "hook": "Cuba is about as long as the distance from New York to Chicago.",
+ "twist": "",
+ "ending": "Did you think Cuba was this long?",
+ "cover": {
+  "line": 0,
+  "off": 2.6,
+  "text": [
+   "CUBA = NEW YORK",
+   "TO CHICAGO"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "CUBA es tan larga como de Nueva York a Chicago 🗺️",
+   "description": "Mide más de 1.100 km de punta a punta.\n\n#shorts"
+  },
+  "pt": {
+   "title": "CUBA é tão comprida quanto de Nova York a Chicago 🗺️",
+   "description": "São mais de 1.100 km de ponta a ponta.\n\n#shorts"
+  },
+  "hi": {
+   "title": "क्यूबा न्यूयॉर्क से शिकागो जितना लंबा है 🗺️",
+   "description": "एक सिरे से दूसरे सिरे तक 1,100 किमी से ज़्यादा।\n\n#shorts"
+  },
+  "id": {
+   "title": "KUBA Sepanjang Jarak New York ke Chicago 🗺️",
+   "description": "Lebih dari 1.100 km dari ujung ke ujung.\n\n#shorts"
+  },
+  "fr": {
+   "title": "CUBA est aussi longue que New York-Chicago 🗺️",
+   "description": "CUBA est aussi longue que New York-Chicago.\n\n#shorts"
+  },
+  "de": {
+   "title": "KUBA ist so lang wie New York bis Chicago 🗺️",
+   "description": "KUBA ist so lang wie New York bis Chicago.\n\n#shorts"
+  },
+  "ar": {
+   "title": "كوبا بطول المسافة من نيويورك إلى شيكاغو 🗺️",
+   "description": "كوبا بطول المسافة من نيويورك إلى شيكاغو.\n\n#shorts"
+  },
+  "ja": {
+   "title": "キューバの長さはニューヨークからシカゴまでと同じ 🗺️",
+   "description": "キューバの長さはニューヨークからシカゴまでと同じ.\n\n#shorts"
+  }
+ }
+}

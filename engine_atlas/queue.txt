@@ -62,3 +62,8 @@ L005-most-remote-places long-el
 085-australia-png short
 086-edinburgh-bristol short
 087-cape-agulhas short
+092-tokyo-tehran short
+088-madagascar-size short
+091-atlanta-detroit short
+089-kaliningrad-warsaw short
+090-cuba-length short

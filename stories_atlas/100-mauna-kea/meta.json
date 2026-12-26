@@ -1,0 +1,75 @@
+{
+ "slug": "atlas-100-mauna-kea",
+ "title": "The Mountain TALLER Than Everest Is in Hawaii 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Mauna Kea rises 4,205 m above the sea, but it starts about 6,000 m below it. From base to top it is about 10,211 m, taller than Everest. Everest is still the highest point above sea level.\n\nSources: USGS ('How big are the Hawaiian volcanoes?'); Guinness World Records. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "mauna kea",
+  "everest",
+  "hawaii",
+  "tallest mountain",
+  "ocean",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "The Mountain TALLER Than Everest Is in Hawaii",
+ "hook": "Mount Everest might not be the tallest mountain on Earth.",
+ "twist": "",
+ "ending": "So which one would you call the tallest?",
+ "cover": {
+  "line": 3,
+  "off": 3.2,
+  "text": [
+   "TALLER THAN",
+   "EVEREST?"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "La montaña MÁS ALTA que el Everest está en Hawái 🗺️",
+   "description": "De la base a la cima, el Mauna Kea mide unos 10.211 m.\n\n#shorts"
+  },
+  "pt": {
+   "title": "A montanha MAIS ALTA que o Everest fica no Havaí 🗺️",
+   "description": "Da base ao topo, o Mauna Kea tem cerca de 10.211 m.\n\n#shorts"
+  },
+  "hi": {
+   "title": "एवरेस्ट से भी लंबा पहाड़ हवाई में है 🗺️",
+   "description": "आधार से चोटी तक मौना केआ लगभग 10,211 मीटर है।\n\n#shorts"
+  },
+  "id": {
+   "title": "Gunung yang LEBIH TINGGI dari Everest Ada di Hawaii 🗺️",
+   "description": "Dari dasar ke puncak, Mauna Kea sekitar 10.211 m.\n\n#shorts"
+  },
+  "fr": {
+   "title": "La montagne PLUS HAUTE que l'Everest est à Hawaï 🗺️",
+   "description": "La montagne PLUS HAUTE que l'Everest est à Hawaï.\n\n#shorts"
+  },
+  "de": {
+   "title": "Der Berg, der HÖHER ist als der Everest, steht auf Hawaii 🗺️",
+   "description": "Der Berg, der HÖHER ist als der Everest, steht auf Hawaii.\n\n#shorts"
+  },
+  "ar": {
+   "title": "الجبل الأطول من إيفرست يقع في هاواي 🗺️",
+   "description": "الجبل الأطول من إيفرست يقع في هاواي.\n\n#shorts"
+  },
+  "ja": {
+   "title": "エベレストより高い山はハワイにある 🗺️",
+   "description": "エベレストより高い山はハワイにある.\n\n#shorts"
+  }
+ }
+}

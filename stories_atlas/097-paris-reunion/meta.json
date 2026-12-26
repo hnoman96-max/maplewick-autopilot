@@ -1,0 +1,75 @@
+{
+ "slug": "atlas-097-paris-reunion",
+ "title": "Fly 9,000 km From Paris and You're STILL in France 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Réunion is an island in the Indian Ocean, but it is a full part of France and of the EU. The flight from Paris covers about 9,350 km, which makes it the longest domestic flight in regular service.\n\nSources: Wikipedia ('World's longest domestic flight'); distance calculated from airport coordinates. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "reunion",
+  "france",
+  "longest flight",
+  "indian ocean",
+  "paris",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "Fly 9,000 km From Paris and You're STILL in France",
+ "hook": "You can fly more than nine thousand kilometers from Paris and still land in France.",
+ "twist": "",
+ "ending": "Would you book a window seat?",
+ "cover": {
+  "line": 3,
+  "off": 3.0,
+  "text": [
+   "9,000 KM FLIGHT,",
+   "SAME COUNTRY"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Vuelas 9.000 km desde París y SIGUES en Francia 🗺️",
+   "description": "Reunión es una isla del océano Índico y es parte plena de Francia.\n\n#shorts"
+  },
+  "pt": {
+   "title": "Voe 9.000 km de Paris e você AINDA está na França 🗺️",
+   "description": "Reunião é uma ilha no oceano Índico e faz parte da França.\n\n#shorts"
+  },
+  "hi": {
+   "title": "पेरिस से 9,000 किमी उड़ें और फिर भी फ़्रांस में ही रहें 🗺️",
+   "description": "रियूनियन हिंद महासागर का एक द्वीप है और फ़्रांस का पूरा हिस्सा है।\n\n#shorts"
+  },
+  "id": {
+   "title": "Terbang 9.000 km dari Paris dan MASIH di Prancis 🗺️",
+   "description": "Réunion adalah pulau di Samudra Hindia dan bagian penuh dari Prancis.\n\n#shorts"
+  },
+  "fr": {
+   "title": "9 000 km de vol depuis Paris et TOUJOURS en France 🗺️",
+   "description": "9 000 km de vol depuis Paris et TOUJOURS en France.\n\n#shorts"
+  },
+  "de": {
+   "title": "9.000 km Flug ab Paris und IMMER NOCH in Frankreich 🗺️",
+   "description": "9.000 km Flug ab Paris und IMMER NOCH in Frankreich.\n\n#shorts"
+  },
+  "ar": {
+   "title": "تطير 9000 كم من باريس وتبقى في فرنسا 🗺️",
+   "description": "تطير 9000 كم من باريس وتبقى في فرنسا.\n\n#shorts"
+  },
+  "ja": {
+   "title": "パリから9000km飛んでもまだフランス 🗺️",
+   "description": "パリから9000km飛んでもまだフランス.\n\n#shorts"
+  }
+ }
+}

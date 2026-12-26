@@ -1,0 +1,75 @@
+{
+ "slug": "atlas-098-bering-land-bridge",
+ "title": "You Could Once WALK From Russia to Alaska 🗺️ #shorts",
+ "category_id": "27",
+ "description": "In the last ice age, sea level was more than 100 meters lower, and the shallow Bering Strait became dry land up to 1,000 km wide. The shading shows sea that is less than 200 m deep today; it is a guide, not an exact ancient coastline.\n\nSources: Wikipedia ('Beringia', 'Bering Strait'); INSTAAR, University of Colorado; UC Santa Cruz (2022). Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "bering strait",
+  "alaska",
+  "russia",
+  "ice age",
+  "beringia",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "You Could Once WALK From Russia to Alaska",
+ "hook": "You could once walk from Russia to Alaska.",
+ "twist": "",
+ "ending": "Would you have made the walk?",
+ "cover": {
+  "line": 3,
+  "off": 0.3,
+  "text": [
+   "WALK FROM RUSSIA",
+   "TO ALASKA"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Antes podías CAMINAR de Rusia a Alaska 🗺️",
+   "description": "En la última glaciación, el estrecho de Bering era tierra firme.\n\n#shorts"
+  },
+  "pt": {
+   "title": "Já deu para ANDAR da Rússia até o Alasca 🗺️",
+   "description": "Na última era do gelo, o estreito de Bering era terra firme.\n\n#shorts"
+  },
+  "hi": {
+   "title": "कभी रूस से अलास्का पैदल जाया जा सकता था 🗺️",
+   "description": "पिछले हिमयुग में बेरिंग जलडमरूमध्य सूखी ज़मीन था।\n\n#shorts"
+  },
+  "id": {
+   "title": "Dulu Orang Bisa BERJALAN KAKI dari Rusia ke Alaska 🗺️",
+   "description": "Pada zaman es terakhir, Selat Bering adalah daratan kering.\n\n#shorts"
+  },
+  "fr": {
+   "title": "On pouvait autrefois MARCHER de la Russie à l'Alaska 🗺️",
+   "description": "On pouvait autrefois MARCHER de la Russie à l'Alaska.\n\n#shorts"
+  },
+  "de": {
+   "title": "Früher konnte man von Russland nach Alaska LAUFEN 🗺️",
+   "description": "Früher konnte man von Russland nach Alaska LAUFEN.\n\n#shorts"
+  },
+  "ar": {
+   "title": "كان بالإمكان السير من روسيا إلى ألاسكا 🗺️",
+   "description": "كان بالإمكان السير من روسيا إلى ألاسكا.\n\n#shorts"
+  },
+  "ja": {
+   "title": "昔はロシアからアラスカまで歩けた 🗺️",
+   "description": "昔はロシアからアラスカまで歩けた.\n\n#shorts"
+  }
+ }
+}

@@ -101,10 +101,43 @@ def shift_ring(ring, dlon, dlat):
     return np.stack([np.arctan2(y, x), np.arcsin(np.clip(z, -1, 1))], 1)
 
 
-def draw_flat(c, cam, t=0.0, highlight=None, ghosts=(), borders=True):
+def draw_shallow(c, cam, metres, colr, alpha, box=None):
+    """tint every sea area SHALLOWER than `metres`: fill the view (or a lon/lat outline), then paint the deeper sea back over it"""
+    g = Geo.get()
+    c.save()
+    if box:  # limit the tint to an outline [(lon, lat), ...]
+        p = skia.Path()
+        q = [cam.point(lo, la)[0] for lo, la in box]
+        p.moveTo(*q[0])
+        for xy in q[1:]:
+            p.lineTo(*xy)
+        p.close()
+        c.clipPath(p, doAntiAlias=True)
+    c.drawRect(skia.Rect(0, 0, W, H), skia.Paint(Color=C(colr, alpha)))
+    deep = skia.Paint(AntiAlias=True, Color=C(PAL["ocean"]))
+    for poly in g.depth(metres):
+        p = skia.Path()
+        for ring in poly:
+            p.addPath(_path(cam, ring))
+        b = p.getBounds()
+        if b.right() < 0 or b.left() > W or b.bottom() < 0 or b.top() > H:
+            continue
+        p.setFillType(skia.PathFillType.kEvenOdd)
+        c.drawPath(p, deep)
+    c.restore()
+
+
+def draw_flat(c, cam, t=0.0, highlight=None, ghosts=(), borders=True, shallow=None):
     g = Geo.get()
     highlight = highlight or {}
     c.drawRect(skia.Rect(0, 0, W, H), skia.Paint(Color=C(PAL["ocean"])))
+    if shallow:  # (metres, color, at, dur, [(lon, lat), ...] or None)
+        m, colr, at, dur, box = shallow[:5]
+        u = min(1.0, max(0.0, (t - at) / max(0.01, dur)))
+        if len(shallow) > 5:  # sixth value: when the sea comes back
+            u *= 1 - min(1.0, max(0.0, (t - shallow[5]) / max(0.01, dur)))
+        if u > 0:
+            draw_shallow(c, cam, m, colr, int(235 * u * u * (3 - 2 * u)), box)
     # graticule
     gp = skia.Paint(AntiAlias=True, Color=C(PAL["grat"]), StrokeWidth=1.5, Style=skia.Paint.kStroke_Style)
     for la in range(-80, 81, 20):

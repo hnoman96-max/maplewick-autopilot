@@ -1,0 +1,75 @@
+{
+ "slug": "atlas-095-brazil-canada",
+ "title": "The Top of BRAZIL Is Closer to Canada Than to Its Own South 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Brazil's northernmost point, Monte Caburaí, is about 4,270 km from Nova Scotia in Canada, but about 4,400 km from Brazil's own southern tip.\n\nSources: Distances calculated from coordinates (Monte Caburaí, Chuí, Cape Sable Island). Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "brazil",
+  "canada",
+  "distance",
+  "south america",
+  "map facts",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "The Top of BRAZIL Is Closer to Canada Than to Its Own South",
+ "hook": "The top of Brazil is closer to Canada than to the bottom of Brazil.",
+ "twist": "",
+ "ending": "Did you know Brazil was this long?",
+ "cover": {
+  "line": 4,
+  "off": 0.8,
+  "text": [
+   "BRAZIL IS CLOSER",
+   "TO CANADA?"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "El norte de BRASIL está más cerca de Canadá que de su propio sur 🗺️",
+   "description": "El extremo norte de Brasil está a unos 4.270 km de Canadá y a 4.400 km de su extremo sur.\n\n#shorts"
+  },
+  "pt": {
+   "title": "O norte do BRASIL fica mais perto do Canadá do que do próprio sul 🗺️",
+   "description": "O ponto mais ao norte do Brasil fica a cerca de 4.270 km do Canadá e a 4.400 km do extremo sul.\n\n#shorts"
+  },
+  "hi": {
+   "title": "ब्राज़ील का उत्तरी छोर अपने दक्षिण से ज़्यादा कनाडा के पास है 🗺️",
+   "description": "ब्राज़ील का उत्तरी छोर कनाडा से लगभग 4,270 किमी और अपने दक्षिणी छोर से 4,400 किमी दूर है।\n\n#shorts"
+  },
+  "id": {
+   "title": "Ujung Utara BRASIL Lebih Dekat ke Kanada daripada ke Selatannya 🗺️",
+   "description": "Ujung utara Brasil sekitar 4.270 km dari Kanada dan 4.400 km dari ujung selatannya.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Le nord du BRÉSIL est plus proche du Canada que de son propre sud 🗺️",
+   "description": "Le nord du BRÉSIL est plus proche du Canada que de son propre sud.\n\n#shorts"
+  },
+  "de": {
+   "title": "BRASILIENS Norden liegt näher an Kanada als am eigenen Süden 🗺️",
+   "description": "BRASILIENS Norden liegt näher an Kanada als am eigenen Süden.\n\n#shorts"
+  },
+  "ar": {
+   "title": "شمال البرازيل أقرب إلى كندا من جنوبها 🗺️",
+   "description": "شمال البرازيل أقرب إلى كندا من جنوبها.\n\n#shorts"
+  },
+  "ja": {
+   "title": "ブラジルの北端は自国の南端よりカナダに近い 🗺️",
+   "description": "ブラジルの北端は自国の南端よりカナダに近い.\n\n#shorts"
+  }
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "slug": "atlas-105-suez-no-locks",
+ "title": "The Giant CANAL That Doesn't Have a Single Lock 🗺️ #shorts",
+ "category_id": "27",
+ "description": "The Suez Canal is 193 km long and has no locks, because the Mediterranean and the Red Sea are at almost the same level. The Panama Canal has to lift ships 26 m up to Gatun Lake and lower them again.\n\nSources: Wikipedia ('Suez Canal', 'Panama Canal'); History.com; Transport Geography (Hofstra University). Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "suez canal",
+  "panama canal",
+  "egypt",
+  "ships",
+  "trade",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "The Giant CANAL That Doesn't Have a Single Lock",
+ "hook": "The Suez Canal doesn't have a single lock.",
+ "twist": "",
+ "ending": "Which canal impresses you more?",
+ "cover": {
+  "line": 1,
+  "off": 3.2,
+  "text": [
+   "THE CANAL WITH",
+   "NO LOCKS"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "El CANAL gigante que no tiene ni una esclusa 🗺️",
+   "description": "El canal de Suez mide 193 km y no tiene esclusas.\n\n#shorts"
+  },
+  "pt": {
+   "title": "O CANAL gigante que não tem nenhuma eclusa 🗺️",
+   "description": "O canal de Suez tem 193 km e nenhuma eclusa.\n\n#shorts"
+  },
+  "hi": {
+   "title": "विशाल नहर जिसमें एक भी लॉक नहीं है 🗺️",
+   "description": "स्वेज़ नहर 193 किमी लंबी है और इसमें कोई लॉक नहीं है।\n\n#shorts"
+  },
+  "id": {
+   "title": "KANAL Raksasa yang Tidak Punya Satu pun Pintu Air 🗺️",
+   "description": "Terusan Suez panjangnya 193 km tanpa pintu air.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Le CANAL géant qui n'a pas une seule écluse 🗺️",
+   "description": "Le CANAL géant qui n'a pas une seule écluse.\n\n#shorts"
+  },
+  "de": {
+   "title": "Der riesige KANAL ohne eine einzige Schleuse 🗺️",
+   "description": "Der riesige KANAL ohne eine einzige Schleuse.\n\n#shorts"
+  },
+  "ar": {
+   "title": "القناة العملاقة بلا أي هويس 🗺️",
+   "description": "القناة العملاقة بلا أي هويس.\n\n#shorts"
+  },
+  "ja": {
+   "title": "水門が一つもない巨大な運河 🗺️",
+   "description": "水門が一つもない巨大な運河.\n\n#shorts"
+  }
+ }
+}

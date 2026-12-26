@@ -1,0 +1,75 @@
+{
+ "slug": "atlas-104-st-johns-ireland",
+ "title": "This CANADIAN City Is Closer to Ireland Than to Vancouver 🗺️ #shorts",
+ "category_id": "27",
+ "description": "St. John's, Newfoundland, is about 3,100 km from Galway in Ireland, but about 5,000 km from Vancouver. Even London is closer.\n\nSources: Distances calculated from city coordinates. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "canada",
+  "st johns",
+  "ireland",
+  "newfoundland",
+  "vancouver",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "This CANADIAN City Is Closer to Ireland Than to Vancouver",
+ "hook": "This Canadian city is closer to Ireland than it is to Vancouver.",
+ "twist": "",
+ "ending": "Did you know Canada was this wide?",
+ "cover": {
+  "line": 0,
+  "off": 3.0,
+  "text": [
+   "CLOSER TO IRELAND",
+   "THAN VANCOUVER"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Esta ciudad de CANADÁ está más cerca de Irlanda que de Vancouver 🗺️",
+   "description": "San Juan de Terranova está a unos 3.100 km de Irlanda y a 5.000 km de Vancouver.\n\n#shorts"
+  },
+  "pt": {
+   "title": "Esta cidade do CANADÁ fica mais perto da Irlanda que de Vancouver 🗺️",
+   "description": "St. John's fica a cerca de 3.100 km da Irlanda e a 5.000 km de Vancouver.\n\n#shorts"
+  },
+  "hi": {
+   "title": "कनाडा का यह शहर वैंकूवर से ज़्यादा आयरलैंड के पास है 🗺️",
+   "description": "सेंट जॉन्स आयरलैंड से लगभग 3,100 किमी और वैंकूवर से 5,000 किमी दूर है।\n\n#shorts"
+  },
+  "id": {
+   "title": "Kota KANADA Ini Lebih Dekat ke Irlandia daripada ke Vancouver 🗺️",
+   "description": "St. John's sekitar 3.100 km dari Irlandia dan 5.000 km dari Vancouver.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Cette ville du CANADA est plus proche de l'Irlande que de Vancouver 🗺️",
+   "description": "Cette ville du CANADA est plus proche de l'Irlande que de Vancouver.\n\n#shorts"
+  },
+  "de": {
+   "title": "Diese Stadt in KANADA liegt näher an Irland als an Vancouver 🗺️",
+   "description": "Diese Stadt in KANADA liegt näher an Irland als an Vancouver.\n\n#shorts"
+  },
+  "ar": {
+   "title": "هذه المدينة الكندية أقرب إلى أيرلندا من فانكوفر 🗺️",
+   "description": "هذه المدينة الكندية أقرب إلى أيرلندا من فانكوفر.\n\n#shorts"
+  },
+  "ja": {
+   "title": "カナダのこの街はバンクーバーよりアイルランドに近い 🗺️",
+   "description": "カナダのこの街はバンクーバーよりアイルランドに近い.\n\n#shorts"
+  }
+ }
+}

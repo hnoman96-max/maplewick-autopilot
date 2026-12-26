@@ -61,6 +61,13 @@ class Geo:
             self.countries[iso]["rings"] = [np.radians(np.array(r, dtype=np.float64)[:, :2]) for r in rs]
         for iso, rs in x["add"].items():
             self.countries[iso]["rings"] += [np.radians(np.array(r, dtype=np.float64)[:, :2]) for r in rs]
+        for iso, rs in x.get("swap", {}).items():  # swap one island of a country (Reunion) for its detailed outline
+            for r in rs:
+                r = np.radians(np.array(r, dtype=np.float64)[:, :2])
+                m = r.mean(0)
+                self.countries[iso]["rings"] = [q for q in self.countries[iso]["rings"] if np.abs(q.mean(0) - m).max() > 0.01] + [r]
+        for iso in ("LSO", "SMR", "VAT"):  # countries inside a country: draw after the one around them
+            self.countries[iso] = self.countries.pop(iso)
         self.rivers = []
         d = json.load(open(os.path.join(GEO, "ne_50m_rivers_lake_centerlines.geojson")))
         for f in d["features"]:
@@ -82,6 +89,14 @@ class Geo:
             self.cities.append({"name": p.get("name"), "pop": p.get("pop_max") or 0, "iso": p.get("adm0_a3"),
                                 "lon": math.radians(p["longitude"]), "lat": math.radians(p["latitude"]),
                                 "capital": p.get("featurecla", "").startswith("Admin-0 capital")})
+
+    def depth(self, metres):
+        """Natural Earth 10m bathymetry: polygons (outer ring + holes) of sea DEEPER than 200 or 2000 m"""
+        if not hasattr(self, "_depth"):
+            d = json.load(open(os.path.join(GEO, "depth_10m.json")))
+            self._depth = {int(k): [[np.radians(np.array(r, dtype=np.float64)) for r in poly] for poly in v]
+                           for k, v in d.items()}
+        return self._depth[metres]
 
     def cities_of(self, iso, min_pop=0):
         return [c for c in self.cities if c["iso"] == iso and c["pop"] >= min_pop]

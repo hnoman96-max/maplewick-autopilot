@@ -1,0 +1,75 @@
+{
+ "slug": "atlas-103-amazon-backwards",
+ "title": "The AMAZON Once Flowed the Other Way 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Scientists think rivers in the Amazon basin once ran west. When the Andes rose, the water was blocked, spread into huge wetlands, and later drained east to the Atlantic, roughly ten million years ago. The exact timing is still debated.\n\nSources: Pesquisa FAPESP ('Distant past of a great river'); UNC Endeavors; Science News. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "amazon",
+  "river",
+  "andes",
+  "south america",
+  "geology",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "The AMAZON Once Flowed the Other Way",
+ "hook": "The Amazon once flowed the other way.",
+ "twist": "",
+ "ending": "That was roughly ten million years ago. Can you imagine a river turning around?",
+ "cover": {
+  "line": 2,
+  "off": 3.6,
+  "text": [
+   "THE AMAZON FLOWED",
+   "BACKWARDS"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "El AMAZONAS fluía en sentido contrario 🗺️",
+   "description": "Hace millones de años, los ríos de aquí corrían hacia el oeste.\n\n#shorts"
+  },
+  "pt": {
+   "title": "O AMAZONAS já correu ao contrário 🗺️",
+   "description": "Há milhões de anos, os rios daqui corriam para o oeste.\n\n#shorts"
+  },
+  "hi": {
+   "title": "अमेज़न नदी कभी उल्टी बहती थी 🗺️",
+   "description": "लाखों साल पहले यहाँ की नदियाँ पश्चिम की ओर बहती थीं।\n\n#shorts"
+  },
+  "id": {
+   "title": "Sungai AMAZON Pernah Mengalir ke Arah Sebaliknya 🗺️",
+   "description": "Jutaan tahun lalu, sungai di sini mengalir ke barat.\n\n#shorts"
+  },
+  "fr": {
+   "title": "L'AMAZONE coulait autrefois dans l'autre sens 🗺️",
+   "description": "L'AMAZONE coulait autrefois dans l'autre sens.\n\n#shorts"
+  },
+  "de": {
+   "title": "Der AMAZONAS floss früher in die andere Richtung 🗺️",
+   "description": "Der AMAZONAS floss früher in die andere Richtung.\n\n#shorts"
+  },
+  "ar": {
+   "title": "كان نهر الأمازون يجري في الاتجاه المعاكس 🗺️",
+   "description": "كان نهر الأمازون يجري في الاتجاه المعاكس.\n\n#shorts"
+  },
+  "ja": {
+   "title": "アマゾン川は昔、逆向きに流れていた 🗺️",
+   "description": "アマゾン川は昔、逆向きに流れていた.\n\n#shorts"
+  }
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "slug": "atlas-089-kaliningrad-warsaw",
+ "title": "Part of RUSSIA Is Further West Than Warsaw 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Kaliningrad is a piece of Russia between Poland and Lithuania, separated from the rest of the country. The city sits further west than Warsaw, Helsinki and Athens.\n\nSources: City coordinates; Britannica ('Kaliningrad'). Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "russia",
+  "kaliningrad",
+  "warsaw",
+  "poland",
+  "exclave",
+  "map facts",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "Part of RUSSIA Is Further West Than Warsaw",
+ "hook": "Part of Russia is further west than Warsaw, Helsinki and Athens.",
+ "twist": "",
+ "ending": "Did you know Russia was split like this?",
+ "cover": {
+  "line": 2,
+  "off": 2.0,
+  "text": [
+   "RUSSIA IS WEST",
+   "OF WARSAW?"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Una parte de RUSIA está más al oeste que Varsovia 🗺️",
+   "description": "Kaliningrado está entre Polonia y Lituania.\n\n#shorts"
+  },
+  "pt": {
+   "title": "Uma parte da RÚSSIA fica mais a oeste que Varsóvia 🗺️",
+   "description": "Kaliningrado fica entre a Polônia e a Lituânia.\n\n#shorts"
+  },
+  "hi": {
+   "title": "रूस का एक हिस्सा वारसॉ से भी पश्चिम में है 🗺️",
+   "description": "कालिनिनग्राद पोलैंड और लिथुआनिया के बीच है।\n\n#shorts"
+  },
+  "id": {
+   "title": "Sebagian RUSIA Lebih ke Barat daripada Warsawa 🗺️",
+   "description": "Kaliningrad berada di antara Polandia dan Lituania.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Une partie de la RUSSIE est plus à l'ouest que Varsovie 🗺️",
+   "description": "Une partie de la RUSSIE est plus à l'ouest que Varsovie.\n\n#shorts"
+  },
+  "de": {
+   "title": "Ein Teil RUSSLANDS liegt westlicher als Warschau 🗺️",
+   "description": "Ein Teil RUSSLANDS liegt westlicher als Warschau.\n\n#shorts"
+  },
+  "ar": {
+   "title": "جزء من روسيا أبعد غربًا من وارسو 🗺️",
+   "description": "جزء من روسيا أبعد غربًا من وارسو.\n\n#shorts"
+  },
+  "ja": {
+   "title": "ロシアの一部はワルシャワより西にある 🗺️",
+   "description": "ロシアの一部はワルシャワより西にある.\n\n#shorts"
+  }
+ }
+}

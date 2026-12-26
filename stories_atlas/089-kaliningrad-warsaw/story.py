@@ -25,7 +25,7 @@ def lon(x, a, b, at=0.3, dur=1.4, col=Y):
 KAL, WAR, HEL, ATH = (20.51, 54.71), (21.01, 52.23), (24.94, 60.17), (23.73, 37.98)
 KBOX = [(19.6, 54.4), (22.9, 54.4), (22.9, 55.3), (19.6, 55.3), (19.6, 54.4)]
 S = [
- ("Part of Russia is further west than Warsaw, Helsinki and Athens.", {"flat": {"cam": (25, 54, 1450)}, "hl": {"RUS": (R, 225)}, "dots": [(*KAL, Y, 0.0), (*WAR, W, 0.6), (*HEL, W, 1.0), (*ATH, W, 1.4)], "labels": [(24.5, 51.2, "Warsaw", 0.7), (26, 60.17, "Helsinki", 1.1), (*ATH, "Athens", 1.5)], "lines": [lon(20.51, 62, 37, 0.4, 1.6)]}),
+ ("Part of Russia is further west than Warsaw, Helsinki and Athens.", {"flat": {"cam": (25, 52.4, 1250)}, "hl": {"RUS": (R, 225)}, "dots": [(*KAL, Y, 0.0), (*WAR, W, 0.6), (*HEL, W, 1.0), (*ATH, W, 1.4)], "labels": [(24.5, 51.2, "Warsaw", 0.7), (26, 60.17, "Helsinki", 1.1), (*ATH, "Athens", 1.5)], "lines": [lon(20.51, 62, 37, 0.4, 1.6)]}),
  ("This is Kaliningrad. It's not connected to the rest of Russia by land.", {"flat": {"cam": [(26, 54, 1800), (21, 54.5, 7000)], "move": 3.0}, "hl": {"RUS": (R, 225)}, "dots": [(*KAL, Y, 0.0)], "labels": [(20.2, 55.35, "Kaliningrad", 1.4)]}),
  ("It sits between Poland and Lithuania, on the Baltic Sea.", {"flat": {"cam": (21.4, 54.5, 4200)}, "hl": {"RUS": (R, 225), "POL": (B, 220), "LTU": (G, 220)}, "labels": [(20.5, 53.0, "Poland", 0.5), (23.8, 55.6, "Lithuania", 1.0)]}),
  ("For centuries it was a German city called Königsberg. The Soviet Union took it at the end of World War Two.", {"flat": {"cam": (21.2, 54.7, 6500)}, "hl": {"RUS": (R, 225)}, "dots": [(*KAL, Y, 0.0)], "text": [("title", "KÖNIGSBERG", 1.2, W), ("big", "1945", 4.0, Y)]}),

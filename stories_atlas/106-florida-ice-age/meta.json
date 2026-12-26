@@ -1,0 +1,75 @@
+{
+ "slug": "atlas-106-florida-ice-age",
+ "title": "FLORIDA Used to Be Twice This Size 🗺️ #shorts",
+ "category_id": "27",
+ "description": "In the last ice age, sea level was about 120 meters lower and Florida was about twice its present size. The shading shows sea that is less than 200 m deep today; it is a guide, not an exact ancient coastline.\n\nSources: Florida Atlantic University (Sea Change explainer); NOAA Ocean Exploration (Exploring the Submerged New World). Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "florida",
+  "ice age",
+  "sea level",
+  "gulf coast",
+  "lost land",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "FLORIDA Used to Be Twice This Size",
+ "hook": "Florida used to be about twice this big.",
+ "twist": "",
+ "ending": "Could you picture Florida this wide?",
+ "cover": {
+  "line": 1,
+  "off": 5.0,
+  "text": [
+   "FLORIDA WAS",
+   "TWICE THIS SIZE"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "FLORIDA era el doble de grande 🗺️",
+   "description": "En la última glaciación, Florida tenía cerca del doble de su tamaño actual.\n\n#shorts"
+  },
+  "pt": {
+   "title": "A FLÓRIDA já teve o dobro do tamanho 🗺️",
+   "description": "Na última era do gelo, a Flórida tinha cerca do dobro do tamanho atual.\n\n#shorts"
+  },
+  "hi": {
+   "title": "फ़्लोरिडा कभी इससे दोगुना बड़ा था 🗺️",
+   "description": "पिछले हिमयुग में फ़्लोरिडा आज से लगभग दोगुना था।\n\n#shorts"
+  },
+  "id": {
+   "title": "FLORIDA Dulu Dua Kali Lebih Besar 🗺️",
+   "description": "Pada zaman es terakhir, Florida sekitar dua kali ukurannya sekarang.\n\n#shorts"
+  },
+  "fr": {
+   "title": "La FLORIDE était deux fois plus grande 🗺️",
+   "description": "La FLORIDE était deux fois plus grande.\n\n#shorts"
+  },
+  "de": {
+   "title": "FLORIDA war früher doppelt so groß 🗺️",
+   "description": "FLORIDA war früher doppelt so groß.\n\n#shorts"
+  },
+  "ar": {
+   "title": "كانت فلوريدا ضعف هذا الحجم 🗺️",
+   "description": "كانت فلوريدا ضعف هذا الحجم.\n\n#shorts"
+  },
+  "ja": {
+   "title": "フロリダは昔、今の2倍の大きさだった 🗺️",
+   "description": "フロリダは昔、今の2倍の大きさだった.\n\n#shorts"
+  }
+ }
+}

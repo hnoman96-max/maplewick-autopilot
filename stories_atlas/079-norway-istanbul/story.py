@@ -24,7 +24,7 @@ def lon(x, a, b, at=0.3, dur=1.4, col=Y):
 
 VAR, OSL, SPB, IST, KYI = (31.11, 70.37), (10.75, 59.91), (30.31, 59.94), (28.98, 41.01), (30.52, 50.45)
 S = [
- ("Norway has a town that's further east than Istanbul.", {"flat": {"cam": (22, 58, 830)}, "hl": {"NOR": (B, 235), "TUR": (R, 220)}, "dots": [(*VAR, Y, 0.0), (*IST, O, 0.0)], "labels": [(*IST, "Istanbul", 0.1), (25, 68.6, "Vardø", 0.1)], "lines": [lon(31.11, 70.3, 36, 0.6)]}),
+ ("Norway has a town that's further east than Istanbul.", {"flat": {"cam": (22, 61, 830)}, "hl": {"NOR": (B, 235), "TUR": (R, 220)}, "dots": [(*VAR, Y, 0.0), (*IST, O, 0.0)], "labels": [(*IST, "Istanbul", 0.1), (25, 68.6, "Vardø", 0.1)], "lines": [lon(31.11, 70.3, 36, 0.6)]}),
  ("It's called Vardø, and it sits on an island at the edge of the Arctic Ocean.", {"flat": {"cam": [(20, 66, 1100), (29, 69.8, 3600)], "move": 3.0}, "hl": {"NOR": (B, 235)}, "dots": [(*VAR, Y, 0.0)], "labels": [(*VAR, "Vardø", 1.4)], "text": [("big", "31° E", 2.2, Y)]}),
  ("It's also further east than Saint Petersburg, in Russia, and Kyiv, in Ukraine.", {"flat": {"cam": (25, 60, 1150)}, "hl": {"NOR": (B, 235), "RUS": (R, 190), "UKR": (G, 220)}, "dots": [(*VAR, Y, 0.0), (*SPB, W, 0.6), (*KYI, W, 2.4)], "labels": [(24, 59.0, "St. Petersburg", 0.7), (25.5, 49.4, "Kyiv", 2.5)], "lines": [lon(31.11, 70.3, 42, 0.0, 1.0)]}),
  ("Norway curls over the top of Sweden and Finland, all the way to the Russian border.", {"flat": {"cam": (20, 65, 1150)}, "hl": {"NOR": (B, 235), "SWE": (G, 210), "FIN": (O, 210), "RUS": (R, 190)}, "lines": [([(7, 60.5), (11, 64), (15, 67.6), (20, 69.4), (25, 70.3), (30, 70.2)], Y, 11, 0.4, 2.6)], "text": [("pill", "OVER THE TOP", 2.0, B)]}),

@@ -1,0 +1,62 @@
+{
+ "es": {
+  "title": "CUBA es tan larga como de Nueva York a Chicago",
+  "description": "Mide más de 1.100 km de punta a punta.",
+  "lines": [
+   "Cuba es casi tan larga como la distancia de Nueva York a Chicago.",
+   "De punta a punta, son más de mil cien kilómetros.",
+   "Eso la convierte, por mucho, en la isla más larga del Caribe.",
+   "Y su costa está a solo unos ciento cincuenta kilómetros de Cayo Hueso, en Florida.",
+   "¿Pensabas que Cuba era tan larga?"
+  ]
+ },
+ "pt": {
+  "title": "CUBA é tão comprida quanto de Nova York a Chicago",
+  "description": "São mais de 1.100 km de ponta a ponta.",
+  "lines": [
+   "Cuba é quase tão comprida quanto a distância de Nova York a Chicago.",
+   "De ponta a ponta, são mais de mil e cem quilômetros.",
+   "Isso faz dela, de longe, a ilha mais comprida do Caribe.",
+   "E seu litoral fica a apenas uns cento e cinquenta quilômetros de Key West, na Flórida.",
+   "Você achava que Cuba era tão comprida?"
+  ]
+ },
+ "hi": {
+  "title": "क्यूबा न्यूयॉर्क से शिकागो जितना लंबा है",
+  "description": "एक सिरे से दूसरे सिरे तक 1,100 किमी से ज़्यादा।",
+  "lines": [
+   "क्यूबा लगभग उतना ही लंबा है जितनी न्यूयॉर्क से शिकागो की दूरी।",
+   "एक सिरे से दूसरे सिरे तक यह ग्यारह सौ किलोमीटर से ज़्यादा है।",
+   "यह इसे कैरिबियन का सबसे लंबा द्वीप बनाता है, काफ़ी अंतर से।",
+   "और इसका तट फ़्लोरिडा के की वेस्ट से सिर्फ़ लगभग डेढ़ सौ किलोमीटर दूर है।",
+   "क्या आपने सोचा था कि क्यूबा इतना लंबा है?"
+  ]
+ },
+ "id": {
+  "title": "KUBA Sepanjang Jarak New York ke Chicago",
+  "description": "Lebih dari 1.100 km dari ujung ke ujung.",
+  "lines": [
+   "Panjang Kuba kira-kira sama dengan jarak New York ke Chicago.",
+   "Dari ujung ke ujung, lebih dari seribu seratus kilometer.",
+   "Itu menjadikannya pulau terpanjang di Karibia, jauh di atas yang lain.",
+   "Dan pesisirnya hanya sekitar seratus lima puluh kilometer dari Key West, Florida.",
+   "Pernah mengira Kuba sepanjang ini?"
+  ]
+ },
+ "fr": {
+  "title": "CUBA est aussi longue que New York-Chicago",
+  "description": "CUBA est aussi longue que New York-Chicago."
+ },
+ "de": {
+  "title": "KUBA ist so lang wie New York bis Chicago",
+  "description": "KUBA ist so lang wie New York bis Chicago."
+ },
+ "ar": {
+  "title": "كوبا بطول المسافة من نيويورك إلى شيكاغو",
+  "description": "كوبا بطول المسافة من نيويورك إلى شيكاغو."
+ },
+ "ja": {
+  "title": "キューバの長さはニューヨークからシカゴまでと同じ",
+  "description": "キューバの長さはニューヨークからシカゴまでと同じ."
+ }
+}

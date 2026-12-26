@@ -1,0 +1,42 @@
+{
+ "copyright": [
+  10,
+  "Natural Earth maps (public domain); graphics drawn by code; ElevenLabs voice, SFX and music on a paid plan"
+ ],
+ "monetization": [
+  10,
+  "Educational, sourced facts cited in the description; no sensitive content"
+ ],
+ "narration": [
+  8,
+  "ElevenLabs turbo v2.5 narrator (Eric, original channel voice); Whisper word match >= 94%; not judged by ear"
+ ],
+ "sound": [
+  8,
+  "Music library beds ducked under narration, SFX on moves; -14 LUFS verified; not judged by ear"
+ ],
+ "originality": [
+  9,
+  "Original script and visuals from checked facts"
+ ],
+ "consistency": [
+  9,
+  "Same globe style, palette and type system as the channel"
+ ],
+ "hook": [
+  8,
+  "Two far cities, one latitude"
+ ],
+ "animation": [
+  8,
+  "Latitude line draws across Asia, then along the Mediterranean"
+ ],
+ "cinematography": [
+  8,
+  "Tokyo sits near the right edge in one shot"
+ ],
+ "ending": [
+  8,
+  "Did you expect that"
+ ]
+}

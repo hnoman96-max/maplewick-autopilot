@@ -1,0 +1,75 @@
+{
+ "slug": "atlas-096-zealandia",
+ "title": "The Hidden 8TH CONTINENT Under the Pacific 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Zealandia covers about 4.9 million square kilometers, and about 94% of it is underwater. New Zealand and New Caledonia are its highest parts. The shading is approximate: it shows sea less than 2,000 m deep.\n\nSources: GSA Today (2017) and GNS Science on Zealandia; NZ Herald; National Geographic. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "zealandia",
+  "new zealand",
+  "continent",
+  "ocean",
+  "geology",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "The Hidden 8TH CONTINENT Under the Pacific",
+ "hook": "There may be an eighth continent, and almost all of it is underwater.",
+ "twist": "",
+ "ending": "So should we count eight continents?",
+ "cover": {
+  "line": 1,
+  "off": 1.2,
+  "text": [
+   "THE HIDDEN",
+   "8TH CONTINENT"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "El OCTAVO CONTINENTE oculto bajo el Pacífico 🗺️",
+   "description": "Zealandia mide unos 4,9 millones de km² y el 94% está bajo el agua.\n\n#shorts"
+  },
+  "pt": {
+   "title": "O OITAVO CONTINENTE escondido no Pacífico 🗺️",
+   "description": "A Zelândia tem cerca de 4,9 milhões de km², e 94% está debaixo d'água.\n\n#shorts"
+  },
+  "hi": {
+   "title": "प्रशांत महासागर के नीचे छिपा आठवाँ महाद्वीप 🗺️",
+   "description": "ज़ीलैंडिया लगभग 49 लाख वर्ग किमी का है और 94% पानी के नीचे है।\n\n#shorts"
+  },
+  "id": {
+   "title": "BENUA KEDELAPAN yang Tersembunyi di Bawah Pasifik 🗺️",
+   "description": "Zealandia luasnya sekitar 4,9 juta km² dan 94% ada di bawah air.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Le HUITIÈME CONTINENT caché sous le Pacifique 🗺️",
+   "description": "Le HUITIÈME CONTINENT caché sous le Pacifique.\n\n#shorts"
+  },
+  "de": {
+   "title": "Der versteckte ACHTE KONTINENT unter dem Pazifik 🗺️",
+   "description": "Der versteckte ACHTE KONTINENT unter dem Pazifik.\n\n#shorts"
+  },
+  "ar": {
+   "title": "القارة الثامنة المخفية تحت المحيط الهادئ 🗺️",
+   "description": "القارة الثامنة المخفية تحت المحيط الهادئ.\n\n#shorts"
+  },
+  "ja": {
+   "title": "太平洋に隠れた第8の大陸 🗺️",
+   "description": "太平洋に隠れた第8の大陸.\n\n#shorts"
+  }
+ }
+}

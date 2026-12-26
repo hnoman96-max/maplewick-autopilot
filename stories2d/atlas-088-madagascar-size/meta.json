@@ -1,0 +1,76 @@
+{
+ "slug": "atlas-088-madagascar-size",
+ "title": "MADAGASCAR Is More Than Twice the Size of the UK 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Madagascar covers about 587,000 square kilometers, more than twice the area of the United Kingdom, and is about 1,570 km long, further than London to Rome. It is the fourth-largest island on Earth.\n\nSources: National Geographic Kids; EBSCO Research Starters; Wikipedia ('Madagascar'); length calculated from Natural Earth. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "madagascar",
+  "united kingdom",
+  "island",
+  "true size",
+  "africa",
+  "map facts",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "MADAGASCAR Is More Than Twice the Size of the UK",
+ "hook": "Madagascar is more than twice the size of the United Kingdom.",
+ "twist": "",
+ "ending": "Did it look that big on your map?",
+ "cover": {
+  "line": 2,
+  "off": 3.0,
+  "text": [
+   "MADAGASCAR IS",
+   "2X THE UK"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "MADAGASCAR mide más del doble que el Reino Unido 🗺️",
+   "description": "Es la cuarta isla más grande de la Tierra.\n\n#shorts"
+  },
+  "pt": {
+   "title": "MADAGASCAR tem mais que o dobro do Reino Unido 🗺️",
+   "description": "É a quarta maior ilha da Terra.\n\n#shorts"
+  },
+  "hi": {
+   "title": "मेडागास्कर ब्रिटेन से दोगुने से भी बड़ा है 🗺️",
+   "description": "यह धरती का चौथा सबसे बड़ा द्वीप है।\n\n#shorts"
+  },
+  "id": {
+   "title": "MADAGASKAR Lebih dari Dua Kali Luas Inggris Raya 🗺️",
+   "description": "Ini pulau terbesar keempat di Bumi.\n\n#shorts"
+  },
+  "fr": {
+   "title": "MADAGASCAR fait plus de deux fois le Royaume-Uni 🗺️",
+   "description": "MADAGASCAR fait plus de deux fois le Royaume-Uni.\n\n#shorts"
+  },
+  "de": {
+   "title": "MADAGASKAR ist mehr als doppelt so groß wie Großbritannien 🗺️",
+   "description": "MADAGASKAR ist mehr als doppelt so groß wie Großbritannien.\n\n#shorts"
+  },
+  "ar": {
+   "title": "مدغشقر أكبر من ضعف مساحة المملكة المتحدة 🗺️",
+   "description": "مدغشقر أكبر من ضعف مساحة المملكة المتحدة.\n\n#shorts"
+  },
+  "ja": {
+   "title": "マダガスカルはイギリスの2倍以上大きい 🗺️",
+   "description": "マダガスカルはイギリスの2倍以上大きい.\n\n#shorts"
+  }
+ }
+}

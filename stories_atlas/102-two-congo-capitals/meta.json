@@ -1,0 +1,75 @@
+{
+ "slug": "atlas-102-two-congo-capitals",
+ "title": "Two CAPITAL Cities, One River, No Bridge 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Kinshasa and Brazzaville are the capitals of two different countries, and they face each other across the Congo River. Apart from Rome and Vatican City, no two capitals are closer, but there is still no bridge between them.\n\nSources: Wikipedia ('Kinshasa–Brazzaville', 'Brazzaville–Kinshasa Bridge'); Culture Trip. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "kinshasa",
+  "brazzaville",
+  "congo",
+  "capital cities",
+  "congo river",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "Two CAPITAL Cities, One River, No Bridge",
+ "hook": "Two capital cities face each other across one river.",
+ "twist": "",
+ "ending": "Did you know there are two Congos?",
+ "cover": {
+  "line": 1,
+  "off": 2.0,
+  "text": [
+   "2 CAPITALS,",
+   "1 RIVER"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Dos CAPITALES, un río y ningún puente 🗺️",
+   "description": "Kinsasa y Brazzaville están frente a frente en el río Congo.\n\n#shorts"
+  },
+  "pt": {
+   "title": "Duas CAPITAIS, um rio e nenhuma ponte 🗺️",
+   "description": "Kinshasa e Brazzaville ficam frente a frente no rio Congo.\n\n#shorts"
+  },
+  "hi": {
+   "title": "दो राजधानियाँ, एक नदी, और कोई पुल नहीं 🗺️",
+   "description": "किंशासा और ब्राज़ाविल कांगो नदी के आर-पार आमने-सामने हैं।\n\n#shorts"
+  },
+  "id": {
+   "title": "Dua IBU KOTA, Satu Sungai, Tanpa Jembatan 🗺️",
+   "description": "Kinshasa dan Brazzaville saling berhadapan di Sungai Kongo.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Deux CAPITALES, un fleuve, aucun pont 🗺️",
+   "description": "Deux CAPITALES, un fleuve, aucun pont.\n\n#shorts"
+  },
+  "de": {
+   "title": "Zwei HAUPTSTÄDTE, ein Fluss, keine Brücke 🗺️",
+   "description": "Zwei HAUPTSTÄDTE, ein Fluss, keine Brücke.\n\n#shorts"
+  },
+  "ar": {
+   "title": "عاصمتان ونهر واحد بلا جسر 🗺️",
+   "description": "عاصمتان ونهر واحد بلا جسر.\n\n#shorts"
+  },
+  "ja": {
+   "title": "2つの首都、1つの川、橋はなし 🗺️",
+   "description": "2つの首都、1つの川、橋はなし.\n\n#shorts"
+  }
+ }
+}

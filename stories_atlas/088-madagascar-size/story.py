@@ -24,7 +24,7 @@ def lon(x, a, b, at=0.3, dur=1.4, col=Y):
 
 LON, ROM = (-0.12, 51.5), (12.48, 41.9)
 S = [
- ("Madagascar is more than twice the size of the United Kingdom.", {"flat": {"cam": (24, 22, 430), "proj": "gall"}, "hl": {"MDG": (O, 240), "GBR": (B, 235)}, "labels": [(44, -32, "Madagascar", 0.1), (-12, 45, "UK", 0.1)]}),
+ ("Madagascar is more than twice the size of the United Kingdom.", {"flat": {"cam": (24, 22, 430), "proj": "gall"}, "hl": {"MDG": (O, 240), "GBR": (B, 235)}, "labels": [(62, -5, "Madagascar", 0.1), (-12, 45, "UK", 0.1)]}),
  ("Next to Africa, it looks small. So let's move it to Europe, at its true size.", {"flat": {"cam": [(38, -10, 620), (14, 38, 620)], "move": 4.6, "ghosts": [{"iso": "MDG", "dlon": -42, "dlat": 67, "color": O, "at": 1.4, "dur": 3.0}]}}),
  ("It would stretch further than the distance from London to Rome.", {"flat": {"cam": (6, 48, 1050), "ghosts": [{"iso": "MDG", "dlon": -42, "dlat": 67, "color": O, "at": -9, "dur": 1.0}]}, "dots": [(*LON, Y, 0.3), (*ROM, Y, 1.2)], "labels": [(*LON, "London", 0.3), (*ROM, "Rome", 1.2)], "lines": [([LON, ROM], Y, 9, 0.4, 1.2)], "text": [("big", "~1,570 km", 1.8, O)]}),
  ("Only Greenland, New Guinea and Borneo are bigger islands.", {"flat": {"cam": (47, -19, 1700)}, "hl": {"MDG": (O, 240)}, "text": [("big", "#4", 0.5, Y), ("sub", "largest island on Earth", 0.9, None)]}),

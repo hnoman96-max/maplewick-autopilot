@@ -1,0 +1,75 @@
+{
+ "slug": "atlas-094-lesotho-inside",
+ "title": "This Country Is INSIDE Another Country 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Lesotho is completely surrounded by South Africa. Only San Marino and Vatican City are like it. It is also the only country that lies entirely above 1,000 meters.\n\nSources: WorldAtlas and Guinness World Records (enclaved countries); Wikipedia ('Geography of Lesotho'); CIA World Factbook. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "lesotho",
+  "south africa",
+  "enclave",
+  "borders",
+  "san marino",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "This Country Is INSIDE Another Country",
+ "hook": "This country is completely surrounded by another country.",
+ "twist": "",
+ "ending": "Would you live in a country inside a country?",
+ "cover": {
+  "line": 1,
+  "off": 1.0,
+  "text": [
+   "A COUNTRY INSIDE",
+   "A COUNTRY"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Este país está DENTRO de otro país 🗺️",
+   "description": "Lesoto está completamente rodeado por Sudáfrica.\n\n#shorts"
+  },
+  "pt": {
+   "title": "Este país fica DENTRO de outro país 🗺️",
+   "description": "O Lesoto é completamente cercado pela África do Sul.\n\n#shorts"
+  },
+  "hi": {
+   "title": "यह देश दूसरे देश के अंदर है 🗺️",
+   "description": "लेसोथो पूरी तरह दक्षिण अफ़्रीका से घिरा है।\n\n#shorts"
+  },
+  "id": {
+   "title": "Negara Ini Ada di DALAM Negara Lain 🗺️",
+   "description": "Lesotho sepenuhnya dikelilingi Afrika Selatan.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Ce pays est À L'INTÉRIEUR d'un autre pays 🗺️",
+   "description": "Ce pays est À L'INTÉRIEUR d'un autre pays.\n\n#shorts"
+  },
+  "de": {
+   "title": "Dieses Land liegt IN einem anderen Land 🗺️",
+   "description": "Dieses Land liegt IN einem anderen Land.\n\n#shorts"
+  },
+  "ar": {
+   "title": "هذا البلد يقع داخل بلد آخر 🗺️",
+   "description": "هذا البلد يقع داخل بلد آخر.\n\n#shorts"
+  },
+  "ja": {
+   "title": "国の中にある国 🗺️",
+   "description": "国の中にある国.\n\n#shorts"
+  }
+ }
+}

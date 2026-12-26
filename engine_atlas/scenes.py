@@ -117,9 +117,24 @@ def text_block(c, items, t, landscape):
                 size -= 2  # shrink to fit: long pills used to run off the screen
             bg = colr or PAL["hl"]
             r, g, bl = (int(bg.lstrip("#")[i:i + 2], 16) for i in (0, 2, 4))
-            fg = PAL["ink"] if 0.299 * r + 0.587 * g + 0.114 * bl > 185 else "#ffffff"  # dark text on light pills
+            fg = PAL["ink"] if 0.299 * r + 0.587 * g + 0.114 * bl > 165 else "#ffffff"  # dark text on light pills
             pill(c, s, x, y + size * 0.85, font(size, "Black"), bg=bg, fg=fg, alpha=a)
             y += size * 1.7
+
+
+def arrow_head(c, a, b, col, size):
+    """triangle at b pointing from a to b"""
+    d = math.dist(a, b)
+    if d < 1e-3:
+        return
+    ux, uy = (b[0] - a[0]) / d, (b[1] - a[1]) / d
+    p = skia.Path()
+    p.moveTo(b[0] + ux * size, b[1] + uy * size)
+    p.lineTo(b[0] - uy * size * 0.7, b[1] + ux * size * 0.7)
+    p.lineTo(b[0] + uy * size * 0.7, b[1] - ux * size * 0.7)
+    p.close()
+    c.drawPath(p, skia.Paint(AntiAlias=True, Color=C("#ffffff"), Style=skia.Paint.kStroke_Style, StrokeWidth=8, StrokeJoin=skia.Paint.kRound_Join))
+    c.drawPath(p, skia.Paint(AntiAlias=True, Color=C(col)))
 
 
 def render_flat(c, spec, t, T, landscape):
@@ -133,7 +148,7 @@ def render_flat(c, spec, t, T, landscape):
     cam = lerp_flat(a, b, ease(min(1.0, t / max(0.01, f.get("move", T)))))
     cam.scale *= 1 + 0.015 * min(t, 12.0)  # slow push-in
     hl = {k: (v if isinstance(v, tuple) else (v, 255)) for k, v in spec.get("hl", {}).items()}
-    draw_flat(c, cam, t, highlight=hl, ghosts=f.get("ghosts", ()))
+    draw_flat(c, cam, t, highlight=hl, ghosts=f.get("ghosts", ()), shallow=f.get("shallow"))
     for pts, col, wd, at, dur in spec.get("lines", []):
         if t >= at:
             u = ease(min(1.0, (t - at) / max(0.01, dur)))
@@ -144,6 +159,8 @@ def render_flat(c, spec, t, T, landscape):
                 pth.lineTo(*q)
             c.drawPath(pth, skia.Paint(AntiAlias=True, Color=C(col), Style=skia.Paint.kStroke_Style, StrokeWidth=wd,
                                        StrokeCap=skia.Paint.kRound_Cap, StrokeJoin=skia.Paint.kRound_Join))
+            if spec.get("arrow") and (spec["arrow"] is True or col in spec["arrow"]):
+                arrow_head(c, xy[max(0, n - 1 - max(2, len(xy) // 6))], xy[n - 1], col, 44)
     for (lo, la, col, at) in spec.get("dots", []):
         if t >= at:
             (x, y), _ = cam.point(lo, la)
@@ -158,7 +175,43 @@ def render_flat(c, spec, t, T, landscape):
         text_block(c, spec.get("text", []), t, landscape)
 
 
+def render_peaks(c, spec, t):
+    """two mountains against sea level; at `drop` the second slides down to stand on the first one's base
+    spec["peaks"] = {"items": [(name, km below sea, km above sea, color, "label")], "drop": s or None}"""
+    pk = spec["peaks"]
+    sea, km = H * 0.535, H * 0.039
+    sky, deep = skia.Paint(Color=C("#0b1020")), skia.Paint(Color=C("#123a66"))
+    c.drawRect(skia.Rect(0, 0, W, sea), sky)
+    c.drawRect(skia.Rect(0, sea, W, H), deep)
+    u = ease((t - pk["drop"]) / 1.4) if pk.get("drop") is not None and t > pk["drop"] else 0.0
+    floor = pk["items"][0][1]
+    c.drawRect(skia.Rect(0, sea + floor * km, W, H), skia.Paint(Color=C("#0a1d38")))
+    for i, (name, below, above, col, lab) in enumerate(pk["items"]):
+        x = W * (0.29 + 0.42 * i)
+        g = ease(min(1.0, max(0.0, t - 0.15 * i) / 0.9))
+        dy = floor * km * u if i else 0.0
+        base, top = sea + below * km + dy, sea - above * km + dy
+        top = base + (top - base) * g
+        hw = W * (0.23 if i == 0 else 0.17)
+        m = skia.Path()
+        m.moveTo(x - hw, base)
+        for dx, f in ((-0.62, 0.42), (-0.44, 0.52), (-0.2, 0.83), (0.0, 1.0), (0.17, 0.86), (0.38, 0.6), (0.6, 0.44), (1.0, 0.0)):
+            m.lineTo(x + dx * hw, base + (top - base) * f)
+        m.close()
+        c.drawPath(m, skia.Paint(AntiAlias=True, Color=C(col)))
+        a = ease((t - 0.8) / 0.4) if t > 0.8 else 0.0
+        if a:
+            pill(c, name, x, top - 118, font(46, "Black"), bg="#1f2c4c", alpha=a)
+            pill(c, lab, x, top - 40, font(46, "Black"), bg=PAL["hl2"], fg="#0b1020", alpha=a)
+    c.drawLine(0, sea, W, sea, skia.Paint(AntiAlias=True, Color=C("#4fb3ff"), StrokeWidth=5, PathEffect=skia.DashPathEffect.Make([22, 14], 0)))
+    label(c, "SEA LEVEL", W * 0.53, sea + 46, font(32, "Black"), color="#4fb3ff", center=True)
+    if not os.environ.get("ATLAS_COVER_CLEAN"):
+        text_block(c, spec.get("text", []), t, W > H)
+
+
 def render_spec(c, spec, t, T, frame=0):
+    if "peaks" in spec:
+        return render_peaks(c, spec, t)
     if "flat" in spec:
         draw_space(c, t)
         return render_flat(c, spec, t, T, W > H)

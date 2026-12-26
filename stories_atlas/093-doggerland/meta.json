@@ -1,0 +1,75 @@
+{
+ "slug": "atlas-093-doggerland",
+ "title": "You Could Once WALK From Britain to the Netherlands 🗺️ #shorts",
+ "category_id": "27",
+ "description": "In the last ice age the North Sea was partly dry land. Doggerland joined Britain to the rest of Europe until the rising sea covered it about 8,000 years ago. The shading on the map shows sea that is less than 200 m deep today; it is a guide, not an exact ancient coastline.\n\nSources: Live Science and Antiquity (2020) on Doggerland and the Storegga tsunami; Hakai Magazine and National Geographic on the 1931 harpoon and mammoth bones. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "doggerland",
+  "north sea",
+  "ice age",
+  "britain",
+  "lost land",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "You Could Once WALK From Britain to the Netherlands",
+ "hook": "You could once walk from Britain to the Netherlands.",
+ "twist": "",
+ "ending": "Had you heard of Doggerland?",
+ "cover": {
+  "line": 2,
+  "off": 3.0,
+  "text": [
+   "BRITAIN WASN'T",
+   "AN ISLAND"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Antes podías CAMINAR de Gran Bretaña a los Países Bajos 🗺️",
+   "description": "Doggerland unía Gran Bretaña con Europa hasta hace unos 8.000 años.\n\n#shorts"
+  },
+  "pt": {
+   "title": "Já deu para ANDAR da Grã-Bretanha até a Holanda 🗺️",
+   "description": "A Doggerland ligava a Grã-Bretanha à Europa até cerca de 8.000 anos atrás.\n\n#shorts"
+  },
+  "hi": {
+   "title": "कभी ब्रिटेन से नीदरलैंड पैदल जाया जा सकता था 🗺️",
+   "description": "डॉगरलैंड ने लगभग 8,000 साल पहले तक ब्रिटेन को यूरोप से जोड़ा हुआ था।\n\n#shorts"
+  },
+  "id": {
+   "title": "Dulu Orang Bisa BERJALAN KAKI dari Inggris ke Belanda 🗺️",
+   "description": "Doggerland menghubungkan Britania dengan Eropa sampai sekitar 8.000 tahun lalu.\n\n#shorts"
+  },
+  "fr": {
+   "title": "On pouvait autrefois MARCHER de la Grande-Bretagne aux Pays-Bas 🗺️",
+   "description": "On pouvait autrefois MARCHER de la Grande-Bretagne aux Pays-Bas.\n\n#shorts"
+  },
+  "de": {
+   "title": "Früher konnte man von Großbritannien in die Niederlande LAUFEN 🗺️",
+   "description": "Früher konnte man von Großbritannien in die Niederlande LAUFEN.\n\n#shorts"
+  },
+  "ar": {
+   "title": "كان بالإمكان السير من بريطانيا إلى هولندا 🗺️",
+   "description": "كان بالإمكان السير من بريطانيا إلى هولندا.\n\n#shorts"
+  },
+  "ja": {
+   "title": "昔はイギリスからオランダまで歩けた 🗺️",
+   "description": "昔はイギリスからオランダまで歩けた.\n\n#shorts"
+  }
+ }
+}
