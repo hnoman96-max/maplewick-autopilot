@@ -48,4 +48,5 @@ I18N = {
  "de": {"title": "Der größte See der Welt heißt Meer", "desc": "Das Kaspische Meer ist mit rund 371.000 km² größer als Deutschland."},
  "ar": {"title": "أكبر بحيرة في العالم اسمها بحر", "desc": "تبلغ مساحة بحر قزوين نحو 371 ألف كم²، أكبر من ألمانيا."},
  "ja": {"title": "世界最大の湖は「海」と呼ばれている", "desc": "カスピ海の面積は約37万1000平方キロメートルで、ドイツより広い。"}}
+NARRATOR = "eric"  # recorded in the original channel voice
 setup(globals(), slug="atlas-039-caspian-sea", title=META["title"], seed=239, music=[(0, "curious"), (4, "wonder")], emphasis={"Caspian", "Germany", "five", "neither"})

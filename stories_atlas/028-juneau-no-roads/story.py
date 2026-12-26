@@ -46,4 +46,5 @@ I18N = {
  "de": {"title": "Zur Hauptstadt Alaskas kann man nicht fahren", "desc": "Juneau, Alaskas Hauptstadt, hat keine Straßenverbindung zum Rest Nordamerikas: Man kommt nur per Flugzeug oder Schiff hin."},
  "ar": {"title": "لا يمكنك القيادة إلى عاصمة ألاسكا", "desc": "جونو، عاصمة ألاسكا، لا يربطها أي طريق ببقية أمريكا الشمالية؛ يُصل إليها بالطائرة أو القارب فقط."},
  "ja": {"title": "車で行けないアラスカの州都", "desc": "アラスカ州の州都ジュノーは北米の他の地域と道路でつながっておらず、飛行機か船でしか行けない。"}}
+NARRATOR = "eric"  # recorded in the original channel voice
 setup(globals(), slug="atlas-028-juneau-no-roads", title=META["title"], seed=228, music=[(0, "curious"), (3, "wonder")], emphasis={"Juneau", "drive", "road", "Honolulu"})

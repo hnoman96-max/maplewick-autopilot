@@ -51,3 +51,5 @@ L005-most-remote-places long-el
 075-el-paso-california short
 072-toronto-minneapolis short
 076-virginia-west short
+025-australia-moon short
+031-double-landlocked short

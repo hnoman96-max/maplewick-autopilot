@@ -45,4 +45,5 @@ I18N = {
  "de": {"title": "Das kleinste Land der Welt", "desc": "Die Vatikanstadt ist kleiner als ein halber Quadratkilometer und vollständig von Rom umgeben."},
  "ar": {"title": "أصغر دولة في العالم", "desc": "مساحة مدينة الفاتيكان أقل من نصف كيلومتر مربع، وتحيط بها روما بالكامل."},
  "ja": {"title": "世界で一番小さな国", "desc": "バチカン市国の面積は0.5平方キロメートル未満で、ローマ市に完全に囲まれている。"}}
+NARRATOR = "eric"  # recorded in the original channel voice
 setup(globals(), slug="atlas-029-vatican-smallest", title=META["title"], seed=229, music=[(0, "curious"), (3, "wonder")], emphasis={"smallest", "Vatican", "Rome", "1929"})

@@ -45,4 +45,5 @@ I18N = {
  "de": {"title": "Japan hat 7.000 neue Inseln gefunden", "desc": "2023 ergab eine Neuzählung 14.125 Inseln statt 6.852."},
  "ar": {"title": "اليابان اكتشفت 7000 جزيرة جديدة", "desc": "في 2023 أحصت اليابان 14125 جزيرة بدلًا من 6852."},
  "ja": {"title": "日本の島は1万4125島だった", "desc": "2023年、国土地理院がデジタル地図で数え直し、島の数は6852から14125になった。"}}
+NARRATOR = "eric"  # recorded in the original channel voice
 setup(globals(), slug="atlas-045-japan-islands", title=META["title"], seed=245, music=[(0, "curious"), (3, "wonder")], emphasis={"Japan", "islands", "maps", "fourteen"})

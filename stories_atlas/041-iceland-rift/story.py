@@ -46,4 +46,5 @@ I18N = {
  "de": {"title": "Island wird auseinandergezogen", "desc": "Die Grenze zwischen Nordamerikanischer und Eurasischer Platte verläuft mitten durch Island."},
  "ar": {"title": "آيسلندا تنقسم إلى نصفين", "desc": "تمر الحدود بين الصفيحتين الأمريكية الشمالية والأوراسية عبر آيسلندا."},
  "ja": {"title": "アイスランドは二つに裂けつつある", "desc": "北米プレートとユーラシアプレートの境界がアイスランドを貫いている。"}}
+NARRATOR = "eric"  # recorded in the original channel voice
 setup(globals(), slug="atlas-041-iceland-rift", title=META["title"], seed=241, music=[(0, "curious"), (3, "wonder")], emphasis={"Iceland", "plates", "Silfra", "apart"})

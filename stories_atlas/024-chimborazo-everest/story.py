@@ -46,4 +46,5 @@ I18N = {
  "de": {"title": "Der Everest ist nicht der weltraumnächste Punkt", "desc": "Wegen der Äquatorwölbung ist der Gipfel des Chimborazo rund 2 km weiter vom Erdmittelpunkt entfernt als der des Everest."},
  "ar": {"title": "إيفرست ليس أقرب نقطة إلى الفضاء", "desc": "بسبب انتفاخ الأرض عند خط الاستواء، تبعد قمة تشيمبورازو نحو 2 كم أكثر من قمة إيفرست عن مركز الأرض."},
  "ja": {"title": "宇宙に一番近いのはエベレストではない", "desc": "赤道付近の膨らみのため、エクアドルのチンボラソ山頂は地球の中心からエベレストより約2km遠い。"}}
+NARRATOR = "eric"  # recorded in the original channel voice
 setup(globals(), slug="atlas-024-chimborazo-everest", title=META["title"], seed=224, music=[(0, "curious"), (3, "wonder")], emphasis={"Everest", "Chimborazo", "bulges", "equator", "two"})

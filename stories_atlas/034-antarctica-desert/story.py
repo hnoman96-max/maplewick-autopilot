@@ -47,4 +47,5 @@ I18N = {
  "ar": {"title": "أكبر صحراء ليست الصحراء الكبرى", "desc": "بمساحة تتجاوز 14 مليون كم²، القارة القطبية الجنوبية هي أكبر صحراء في العالم، والصحراء الكبرى أكبر صحراء حارة."},
  "ja": {"title": "世界最大の砂漠はサハラではない", "desc": "1400万km²を超える南極大陸こそ世界最大の砂漠。サハラは最大の「暑い」砂漠だ。"}}
 CUT = [2]  # keep under ~35 s
+NARRATOR = "eric"  # recorded in the original channel voice
 setup(globals(), slug="atlas-034-antarctica-desert", title=META["title"], seed=234, music=[(0, "curious"), (3, "wonder")], emphasis={"desert", "Antarctica", "ice", "seventy"})

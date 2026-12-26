@@ -44,4 +44,5 @@ I18N = {
  "de": {"title": "Kanada hat die meisten Seen der Welt", "desc": "Rund 62 % aller Seen über 10 Hektar liegen in Kanada."},
  "ar": {"title": "كندا تضم معظم بحيرات العالم", "desc": "نحو 62% من البحيرات التي تزيد على 10 هكتارات تقع في كندا."},
  "ja": {"title": "世界の湖の大半はカナダにある", "desc": "10ヘクタール以上の湖の約62%がカナダにある。"}}
+NARRATOR = "eric"  # recorded in the original channel voice
 setup(globals(), slug="atlas-046-canada-lakes", title=META["title"], seed=246, music=[(0, "wonder"), (3, "curious")], emphasis={"Canada", "lakes", "ice", "percent"})

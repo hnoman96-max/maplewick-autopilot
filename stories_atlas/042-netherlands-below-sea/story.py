@@ -46,4 +46,5 @@ I18N = {
  "de": {"title": "Ein Viertel der Niederlande liegt unter dem Meeresspiegel", "desc": "Rund 26 % der Niederlande liegen unter dem Meeresspiegel."},
  "ar": {"title": "ربع هولندا تحت مستوى سطح البحر", "desc": "نحو 26% من مساحة هولندا تقع تحت مستوى سطح البحر."},
  "ja": {"title": "オランダの4分の1は海面より低い", "desc": "オランダの国土の約26%は海面より低い。"}}
+NARRATOR = "eric"  # recorded in the original channel voice
 setup(globals(), slug="atlas-042-netherlands-below-sea", title=META["title"], seed=242, music=[(0, "curious"), (3, "somber"), (4, "drive")], emphasis={"Netherlands", "below", "1953", "Delta"})

@@ -46,4 +46,5 @@ I18N = {
  "de": {"title": "Der Everest würde im Marianengraben verschwinden", "desc": "Das Challengertief im Marianengraben ist fast 11 km tief."},
  "ar": {"title": "إفرست سيختفي في خندق ماريانا", "desc": "يبلغ عمق تشالنجر ديب في خندق ماريانا نحو 11 كم."},
  "ja": {"title": "マリアナ海溝ならエベレストも沈む", "desc": "マリアナ海溝のチャレンジャー海淵は深さ約11キロメートル。"}}
+NARRATOR = "eric"  # recorded in the original channel voice
 setup(globals(), slug="atlas-040-mariana-trench", title=META["title"], seed=240, music=[(0, "somber"), (3, "wonder")], emphasis={"Everest", "eleven", "deepest", "pressure"})

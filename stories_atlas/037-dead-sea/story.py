@@ -46,4 +46,5 @@ I18N = {
  "de": {"title": "Der tiefste Ort an Land", "desc": "Das Ufer des Toten Meeres liegt etwa 430 Meter unter dem Meeresspiegel."},
  "ar": {"title": "أخفض مكان على اليابسة", "desc": "يقع شاطئ البحر الميت على عمق نحو 430 مترًا تحت مستوى سطح البحر."},
  "ja": {"title": "陸上で最も低い場所", "desc": "死海の湖岸は海抜マイナス約430メートル。地球の陸地で最も低い場所。"}}
+NARRATOR = "eric"  # recorded in the original channel voice
 setup(globals(), slug="atlas-037-dead-sea", title=META["title"], seed=237, music=[(0, "wonder"), (3, "somber")], emphasis={"Dead", "salty", "float", "shrinking"})

@@ -52,4 +52,5 @@ I18N = {
  "de": {"title": "Die 13 Länder am Äquator", "desc": "Der Äquator verläuft durch 13 Länder, eines davon ist nach ihm benannt."},
  "ar": {"title": "الدول الـ13 على خط الاستواء", "desc": "يمر خط الاستواء عبر 13 دولة، وإحداها تحمل اسمه."},
  "ja": {"title": "赤道が通る13の国", "desc": "赤道は13か国を通り、その一つは赤道にちなんで名付けられた。"}}
+NARRATOR = "eric"  # recorded in the original channel voice
 setup(globals(), slug="atlas-047-equator-countries", title=META["title"], seed=247, music=[(0, "drive"), (3, "curious")], emphasis={"equator", "Ecuador", "thirteen", "ocean"})

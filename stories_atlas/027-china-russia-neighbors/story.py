@@ -47,4 +47,5 @@ I18N = {
  "de": {"title": "Die zwei Länder mit den meisten Nachbarn", "desc": "China und Russland grenzen jeweils an 14 Länder, mehr als jedes andere Land."},
  "ar": {"title": "الدولتان صاحبتا أكبر عدد من الجيران", "desc": "تشترك الصين وروسيا كل منهما في حدود برية مع 14 دولة، وهو أعلى رقم في العالم."},
  "ja": {"title": "隣国が最も多い2つの国", "desc": "中国とロシアはそれぞれ14か国と陸の国境を接しており、世界最多だ。"}}
+NARRATOR = "eric"  # recorded in the original channel voice
 setup(globals(), slug="atlas-027-china-russia-neighbors", title=META["title"], seed=227, music=[(0, "curious"), (3, "drive")], emphasis={"fourteen", "China", "Russia", "neighbors"})

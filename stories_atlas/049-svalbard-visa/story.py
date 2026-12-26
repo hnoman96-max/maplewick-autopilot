@@ -47,4 +47,5 @@ I18N = {
  "de": {"title": "Die arktischen Inseln, auf die fast jeder ziehen darf", "desc": "Der Spitzbergenvertrag von 1920 gibt Bürgern der Vertragsstaaten gleiche Rechte, dort zu leben und zu arbeiten."},
  "ar": {"title": "جزر القطب الشمالي التي يمكن لأي شخص العيش فيها", "desc": "تمنح معاهدة سفالبارد لعام 1920 مواطني الدول الموقعة حق العيش والعمل هناك."},
  "ja": {"title": "ビザなしで住める北極の島々", "desc": "1920年のスバールバル条約により、締約国の国民は誰でもそこで暮らし働く権利を持つ。"}}
+NARRATOR = "eric"  # recorded in the original channel voice
 setup(globals(), slug="atlas-049-svalbard-visa", title=META["title"], seed=249, music=[(0, "wonder"), (3, "curious")], emphasis={"Svalbard", "visa", "treaty", "polar"})

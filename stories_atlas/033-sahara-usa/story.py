@@ -44,4 +44,5 @@ I18N = {
  "de": {"title": "Die Sahara ist fast so groß wie die USA", "desc": "Die Sahara umfasst rund 9,2 Mio. km², fast so viel wie die gesamten USA (9,8 Mio.)."},
  "ar": {"title": "الصحراء الكبرى بحجم الولايات المتحدة تقريبًا", "desc": "تغطي الصحراء الكبرى نحو 9.2 مليون كم²، أي ما يقارب مساحة الولايات المتحدة كلها (9.8 مليون)."},
  "ja": {"title": "サハラ砂漠はアメリカとほぼ同じ広さ", "desc": "サハラ砂漠の面積は約920万km²で、アメリカ全土（約980万km²）とほぼ同じだ。"}}
+NARRATOR = "eric"  # recorded in the original channel voice
 setup(globals(), slug="atlas-033-sahara-usa", title=META["title"], seed=233, music=[(0, "curious"), (3, "somber")], emphasis={"Sahara", "United", "rock", "Greenland"})

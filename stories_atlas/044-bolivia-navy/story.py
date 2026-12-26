@@ -46,4 +46,5 @@ I18N = {
  "de": {"title": "Ein Land ohne Küste, aber mit Marine", "desc": "Bolivien verlor 1884 seine Küste, hat aber noch eine Marine auf dem Titicacasee."},
  "ar": {"title": "دولة بلا ساحل ولديها بحرية", "desc": "فقدت بوليفيا ساحلها عام 1884 لكنها تحتفظ ببحرية في بحيرة تيتيكاكا."},
  "ja": {"title": "海がないのに海軍がある国", "desc": "ボリビアは1884年に海岸線を失ったが、チチカカ湖で海軍を維持している。"}}
+NARRATOR = "eric"  # recorded in the original channel voice
 setup(globals(), slug="atlas-044-bolivia-navy", title=META["title"], seed=244, music=[(0, "curious"), (3, "drive")], emphasis={"Bolivia", "navy", "Titicaca", "coast"})

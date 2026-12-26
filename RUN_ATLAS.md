@@ -59,7 +59,14 @@ Upload scheduled videos 1-2 days ahead, so one missed day never breaks the caden
 - Corrected: 030 (density), 048 (buoy), 050 (lake now stable), L004 (Dymaxion shape).
 - Partly checked: L005 (Point Nemo, Bouvet, Tristan, Lenin bust).
 - Checked 2026-12-25, held up: 018, 025, 028, 029, 031-033, 039 (salinity share not confirmed), 040 (pressure not confirmed), 044, 047 (11 countries by land, 13 with territorial waters).
-- Still to check before upload: 035, 038, 041, 043, 056, 061, L005 (rest), L006, L007, L008.
+- Checked 2026-12-26, held up: 035, 041, 043, 056, 061, L005, L006 (not confirmed: Wakhan size, first bridge claim), L007 (not confirmed: permafrost share of all Russia, railway length, Siberia land share), L008 (not confirmed: Gobero, Cave of Swimmers, 28 Mt dust figure).
+- Corrected 2026-12-26: 038 (Nepal and China surveyed separately and announced the height together).
+- Still to check: the 'not confirmed' items for L006 (Jan 1), L007 (Jan 12) and L008 (Jan 15).
+
+## Labels and voices (2026-12-26)
+- `scenes.py` pills now shrink to fit and use dark text on light colours. Shorts rendered before that with overflowing pills were re-rendered (025, 031, 034, 036, 038, 044, 052, 063, 064).
+- Stories 019-049 now carry `NARRATOR = "eric"`, the voice they were recorded in. Without it a re-render would switch voice.
+- TODO before Jan 23: draw Lake Erie as water in 074.
 
 ## Batch 065-078 (Jan 19-25), made 2026-12-25
 - All facts looked up or calculated from map data before writing. Original narrator.

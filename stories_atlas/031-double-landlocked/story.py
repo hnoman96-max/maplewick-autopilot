@@ -46,4 +46,5 @@ I18N = {
  "de": {"title": "Nur 2 Länder sind doppelt binnenländisch", "desc": "Usbekistan und Liechtenstein haben keine Küste, und auch keiner ihrer Nachbarn."},
  "ar": {"title": "دولتان فقط محاطتان باليابسة مرتين", "desc": "أوزبكستان وليختنشتاين بلا سواحل، وكذلك جميع جيرانهما."},
  "ja": {"title": "二重内陸国はたった2か国", "desc": "ウズベキスタンとリヒテンシュタインは海岸線がなく、隣国もすべて内陸国だ。"}}
+NARRATOR = "eric"  # recorded in the original channel voice
 setup(globals(), slug="atlas-031-double-landlocked", title=META["title"], seed=231, music=[(0, "curious"), (3, "drive")], emphasis={"two", "Uzbekistan", "Liechtenstein", "sea"})

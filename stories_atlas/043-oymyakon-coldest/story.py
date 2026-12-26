@@ -45,4 +45,5 @@ I18N = {
  "de": {"title": "Der kälteste bewohnte Ort der Erde", "desc": "In Oimjakon in Sibirien wurden 1933 minus 67,7 °C gemessen."},
  "ar": {"title": "أبرد بلدة مأهولة على الأرض", "desc": "سجلت أويمياكون في سيبيريا 67.7 درجة تحت الصفر عام 1933."},
  "ja": {"title": "人が住む世界一寒い村", "desc": "シベリアのオイミャコンでは1933年に氷点下67.7度を記録した。"}}
+NARRATOR = "eric"  # recorded in the original channel voice
 setup(globals(), slug="atlas-043-oymyakon-coldest", title=META["title"], seed=243, music=[(0, "somber"), (3, "curious")], emphasis={"Oymyakon", "coldest", "Siberia", "minus"})

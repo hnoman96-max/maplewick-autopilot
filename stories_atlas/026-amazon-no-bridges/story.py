@@ -46,4 +46,5 @@ I18N = {
  "de": {"title": "Keine einzige Brücke überquert den Amazonas", "desc": "Der Amazonas ist einer der zwei längsten Flüsse der Welt, doch keine Brücke überspannt seinen Hauptstrom."},
  "ar": {"title": "لا يعبر نهر الأمازون أي جسر", "desc": "الأمازون من أطول نهرين في العالم، ومع ذلك لا يعبر مجراه الرئيسي أي جسر."},
  "ja": {"title": "アマゾン川には橋が一本もない", "desc": "世界最長級のアマゾン川だが、本流に架かる橋は一本もない。"}}
+NARRATOR = "eric"  # recorded in the original channel voice
 setup(globals(), slug="atlas-026-amazon-no-bridges", title=META["title"], seed=226, music=[(0, "curious"), (3, "drive")], emphasis={"Amazon", "bridge", "boat", "floods"})

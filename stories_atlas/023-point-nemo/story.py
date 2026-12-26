@@ -47,4 +47,5 @@ I18N = {
  "de": {"title": "Der abgelegenste Ort der Erde", "desc": "Point Nemo liegt rund 2.688 km vom nächsten Land entfernt; die nächsten Menschen sind oft die Astronauten der ISS."},
  "ar": {"title": "أبعد مكان على وجه الأرض", "desc": "تبعد نقطة نيمو نحو 2688 كم عن أقرب يابسة، وغالبًا ما يكون أقرب البشر إليها روّاد محطة الفضاء الدولية."},
  "ja": {"title": "地球で最も人里離れた場所", "desc": "ポイント・ネモは最も近い陸地から約2688km。最も近い人間は国際宇宙ステーションの宇宙飛行士であることが多い。"}}
+NARRATOR = "eric"  # recorded in the original channel voice
 setup(globals(), slug="atlas-023-point-nemo", title=META["title"], seed=223, music=[(0, "curious"), (3, "wonder")], emphasis={"Nemo", "farthest", "astronauts", "graveyard"})

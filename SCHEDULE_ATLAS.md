@@ -27,9 +27,9 @@ long-form ~2,100). Long-forms only after QA PASS. Command:
 | 2026-12-24 | 22:00 | 014-greenland-africa | uploaded (video j06HfqhfbRU), scheduled, verified |
 | 2026-12-25 | 13:00 | 015-kiribati-date-line | uploaded (video 7J1HeItLXCE), scheduled, verified |
 | 2026-12-25 | 16:00 | L004-maps-are-wrong | uploaded (video VXuSD_o52TM), scheduled, verified, en captions |
-| 2026-12-25 | 22:00 | 016-chile-long | uploaded (video 8haaqvm9q44), scheduled, verified; TODO add id captions: python3 engine_atlas/add_captions.py stories_atlas/016-chile-long 8haaqvm9q44 id |
-| 2026-12-26 | 13:00 | 017-lake-baikal | ready |
-| 2026-12-26 | 22:00 | 018-kazakhstan-landlocked | ready |
+| 2026-12-25 | 22:00 | 016-chile-long | uploaded (video 8haaqvm9q44), scheduled, verified (all 5 caption languages) |
+| 2026-12-26 | 13:00 | 017-lake-baikal | uploaded (video q_qmnCvAqWs), scheduled, verified, 5 caption languages |
+| 2026-12-26 | 22:00 | 018-kazakhstan-landlocked | uploaded (video UsDRnvw0mQM), scheduled, verified, 5 caption languages |
 | 2026-12-27 | 13:00 | 019-indonesia-java | ready |
 | 2026-12-27 | 22:00 | 020-perth-isolated | ready |
 | 2026-12-28 | 13:00 | 021-china-one-time-zone | ready |

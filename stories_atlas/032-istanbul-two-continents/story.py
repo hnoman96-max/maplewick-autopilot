@@ -47,4 +47,5 @@ I18N = {
  "de": {"title": "Die Riesenstadt auf zwei Kontinenten", "desc": "Istanbul liegt an beiden Ufern des Bosporus: Europa auf der einen, Asien auf der anderen Seite."},
  "ar": {"title": "المدينة العملاقة على قارتين", "desc": "تمتد إسطنبول على ضفتي البوسفور: أوروبا على ضفة وآسيا على الأخرى."},
  "ja": {"title": "2つの大陸にまたがる巨大都市", "desc": "イスタンブールはボスポラス海峡の両岸にあり、片側はヨーロッパ、もう片側はアジアだ。"}}
+NARRATOR = "eric"  # recorded in the original channel voice
 setup(globals(), slug="atlas-032-istanbul-two-continents", title=META["title"], seed=232, music=[(0, "curious"), (3, "wonder")], emphasis={"Istanbul", "Europe", "Asia", "Bosphorus"})

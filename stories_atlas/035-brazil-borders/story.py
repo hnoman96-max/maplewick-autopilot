@@ -45,4 +45,5 @@ I18N = {
  "de": {"title": "Brasilien grenzt an fast jedes Land Südamerikas", "desc": "Brasilien grenzt an alle südamerikanischen Länder außer Chile und Ecuador."},
  "ar": {"title": "البرازيل تحد كل دول أمريكا الجنوبية تقريبًا", "desc": "تحد البرازيل كل دول أمريكا الجنوبية ما عدا تشيلي والإكوادور."},
  "ja": {"title": "ブラジルは南米のほぼすべての国と接している", "desc": "ブラジルはチリとエクアドルを除く南米のすべての国と国境を接している。"}}
+NARRATOR = "eric"  # recorded in the original channel voice
 setup(globals(), slug="atlas-035-brazil-borders", title=META["title"], seed=235, music=[(0, "curious"), (3, "drive")], emphasis={"Brazil", "Chile", "Ecuador", "half"})

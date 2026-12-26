@@ -113,7 +113,12 @@ def text_block(c, items, t, landscape):
             y += size * 1.25
         elif kind == "pill":
             size = 62 if landscape else 76
-            pill(c, s, x, y + size * 0.85, font(size, "Black"), bg=colr or PAL["hl"], alpha=a)
+            while font(size, "Black").measureText(s) + size * 1.215 > W * (0.44 if landscape else 0.92) and size > 34:
+                size -= 2  # shrink to fit: long pills used to run off the screen
+            bg = colr or PAL["hl"]
+            r, g, bl = (int(bg.lstrip("#")[i:i + 2], 16) for i in (0, 2, 4))
+            fg = PAL["ink"] if 0.299 * r + 0.587 * g + 0.114 * bl > 185 else "#ffffff"  # dark text on light pills
+            pill(c, s, x, y + size * 0.85, font(size, "Black"), bg=bg, fg=fg, alpha=a)
             y += size * 1.7
 
 
