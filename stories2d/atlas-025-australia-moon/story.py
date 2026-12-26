@@ -46,4 +46,5 @@ I18N = {
  "de": {"title": "Australien ist breiter als der Mond", "desc": "Australien ist von Ost nach West rund 4.000 km breit, der Mond hat etwa 3.474 km Durchmesser."},
  "ar": {"title": "أستراليا أعرض من القمر", "desc": "يبلغ عرض أستراليا نحو 4000 كم من الشرق إلى الغرب، بينما يبلغ قطر القمر نحو 3474 كم."},
  "ja": {"title": "オーストラリアは月より幅が広い", "desc": "オーストラリア本土は東西約4000km、月の直径は約3474km。"}}
+NARRATOR = "eric"  # recorded in the original channel voice
 setup(globals(), slug="atlas-025-australia-moon", title=META["title"], seed=225, music=[(0, "curious"), (3, "wonder")], emphasis={"Moon", "Australia", "wider", "four"})

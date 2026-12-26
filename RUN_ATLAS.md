@@ -72,3 +72,4 @@ Upload scheduled videos 1-2 days ahead, so one missed day never breaks the caden
 - All facts looked up or calculated from map data before writing. Original narrator.
 - New look: flat map, comparison line drawn at once, headline from the first frame (`HOOK`). Runs after the narrator test, so compare it with 051-064 as a separate change.
 - If the narrator test says KEEP new voice, future batches switch; these can stay as they are.
+- 2026-12-26: all nine re-renders reviewed from final frames; labels fit; QA 86.9-89.2.

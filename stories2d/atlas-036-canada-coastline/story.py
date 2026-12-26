@@ -45,4 +45,5 @@ I18N = {
  "de": {"title": "Kanada hat die längste Küste der Welt", "desc": "Kanadas Küste misst je nach Methode rund 202.000 bis 243.000 km, die längste der Welt."},
  "ar": {"title": "كندا تملك أطول ساحل في العالم", "desc": "يتراوح طول ساحل كندا بين نحو 202 ألف و243 ألف كم حسب طريقة القياس، وهو الأطول في العالم."},
  "ja": {"title": "世界一長い海岸線を持つ国はカナダ", "desc": "カナダの海岸線は測り方により約20万2000〜24万3000km、世界最長だ。"}}
+NARRATOR = "eric"  # recorded in the original channel voice
 setup(globals(), slug="atlas-036-canada-coastline", title=META["title"], seed=236, music=[(0, "curious"), (3, "wonder")], emphasis={"Canada", "coastline", "equator", "islands"})
