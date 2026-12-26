@@ -44,7 +44,7 @@ def setup(g, slug, title, music, sfx=None, inserts=(), seed=200, emphasis=(), sp
     if g.get("NARRATOR") == "eric":  # original channel voice (voice A/B test from 2027-01-12, and the rollback setting)
         g.update(MODEL="eleven_turbo_v2_5", VOICES={"nar": "cjVigY5qzO86Huf0OWal"},
                  VOICE_SETTINGS={"stability": 0.5, "similarity_boost": 0.8, "style": 0.3, "use_speaker_boost": True, "speed": 0.95})
-    g["LINES"] = [{"voice": "nar", "text": t, "pause": 0.2} for t, _s in S]
+    g["LINES"] = [{"voice": "nar", "text": t, "pause": g.get("PAUSE", 0.2)} for t, _s in S]
     shots = [{"line": i, "draw": _mk(sp), "grain": 4, "vignette": 0.25} for i, (_t, sp) in enumerate(S)]
     for (li, at, sp) in sorted(inserts, key=lambda x: -x[0]):
         shots.insert(li + 1, {"line": li, "at": at, "draw": _mk(sp), "grain": 4, "vignette": 0.25})
