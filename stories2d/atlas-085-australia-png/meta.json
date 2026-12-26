@@ -1,0 +1,76 @@
+{
+ "slug": "atlas-085-australia-png",
+ "title": "Australia Is Only a Few Kilometers From ANOTHER Country 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Saibai, an Australian island in the Torres Strait, is about 4 to 5 km from Papua New Guinea, while mainland Australia is about 150 km away.\n\nSources: Queensland Government (community histories, Saibai); Wikipedia ('Saibai Island'); Torres Strait Treaty. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "australia",
+  "papua new guinea",
+  "torres strait",
+  "saibai",
+  "borders",
+  "map facts",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "Australia Is Only a Few Kilometers From ANOTHER Country",
+ "hook": "Australia is only a few kilometers from another country.",
+ "twist": "",
+ "ending": "Did you think Australia had neighbors this close?",
+ "cover": {
+  "line": 1,
+  "off": 4.0,
+  "text": [
+   "AUSTRALIA'S",
+   "5 KM NEIGHBOR"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Australia está a solo unos KILÓMETROS de otro país 🗺️",
+   "description": "La isla Saibai está a 4 o 5 km de Papúa Nueva Guinea.\n\n#shorts"
+  },
+  "pt": {
+   "title": "A Austrália fica a poucos QUILÔMETROS de outro país 🗺️",
+   "description": "A ilha Saibai fica a 4 ou 5 km da Papua-Nova Guiné.\n\n#shorts"
+  },
+  "hi": {
+   "title": "ऑस्ट्रेलिया दूसरे देश से बस कुछ किलोमीटर दूर है 🗺️",
+   "description": "साइबाई द्वीप पापुआ न्यू गिनी से 4–5 किमी दूर है।\n\n#shorts"
+  },
+  "id": {
+   "title": "Australia Hanya Beberapa KILOMETER dari Negara Lain 🗺️",
+   "description": "Pulau Saibai berjarak 4–5 km dari Papua Nugini.\n\n#shorts"
+  },
+  "fr": {
+   "title": "L'Australie n'est qu'à quelques KILOMÈTRES d'un autre pays 🗺️",
+   "description": "L'Australie n'est qu'à quelques KILOMÈTRES d'un autre pays.\n\n#shorts"
+  },
+  "de": {
+   "title": "Australien ist nur wenige KILOMETER von einem anderen Land entfernt 🗺️",
+   "description": "Australien ist nur wenige KILOMETER von einem anderen Land entfernt.\n\n#shorts"
+  },
+  "ar": {
+   "title": "أستراليا على بعد بضعة كيلومترات فقط من دولة أخرى 🗺️",
+   "description": "أستراليا على بعد بضعة كيلومترات فقط من دولة أخرى.\n\n#shorts"
+  },
+  "ja": {
+   "title": "オーストラリアは隣の国からわずか数キロ 🗺️",
+   "description": "オーストラリアは隣の国からわずか数キロ.\n\n#shorts"
+  }
+ }
+}

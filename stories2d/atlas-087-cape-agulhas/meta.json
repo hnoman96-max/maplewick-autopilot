@@ -1,0 +1,76 @@
+{
+ "slug": "atlas-087-cape-agulhas",
+ "title": "The Cape of Good Hope is NOT Africa's Southern Tip 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Africa's southernmost point is Cape Agulhas, about 150 km from the Cape of Good Hope. It is also the traditional dividing line between the Atlantic and Indian Oceans.\n\nSources: SANParks (Agulhas National Park); Wikipedia ('Cape Agulhas', 'Cape of Good Hope'). Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "africa",
+  "cape of good hope",
+  "cape agulhas",
+  "south africa",
+  "ocean",
+  "map facts",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "The Cape of Good Hope is NOT Africa's Southern Tip",
+ "hook": "The Cape of Good Hope is not the southern tip of Africa.",
+ "twist": "",
+ "ending": "Which one did you learn in school?",
+ "cover": {
+  "line": 1,
+  "off": 2.4,
+  "text": [
+   "NOT THE TIP",
+   "OF AFRICA"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "El Cabo de Buena Esperanza NO es la punta sur de África 🗺️",
+   "description": "La verdadera es el cabo Agulhas.\n\n#shorts"
+  },
+  "pt": {
+   "title": "O Cabo da Boa Esperança NÃO é a ponta sul da África 🗺️",
+   "description": "A verdadeira é o cabo das Agulhas.\n\n#shorts"
+  },
+  "hi": {
+   "title": "केप ऑफ़ गुड होप अफ़्रीका का दक्षिणी सिरा नहीं है 🗺️",
+   "description": "असली सिरा केप अगुलहास है।\n\n#shorts"
+  },
+  "id": {
+   "title": "Tanjung Harapan BUKAN Ujung Selatan Afrika 🗺️",
+   "description": "Yang sebenarnya adalah Tanjung Agulhas.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Le cap de Bonne-Espérance n'est PAS la pointe sud de l'Afrique 🗺️",
+   "description": "Le cap de Bonne-Espérance n'est PAS la pointe sud de l'Afrique.\n\n#shorts"
+  },
+  "de": {
+   "title": "Das Kap der Guten Hoffnung ist NICHT Afrikas Südspitze 🗺️",
+   "description": "Das Kap der Guten Hoffnung ist NICHT Afrikas Südspitze.\n\n#shorts"
+  },
+  "ar": {
+   "title": "رأس الرجاء الصالح ليس أقصى جنوب أفريقيا 🗺️",
+   "description": "رأس الرجاء الصالح ليس أقصى جنوب أفريقيا.\n\n#shorts"
+  },
+  "ja": {
+   "title": "喜望峰はアフリカ最南端ではない 🗺️",
+   "description": "喜望峰はアフリカ最南端ではない.\n\n#shorts"
+  }
+ }
+}

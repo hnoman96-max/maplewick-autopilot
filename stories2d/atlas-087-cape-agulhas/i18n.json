@@ -1,0 +1,62 @@
+{
+ "es": {
+  "title": "El Cabo de Buena Esperanza NO es la punta sur de África",
+  "description": "La verdadera es el cabo Agulhas.",
+  "lines": [
+   "El Cabo de Buena Esperanza no es la punta sur de África.",
+   "La verdadera está aquí, en el cabo Agulhas.",
+   "Está a unos ciento cincuenta kilómetros, y más al sur.",
+   "También es la línea tradicional donde el océano Atlántico se encuentra con el Índico.",
+   "¿Cuál aprendiste en la escuela?"
+  ]
+ },
+ "pt": {
+  "title": "O Cabo da Boa Esperança NÃO é a ponta sul da África",
+  "description": "A verdadeira é o cabo das Agulhas.",
+  "lines": [
+   "O Cabo da Boa Esperança não é a ponta sul da África.",
+   "A verdadeira fica aqui, no cabo das Agulhas.",
+   "Fica a uns cento e cinquenta quilômetros, e mais ao sul.",
+   "Também é a linha tradicional onde o oceano Atlântico encontra o Índico.",
+   "Qual deles você aprendeu na escola?"
+  ]
+ },
+ "hi": {
+  "title": "केप ऑफ़ गुड होप अफ़्रीका का दक्षिणी सिरा नहीं है",
+  "description": "असली सिरा केप अगुलहास है।",
+  "lines": [
+   "केप ऑफ़ गुड होप अफ़्रीका का दक्षिणी सिरा नहीं है।",
+   "असली सिरा यहाँ है, केप अगुलहास पर।",
+   "यह लगभग डेढ़ सौ किलोमीटर दूर है, और ज़्यादा दक्षिण में।",
+   "यही वह पारंपरिक रेखा भी है जहाँ अटलांटिक महासागर हिंद महासागर से मिलता है।",
+   "आपने स्कूल में कौन-सा पढ़ा था?"
+  ]
+ },
+ "id": {
+  "title": "Tanjung Harapan BUKAN Ujung Selatan Afrika",
+  "description": "Yang sebenarnya adalah Tanjung Agulhas.",
+  "lines": [
+   "Tanjung Harapan bukan ujung selatan Afrika.",
+   "Yang sebenarnya ada di sini, di Tanjung Agulhas.",
+   "Jaraknya sekitar seratus lima puluh kilometer, dan lebih ke selatan.",
+   "Di sinilah juga garis tradisional tempat Samudra Atlantik bertemu Samudra Hindia.",
+   "Mana yang kamu pelajari di sekolah?"
+  ]
+ },
+ "fr": {
+  "title": "Le cap de Bonne-Espérance n'est PAS la pointe sud de l'Afrique",
+  "description": "Le cap de Bonne-Espérance n'est PAS la pointe sud de l'Afrique."
+ },
+ "de": {
+  "title": "Das Kap der Guten Hoffnung ist NICHT Afrikas Südspitze",
+  "description": "Das Kap der Guten Hoffnung ist NICHT Afrikas Südspitze."
+ },
+ "ar": {
+  "title": "رأس الرجاء الصالح ليس أقصى جنوب أفريقيا",
+  "description": "رأس الرجاء الصالح ليس أقصى جنوب أفريقيا."
+ },
+ "ja": {
+  "title": "喜望峰はアフリカ最南端ではない",
+  "description": "喜望峰はアフリカ最南端ではない."
+ }
+}

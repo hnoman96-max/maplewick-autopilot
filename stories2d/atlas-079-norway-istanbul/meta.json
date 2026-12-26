@@ -1,0 +1,76 @@
+{
+ "slug": "atlas-079-norway-istanbul",
+ "title": "A Town in NORWAY Is Further East Than Istanbul 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Vardø, on Norway's Arctic coast, sits at 31 degrees east. That is further east than Istanbul, Saint Petersburg and Kyiv, because Norway wraps over the top of Sweden and Finland.\n\nSources: City coordinates; Wikipedia ('Vardø (town)'). Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "norway",
+  "istanbul",
+  "vardo",
+  "longitude",
+  "arctic",
+  "map facts",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "A Town in NORWAY Is Further East Than Istanbul",
+ "hook": "Norway has a town that's further east than Istanbul.",
+ "twist": "",
+ "ending": "Did you picture Norway this far east?",
+ "cover": {
+  "line": 0,
+  "off": 2.2,
+  "text": [
+   "NORWAY IS EAST",
+   "OF ISTANBUL?"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Un pueblo de NORUEGA está más al este que Estambul 🗺️",
+   "description": "Vardø está a 31° este, más al este que Estambul y Kiev.\n\n#shorts"
+  },
+  "pt": {
+   "title": "Uma cidade da NORUEGA fica mais a leste que Istambul 🗺️",
+   "description": "Vardø fica a 31° leste, mais a leste que Istambul e Kiev.\n\n#shorts"
+  },
+  "hi": {
+   "title": "नॉर्वे का एक शहर इस्तांबुल से भी पूर्व में है 🗺️",
+   "description": "वार्डो 31° पूर्व पर है, इस्तांबुल और कीव से भी पूर्व में।\n\n#shorts"
+  },
+  "id": {
+   "title": "Kota di NORWEGIA Ini Lebih ke Timur daripada Istanbul 🗺️",
+   "description": "Vardø berada di 31° timur, lebih timur daripada Istanbul dan Kyiv.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Une ville de NORVÈGE est plus à l'est qu'Istanbul 🗺️",
+   "description": "Une ville de NORVÈGE est plus à l'est qu'Istanbul.\n\n#shorts"
+  },
+  "de": {
+   "title": "Eine Stadt in NORWEGEN liegt östlicher als Istanbul 🗺️",
+   "description": "Eine Stadt in NORWEGEN liegt östlicher als Istanbul.\n\n#shorts"
+  },
+  "ar": {
+   "title": "بلدة في النرويج أبعد شرقًا من إسطنبول 🗺️",
+   "description": "بلدة في النرويج أبعد شرقًا من إسطنبول.\n\n#shorts"
+  },
+  "ja": {
+   "title": "ノルウェーのある町はイスタンブールより東にある 🗺️",
+   "description": "ノルウェーのある町はイスタンブールより東にある.\n\n#shorts"
+  }
+ }
+}

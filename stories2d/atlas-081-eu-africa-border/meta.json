@@ -1,0 +1,76 @@
+{
+ "slug": "atlas-081-eu-africa-border",
+ "title": "The European Union Has a Land Border in AFRICA 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Ceuta and Melilla are Spanish cities on the coast of Morocco. They are part of the European Union and form its only land borders with Africa, under 20 km in total.\n\nSources: Irish Times (2026); Al Jazeera (2026); Wikipedia ('Morocco-Spain border'). Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "european union",
+  "spain",
+  "morocco",
+  "ceuta",
+  "melilla",
+  "borders",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "The European Union Has a Land Border in AFRICA",
+ "hook": "The European Union has a land border in Africa.",
+ "twist": "",
+ "ending": "Did you know Europe reaches into Africa?",
+ "cover": {
+  "line": 1,
+  "off": 2.4,
+  "text": [
+   "THE EU HAS A",
+   "BORDER IN AFRICA"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "La Unión Europea tiene una frontera terrestre en ÁFRICA 🗺️",
+   "description": "Ceuta y Melilla son ciudades españolas en la costa africana.\n\n#shorts"
+  },
+  "pt": {
+   "title": "A União Europeia tem uma fronteira terrestre na ÁFRICA 🗺️",
+   "description": "Ceuta e Melilla são cidades espanholas na costa africana.\n\n#shorts"
+  },
+  "hi": {
+   "title": "यूरोपीय संघ की एक ज़मीनी सीमा अफ़्रीका में है 🗺️",
+   "description": "सेउटा और मेलिला अफ़्रीकी तट पर स्पेन के शहर हैं।\n\n#shorts"
+  },
+  "id": {
+   "title": "Uni Eropa Punya Perbatasan Darat di AFRIKA 🗺️",
+   "description": "Ceuta dan Melilla adalah kota Spanyol di pesisir Afrika.\n\n#shorts"
+  },
+  "fr": {
+   "title": "L'Union européenne a une frontière terrestre en AFRIQUE 🗺️",
+   "description": "L'Union européenne a une frontière terrestre en AFRIQUE.\n\n#shorts"
+  },
+  "de": {
+   "title": "Die EU hat eine Landgrenze in AFRIKA 🗺️",
+   "description": "Die EU hat eine Landgrenze in AFRIKA.\n\n#shorts"
+  },
+  "ar": {
+   "title": "للاتحاد الأوروبي حدود برية في أفريقيا 🗺️",
+   "description": "للاتحاد الأوروبي حدود برية في أفريقيا.\n\n#shorts"
+  },
+  "ja": {
+   "title": "EUはアフリカに陸の国境を持っている 🗺️",
+   "description": "EUはアフリカに陸の国境を持っている.\n\n#shorts"
+  }
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "slug": "atlas-080-ireland-north",
+ "title": "The Northernmost Point of Ireland Isn't in NORTHERN Ireland 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Malin Head, in County Donegal, is in the Republic of Ireland, yet it lies further north than any part of Northern Ireland. The border follows old county lines, and Donegal stayed with the south.\n\nSources: Wikipedia ('Extreme points of Ireland', 'Malin Head', 'Rathlin Island'). Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "ireland",
+  "northern ireland",
+  "malin head",
+  "donegal",
+  "borders",
+  "map facts",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "The Northernmost Point of Ireland Isn't in NORTHERN Ireland",
+ "hook": "The northernmost point of Ireland is not in Northern Ireland.",
+ "twist": "",
+ "ending": "So which one is really the north?",
+ "cover": {
+  "line": 1,
+  "off": 2.6,
+  "text": [
+   "NORTH OF",
+   "NORTHERN IRELAND"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "El punto más al norte de Irlanda NO está en Irlanda del Norte 🗺️",
+   "description": "Malin Head está en la República de Irlanda.\n\n#shorts"
+  },
+  "pt": {
+   "title": "O ponto mais ao norte da Irlanda NÃO fica na Irlanda do Norte 🗺️",
+   "description": "Malin Head fica na República da Irlanda.\n\n#shorts"
+  },
+  "hi": {
+   "title": "आयरलैंड का सबसे उत्तरी बिंदु उत्तरी आयरलैंड में नहीं है 🗺️",
+   "description": "मैलिन हेड आयरलैंड गणराज्य में है।\n\n#shorts"
+  },
+  "id": {
+   "title": "Titik Paling Utara Irlandia BUKAN di Irlandia Utara 🗺️",
+   "description": "Malin Head berada di Republik Irlandia.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Le point le plus au nord de l'Irlande n'est pas en Irlande du NORD 🗺️",
+   "description": "Le point le plus au nord de l'Irlande n'est pas en Irlande du NORD.\n\n#shorts"
+  },
+  "de": {
+   "title": "Irlands nördlichster Punkt liegt nicht in NORDIRLAND 🗺️",
+   "description": "Irlands nördlichster Punkt liegt nicht in NORDIRLAND.\n\n#shorts"
+  },
+  "ar": {
+   "title": "أقصى نقطة شمال أيرلندا ليست في أيرلندا الشمالية 🗺️",
+   "description": "أقصى نقطة شمال أيرلندا ليست في أيرلندا الشمالية.\n\n#shorts"
+  },
+  "ja": {
+   "title": "アイルランド最北端は北アイルランドではない 🗺️",
+   "description": "アイルランド最北端は北アイルランドではない.\n\n#shorts"
+  }
+ }
+}
