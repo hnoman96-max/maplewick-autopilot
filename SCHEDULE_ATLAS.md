@@ -85,7 +85,7 @@ long-form ~2,100). Long-forms only after QA PASS. Command:
 | 2027-01-20 | 13:00 | 073-africa-north-europe | ready (web-checked or map-calculated facts; original narrator; QA passed from final frames; cover done) |
 | 2027-01-20 | 22:00 | 069-maine-africa | ready (web-checked or map-calculated facts; original narrator; QA passed from final frames; cover done) |
 | 2027-01-21 | 13:00 | 078-spain-new-zealand | ready (web-checked or map-calculated facts; original narrator; QA passed from final frames; cover done) |
-| 2027-01-21 | 22:00 | 066-london-canada | HOLD: label fix re-rendering 2026-12-26, mark ready after review |
+| 2027-01-21 | 22:00 | 066-london-canada | ready (facts checked; original narrator; labels fixed; QA passed from final frames; cover done) |
 | 2027-01-22 | 13:00 | 077-prague-vienna | ready (web-checked or map-calculated facts; original narrator; QA passed from final frames; cover done) |
 | 2027-01-22 | 22:00 | 068-south-america-east | ready (web-checked or map-calculated facts; original narrator; QA passed from final frames; cover done) |
 | 2027-01-23 | 13:00 | 071-brazil-africa | ready (web-checked or map-calculated facts; original narrator; QA passed from final frames; cover done) |
@@ -97,16 +97,16 @@ long-form ~2,100). Long-forms only after QA PASS. Command:
 | 2027-01-26 | 13:00 | 084-india-indonesia | ready (facts checked; original narrator; QA passed from final frames; cover done) |
 | 2027-01-26 | 22:00 | 081-eu-africa-border | ready (facts checked; original narrator; QA passed from final frames; cover done) |
 | 2027-01-27 | 13:00 | 083-longest-sail | ready (facts checked; original narrator; QA passed from final frames; cover done) |
-| 2027-01-27 | 22:00 | 079-norway-istanbul | HOLD: label fix re-rendering 2026-12-26, mark ready after review |
+| 2027-01-27 | 22:00 | 079-norway-istanbul | ready (facts checked; original narrator; labels fixed; QA passed from final frames; cover done) |
 | 2027-01-28 | 13:00 | 085-australia-png | ready (facts checked; original narrator; QA passed from final frames; cover done) |
 | 2027-01-28 | 22:00 | 082-france-netherlands | ready (facts checked; original narrator; QA passed from final frames; cover done) |
 | 2027-01-29 | 13:00 | 087-cape-agulhas | ready (facts checked; original narrator; QA passed from final frames; cover done) |
 | 2027-01-29 | 22:00 | 080-ireland-north | ready (facts checked; original narrator; QA passed from final frames; cover done) |
 | 2027-01-30 | 13:00 | 086-edinburgh-bristol | ready (facts checked; original narrator; QA passed from final frames; cover done) |
 | 2027-01-30 | 22:00 | 092-tokyo-tehran | ready (facts checked; original narrator; QA passed from final frames; cover done) |
-| 2027-01-31 | 13:00 | 088-madagascar-size | HOLD: label fix re-rendering 2026-12-26, mark ready after review |
+| 2027-01-31 | 13:00 | 088-madagascar-size | ready (facts checked; original narrator; labels fixed; QA passed from final frames; cover done) |
 | 2027-01-31 | 22:00 | 091-atlanta-detroit | ready (facts checked; original narrator; QA passed from final frames; cover done) |
-| 2027-02-01 | 13:00 | 089-kaliningrad-warsaw | HOLD: label fix re-rendering 2026-12-26, mark ready after review |
+| 2027-02-01 | 13:00 | 089-kaliningrad-warsaw | ready (facts checked; original narrator; labels fixed; QA passed from final frames; cover done) |
 | 2027-02-01 | 22:00 | 090-cuba-length | ready (facts checked; original narrator; QA passed from final frames; cover done) |
 | 2027-02-02 | 13:00 | 093-doggerland | scripted, previews checked (voice after the Jan 4 credit reset) |
 | 2027-02-02 | 22:00 | 095-brazil-canada | scripted, previews checked (voice after the Jan 4 credit reset) |
