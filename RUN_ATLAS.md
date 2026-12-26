@@ -87,3 +87,8 @@ Upload scheduled videos 1-2 days ahead, so one missed day never breaks the caden
 - New look: flat map, comparison line drawn at once, headline from the first frame (`HOOK`). Runs after the narrator test, so compare it with 051-064 as a separate change.
 - If the narrator test says KEEP new voice, future batches switch; these can stay as they are.
 - 2026-12-26: all nine re-renders reviewed from final frames; labels fit; QA 86.9-89.2.
+
+## Paid promotion test (owner's budget: about 20 dollars, 2026-12-26)
+- The owner starts and pays for it in YouTube Studio; never do this for them. Plan: L005 (video FTAQR6vrpA0, public Dec 30 16:00 UTC), goal Audience growth, US/UK/CA/AU, 10 dollars over 5 days, then decide on the other 10.
+- Dec 31 message (with the sign-in link): remind the owner the video is public and can be promoted.
+- Continue only if ad viewers average over 2 minutes and some subscribe. No Shorts promotion Jan 12-18 (voice test). Exclude L005's paid views when judging long-form performance.
