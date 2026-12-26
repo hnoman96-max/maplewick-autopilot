@@ -26,7 +26,7 @@ SM = (-63.06, 18.07)
 S = [
  ("France shares a land border with the Netherlands, but not in Europe.", {"flat": {"cam": (4, 49.3, 2300)}, "hl": {"FRA": (B, 235), "NLD": (O, 240)}, "labels": [(2.4, 46.8, "France", 0.1), (5.4, 52.6, "Netherlands", 0.1), (4.6, 50.2, "Belgium", 0.6)]}),
  ("You'll find it in the Caribbean, on a small island called Saint Martin.", {"cam": [(-30, 30, 1.2), (-63.06, 18.07, 14.0)], "move": 3.2, "dots": [(*SM, Y, 0.6)], "labels": [(*SM, "Saint Martin", 2.4)]}),
- ("The north is French. The south belongs to the Kingdom of the Netherlands.", {"flat": {"cam": (-63.06, 18.065, 200000)}, "hl": {"MAF": (B, 240), "SXM": (O, 240)}, "labels": [(-63.05, 18.085, "French", 0.2), (-63.07, 18.03, "Dutch", 1.6)]}),
+ ("The north is French. The south belongs to the Kingdom of the Netherlands.", {"flat": {"cam": (-63.06, 18.065, 200000)}, "hl": {"MAF": (B, 240), "SXM": (O, 240)}, "labels": [(-63.05, 18.075, "French", 0.2), (-63.07, 17.965, "Dutch", 1.6)]}),
  ("They agreed to split it in sixteen forty-eight. Today the border is open, and you can simply walk across.", {"flat": {"cam": (-63.06, 18.065, 230000)}, "hl": {"MAF": (B, 240), "SXM": (O, 240)}, "text": [("big", "1648", 0.8, Y), ("sub", "one island, two countries", 1.3, None)]}),
  ("Which side would you stay on?", {"cam": [(-63, 18, 14.0), (-50, 20, 1.0)], "move": 2.2, "dots": [(*SM, Y, 0.0)], "text": [("title", "FRENCH OR DUTCH?", 0.1, Y)]}),
 ]
