@@ -42,7 +42,7 @@ long-form ~2,100). Long-forms only after QA PASS. Command:
 | 2026-12-31 | 13:00 | 027-china-russia-neighbors | uploaded (video Uw7fGYrC80A), scheduled, verified, captions queued |
 | 2026-12-31 | 22:00 | 028-juneau-no-roads | uploaded (video 6ZeZjV9cVXw), scheduled, verified, captions queued |
 | 2027-01-01 | 13:00 | 029-vatican-smallest | uploaded (video cFhiCVv3IGQ), scheduled, verified, captions queued |
-| 2027-01-01 | 16:00 | L006-weird-country-shapes | ready (facts checked; bridge line corrected; QA 85.4 from final frames) |
+| 2027-01-01 | 16:00 | L006-weird-country-shapes | uploaded (video 3bG39ma8uok), scheduled, verified, captions queued |
 | 2027-01-01 | 22:00 | 030-monaco-density | uploaded (video lZYFOFPQ3bE), scheduled, verified, captions queued |
 | 2027-01-02 | 13:00 | 031-double-landlocked | uploaded (video gmnSDd3Nvck), scheduled, verified, captions queued |
 | 2027-01-02 | 22:00 | 032-istanbul-two-continents | uploaded (video Ywf8zXPzxu0), scheduled, verified, captions queued |
@@ -65,49 +65,49 @@ long-form ~2,100). Long-forms only after QA PASS. Command:
 | 2027-01-11 | 13:00 | 049-svalbard-visa | uploaded (video mBUYVTdkH_s), scheduled, verified, captions queued |
 | 2027-01-11 | 22:00 | 050-lake-chad | uploaded (video j2dBa4xb7uk), scheduled, verified, captions queued |
 | 2027-01-12 | 13:00 | 051-france-brazil | uploaded (video fgKlngh7MuI), scheduled, verified, captions queued |
-| 2027-01-12 | 16:00 | L007-why-russia-is-so-big | ready |
+| 2027-01-12 | 16:00 | L007-why-russia-is-so-big | uploaded (video 1b14oZLn6T0), scheduled, verified, captions queued |
 | 2027-01-12 | 22:00 | 052-sudan-pyramids | uploaded (video AK458u3dDvc), scheduled, verified, captions queued |
 | 2027-01-13 | 13:00 | 053-angel-falls | uploaded (video oSs8auFVKLk), scheduled, verified, captions queued |
 | 2027-01-13 | 22:00 | 054-hans-island | uploaded (video ubuynJ6pK5I), scheduled, verified, captions queued |
 | 2027-01-14 | 13:00 | 055-danube-countries | uploaded (video S4Wsx4mVryM), scheduled, verified, captions queued |
 | 2027-01-14 | 22:00 | 056-pacific-vs-land | uploaded (video tcPjQXUXS-0), scheduled, verified, captions queued |
 | 2027-01-15 | 13:00 | 057-gibraltar-strait | uploaded (video wc0rufwo0GI), scheduled, verified, captions queued |
-| 2027-01-15 | 16:00 | L008-why-sahara-is-a-desert | ready |
+| 2027-01-15 | 16:00 | L008-why-sahara-is-a-desert | uploaded (video PooxjEMs6nM), scheduled, verified, captions queued |
 | 2027-01-15 | 22:00 | 058-la-paz-altitude | uploaded (video YddzDHW1vJI), scheduled, verified, captions queued |
 | 2027-01-16 | 13:00 | 059-andorra-princes | uploaded (video Rlt7OZgLFFA), scheduled, verified, captions queued |
 | 2027-01-16 | 22:00 | 060-swiss-languages | uploaded (video cWPDOtZSqfs), scheduled, verified, captions queued |
 | 2027-01-17 | 13:00 | 061-saudi-no-rivers | uploaded (video 6cmd0vyf1g8), scheduled, verified, captions queued |
 | 2027-01-17 | 22:00 | 062-kilimanjaro-ice | uploaded (video NK25ioFTx-A), scheduled, verified, captions queued |
-| 2027-01-18 | 13:00 | 063-hawaii-moving | ready |
-| 2027-01-18 | 22:00 | 064-galapagos-equator | ready |
-| 2027-01-19 | 13:00 | 065-rome-new-york | ready (web-checked or map-calculated facts; original narrator; QA passed from final frames; cover done) |
-| 2027-01-19 | 22:00 | 070-norway-north-korea | ready (web-checked or map-calculated facts; original narrator; QA passed from final frames; cover done) |
-| 2027-01-20 | 13:00 | 073-africa-north-europe | ready (web-checked or map-calculated facts; original narrator; QA passed from final frames; cover done) |
-| 2027-01-20 | 22:00 | 069-maine-africa | ready (web-checked or map-calculated facts; original narrator; QA passed from final frames; cover done) |
-| 2027-01-21 | 13:00 | 078-spain-new-zealand | ready (web-checked or map-calculated facts; original narrator; QA passed from final frames; cover done) |
-| 2027-01-21 | 22:00 | 066-london-canada | ready (facts checked; original narrator; labels fixed; QA passed from final frames; cover done) |
-| 2027-01-22 | 13:00 | 077-prague-vienna | ready (web-checked or map-calculated facts; original narrator; QA passed from final frames; cover done) |
-| 2027-01-22 | 22:00 | 068-south-america-east | ready (web-checked or map-calculated facts; original narrator; QA passed from final frames; cover done) |
-| 2027-01-23 | 13:00 | 071-brazil-africa | ready (web-checked or map-calculated facts; original narrator; QA passed from final frames; cover done) |
-| 2027-01-23 | 22:00 | 074-canada-california | ready (facts checked; original narrator; QA passed from final frames; cover done) |
-| 2027-01-24 | 13:00 | 067-africa-hemispheres | ready (web-checked or map-calculated facts; original narrator; QA passed from final frames; cover done) |
-| 2027-01-24 | 22:00 | 075-el-paso-california | ready (web-checked or map-calculated facts; original narrator; QA passed from final frames; cover done) |
-| 2027-01-25 | 13:00 | 072-toronto-minneapolis | ready (facts checked; original narrator; QA passed from final frames; cover done) |
-| 2027-01-25 | 22:00 | 076-virginia-west | ready (web-checked or map-calculated facts; original narrator; QA passed from final frames; cover done) |
-| 2027-01-26 | 13:00 | 084-india-indonesia | ready (facts checked; original narrator; QA passed from final frames; cover done) |
-| 2027-01-26 | 22:00 | 081-eu-africa-border | ready (facts checked; original narrator; QA passed from final frames; cover done) |
-| 2027-01-27 | 13:00 | 083-longest-sail | ready (facts checked; original narrator; QA passed from final frames; cover done) |
-| 2027-01-27 | 22:00 | 079-norway-istanbul | ready (facts checked; original narrator; labels fixed; QA passed from final frames; cover done) |
-| 2027-01-28 | 13:00 | 085-australia-png | ready (facts checked; original narrator; QA passed from final frames; cover done) |
-| 2027-01-28 | 22:00 | 082-france-netherlands | ready (facts checked; original narrator; QA passed from final frames; cover done) |
-| 2027-01-29 | 13:00 | 087-cape-agulhas | ready (facts checked; original narrator; QA passed from final frames; cover done) |
-| 2027-01-29 | 22:00 | 080-ireland-north | ready (facts checked; original narrator; QA passed from final frames; cover done) |
-| 2027-01-30 | 13:00 | 086-edinburgh-bristol | ready (facts checked; original narrator; QA passed from final frames; cover done) |
-| 2027-01-30 | 22:00 | 092-tokyo-tehran | ready (facts checked; original narrator; QA passed from final frames; cover done) |
-| 2027-01-31 | 13:00 | 088-madagascar-size | ready (facts checked; original narrator; labels fixed; QA passed from final frames; cover done) |
-| 2027-01-31 | 22:00 | 091-atlanta-detroit | ready (facts checked; original narrator; QA passed from final frames; cover done) |
-| 2027-02-01 | 13:00 | 089-kaliningrad-warsaw | ready (facts checked; original narrator; labels fixed; QA passed from final frames; cover done) |
-| 2027-02-01 | 22:00 | 090-cuba-length | ready (facts checked; original narrator; QA passed from final frames; cover done) |
+| 2027-01-18 | 13:00 | 063-hawaii-moving | uploaded (video IOWVIHb0UIM), scheduled, verified, captions queued |
+| 2027-01-18 | 22:00 | 064-galapagos-equator | uploaded (video DYx-qcYqqaU), scheduled, verified, captions queued |
+| 2027-01-19 | 13:00 | 065-rome-new-york | uploaded (video lCQlUpMlEc4), scheduled, verified, captions queued |
+| 2027-01-19 | 22:00 | 070-norway-north-korea | uploaded (video vGWoE6G71P0), scheduled, verified, captions queued |
+| 2027-01-20 | 13:00 | 073-africa-north-europe | uploaded (video lEje6puY5yM), scheduled, verified, captions queued |
+| 2027-01-20 | 22:00 | 069-maine-africa | uploaded (video XO3e7HilERk), scheduled, verified, captions queued |
+| 2027-01-21 | 13:00 | 078-spain-new-zealand | uploaded (video ra_BSbFEnCI), scheduled, verified, captions queued |
+| 2027-01-21 | 22:00 | 066-london-canada | uploaded (video 8Op2XuFocfk), scheduled, verified, captions queued |
+| 2027-01-22 | 13:00 | 077-prague-vienna | uploaded (video rSQwi6bS9Mc), scheduled, verified, captions queued |
+| 2027-01-22 | 22:00 | 068-south-america-east | uploaded (video 95Z5s7He1Wk), scheduled, verified, captions queued |
+| 2027-01-23 | 13:00 | 071-brazil-africa | uploaded (video OQSvanA7e0g), scheduled, verified, captions queued |
+| 2027-01-23 | 22:00 | 074-canada-california | uploaded (video TcrLKAX1ZuY), scheduled, verified, captions queued |
+| 2027-01-24 | 13:00 | 067-africa-hemispheres | uploaded (video 8v2v6e4E_Ao), scheduled, verified, captions queued |
+| 2027-01-24 | 22:00 | 075-el-paso-california | uploaded (video e4nF5PTycXk), scheduled, verified, captions queued |
+| 2027-01-25 | 13:00 | 072-toronto-minneapolis | uploaded (video mZbEDhqAn80), scheduled, verified, captions queued |
+| 2027-01-25 | 22:00 | 076-virginia-west | uploaded (video u-li0bHYAfw), scheduled, verified, captions queued |
+| 2027-01-26 | 13:00 | 084-india-indonesia | uploaded (video wybD_JMUFVk), scheduled, verified, captions queued |
+| 2027-01-26 | 22:00 | 081-eu-africa-border | uploaded (video GnpTnNkJ5zI), scheduled, verified, captions queued |
+| 2027-01-27 | 13:00 | 083-longest-sail | uploaded (video y-fcwnaLPpI), scheduled, verified, captions queued |
+| 2027-01-27 | 22:00 | 079-norway-istanbul | uploaded (video L5L8qX_8TCw), scheduled, verified, captions queued |
+| 2027-01-28 | 13:00 | 085-australia-png | uploaded (video OQRWnBZcJJ0), scheduled, verified, captions queued |
+| 2027-01-28 | 22:00 | 082-france-netherlands | uploaded (video VOQQG3vv9RA), scheduled, verified, captions queued |
+| 2027-01-29 | 13:00 | 087-cape-agulhas | uploaded (video qN5tJ0nCHTE), scheduled, verified, captions queued |
+| 2027-01-29 | 22:00 | 080-ireland-north | uploaded (video rcWri4c0oZU), scheduled, verified, captions queued |
+| 2027-01-30 | 13:00 | 086-edinburgh-bristol | uploaded (video W8QW8ROVVNA), scheduled, verified, captions queued |
+| 2027-01-30 | 22:00 | 092-tokyo-tehran | uploaded (video 2hB9inCHDNU), scheduled, verified, captions queued |
+| 2027-01-31 | 13:00 | 088-madagascar-size | uploaded (video Ky4ADNeO5bg), scheduled, verified, captions queued |
+| 2027-01-31 | 22:00 | 091-atlanta-detroit | uploaded (video Eg4vWvOL0GQ), scheduled, verified, captions queued |
+| 2027-02-01 | 13:00 | 089-kaliningrad-warsaw | uploaded (video 8ZeKDhiRUSg), scheduled, verified, captions queued |
+| 2027-02-01 | 22:00 | 090-cuba-length | uploaded (video gWMaUKyQDfo), scheduled, verified, captions queued |
 | 2027-02-02 | 13:00 | 093-doggerland | scripted, previews checked (voice after the Jan 4 credit reset) |
 | 2027-02-02 | 22:00 | 095-brazil-canada | scripted, previews checked (voice after the Jan 4 credit reset) |
 | 2027-02-03 | 13:00 | 104-st-johns-ireland | scripted, previews checked (voice after the Jan 4 credit reset) |

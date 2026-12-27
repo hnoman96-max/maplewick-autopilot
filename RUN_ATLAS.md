@@ -8,9 +8,8 @@ Daily run order:
 3. Channel comments (50 units) on videos that went public since the last run; keep units for them with `--keep 150` in step 2.
 4. Views log, viewer comments, notes, commit, push.
 Uploads have their own limit (100 a day) and no longer use the 10,000 units; each upload still costs about 102 for cover, playlist and checks.
-- L006, 066, 072, 074 and 079-087 passed review 2026-12-26 and are `ready`.
 
-- 088-092 (Jan 30-Feb 1): voiced early on 2026-12-26 with leftover credits; upload once `ready`.
+- 2026-12-27: every finished video is uploaded and scheduled through Feb 1 22:00 UTC (78 checked on YouTube: times, processed, not made for kids, 2 Shorts every day). Captions: about 360 tracks still to add, ~20 a day, earliest release first.
 - 093-106 (Feb 2-8): scripts, translations and previews done, facts checked online or calculated. After the credit reset (2027-01-04 09:14 UTC) add them to queue.txt as `<dir> short`, render, review, mark `ready`.
 - Before rendering any new Short run `python3 engine_atlas/label_check.py <numbers>`: it finds labels hidden under captions or the headline, or off the edge (a label that leaves during a camera pan is fine, e.g. 066 line 3).
 - Sea-depth maps: `"shallow": (200 or 2000, colour, at, dur, outline or None[, out])` in a flat shot. The 200 m contour is NOT the ice-age coastline (sea level was ~120 m lower): always label it as sea depth.
