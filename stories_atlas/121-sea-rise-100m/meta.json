@@ -26,7 +26,10 @@
   "text": [
    "SEA +100 M",
    "WHO IS LEFT?"
-  ]
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
  },
  "caption_langs": [
   "en",

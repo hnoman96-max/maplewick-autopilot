@@ -21,12 +21,15 @@
  "twist": "",
  "ending": "Would you live in a country this crowded?",
  "cover": {
-  "line": 6,
-  "off": 2.6,
+  "line": 8,
+  "off": 3.4,
   "text": [
    "8 BILLION PEOPLE",
    "IN 1 COUNTRY?"
-  ]
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
  },
  "caption_langs": [
   "en",

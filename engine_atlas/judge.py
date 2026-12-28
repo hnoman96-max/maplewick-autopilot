@@ -23,6 +23,9 @@ def main():
     st = os.path.join(ROOT, "stories_atlas", slug.replace("atlas-", "", 1), "story.py")
     if os.path.exists(st) and 'NARRATOR = "eric"' in open(st).read():
         base["narration"] = [8, "ElevenLabs turbo v2.5 narrator (Eric, original channel voice); Whisper word match >= 94%; not judged by ear"]
+    if os.path.exists(st) and "free Kokoro voice" in open(st).read():
+        base["narration"] = [7, "Free Kokoro voice (af_heart), whole video; Whisper word match >= 94%; not judged by ear"]
+        base["copyright"] = [10, "Natural Earth, NASA and AWS Terrain Tiles data; graphics drawn by code; free Kokoro voice; licensed SFX and music"]
     j = dict(base, hook=[h, hn], animation=[a, an], cinematography=[c, cn], ending=[e, en])
     json.dump(j, open(os.path.join(ROOT, "work2d", slug, "qa_judged.json"), "w"), indent=1)
     print("judged", slug)

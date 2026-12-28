@@ -60,6 +60,8 @@ for m in range(200, 0, -10):
     F[np.isin(l, main[main > 0])] = m
 F[sm] = 255
 F[near] = 1
+photo = np.asarray(Image.open(OUT + "/earth.jpg").resize((w, h), Image.BILINEAR)).astype(np.int16)
+F[sm & (photo[..., 0] > photo[..., 2] - 12) & (photo[..., 0] < 200) & (np.abs(la)[:, None] < 66)] = 1   # muddy river mouths look like dry land: tint them too
 ids, isos = np.load(S + "/ids.npy")[j][:, k], json.load(open(S + "/isos.json"))   # country number per cell
 F[np.isin(ids, [isos.index(x) + 1 for x in ("GRL", "ATA")])] = 255   # under thick ice: height above the sea says nothing
 Image.fromarray(F).save(OUT + "/flood.png")
