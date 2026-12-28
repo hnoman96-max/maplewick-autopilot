@@ -1,0 +1,62 @@
+{
+ "es": {
+  "title": "Este país tiene TRES capitales",
+  "description": "Sudáfrica reparte el poder entre Pretoria, Ciudad del Cabo y Bloemfontein.",
+  "lines": [
+   "Este país tiene tres capitales.",
+   "En Sudáfrica, el gobierno está en Pretoria, el parlamento en Ciudad del Cabo, y Bloemfontein es la capital judicial.",
+   "Cuando se formó el país en 1910, ninguna región quería que otra tuviera todo el poder. Así que lo repartieron.",
+   "Pero hay un giro: hoy el tribunal más alto no está en ninguna de ellas. Está en Johannesburgo.",
+   "Si solo pudiera haber una, ¿cuál debería ser?"
+  ]
+ },
+ "pt": {
+  "title": "Este país tem TRÊS capitais",
+  "description": "A África do Sul divide o poder entre Pretória, Cidade do Cabo e Bloemfontein.",
+  "lines": [
+   "Este país tem três capitais.",
+   "Na África do Sul, o governo fica em Pretória, o parlamento na Cidade do Cabo, e Bloemfontein é a capital judicial.",
+   "Quando o país foi formado em 1910, nenhuma região queria que outra tivesse todo o poder. Então elas dividiram.",
+   "Mas tem uma reviravolta: hoje o tribunal mais alto não fica em nenhuma delas. Fica em Joanesburgo.",
+   "Se só pudesse haver uma, qual deveria ser?"
+  ]
+ },
+ "hi": {
+  "title": "इस देश की तीन राजधानियाँ हैं",
+  "description": "दक्षिण अफ़्रीका की सत्ता प्रिटोरिया, केप टाउन और ब्लूमफ़ोंटेन में बँटी है।",
+  "lines": [
+   "इस देश की तीन राजधानियाँ हैं।",
+   "दक्षिण अफ़्रीका में सरकार प्रिटोरिया में, संसद केप टाउन में, और ब्लूमफ़ोंटेन न्यायिक राजधानी है।",
+   "1910 में जब देश बना, तो कोई क्षेत्र नहीं चाहता था कि सारी ताकत दूसरे के पास हो। इसलिए उन्होंने इसे बाँट दिया।",
+   "लेकिन एक मोड़ है: आज सबसे ऊँची अदालत इनमें से किसी में नहीं है। वह जोहान्सबर्ग में है।",
+   "अगर सिर्फ़ एक ही हो सकती, तो कौन सी होनी चाहिए?"
+  ]
+ },
+ "id": {
+  "title": "Negara ini punya TIGA ibu kota",
+  "description": "Afrika Selatan membagi kekuasaan di Pretoria, Cape Town, dan Bloemfontein.",
+  "lines": [
+   "Negara ini punya tiga ibu kota.",
+   "Di Afrika Selatan, pemerintah ada di Pretoria, parlemen di Cape Town, dan Bloemfontein adalah ibu kota yudisial.",
+   "Saat negara ini dibentuk pada 1910, tidak ada wilayah yang mau kekuasaan dipegang wilayah lain. Jadi mereka membaginya.",
+   "Tapi ada kejutan: sekarang pengadilan tertingginya tidak ada di ketiganya. Letaknya di Johannesburg.",
+   "Kalau hanya boleh satu, mana yang seharusnya?"
+  ]
+ },
+ "fr": {
+  "title": "Ce pays a TROIS capitales",
+  "description": "Ce pays a TROIS capitales."
+ },
+ "de": {
+  "title": "Dieses Land hat DREI Hauptstädte",
+  "description": "Dieses Land hat DREI Hauptstädte."
+ },
+ "ar": {
+  "title": "لهذا البلد ثلاث عواصم",
+  "description": "لهذا البلد ثلاث عواصم."
+ },
+ "ja": {
+  "title": "首都が三つある国",
+  "description": "首都が三つある国."
+ }
+}

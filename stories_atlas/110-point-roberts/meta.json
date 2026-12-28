@@ -1,0 +1,75 @@
+{
+ "slug": "atlas-110-point-roberts",
+ "title": "You Can Only Drive to This US Town Through CANADA 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Point Roberts is part of Washington State, but it sits on the tip of a Canadian peninsula. The only road in goes through Canada, and older pupils cross the border four times a day to go to school. The school route on the map is a sketch.\n\nSources: Wikipedia ('Point Roberts–Boundary Bay Border Crossing'); CTV News (2025). Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "point roberts",
+  "washington",
+  "canada",
+  "us border",
+  "exclave",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "You Can Only Drive to This US Town Through CANADA",
+ "hook": "To drive to this American town, you have to go through Canada.",
+ "twist": "",
+ "ending": "Should it stay American, or join Canada?",
+ "cover": {
+  "line": 1,
+  "off": 2.0,
+  "text": [
+   "THIS US TOWN",
+   "IS IN CANADA?"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Solo se llega a este pueblo de EE. UU. pasando por CANADÁ 🗺️",
+   "description": "Point Roberts está en la punta de una península canadiense.\n\n#shorts"
+  },
+  "pt": {
+   "title": "Só dá para chegar a esta cidade dos EUA pelo CANADÁ 🗺️",
+   "description": "Point Roberts fica na ponta de uma península canadense.\n\n#shorts"
+  },
+  "hi": {
+   "title": "इस अमेरिकी कस्बे तक सड़क सिर्फ़ कनाडा से होकर जाती है 🗺️",
+   "description": "पॉइंट रॉबर्ट्स एक कनाडाई प्रायद्वीप के सिरे पर है।\n\n#shorts"
+  },
+  "id": {
+   "title": "Kota AS ini hanya bisa dicapai lewat KANADA 🗺️",
+   "description": "Point Roberts ada di ujung semenanjung Kanada.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Pour rouler jusqu'à cette ville des USA, il faut passer par le CANADA 🗺️",
+   "description": "Pour rouler jusqu'à cette ville des USA, il faut passer par le CANADA.\n\n#shorts"
+  },
+  "de": {
+   "title": "In diese US-Stadt fährt man nur durch KANADA 🗺️",
+   "description": "In diese US-Stadt fährt man nur durch KANADA.\n\n#shorts"
+  },
+  "ar": {
+   "title": "لا تصل إلى هذه البلدة الأمريكية بالسيارة إلا عبر كندا 🗺️",
+   "description": "لا تصل إلى هذه البلدة الأمريكية بالسيارة إلا عبر كندا.\n\n#shorts"
+  },
+  "ja": {
+   "title": "カナダを通らないと行けないアメリカの町 🗺️",
+   "description": "カナダを通らないと行けないアメリカの町.\n\n#shorts"
+  }
+ }
+}

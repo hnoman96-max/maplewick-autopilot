@@ -122,3 +122,17 @@ long-form ~2,100). Long-forms only after QA PASS. Command:
 | 2027-02-07 | 22:00 | 103-amazon-backwards | scripted, faster openings 2026-12-28, previews checked (voice after the Jan 4 credit reset) |
 | 2027-02-08 | 13:00 | 101-sundaland | scripted, faster openings 2026-12-28, previews checked (voice after the Jan 4 credit reset) |
 | 2027-02-08 | 22:00 | 105-suez-no-locks | scripted, faster openings 2026-12-28, previews checked (voice after the Jan 4 credit reset) |
+| 2027-02-09 | 13:00 | 107-pheasant-island | scripted, previews checked (voice after the Jan 4 credit reset) |
+| 2027-02-09 | 22:00 | 111-india-island | scripted, previews checked (voice after the Jan 4 credit reset) |
+| 2027-02-10 | 13:00 | 116-three-capitals | scripted, previews checked (voice after the Jan 4 credit reset) |
+| 2027-02-10 | 22:00 | 110-point-roberts | scripted, previews checked (voice after the Jan 4 credit reset) |
+| 2027-02-11 | 13:00 | 120-malacca-strait | scripted, previews checked (voice after the Jan 4 credit reset) |
+| 2027-02-11 | 22:00 | 108-africa-splitting | scripted, previews checked (voice after the Jan 4 credit reset) |
+| 2027-02-12 | 13:00 | 117-japan-paris | scripted, previews checked (voice after the Jan 4 credit reset) |
+| 2027-02-12 | 22:00 | 114-nile-ethiopia | scripted, previews checked (voice after the Jan 4 credit reset) |
+| 2027-02-13 | 13:00 | 118-nauru-no-capital | scripted, previews checked (voice after the Jan 4 credit reset) |
+| 2027-02-13 | 22:00 | 119-mawsynram-rain | scripted, previews checked (voice after the Jan 4 credit reset) |
+| 2027-02-14 | 13:00 | 109-cape-town-antarctica | scripted, previews checked (voice after the Jan 4 credit reset) |
+| 2027-02-14 | 22:00 | 113-png-languages | scripted, previews checked (voice after the Jan 4 credit reset) |
+| 2027-02-15 | 13:00 | 115-unclaimed-land | scripted, previews checked (voice after the Jan 4 credit reset) |
+| 2027-02-15 | 22:00 | 112-arica-no-rain | scripted, previews checked (voice after the Jan 4 credit reset) |

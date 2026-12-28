@@ -1,0 +1,62 @@
+{
+ "es": {
+  "title": "Esta isla cambia de PAÍS cada seis meses",
+  "description": "La isla de los Faisanes es de España medio año y de Francia el otro medio.",
+  "lines": [
+   "Esta isla cambia de país cada seis meses.",
+   "De febrero a julio es parte de España. La otra mitad del año es parte de Francia.",
+   "Se llama isla de los Faisanes. Es diminuta y está en el río entre los dos países.",
+   "Aquí firmaron un tratado de paz en 1659, y desde entonces comparten la isla.",
+   "Entonces, ¿quién debería quedársela: España o Francia?"
+  ]
+ },
+ "pt": {
+  "title": "Esta ilha muda de PAÍS a cada seis meses",
+  "description": "A ilha dos Faisões é da Espanha metade do ano e da França na outra metade.",
+  "lines": [
+   "Esta ilha muda de país a cada seis meses.",
+   "De fevereiro a julho, ela é parte da Espanha. Na outra metade do ano, é parte da França.",
+   "Ela se chama ilha dos Faisões. É minúscula e fica no rio entre os dois países.",
+   "Eles assinaram um tratado de paz aqui em 1659, e dividem a ilha desde então.",
+   "Então, quem deveria ficar com ela: Espanha ou França?"
+  ]
+ },
+ "hi": {
+  "title": "यह द्वीप हर छह महीने में देश बदलता है",
+  "description": "फ़ेज़ेंट द्वीप आधे साल स्पेन का और आधे साल फ़्रांस का रहता है।",
+  "lines": [
+   "यह द्वीप हर छह महीने में देश बदलता है।",
+   "फ़रवरी से जुलाई तक यह स्पेन का हिस्सा है। बाकी आधे साल यह फ़्रांस का हिस्सा है।",
+   "इसे फ़ेज़ेंट द्वीप कहते हैं। यह बहुत छोटा है और दोनों देशों के बीच की नदी में है।",
+   "यहाँ 1659 में उन्होंने शांति संधि की थी, और तब से वे यह द्वीप साझा करते हैं।",
+   "तो इसे किसे रखना चाहिए: स्पेन या फ़्रांस?"
+  ]
+ },
+ "id": {
+  "title": "Pulau ini berganti NEGARA setiap enam bulan",
+  "description": "Pulau Faisans milik Spanyol setengah tahun dan Prancis setengah tahun.",
+  "lines": [
+   "Pulau ini berganti negara setiap enam bulan.",
+   "Dari Februari sampai Juli, pulau ini bagian dari Spanyol. Setengah tahun lainnya, bagian dari Prancis.",
+   "Namanya Pulau Faisans. Pulau ini mungil, dan letaknya di sungai di antara kedua negara.",
+   "Mereka menandatangani perjanjian damai di sini pada 1659, dan sejak itu berbagi pulau ini.",
+   "Jadi, siapa yang harus memilikinya: Spanyol atau Prancis?"
+  ]
+ },
+ "fr": {
+  "title": "Cette île change de PAYS tous les six mois",
+  "description": "Cette île change de PAYS tous les six mois."
+ },
+ "de": {
+  "title": "Diese Insel wechselt alle sechs Monate das LAND",
+  "description": "Diese Insel wechselt alle sechs Monate das LAND."
+ },
+ "ar": {
+  "title": "هذه الجزيرة تغيّر دولتها كل ستة أشهر",
+  "description": "هذه الجزيرة تغيّر دولتها كل ستة أشهر."
+ },
+ "ja": {
+  "title": "半年ごとに国が変わる島",
+  "description": "半年ごとに国が変わる島."
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "es": {
+  "title": "PARÍS está más al norte que todo Japón",
+  "description": "Sapporo está a la misma altura que Marsella.",
+  "lines": [
+   "París está más al norte que todo Japón.",
+   "Sigue esta línea desde París, y pasa por encima de todas las islas japonesas.",
+   "Hasta la nevada Sapporo está a la altura de Marsella, en el Mediterráneo.",
+   "Pero en Sapporo caen casi cinco metros de nieve al año, porque el viento helado de Siberia recoge humedad sobre el mar.",
+   "¿Tu ciudad está más al norte que París?"
+  ]
+ },
+ "pt": {
+  "title": "PARIS fica mais ao norte que todo o Japão",
+  "description": "Sapporo fica na mesma altura que Marselha.",
+  "lines": [
+   "Paris fica mais ao norte que todo o Japão.",
+   "Siga esta linha a partir de Paris, e ela passa acima de todas as ilhas japonesas.",
+   "Até a nevada Sapporo fica na altura de Marselha, no Mediterrâneo.",
+   "Mas Sapporo recebe quase cinco metros de neve por ano, porque o vento gelado da Sibéria pega umidade sobre o mar.",
+   "A sua cidade fica mais ao norte que Paris?"
+  ]
+ },
+ "hi": {
+  "title": "पेरिस पूरे जापान से ज़्यादा उत्तर में है",
+  "description": "साप्पोरो मार्सेल के बराबर अक्षांश पर है।",
+  "lines": [
+   "पेरिस पूरे जापान से ज़्यादा उत्तर में है।",
+   "पेरिस से इस रेखा पर चलिए, यह हर जापानी द्वीप के ऊपर से गुज़रती है।",
+   "बर्फ़ीला साप्पोरो भी भूमध्य सागर के मार्सेल के बराबर है।",
+   "लेकिन साप्पोरो में साल में लगभग पाँच मीटर बर्फ़ गिरती है, क्योंकि साइबेरिया की बर्फ़ीली हवा समुद्र से नमी लेती है।",
+   "क्या आपका शहर पेरिस से ज़्यादा उत्तर में है?"
+  ]
+ },
+ "id": {
+  "title": "PARIS lebih utara dari seluruh Jepang",
+  "description": "Sapporo sejajar dengan Marseille.",
+  "lines": [
+   "Paris lebih ke utara daripada seluruh Jepang.",
+   "Ikuti garis ini dari Paris, dan garisnya lewat di atas semua pulau Jepang.",
+   "Sapporo yang bersalju pun sejajar dengan Marseille, di Laut Tengah.",
+   "Tapi Sapporo mendapat hampir lima meter salju setahun, karena angin dingin Siberia membawa uap air dari laut.",
+   "Apakah kotamu lebih utara dari Paris?"
+  ]
+ },
+ "fr": {
+  "title": "PARIS est plus au nord que tout le Japon",
+  "description": "PARIS est plus au nord que tout le Japon."
+ },
+ "de": {
+  "title": "PARIS liegt nördlicher als ganz Japan",
+  "description": "PARIS liegt nördlicher als ganz Japan."
+ },
+ "ar": {
+  "title": "باريس تقع شمال اليابان بأكملها",
+  "description": "باريس تقع شمال اليابان بأكملها."
+ },
+ "ja": {
+  "title": "パリは日本のどこよりも北にある",
+  "description": "パリは日本のどこよりも北にある."
+ }
+}

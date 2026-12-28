@@ -1,0 +1,62 @@
+{
+ "es": {
+  "title": "Este país habla 840 IDIOMAS",
+  "description": "Papúa Nueva Guinea tiene más de uno de cada diez idiomas del mundo.",
+  "lines": [
+   "Más de uno de cada diez idiomas del mundo se habla en este único país.",
+   "Es Papúa Nueva Guinea. Aquí se hablan unos ochocientos cuarenta idiomas.",
+   "Es más o menos un idioma por cada once mil personas.",
+   "Las montañas y la selva densa mantuvieron separados a muchos grupos, y sus idiomas también se separaron.",
+   "¿Cuántos idiomas hablas tú?"
+  ]
+ },
+ "pt": {
+  "title": "Este país fala 840 LÍNGUAS",
+  "description": "Papua-Nova Guiné tem mais de uma em cada dez línguas do mundo.",
+  "lines": [
+   "Mais de uma em cada dez línguas do mundo é falada neste único país.",
+   "É Papua-Nova Guiné. Aqui se falam cerca de oitocentas e quarenta línguas.",
+   "É mais ou menos uma língua para cada onze mil pessoas.",
+   "Montanhas íngremes e mata fechada mantiveram muitos grupos separados, e suas línguas também se separaram.",
+   "Quantas línguas você fala?"
+  ]
+ },
+ "hi": {
+  "title": "इस देश में 840 भाषाएँ बोली जाती हैं",
+  "description": "पापुआ न्यू गिनी में दुनिया की दस में से एक से ज़्यादा भाषाएँ हैं।",
+  "lines": [
+   "दुनिया की हर दस में से एक से ज़्यादा भाषा इसी एक देश में बोली जाती है।",
+   "यह पापुआ न्यू गिनी है। यहाँ लोग लगभग आठ सौ चालीस भाषाएँ बोलते हैं।",
+   "यानी लगभग हर ग्यारह हज़ार लोगों पर एक भाषा।",
+   "खड़े पहाड़ों और घने जंगल ने कई समूहों को अलग रखा, इसलिए उनकी भाषाएँ भी अलग होती गईं।",
+   "आप कितनी भाषाएँ बोलते हैं?"
+  ]
+ },
+ "id": {
+  "title": "Negara ini punya 840 BAHASA",
+  "description": "Papua Nugini memiliki lebih dari sepersepuluh bahasa dunia.",
+  "lines": [
+   "Lebih dari satu dari sepuluh bahasa di dunia dituturkan di satu negara ini.",
+   "Ini Papua Nugini. Orang di sini memakai sekitar delapan ratus empat puluh bahasa.",
+   "Itu kira-kira satu bahasa untuk setiap sebelas ribu orang.",
+   "Pegunungan curam dan hutan lebat memisahkan banyak kelompok, sehingga bahasa mereka pun makin berbeda.",
+   "Kamu bisa berapa bahasa?"
+  ]
+ },
+ "fr": {
+  "title": "Ce pays parle 840 LANGUES",
+  "description": "Ce pays parle 840 LANGUES."
+ },
+ "de": {
+  "title": "In diesem Land spricht man 840 SPRACHEN",
+  "description": "In diesem Land spricht man 840 SPRACHEN."
+ },
+ "ar": {
+  "title": "هذا البلد يتحدث 840 لغة",
+  "description": "هذا البلد يتحدث 840 لغة."
+ },
+ "ja": {
+  "title": "840の言語が話される国",
+  "description": "840の言語が話される国."
+ }
+}

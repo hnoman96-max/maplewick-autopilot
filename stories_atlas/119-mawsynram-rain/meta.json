@@ -1,0 +1,75 @@
+{
+ "slug": "atlas-119-mawsynram-rain",
+ "title": "12 METERS of Rain a Year Fall on This Village 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Mawsynram in northeast India averages almost 12 meters of rain a year and is widely known as the wettest place on Earth, although Lloró in Colombia also claims the title. Monsoon air from the Bay of Bengal hits the hills and drops its rain.\n\nSources: Wikipedia ('Mawsynram'); Phys.org; Universe Today. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "mawsynram",
+  "india",
+  "meghalaya",
+  "wettest place",
+  "monsoon",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "12 METERS of Rain a Year Fall on This Village",
+ "hook": "This village gets almost twelve meters of rain a year.",
+ "twist": "",
+ "ending": "What's the rainiest place you've ever been?",
+ "cover": {
+  "line": 1,
+  "off": 1.6,
+  "text": [
+   "12 METERS OF RAIN",
+   "EVERY YEAR"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "12 METROS de lluvia al año en esta aldea 🗺️",
+   "description": "Mawsynram, en India, es conocida como el lugar más lluvioso.\n\n#shorts"
+  },
+  "pt": {
+   "title": "12 METROS de chuva por ano nesta aldeia 🗺️",
+   "description": "Mawsynram, na Índia, é conhecida como o lugar mais chuvoso.\n\n#shorts"
+  },
+  "hi": {
+   "title": "इस गाँव में साल में 12 मीटर बारिश होती है 🗺️",
+   "description": "मौसिनराम को पृथ्वी की सबसे ज़्यादा बारिश वाली जगह कहा जाता है।\n\n#shorts"
+  },
+  "id": {
+   "title": "12 METER hujan setahun di desa ini 🗺️",
+   "description": "Mawsynram di India dikenal sebagai tempat terbasah di Bumi.\n\n#shorts"
+  },
+  "fr": {
+   "title": "12 MÈTRES de pluie par an dans ce village 🗺️",
+   "description": "12 MÈTRES de pluie par an dans ce village.\n\n#shorts"
+  },
+  "de": {
+   "title": "12 METER Regen im Jahr in diesem Dorf 🗺️",
+   "description": "12 METER Regen im Jahr in diesem Dorf.\n\n#shorts"
+  },
+  "ar": {
+   "title": "12 مترًا من المطر سنويًا في هذه القرية 🗺️",
+   "description": "12 مترًا من المطر سنويًا في هذه القرية.\n\n#shorts"
+  },
+  "ja": {
+   "title": "年間12メートルの雨が降る村 🗺️",
+   "description": "年間12メートルの雨が降る村.\n\n#shorts"
+  }
+ }
+}

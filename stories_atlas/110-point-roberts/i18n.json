@@ -1,0 +1,62 @@
+{
+ "es": {
+  "title": "Solo se llega a este pueblo de EE. UU. pasando por CANADÁ",
+  "description": "Point Roberts está en la punta de una península canadiense.",
+  "lines": [
+   "Para llegar en coche a este pueblo estadounidense, tienes que pasar por Canadá.",
+   "Es Point Roberts, en el estado de Washington, en la punta de una península que empieza en Canadá.",
+   "La frontera sigue el paralelo cuarenta y nueve, y esa línea dejó aislado este pedacito.",
+   "Los niños mayores cruzan la frontera cuatro veces al día, solo para ir a la escuela y volver.",
+   "¿Debería seguir siendo estadounidense o unirse a Canadá?"
+  ]
+ },
+ "pt": {
+  "title": "Só dá para chegar a esta cidade dos EUA pelo CANADÁ",
+  "description": "Point Roberts fica na ponta de uma península canadense.",
+  "lines": [
+   "Para ir de carro a esta cidade americana, você precisa passar pelo Canadá.",
+   "É Point Roberts, no estado de Washington, na ponta de uma península que começa no Canadá.",
+   "A fronteira segue o paralelo quarenta e nove, e essa linha cortou este pedacinho.",
+   "As crianças mais velhas cruzam a fronteira quatro vezes por dia, só para ir à escola e voltar.",
+   "Ela deveria continuar americana ou se juntar ao Canadá?"
+  ]
+ },
+ "hi": {
+  "title": "इस अमेरिकी कस्बे तक सड़क सिर्फ़ कनाडा से होकर जाती है",
+  "description": "पॉइंट रॉबर्ट्स एक कनाडाई प्रायद्वीप के सिरे पर है।",
+  "lines": [
+   "इस अमेरिकी कस्बे तक गाड़ी से जाने के लिए आपको कनाडा से होकर जाना पड़ता है।",
+   "यह वॉशिंगटन राज्य का पॉइंट रॉबर्ट्स है, एक प्रायद्वीप के सिरे पर जो कनाडा से शुरू होता है।",
+   "सीमा उनचासवें अक्षांश पर चलती है, और उस रेखा ने इस छोटे टुकड़े को अलग कर दिया।",
+   "यहाँ के बड़े बच्चे सिर्फ़ स्कूल आने-जाने के लिए दिन में चार बार सीमा पार करते हैं।",
+   "इसे अमेरिकी रहना चाहिए या कनाडा में मिल जाना चाहिए?"
+  ]
+ },
+ "id": {
+  "title": "Kota AS ini hanya bisa dicapai lewat KANADA",
+  "description": "Point Roberts ada di ujung semenanjung Kanada.",
+  "lines": [
+   "Untuk menyetir ke kota Amerika ini, kamu harus lewat Kanada.",
+   "Ini Point Roberts, di negara bagian Washington, di ujung semenanjung yang berawal di Kanada.",
+   "Perbatasannya mengikuti garis lintang empat puluh sembilan, dan garis itu memisahkan potongan kecil ini.",
+   "Anak-anak yang lebih besar menyeberangi perbatasan empat kali sehari, hanya untuk pergi dan pulang sekolah.",
+   "Haruskah tetap milik Amerika, atau bergabung dengan Kanada?"
+  ]
+ },
+ "fr": {
+  "title": "Pour rouler jusqu'à cette ville des USA, il faut passer par le CANADA",
+  "description": "Pour rouler jusqu'à cette ville des USA, il faut passer par le CANADA."
+ },
+ "de": {
+  "title": "In diese US-Stadt fährt man nur durch KANADA",
+  "description": "In diese US-Stadt fährt man nur durch KANADA."
+ },
+ "ar": {
+  "title": "لا تصل إلى هذه البلدة الأمريكية بالسيارة إلا عبر كندا",
+  "description": "لا تصل إلى هذه البلدة الأمريكية بالسيارة إلا عبر كندا."
+ },
+ "ja": {
+  "title": "カナダを通らないと行けないアメリカの町",
+  "description": "カナダを通らないと行けないアメリカの町."
+ }
+}

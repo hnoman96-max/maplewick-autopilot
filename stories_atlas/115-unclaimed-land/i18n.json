@@ -1,0 +1,62 @@
+{
+ "es": {
+  "title": "Ningún país reclama esta TIERRA enorme",
+  "description": "La Tierra de Marie Byrd, en la Antártida, no es de nadie.",
+  "lines": [
+   "Ningún país de la Tierra reclama este territorio.",
+   "Es la Tierra de Marie Byrd, en la Antártida. Mide un millón seiscientos mil kilómetros cuadrados, casi como Irán.",
+   "Siete países reclaman otras partes de la Antártida. Pero nadie tomó nunca esta.",
+   "Y no puedes simplemente plantar una bandera. Un tratado de 1959 prohíbe nuevos reclamos.",
+   "Si pudieras, ¿cómo llamarías a tu país?"
+  ]
+ },
+ "pt": {
+  "title": "Nenhum país reivindica esta TERRA enorme",
+  "description": "A Terra de Marie Byrd, na Antártida, não é de ninguém.",
+  "lines": [
+   "Nenhum país do mundo reivindica esta terra.",
+   "É a Terra de Marie Byrd, na Antártida. Tem cerca de um milhão e seiscentos mil quilômetros quadrados, quase como o Irã.",
+   "Sete países reivindicam outras partes da Antártida. Mas ninguém nunca pegou esta.",
+   "E não dá para simplesmente fincar uma bandeira. Um tratado de 1959 proíbe novas reivindicações.",
+   "Se você pudesse, como chamaria o seu país?"
+  ]
+ },
+ "hi": {
+  "title": "इस विशाल ज़मीन पर किसी देश का दावा नहीं",
+  "description": "अंटार्कटिका की मैरी बर्ड लैंड किसी की नहीं है।",
+  "lines": [
+   "पृथ्वी का कोई देश इस ज़मीन पर दावा नहीं करता।",
+   "यह अंटार्कटिका की मैरी बर्ड लैंड है। यह लगभग सोलह लाख वर्ग किलोमीटर है, करीब ईरान जितनी बड़ी।",
+   "सात देश अंटार्कटिका के दूसरे हिस्सों पर दावा करते हैं। लेकिन इसे कभी किसी ने नहीं लिया।",
+   "और आप बस झंडा नहीं गाड़ सकते। 1959 की एक संधि नए दावों पर रोक लगाती है।",
+   "अगर आप कर सकते, तो अपने देश का क्या नाम रखते?"
+  ]
+ },
+ "id": {
+  "title": "Tidak ada negara yang mengklaim DARATAN ini",
+  "description": "Marie Byrd Land di Antarktika tidak dimiliki siapa pun.",
+  "lines": [
+   "Tidak ada negara di Bumi yang mengklaim daratan ini.",
+   "Ini Marie Byrd Land, di Antarktika. Luasnya sekitar satu koma enam juta kilometer persegi, hampir sebesar Iran.",
+   "Tujuh negara mengklaim bagian lain Antarktika. Tapi tidak ada yang pernah mengambil yang ini.",
+   "Dan kamu tidak bisa asal menancapkan bendera. Perjanjian tahun 1959 melarang klaim baru.",
+   "Kalau bisa, apa nama negaramu?"
+  ]
+ },
+ "fr": {
+  "title": "Aucun pays ne revendique cette TERRE immense",
+  "description": "Aucun pays ne revendique cette TERRE immense."
+ },
+ "de": {
+  "title": "Kein Land beansprucht dieses riesige GEBIET",
+  "description": "Kein Land beansprucht dieses riesige GEBIET."
+ },
+ "ar": {
+  "title": "لا تطالب أي دولة بهذه الأرض الشاسعة",
+  "description": "لا تطالب أي دولة بهذه الأرض الشاسعة."
+ },
+ "ja": {
+  "title": "どの国も領有を主張しない広大な土地",
+  "description": "どの国も領有を主張しない広大な土地."
+ }
+}

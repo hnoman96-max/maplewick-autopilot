@@ -1,0 +1,75 @@
+{
+ "slug": "atlas-117-japan-paris",
+ "title": "PARIS Is Further North Than All of Japan 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Paris lies at almost 49° north, above every island of Japan. Snowy Sapporo is level with Marseille on the Mediterranean, but cold wind from Siberia brings it almost five meters of snow a year.\n\nSources: Coordinates from Natural Earth; NASA Earth Observatory ('Winter Grips Japan'); Japan Meteorological Agency. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "japan",
+  "paris",
+  "sapporo",
+  "latitude",
+  "snow",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "PARIS Is Further North Than All of Japan",
+ "hook": "Paris is further north than all of Japan.",
+ "twist": "",
+ "ending": "Is your city further north than Paris?",
+ "cover": {
+  "line": 0,
+  "off": 1.6,
+  "text": [
+   "ALL OF JAPAN IS",
+   "SOUTH OF PARIS"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "PARÍS está más al norte que todo Japón 🗺️",
+   "description": "Sapporo está a la misma altura que Marsella.\n\n#shorts"
+  },
+  "pt": {
+   "title": "PARIS fica mais ao norte que todo o Japão 🗺️",
+   "description": "Sapporo fica na mesma altura que Marselha.\n\n#shorts"
+  },
+  "hi": {
+   "title": "पेरिस पूरे जापान से ज़्यादा उत्तर में है 🗺️",
+   "description": "साप्पोरो मार्सेल के बराबर अक्षांश पर है।\n\n#shorts"
+  },
+  "id": {
+   "title": "PARIS lebih utara dari seluruh Jepang 🗺️",
+   "description": "Sapporo sejajar dengan Marseille.\n\n#shorts"
+  },
+  "fr": {
+   "title": "PARIS est plus au nord que tout le Japon 🗺️",
+   "description": "PARIS est plus au nord que tout le Japon.\n\n#shorts"
+  },
+  "de": {
+   "title": "PARIS liegt nördlicher als ganz Japan 🗺️",
+   "description": "PARIS liegt nördlicher als ganz Japan.\n\n#shorts"
+  },
+  "ar": {
+   "title": "باريس تقع شمال اليابان بأكملها 🗺️",
+   "description": "باريس تقع شمال اليابان بأكملها.\n\n#shorts"
+  },
+  "ja": {
+   "title": "パリは日本のどこよりも北にある 🗺️",
+   "description": "パリは日本のどこよりも北にある.\n\n#shorts"
+  }
+ }
+}

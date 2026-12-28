@@ -1,0 +1,75 @@
+{
+ "slug": "atlas-108-africa-splitting",
+ "title": "AFRICA Is Slowly Splitting in Two 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Along the East African Rift, the eastern side of Africa is pulling away by a few millimeters a year. In roughly 5 to 10 million years, a new ocean could open there. The line on the map is approximate.\n\nSources: NBC News; The Weather Network on a Nature Communications study; Wikipedia ('East African Rift'). Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "africa",
+  "east african rift",
+  "tectonic plates",
+  "kenya",
+  "ethiopia",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "AFRICA Is Slowly Splitting in Two",
+ "hook": "Africa is slowly splitting in two.",
+ "twist": "",
+ "ending": "What would you name the new continent?",
+ "cover": {
+  "line": 0,
+  "off": 1.9,
+  "text": [
+   "AFRICA IS",
+   "SPLITTING IN TWO"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "ÁFRICA se está partiendo en dos 🗺️",
+   "description": "El este de África se separa unos milímetros al año.\n\n#shorts"
+  },
+  "pt": {
+   "title": "A ÁFRICA está se partindo em duas 🗺️",
+   "description": "O leste da África se afasta alguns milímetros por ano.\n\n#shorts"
+  },
+  "hi": {
+   "title": "अफ़्रीका धीरे-धीरे दो हिस्सों में टूट रहा है 🗺️",
+   "description": "पूर्वी अफ़्रीका हर साल कुछ मिलीमीटर दूर हो रहा है।\n\n#shorts"
+  },
+  "id": {
+   "title": "AFRIKA perlahan terbelah dua 🗺️",
+   "description": "Afrika bagian timur menjauh beberapa milimeter per tahun.\n\n#shorts"
+  },
+  "fr": {
+   "title": "L'AFRIQUE se coupe lentement en deux 🗺️",
+   "description": "L'AFRIQUE se coupe lentement en deux.\n\n#shorts"
+  },
+  "de": {
+   "title": "AFRIKA bricht langsam in zwei Teile 🗺️",
+   "description": "AFRIKA bricht langsam in zwei Teile.\n\n#shorts"
+  },
+  "ar": {
+   "title": "أفريقيا تنقسم ببطء إلى قسمين 🗺️",
+   "description": "أفريقيا تنقسم ببطء إلى قسمين.\n\n#shorts"
+  },
+  "ja": {
+   "title": "アフリカはゆっくり二つに割れている 🗺️",
+   "description": "アフリカはゆっくり二つに割れている.\n\n#shorts"
+  }
+ }
+}

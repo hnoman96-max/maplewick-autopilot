@@ -1,0 +1,62 @@
+{
+ "es": {
+  "title": "Aquí no LLOVIÓ durante 14 años",
+  "description": "Arica tiene el récord mundial de sequía: 172 meses.",
+  "lines": [
+   "En esta ciudad no llovió durante catorce años.",
+   "Es Arica, en el norte de Chile. De octubre de 1903 a enero de 1918 no se registró nada de lluvia.",
+   "Es el período seco más largo jamás medido. Y la ciudad está junto al océano más grande de la Tierra.",
+   "Los Andes frenan el aire húmedo del este, y el agua fría del mar impide que se formen nubes de lluvia.",
+   "¿Catorce años de sol o catorce años de lluvia?"
+  ]
+ },
+ "pt": {
+  "title": "Não CHOVEU aqui por 14 anos",
+  "description": "Arica tem o recorde mundial de seca: 172 meses.",
+  "lines": [
+   "Nesta cidade, não choveu por catorze anos.",
+   "É Arica, no norte do Chile. De outubro de 1903 a janeiro de 1918, nenhuma chuva foi registrada.",
+   "É o maior período seco já medido. E a cidade fica ao lado do maior oceano da Terra.",
+   "Os Andes bloqueiam o ar úmido do leste, e a água fria do mar impede a formação de nuvens de chuva.",
+   "Catorze anos de sol ou catorze anos de chuva?"
+  ]
+ },
+ "hi": {
+  "title": "यहाँ 14 साल तक बारिश नहीं हुई",
+  "description": "अरिका के नाम सबसे लंबे सूखे का विश्व रिकॉर्ड है: 172 महीने।",
+  "lines": [
+   "इस शहर में चौदह साल तक बारिश नहीं हुई।",
+   "यह उत्तरी चिली का अरिका है। अक्टूबर 1903 से जनवरी 1918 तक कोई बारिश दर्ज नहीं हुई।",
+   "यह अब तक मापा गया सबसे लंबा सूखा दौर है। और यह शहर पृथ्वी के सबसे बड़े महासागर के ठीक बगल में है।",
+   "एंडीज़ पूर्व की नम हवा को रोकता है, और समुद्र का ठंडा पानी बारिश के बादल नहीं बनने देता।",
+   "चौदह साल धूप, या चौदह साल बारिश?"
+  ]
+ },
+ "id": {
+  "title": "Tidak ada HUJAN di sini selama 14 tahun",
+  "description": "Arica memegang rekor dunia: 172 bulan tanpa hujan.",
+  "lines": [
+   "Di kota ini, tidak turun hujan selama empat belas tahun.",
+   "Ini Arica, di Chili utara. Dari Oktober 1903 sampai Januari 1918, tidak ada hujan yang tercatat.",
+   "Itu masa kering terpanjang yang pernah diukur. Padahal kotanya tepat di tepi samudra terbesar di Bumi.",
+   "Andes menghalangi udara lembap dari timur, dan air laut yang dingin mencegah awan hujan terbentuk.",
+   "Empat belas tahun cerah, atau empat belas tahun hujan?"
+  ]
+ },
+ "fr": {
+  "title": "Il n'a pas PLU ici pendant 14 ans",
+  "description": "Il n'a pas PLU ici pendant 14 ans."
+ },
+ "de": {
+  "title": "Hier hat es 14 Jahre lang nicht GEREGNET",
+  "description": "Hier hat es 14 Jahre lang nicht GEREGNET."
+ },
+ "ar": {
+  "title": "لم تمطر هنا لمدة 14 عامًا",
+  "description": "لم تمطر هنا لمدة 14 عامًا."
+ },
+ "ja": {
+  "title": "14年間、雨が降らなかった街",
+  "description": "14年間、雨が降らなかった街."
+ }
+}

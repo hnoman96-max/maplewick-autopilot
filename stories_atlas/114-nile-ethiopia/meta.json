@@ -1,0 +1,75 @@
+{
+ "slug": "atlas-114-nile-ethiopia",
+ "title": "Most of EGYPT'S Nile Water Comes From Ethiopia 🗺️ #shorts",
+ "category_id": "27",
+ "description": "The White Nile is the longer branch, but more than 80% of the Nile's water comes from the highlands of Ethiopia, mostly through the Blue Nile. The two meet in Khartoum, Sudan. River lines are simplified.\n\nSources: Wikipedia ('Nile', 'Blue Nile'); IEEE Spectrum. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "nile",
+  "egypt",
+  "ethiopia",
+  "blue nile",
+  "africa rivers",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "Most of EGYPT'S Nile Water Comes From Ethiopia",
+ "hook": "Most of Egypt's Nile water comes from Ethiopia.",
+ "twist": "",
+ "ending": "So where does the Nile really begin?",
+ "cover": {
+  "line": 2,
+  "off": 3.6,
+  "text": [
+   "EGYPT'S NILE IS",
+   "FROM ETHIOPIA"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "El agua del NILO de Egipto viene sobre todo de Etiopía 🗺️",
+   "description": "Más del 80% del agua del Nilo viene de las tierras altas de Etiopía.\n\n#shorts"
+  },
+  "pt": {
+   "title": "A água do NILO do Egito vem quase toda da Etiópia 🗺️",
+   "description": "Mais de 80% da água do Nilo vem das terras altas da Etiópia.\n\n#shorts"
+  },
+  "hi": {
+   "title": "मिस्र की नील का ज़्यादातर पानी इथियोपिया से आता है 🗺️",
+   "description": "नील का 80% से ज़्यादा पानी इथियोपिया के ऊँचे इलाकों से आता है।\n\n#shorts"
+  },
+  "id": {
+   "title": "Air NIL di Mesir kebanyakan dari Etiopia 🗺️",
+   "description": "Lebih dari 80% air Nil berasal dari dataran tinggi Etiopia.\n\n#shorts"
+  },
+  "fr": {
+   "title": "L'eau du NIL en Égypte vient surtout d'Éthiopie 🗺️",
+   "description": "L'eau du NIL en Égypte vient surtout d'Éthiopie.\n\n#shorts"
+  },
+  "de": {
+   "title": "Ägyptens NILWASSER kommt größtenteils aus Äthiopien 🗺️",
+   "description": "Ägyptens NILWASSER kommt größtenteils aus Äthiopien.\n\n#shorts"
+  },
+  "ar": {
+   "title": "معظم مياه النيل في مصر تأتي من إثيوبيا 🗺️",
+   "description": "معظم مياه النيل في مصر تأتي من إثيوبيا.\n\n#shorts"
+  },
+  "ja": {
+   "title": "エジプトのナイル川の水はほとんどエチオピアから 🗺️",
+   "description": "エジプトのナイル川の水はほとんどエチオピアから.\n\n#shorts"
+  }
+ }
+}

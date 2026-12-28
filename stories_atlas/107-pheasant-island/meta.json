@@ -1,0 +1,75 @@
+{
+ "slug": "atlas-107-pheasant-island",
+ "title": "This Island Changes COUNTRY Every Six Months 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Pheasant Island sits in the Bidasoa river between Spain and France. Spain runs it from February to July, France from August to January. They have shared it since a peace treaty was signed there in 1659.\n\nSources: Wikipedia ('Pheasant Island'); Euronews (2024); Connexion France. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "pheasant island",
+  "spain",
+  "france",
+  "borders",
+  "strange borders",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "This Island Changes COUNTRY Every Six Months",
+ "hook": "This island changes country every six months.",
+ "twist": "",
+ "ending": "So who should keep it: Spain, or France?",
+ "cover": {
+  "line": 2,
+  "off": 2.6,
+  "text": [
+   "SPAIN OR FRANCE?",
+   "IT SWITCHES"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Esta isla cambia de PAÍS cada seis meses 🗺️",
+   "description": "La isla de los Faisanes es de España medio año y de Francia el otro medio.\n\n#shorts"
+  },
+  "pt": {
+   "title": "Esta ilha muda de PAÍS a cada seis meses 🗺️",
+   "description": "A ilha dos Faisões é da Espanha metade do ano e da França na outra metade.\n\n#shorts"
+  },
+  "hi": {
+   "title": "यह द्वीप हर छह महीने में देश बदलता है 🗺️",
+   "description": "फ़ेज़ेंट द्वीप आधे साल स्पेन का और आधे साल फ़्रांस का रहता है।\n\n#shorts"
+  },
+  "id": {
+   "title": "Pulau ini berganti NEGARA setiap enam bulan 🗺️",
+   "description": "Pulau Faisans milik Spanyol setengah tahun dan Prancis setengah tahun.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Cette île change de PAYS tous les six mois 🗺️",
+   "description": "Cette île change de PAYS tous les six mois.\n\n#shorts"
+  },
+  "de": {
+   "title": "Diese Insel wechselt alle sechs Monate das LAND 🗺️",
+   "description": "Diese Insel wechselt alle sechs Monate das LAND.\n\n#shorts"
+  },
+  "ar": {
+   "title": "هذه الجزيرة تغيّر دولتها كل ستة أشهر 🗺️",
+   "description": "هذه الجزيرة تغيّر دولتها كل ستة أشهر.\n\n#shorts"
+  },
+  "ja": {
+   "title": "半年ごとに国が変わる島 🗺️",
+   "description": "半年ごとに国が変わる島.\n\n#shorts"
+  }
+ }
+}

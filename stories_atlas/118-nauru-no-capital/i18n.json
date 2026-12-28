@@ -1,0 +1,62 @@
+{
+ "es": {
+  "title": "El país SIN capital oficial",
+  "description": "Nauru mide unos 21 km² y no tiene capital oficial.",
+  "lines": [
+   "Este país no tiene una capital oficial.",
+   "Es Nauru, una isla del Pacífico. Es el tercer país más pequeño del mundo.",
+   "Todo el país mide solo unos veintiún kilómetros cuadrados. El aeropuerto de Denver es más de seis veces mayor.",
+   "El gobierno está en un distrito llamado Yaren. Pero nadie lo convirtió nunca en la capital oficial.",
+   "¿Podrías vivir en un país tan pequeño?"
+  ]
+ },
+ "pt": {
+  "title": "O país SEM capital oficial",
+  "description": "Nauru tem cerca de 21 km² e nenhuma capital oficial.",
+  "lines": [
+   "Este país não tem uma capital oficial.",
+   "É Nauru, uma ilha no Pacífico. É o terceiro menor país do mundo.",
+   "O país inteiro tem só cerca de vinte e um quilômetros quadrados. O aeroporto de Denver é mais de seis vezes maior.",
+   "O governo fica em um distrito chamado Yaren. Mas ninguém nunca fez dele a capital oficial.",
+   "Você conseguiria morar em um país tão pequeno?"
+  ]
+ },
+ "hi": {
+  "title": "वह देश जिसकी कोई आधिकारिक राजधानी नहीं",
+  "description": "नाउरू लगभग 21 वर्ग किमी का है।",
+  "lines": [
+   "इस देश की कोई आधिकारिक राजधानी नहीं है।",
+   "यह नाउरू है, प्रशांत महासागर का एक द्वीप। यह दुनिया का तीसरा सबसे छोटा देश है।",
+   "पूरा देश सिर्फ़ लगभग इक्कीस वर्ग किलोमीटर का है। डेनवर का हवाई अड्डा छह गुना से भी बड़ा है।",
+   "सरकार यारेन नाम के ज़िले में बैठती है। लेकिन इसे कभी आधिकारिक राजधानी नहीं बनाया गया।",
+   "क्या आप इतने छोटे देश में रह सकते हैं?"
+  ]
+ },
+ "id": {
+  "title": "Negara TANPA ibu kota resmi",
+  "description": "Nauru luasnya sekitar 21 km² dan tanpa ibu kota resmi.",
+  "lines": [
+   "Negara ini tidak punya ibu kota resmi.",
+   "Ini Nauru, pulau di Pasifik. Ini negara terkecil ketiga di dunia.",
+   "Seluruh negaranya hanya sekitar dua puluh satu kilometer persegi. Bandara Denver lebih dari enam kali lebih besar.",
+   "Pemerintahnya ada di distrik bernama Yaren. Tapi tidak ada yang pernah menjadikannya ibu kota resmi.",
+   "Bisakah kamu tinggal di negara sekecil ini?"
+  ]
+ },
+ "fr": {
+  "title": "Le pays SANS capitale officielle",
+  "description": "Le pays SANS capitale officielle."
+ },
+ "de": {
+  "title": "Das Land OHNE offizielle Hauptstadt",
+  "description": "Das Land OHNE offizielle Hauptstadt."
+ },
+ "ar": {
+  "title": "البلد الذي ليس له عاصمة رسمية",
+  "description": "البلد الذي ليس له عاصمة رسمية."
+ },
+ "ja": {
+  "title": "公式の首都がない国",
+  "description": "公式の首都がない国."
+ }
+}

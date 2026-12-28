@@ -1,0 +1,75 @@
+{
+ "slug": "atlas-113-png-languages",
+ "title": "This Country Speaks 840 LANGUAGES 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Papua New Guinea has around 840 living languages, more than one in ten of all the languages on Earth, for about nine million people. Mountains and forest are a big part of the reason, though linguists still debate the rest. Dots on the map are only an illustration.\n\nSources: Ethnologue; Guinness World Records; Our World in Data (2025); Omniglot. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "papua new guinea",
+  "languages",
+  "linguistics",
+  "oceania",
+  "world records",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "This Country Speaks 840 LANGUAGES",
+ "hook": "More than one in ten of the world's languages is spoken in this one country.",
+ "twist": "",
+ "ending": "How many languages do you speak?",
+ "cover": {
+  "line": 0,
+  "off": 2.4,
+  "text": [
+   "1 COUNTRY,",
+   "840 LANGUAGES"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Este país habla 840 IDIOMAS 🗺️",
+   "description": "Papúa Nueva Guinea tiene más de uno de cada diez idiomas del mundo.\n\n#shorts"
+  },
+  "pt": {
+   "title": "Este país fala 840 LÍNGUAS 🗺️",
+   "description": "Papua-Nova Guiné tem mais de uma em cada dez línguas do mundo.\n\n#shorts"
+  },
+  "hi": {
+   "title": "इस देश में 840 भाषाएँ बोली जाती हैं 🗺️",
+   "description": "पापुआ न्यू गिनी में दुनिया की दस में से एक से ज़्यादा भाषाएँ हैं।\n\n#shorts"
+  },
+  "id": {
+   "title": "Negara ini punya 840 BAHASA 🗺️",
+   "description": "Papua Nugini memiliki lebih dari sepersepuluh bahasa dunia.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Ce pays parle 840 LANGUES 🗺️",
+   "description": "Ce pays parle 840 LANGUES.\n\n#shorts"
+  },
+  "de": {
+   "title": "In diesem Land spricht man 840 SPRACHEN 🗺️",
+   "description": "In diesem Land spricht man 840 SPRACHEN.\n\n#shorts"
+  },
+  "ar": {
+   "title": "هذا البلد يتحدث 840 لغة 🗺️",
+   "description": "هذا البلد يتحدث 840 لغة.\n\n#shorts"
+  },
+  "ja": {
+   "title": "840の言語が話される国 🗺️",
+   "description": "840の言語が話される国.\n\n#shorts"
+  }
+ }
+}

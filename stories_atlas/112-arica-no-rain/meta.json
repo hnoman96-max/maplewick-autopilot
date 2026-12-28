@@ -1,0 +1,75 @@
+{
+ "slug": "atlas-112-arica-no-rain",
+ "title": "It Didn't RAIN Here for 14 Years 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Arica in northern Chile holds the world record for the longest dry period: 172 months without recorded rain, from October 1903 to January 1918, even though it sits on the Pacific coast. The Andes and cold ocean water keep the rain away.\n\nSources: World Meteorological Organization records table (2025); Guinness World Records; NOAA Climate.gov. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "arica",
+  "chile",
+  "atacama",
+  "driest place",
+  "weather records",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "It Didn't RAIN Here for 14 Years",
+ "hook": "In this city, it didn't rain for fourteen years.",
+ "twist": "",
+ "ending": "Fourteen years of sun, or fourteen years of rain?",
+ "cover": {
+  "line": 1,
+  "off": 1.4,
+  "text": [
+   "NO RAIN",
+   "FOR 14 YEARS"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Aquí no LLOVIÓ durante 14 años 🗺️",
+   "description": "Arica tiene el récord mundial de sequía: 172 meses.\n\n#shorts"
+  },
+  "pt": {
+   "title": "Não CHOVEU aqui por 14 anos 🗺️",
+   "description": "Arica tem o recorde mundial de seca: 172 meses.\n\n#shorts"
+  },
+  "hi": {
+   "title": "यहाँ 14 साल तक बारिश नहीं हुई 🗺️",
+   "description": "अरिका के नाम सबसे लंबे सूखे का विश्व रिकॉर्ड है: 172 महीने।\n\n#shorts"
+  },
+  "id": {
+   "title": "Tidak ada HUJAN di sini selama 14 tahun 🗺️",
+   "description": "Arica memegang rekor dunia: 172 bulan tanpa hujan.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Il n'a pas PLU ici pendant 14 ans 🗺️",
+   "description": "Il n'a pas PLU ici pendant 14 ans.\n\n#shorts"
+  },
+  "de": {
+   "title": "Hier hat es 14 Jahre lang nicht GEREGNET 🗺️",
+   "description": "Hier hat es 14 Jahre lang nicht GEREGNET.\n\n#shorts"
+  },
+  "ar": {
+   "title": "لم تمطر هنا لمدة 14 عامًا 🗺️",
+   "description": "لم تمطر هنا لمدة 14 عامًا.\n\n#shorts"
+  },
+  "ja": {
+   "title": "14年間、雨が降らなかった街 🗺️",
+   "description": "14年間、雨が降らなかった街.\n\n#shorts"
+  }
+ }
+}

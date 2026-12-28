@@ -1,0 +1,75 @@
+{
+ "slug": "atlas-118-nauru-no-capital",
+ "title": "The Country With NO Official Capital 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Nauru is the third smallest country in the world, about 21 square kilometers. Its government sits in Yaren, but the country has no official capital. Denver's airport covers more than six times as much land.\n\nSources: EBSCO Research Starters ('Yaren, Nauru'); WorldAtlas; Denver International Airport. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "nauru",
+  "smallest country",
+  "pacific island",
+  "capital city",
+  "oceania",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "The Country With NO Official Capital",
+ "hook": "This country doesn't have an official capital city.",
+ "twist": "",
+ "ending": "Could you live in a country this small?",
+ "cover": {
+  "line": 3,
+  "off": 2.2,
+  "text": [
+   "NO OFFICIAL",
+   "CAPITAL CITY"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "El país SIN capital oficial 🗺️",
+   "description": "Nauru mide unos 21 km² y no tiene capital oficial.\n\n#shorts"
+  },
+  "pt": {
+   "title": "O país SEM capital oficial 🗺️",
+   "description": "Nauru tem cerca de 21 km² e nenhuma capital oficial.\n\n#shorts"
+  },
+  "hi": {
+   "title": "वह देश जिसकी कोई आधिकारिक राजधानी नहीं 🗺️",
+   "description": "नाउरू लगभग 21 वर्ग किमी का है।\n\n#shorts"
+  },
+  "id": {
+   "title": "Negara TANPA ibu kota resmi 🗺️",
+   "description": "Nauru luasnya sekitar 21 km² dan tanpa ibu kota resmi.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Le pays SANS capitale officielle 🗺️",
+   "description": "Le pays SANS capitale officielle.\n\n#shorts"
+  },
+  "de": {
+   "title": "Das Land OHNE offizielle Hauptstadt 🗺️",
+   "description": "Das Land OHNE offizielle Hauptstadt.\n\n#shorts"
+  },
+  "ar": {
+   "title": "البلد الذي ليس له عاصمة رسمية 🗺️",
+   "description": "البلد الذي ليس له عاصمة رسمية.\n\n#shorts"
+  },
+  "ja": {
+   "title": "公式の首都がない国 🗺️",
+   "description": "公式の首都がない国.\n\n#shorts"
+  }
+ }
+}

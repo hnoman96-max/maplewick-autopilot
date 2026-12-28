@@ -1,0 +1,75 @@
+{
+ "slug": "atlas-109-cape-town-antarctica",
+ "title": "CAPE TOWN Is Closer to Antarctica Than to Egypt 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Cape Town is about 4,000 km from the coast of Antarctica, but more than 6,000 km from the nearest part of Egypt. Even Nigeria is further away.\n\nSources: Distances calculated from Natural Earth map data. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "cape town",
+  "south africa",
+  "antarctica",
+  "egypt",
+  "africa",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "CAPE TOWN Is Closer to Antarctica Than to Egypt",
+ "hook": "Cape Town is closer to Antarctica than it is to Egypt.",
+ "twist": "",
+ "ending": "So where would you go first: the pyramids, or the penguins?",
+ "cover": {
+  "line": 0,
+  "off": 1.9,
+  "text": [
+   "CLOSER TO ICE",
+   "THAN EGYPT"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "CIUDAD DEL CABO está más cerca de la Antártida que de Egipto 🗺️",
+   "description": "La Antártida está a unos 4.000 km y Egipto a más de 6.000.\n\n#shorts"
+  },
+  "pt": {
+   "title": "A CIDADE DO CABO fica mais perto da Antártida que do Egito 🗺️",
+   "description": "A Antártida fica a cerca de 4.000 km e o Egito a mais de 6.000.\n\n#shorts"
+  },
+  "hi": {
+   "title": "केप टाउन मिस्र से ज़्यादा अंटार्कटिका के करीब है 🗺️",
+   "description": "अंटार्कटिका लगभग 4,000 किमी और मिस्र 6,000 किमी से ज़्यादा दूर है।\n\n#shorts"
+  },
+  "id": {
+   "title": "CAPE TOWN lebih dekat ke Antarktika daripada ke Mesir 🗺️",
+   "description": "Antarktika sekitar 4.000 km, Mesir lebih dari 6.000 km.\n\n#shorts"
+  },
+  "fr": {
+   "title": "LE CAP est plus proche de l'Antarctique que de l'Égypte 🗺️",
+   "description": "LE CAP est plus proche de l'Antarctique que de l'Égypte.\n\n#shorts"
+  },
+  "de": {
+   "title": "KAPSTADT liegt näher an der Antarktis als an Ägypten 🗺️",
+   "description": "KAPSTADT liegt näher an der Antarktis als an Ägypten.\n\n#shorts"
+  },
+  "ar": {
+   "title": "كيب تاون أقرب إلى أنتاركتيكا من مصر 🗺️",
+   "description": "كيب تاون أقرب إلى أنتاركتيكا من مصر.\n\n#shorts"
+  },
+  "ja": {
+   "title": "ケープタウンはエジプトより南極に近い 🗺️",
+   "description": "ケープタウンはエジプトより南極に近い.\n\n#shorts"
+  }
+ }
+}

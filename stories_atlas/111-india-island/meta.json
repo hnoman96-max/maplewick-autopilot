@@ -1,0 +1,75 @@
+{
+ "slug": "atlas-111-india-island",
+ "title": "INDIA Used to Be a Giant Island 🗺️ #shorts",
+ "category_id": "27",
+ "description": "India was once a huge island far south of Asia. It drifted north, hit Asia about 40 to 50 million years ago, and pushed up the Himalayas, which are still rising. The other coastlines on the map are today's, and India's path is simplified.\n\nSources: USGS ('The Himalayas: Two continents collide'). Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "india",
+  "himalayas",
+  "tectonic plates",
+  "island",
+  "asia",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "INDIA Used to Be a Giant Island",
+ "hook": "India used to be a giant island.",
+ "twist": "",
+ "ending": "And they're still rising today. Would you climb them now, or wait?",
+ "cover": {
+  "line": 1,
+  "off": 1.2,
+  "text": [
+   "INDIA WAS",
+   "AN ISLAND"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "INDIA era una isla gigante 🗺️",
+   "description": "India chocó con Asia y levantó el Himalaya.\n\n#shorts"
+  },
+  "pt": {
+   "title": "A ÍNDIA já foi uma ilha gigante 🗺️",
+   "description": "A Índia bateu na Ásia e ergueu o Himalaia.\n\n#shorts"
+  },
+  "hi": {
+   "title": "भारत कभी एक विशाल द्वीप था 🗺️",
+   "description": "भारत एशिया से टकराया और हिमालय बना।\n\n#shorts"
+  },
+  "id": {
+   "title": "INDIA dulu pulau raksasa 🗺️",
+   "description": "India menabrak Asia dan mengangkat Himalaya.\n\n#shorts"
+  },
+  "fr": {
+   "title": "L'INDE était une île géante 🗺️",
+   "description": "L'INDE était une île géante.\n\n#shorts"
+  },
+  "de": {
+   "title": "INDIEN war einmal eine riesige Insel 🗺️",
+   "description": "INDIEN war einmal eine riesige Insel.\n\n#shorts"
+  },
+  "ar": {
+   "title": "كانت الهند جزيرة عملاقة 🗺️",
+   "description": "كانت الهند جزيرة عملاقة.\n\n#shorts"
+  },
+  "ja": {
+   "title": "インドは昔、巨大な島だった 🗺️",
+   "description": "インドは昔、巨大な島だった.\n\n#shorts"
+  }
+ }
+}

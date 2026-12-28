@@ -1,0 +1,75 @@
+{
+ "slug": "atlas-120-malacca-strait",
+ "title": "A Fifth of World Trade Squeezes Through This GAP 🗺️ #shorts",
+ "category_id": "27",
+ "description": "The Strait of Malacca runs between Malaysia, Indonesia and Singapore. It is about 2.8 km wide at its narrowest point, but it carries roughly a fifth of the world's sea trade. More than 102,500 ships used it in 2025.\n\nSources: Reuters explainer (April 2026) citing CSIS and Malaysia's Marine Department. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "malacca strait",
+  "singapore",
+  "malaysia",
+  "indonesia",
+  "shipping",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "A Fifth of World Trade Squeezes Through This GAP",
+ "hook": "A fifth of the world's sea trade squeezes through this gap.",
+ "twist": "",
+ "ending": "If it ever closed, what would you miss first?",
+ "cover": {
+  "line": 1,
+  "off": 3.4,
+  "text": [
+   "WORLD TRADE",
+   "FITS IN HERE"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Una quinta parte del comercio pasa por este HUECO 🗺️",
+   "description": "El estrecho de Malaca mide 2,8 km en su punto más angosto.\n\n#shorts"
+  },
+  "pt": {
+   "title": "Um quinto do comércio mundial passa por este VÃO 🗺️",
+   "description": "O estreito de Malaca tem 2,8 km no ponto mais estreito.\n\n#shorts"
+  },
+  "hi": {
+   "title": "दुनिया के व्यापार का पाँचवाँ हिस्सा इस रास्ते से 🗺️",
+   "description": "मलक्का जलडमरूमध्य सबसे संकरी जगह पर 2.8 किमी चौड़ा है।\n\n#shorts"
+  },
+  "id": {
+   "title": "Seperlima perdagangan dunia lewat CELAH ini 🗺️",
+   "description": "Selat Malaka hanya 2,8 km di titik tersempitnya.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Un cinquième du commerce mondial passe par ce PASSAGE 🗺️",
+   "description": "Un cinquième du commerce mondial passe par ce PASSAGE.\n\n#shorts"
+  },
+  "de": {
+   "title": "Ein Fünftel des Welthandels passt durch diese LÜCKE 🗺️",
+   "description": "Ein Fünftel des Welthandels passt durch diese LÜCKE.\n\n#shorts"
+  },
+  "ar": {
+   "title": "خُمس تجارة العالم يمر عبر هذا المضيق 🗺️",
+   "description": "خُمس تجارة العالم يمر عبر هذا المضيق.\n\n#shorts"
+  },
+  "ja": {
+   "title": "世界貿易の5分の1が通るすき間 🗺️",
+   "description": "世界貿易の5分の1が通るすき間.\n\n#shorts"
+  }
+ }
+}

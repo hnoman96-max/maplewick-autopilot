@@ -1,0 +1,62 @@
+{
+ "es": {
+  "title": "Una quinta parte del comercio pasa por este HUECO",
+  "description": "El estrecho de Malaca mide 2,8 km en su punto más angosto.",
+  "lines": [
+   "Una quinta parte del comercio marítimo mundial se aprieta por este hueco.",
+   "Es el estrecho de Malaca, entre Malasia, Indonesia y Singapur.",
+   "En su punto más angosto, mide menos de tres kilómetros de ancho.",
+   "Aun así, más de cien mil barcos pasaron en 2025. Es más o menos uno cada cinco minutos.",
+   "Si algún día se cerrara, ¿qué extrañarías primero?"
+  ]
+ },
+ "pt": {
+  "title": "Um quinto do comércio mundial passa por este VÃO",
+  "description": "O estreito de Malaca tem 2,8 km no ponto mais estreito.",
+  "lines": [
+   "Um quinto do comércio marítimo mundial se espreme por este vão.",
+   "É o estreito de Malaca, entre a Malásia, a Indonésia e Singapura.",
+   "No ponto mais estreito, ele tem menos de três quilômetros de largura.",
+   "Mesmo assim, mais de cem mil navios passaram em 2025. É mais ou menos um a cada cinco minutos.",
+   "Se um dia ele fechasse, do que você sentiria falta primeiro?"
+  ]
+ },
+ "hi": {
+  "title": "दुनिया के व्यापार का पाँचवाँ हिस्सा इस रास्ते से",
+  "description": "मलक्का जलडमरूमध्य सबसे संकरी जगह पर 2.8 किमी चौड़ा है।",
+  "lines": [
+   "दुनिया के समुद्री व्यापार का पाँचवाँ हिस्सा इस संकरे रास्ते से गुज़रता है।",
+   "यह मलक्का जलडमरूमध्य है, मलेशिया, इंडोनेशिया और सिंगापुर के बीच।",
+   "सबसे संकरी जगह पर यह तीन किलोमीटर से भी कम चौड़ा है।",
+   "फिर भी 2025 में एक लाख से ज़्यादा जहाज़ यहाँ से गुज़रे। यानी लगभग हर पाँच मिनट में एक।",
+   "अगर यह कभी बंद हो जाए, तो आपको सबसे पहले किस चीज़ की कमी लगेगी?"
+  ]
+ },
+ "id": {
+  "title": "Seperlima perdagangan dunia lewat CELAH ini",
+  "description": "Selat Malaka hanya 2,8 km di titik tersempitnya.",
+  "lines": [
+   "Seperlima perdagangan laut dunia berdesakan lewat celah ini.",
+   "Ini Selat Malaka, di antara Malaysia, Indonesia, dan Singapura.",
+   "Di titik tersempitnya, lebarnya kurang dari tiga kilometer.",
+   "Tapi lebih dari seratus ribu kapal lewat pada 2025. Itu kira-kira satu kapal setiap lima menit.",
+   "Kalau selat ini ditutup, apa yang pertama kali kamu rindukan?"
+  ]
+ },
+ "fr": {
+  "title": "Un cinquième du commerce mondial passe par ce PASSAGE",
+  "description": "Un cinquième du commerce mondial passe par ce PASSAGE."
+ },
+ "de": {
+  "title": "Ein Fünftel des Welthandels passt durch diese LÜCKE",
+  "description": "Ein Fünftel des Welthandels passt durch diese LÜCKE."
+ },
+ "ar": {
+  "title": "خُمس تجارة العالم يمر عبر هذا المضيق",
+  "description": "خُمس تجارة العالم يمر عبر هذا المضيق."
+ },
+ "ja": {
+  "title": "世界貿易の5分の1が通るすき間",
+  "description": "世界貿易の5分の1が通るすき間."
+ }
+}

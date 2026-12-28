@@ -1,0 +1,75 @@
+{
+ "slug": "atlas-115-unclaimed-land",
+ "title": "No Country Claims This Huge LAND 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Marie Byrd Land in Antarctica covers about 1.6 million square kilometers, and it is the largest piece of land on Earth that no country claims. A treaty from 1959 bans new claims. The area on the map is approximate.\n\nSources: Wikipedia ('Marie Byrd Land', 'Territorial claims in Antarctica'); Atlas Obscura. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "antarctica",
+  "marie byrd land",
+  "unclaimed land",
+  "terra nullius",
+  "borders",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "No Country Claims This Huge LAND",
+ "hook": "No country on Earth claims this land.",
+ "twist": "",
+ "ending": "If you could, what would you call your country?",
+ "cover": {
+  "line": 1,
+  "off": 2.4,
+  "text": [
+   "NOBODY",
+   "OWNS THIS"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Ningún país reclama esta TIERRA enorme 🗺️",
+   "description": "La Tierra de Marie Byrd, en la Antártida, no es de nadie.\n\n#shorts"
+  },
+  "pt": {
+   "title": "Nenhum país reivindica esta TERRA enorme 🗺️",
+   "description": "A Terra de Marie Byrd, na Antártida, não é de ninguém.\n\n#shorts"
+  },
+  "hi": {
+   "title": "इस विशाल ज़मीन पर किसी देश का दावा नहीं 🗺️",
+   "description": "अंटार्कटिका की मैरी बर्ड लैंड किसी की नहीं है।\n\n#shorts"
+  },
+  "id": {
+   "title": "Tidak ada negara yang mengklaim DARATAN ini 🗺️",
+   "description": "Marie Byrd Land di Antarktika tidak dimiliki siapa pun.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Aucun pays ne revendique cette TERRE immense 🗺️",
+   "description": "Aucun pays ne revendique cette TERRE immense.\n\n#shorts"
+  },
+  "de": {
+   "title": "Kein Land beansprucht dieses riesige GEBIET 🗺️",
+   "description": "Kein Land beansprucht dieses riesige GEBIET.\n\n#shorts"
+  },
+  "ar": {
+   "title": "لا تطالب أي دولة بهذه الأرض الشاسعة 🗺️",
+   "description": "لا تطالب أي دولة بهذه الأرض الشاسعة.\n\n#shorts"
+  },
+  "ja": {
+   "title": "どの国も領有を主張しない広大な土地 🗺️",
+   "description": "どの国も領有を主張しない広大な土地.\n\n#shorts"
+  }
+ }
+}
