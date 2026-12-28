@@ -1,0 +1,72 @@
+{
+ "slug": "atlas-121-sea-rise-100m",
+ "title": "What If the SEA Rose 100 Meters? 🗺️ #shorts",
+ "category_id": "27",
+ "description": "The sea rises 100 meters and we check what is left of every country. The Netherlands, Denmark and Bangladesh almost vanish, but Russia loses the most land. Calculated from elevation data in cells of about 5 km, so small details are approximate. Greenland and Antarctica are left out because of their ice. If all the ice on Earth melted, the sea would rise about 70 meters.\n\nSources: AWS Terrain Tiles (Mapzen, SRTM, GMTED2010, ETOPO1); USGS; World Bank; satellite image: NASA Blue Marble. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "sea level rise",
+  "what if",
+  "flooded map",
+  "netherlands",
+  "bangladesh",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "What If the SEA Rose 100 Meters?",
+ "hook": "What if the sea rose one hundred meters? Let's see if your country survives.",
+ "twist": "",
+ "ending": "So how much of your country is left?",
+ "cover": {
+  "line": 4,
+  "off": 3.4,
+  "text": [
+   "SEA +100 M",
+   "WHO IS LEFT?"
+  ]
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Y si el MAR subiera 100 metros? 🗺️",
+   "description": "Países Bajos, Dinamarca y Bangladés casi desaparecen, pero Rusia pierde más tierra que nadie.\n\n#shorts"
+  },
+  "pt": {
+   "title": "E se o MAR subisse 100 metros? 🗺️",
+   "description": "Holanda, Dinamarca e Bangladesh quase somem, mas a Rússia perde mais terra que todos.\n\n#shorts"
+  },
+  "hi": {
+   "title": "अगर समुद्र 100 मीटर ऊपर उठ जाए तो? 🗺️",
+   "description": "नीदरलैंड, डेनमार्क और बांग्लादेश लगभग गायब, लेकिन सबसे ज़्यादा ज़मीन रूस खोता है।\n\n#shorts"
+  },
+  "id": {
+   "title": "Bagaimana jika LAUT naik 100 meter? 🗺️",
+   "description": "Belanda, Denmark, dan Bangladesh hampir lenyap, tapi Rusia kehilangan daratan paling banyak.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Et si la MER montait de 100 mètres ? 🗺️",
+   "description": "Les Pays-Bas, le Danemark et le Bangladesh disparaissent presque.\n\n#shorts"
+  },
+  "de": {
+   "title": "Was, wenn das MEER um 100 Meter steigt? 🗺️",
+   "description": "Die Niederlande, Dänemark und Bangladesch verschwinden fast.\n\n#shorts"
+  },
+  "ar": {
+   "title": "ماذا لو ارتفع البحر 100 متر؟ 🗺️",
+   "description": "هولندا والدنمارك وبنغلاديش تختفي تقريبًا.\n\n#shorts"
+  },
+  "ja": {
+   "title": "もし海面が100メートル上がったら？ 🗺️",
+   "description": "オランダ、デンマーク、バングラデシュはほぼ消えます。\n\n#shorts"
+  }
+ }
+}

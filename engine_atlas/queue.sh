@@ -1,7 +1,7 @@
 #!/bin/bash
 # Restart-safe render queue for Atlas videos. Re-run any time (e.g. after a container restart):
 #   nohup setsid bash engine_atlas/queue.sh > /tmp/atlas_queue.log 2>&1 < /dev/null &
-# Each line of engine_atlas/queue.txt is "<story dir> <mode>", mode = short | long-el | long-free.
+# Each line of engine_atlas/queue.txt is "<story dir> <mode>", mode = short | short-free | long-el | long-free.
 # A job is skipped when output/atlas-<dir>.mp4 is newer than its story.py. Shorts never fall back to the free voice.
 cd "$(dirname "$0")/.."
 unset ATLAS_LANDSCAPE FORCE_KOKORO NO_KOKORO_FALLBACK  # each job sets its own; a leaked landscape flag rendered Shorts sideways on 2026-12-24
@@ -14,6 +14,7 @@ while read -r d mode <&3; do
   echo "=== $d ($mode) $(date -u +%FT%TZ)"
   case "$mode" in
     short) env="NO_KOKORO_FALLBACK=1"; python3 engine_atlas/short_kit.py "stories_atlas/$d" >/dev/null;;
+    short-free) env="FORCE_KOKORO=1"; python3 engine_atlas/short_kit.py "stories_atlas/$d" >/dev/null;;
     long-el) env="NO_KOKORO_FALLBACK=1 ATLAS_LANDSCAPE=1";;
     long-free) env="FORCE_KOKORO=1 ATLAS_LANDSCAPE=1";;
   esac

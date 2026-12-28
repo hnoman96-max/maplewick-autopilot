@@ -148,7 +148,7 @@ def render_flat(c, spec, t, T, landscape):
     cam = lerp_flat(a, b, ease(min(1.0, t / max(0.01, f.get("move", T)))))
     cam.scale *= 1 + 0.015 * min(t, 12.0)  # slow push-in
     hl = {k: (v if isinstance(v, tuple) else (v, 255)) for k, v in spec.get("hl", {}).items()}
-    draw_flat(c, cam, t, highlight=hl, ghosts=f.get("ghosts", ()), shallow=f.get("shallow"))
+    draw_flat(c, cam, t, highlight=hl, ghosts=f.get("ghosts", ()), shallow=f.get("shallow"), sat=f.get("sat"))
     for pts, col, wd, at, dur in spec.get("lines", []):
         if t >= at:
             u = ease(min(1.0, (t - at) / max(0.01, dur)))

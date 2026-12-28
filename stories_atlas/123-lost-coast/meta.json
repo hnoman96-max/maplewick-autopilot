@@ -1,0 +1,72 @@
+{
+ "slug": "atlas-123-lost-coast",
+ "title": "What If Every Country Lost Its COAST? 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Everything within 100 km of the sea disappears. Ireland, Cuba, Denmark and Panama vanish, Japan and the UK keep about 2%, and Canada falls from the second biggest country to the fifth. Calculated from map data with cells of about 5 km. The Caspian Sea is counted as a lake, Greenland is counted separately from Denmark, and Antarctica is left out of the ranking.\n\nSources: Calculated from Natural Earth map data; satellite image: NASA Blue Marble. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "coastline",
+  "what if",
+  "japan",
+  "united kingdom",
+  "canada",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "What If Every Country Lost Its COAST?",
+ "hook": "What if every country lost its coast?",
+ "twist": "",
+ "ending": "Is your home still on the map?",
+ "cover": {
+  "line": 3,
+  "off": 3.0,
+  "text": [
+   "NO MORE COAST",
+   "WHO SURVIVES?"
+  ]
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Y si cada país perdiera su COSTA? 🗺️",
+   "description": "Irlanda, Cuba, Dinamarca y Panamá desaparecen por completo.\n\n#shorts"
+  },
+  "pt": {
+   "title": "E se cada país perdesse o seu LITORAL? 🗺️",
+   "description": "Irlanda, Cuba, Dinamarca e Panamá somem por completo.\n\n#shorts"
+  },
+  "hi": {
+   "title": "अगर हर देश अपना समुद्र तट खो दे तो? 🗺️",
+   "description": "आयरलैंड, क्यूबा, डेनमार्क और पनामा पूरी तरह गायब।\n\n#shorts"
+  },
+  "id": {
+   "title": "Bagaimana jika tiap negara kehilangan PANTAINYA? 🗺️",
+   "description": "Irlandia, Kuba, Denmark, dan Panama lenyap sepenuhnya.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Et si chaque pays perdait sa CÔTE ? 🗺️",
+   "description": "L'Irlande, Cuba, le Danemark et le Panama disparaissent.\n\n#shorts"
+  },
+  "de": {
+   "title": "Was, wenn jedes Land seine KÜSTE verliert? 🗺️",
+   "description": "Irland, Kuba, Dänemark und Panama verschwinden.\n\n#shorts"
+  },
+  "ar": {
+   "title": "ماذا لو فقدت كل دولة ساحلها؟ 🗺️",
+   "description": "تختفي أيرلندا وكوبا والدنمارك وبنما.\n\n#shorts"
+  },
+  "ja": {
+   "title": "もしすべての国が海岸を失ったら？ 🗺️",
+   "description": "アイルランド、キューバ、デンマーク、パナマは消えます。\n\n#shorts"
+  }
+ }
+}

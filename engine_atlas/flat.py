@@ -127,9 +127,13 @@ def draw_shallow(c, cam, metres, colr, alpha, box=None):
     c.restore()
 
 
-def draw_flat(c, cam, t=0.0, highlight=None, ghosts=(), borders=True, shallow=None):
+def draw_flat(c, cam, t=0.0, highlight=None, ghosts=(), borders=True, shallow=None, sat=None):
     g = Geo.get()
     highlight = highlight or {}
+    if sat is not None:
+        from sat import draw_sat
+        draw_sat(c, cam, t, highlight, sat)
+        return draw_ghosts(c, cam, t, ghosts)
     c.drawRect(skia.Rect(0, 0, W, H), skia.Paint(Color=C(PAL["ocean"])))
     if shallow:  # (metres, color, at, dur, [(lon, lat), ...] or None)
         m, colr, at, dur, box = shallow[:5]
@@ -171,7 +175,14 @@ def draw_flat(c, cam, t=0.0, highlight=None, ghosts=(), borders=True, shallow=No
         c.drawPath(p, lp)
         if borders:
             c.drawPath(p, le)
+    draw_ghosts(c, cam, t, ghosts)
+
+
+def draw_ghosts(c, cam, t, ghosts):
+    g = Geo.get()
     for gh in ghosts:
+        if t < gh.get("show", -99):
+            continue
         u = min(1.0, max(0.0, (t - gh.get("at", 0.0)) / gh.get("dur", 2.0)))
         u = u * u * (3 - 2 * u)
         col = gh.get("color", PAL["hl"])

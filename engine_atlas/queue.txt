@@ -67,3 +67,7 @@ L005-most-remote-places long-el
 091-atlanta-detroit short
 089-kaliningrad-warsaw short
 090-cuba-length short
+121-sea-rise-100m short-free
+122-opposite-side short-free
+123-lost-coast short-free
+124-crowded-bangladesh short-free

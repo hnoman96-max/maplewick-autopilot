@@ -1,0 +1,72 @@
+{
+ "slug": "atlas-124-crowded-bangladesh",
+ "title": "What If Every Country Was as CROWDED as Bangladesh? 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Bangladesh has about 1,300 people per square kilometer of land. At that density Canada needs an area like Belgium, Australia an area like Slovenia, and everyone on Earth fits inside Australia. Each country is shrunk around its own middle; on this map, places far from the equator look bigger than they are.\n\nSources: World Bank population 2024; Natural Earth map data; satellite image: NASA Blue Marble. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "population density",
+  "what if",
+  "bangladesh",
+  "canada",
+  "singapore",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "What If Every Country Was as CROWDED as Bangladesh?",
+ "hook": "What if every country was as crowded as Bangladesh?",
+ "twist": "",
+ "ending": "Would you live in a country this crowded?",
+ "cover": {
+  "line": 6,
+  "off": 2.6,
+  "text": [
+   "8 BILLION PEOPLE",
+   "IN 1 COUNTRY?"
+  ]
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Y si todos los países estuvieran tan LLENOS como Bangladés? 🗺️",
+   "description": "Canadá cabría en un área como Bélgica.\n\n#shorts"
+  },
+  "pt": {
+   "title": "E se todo país fosse tão LOTADO quanto Bangladesh? 🗺️",
+   "description": "O Canadá caberia em uma área como a Bélgica.\n\n#shorts"
+  },
+  "hi": {
+   "title": "अगर हर देश बांग्लादेश जितना घना हो तो? 🗺️",
+   "description": "कनाडा को सिर्फ़ बेल्जियम जितनी जगह चाहिए।\n\n#shorts"
+  },
+  "id": {
+   "title": "Bagaimana jika semua negara SEPADAT Bangladesh? 🗺️",
+   "description": "Kanada hanya butuh lahan seluas Belgia.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Et si chaque pays était aussi PEUPLÉ que le Bangladesh ? 🗺️",
+   "description": "Le Canada tiendrait dans une surface comme la Belgique.\n\n#shorts"
+  },
+  "de": {
+   "title": "Was, wenn jedes Land so VOLL wäre wie Bangladesch? 🗺️",
+   "description": "Kanada bräuchte nur eine Fläche wie Belgien.\n\n#shorts"
+  },
+  "ar": {
+   "title": "ماذا لو كانت كل دولة مزدحمة مثل بنغلاديش؟ 🗺️",
+   "description": "ستحتاج كندا إلى مساحة مثل بلجيكا فقط.\n\n#shorts"
+  },
+  "ja": {
+   "title": "もしすべての国がバングラデシュ並みの人口密度だったら？ 🗺️",
+   "description": "カナダはベルギーほどの広さで足ります。\n\n#shorts"
+  }
+ }
+}
