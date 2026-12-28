@@ -1,7 +1,7 @@
 """12 METERS of Rain a Year Fall on This Village. Atlas of Why (Short).
 
 Facts (coordinates and distances calculated from map data 2026-12-28; sources looked up the same day):
-Mawsynram, Meghalaya, India: average ~11,872 mm a year, widely reported as the wettest place on Earth, disputed by Lloro, Colombia; Guinness: 26,000 mm in 1985 (Wikipedia; phys.org). London averages roughly 600-700 mm, so more than 15 times. Bay of Bengal air rises over the Khasi Hills.
+Mawsynram, Meghalaya, India: average ~11,872 mm a year, widely reported as the wettest place on Earth, disputed by Lloro, Colombia; Guinness: 26,000 mm in 1985 (Wikipedia; phys.org). London Heathrow averages 615 mm (Met Office 1991-2020), so about 19 times; script says more than 15. Bay of Bengal air rises over the Khasi Hills.
 """
 import os
 import sys

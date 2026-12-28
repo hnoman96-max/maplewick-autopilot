@@ -1,7 +1,7 @@
 """AFRICA Is Slowly Splitting in Two. Atlas of Why (Short).
 
 Facts (coordinates and distances calculated from map data 2026-12-28; sources looked up the same day):
-East African Rift: Somali and Nubian plates separate a few mm a year (4.7 mm Kenya-Ethiopia in Nature Communications via The Weather Network; 6-7 mm Wikipedia); a new ocean may take 5-10 million years (NBC News). Red line is approximate.
+East African Rift: Somali and Nubian plates separate a few mm a year (4.7 mm Kenya-Ethiopia in Nature Communications via The Weather Network; 6-7 mm Wikipedia); a new ocean may take 5-10 million years (NBC News). Fingernails grow ~3.5 mm a month, ~40 mm a year (Yaemsiri 2010, PubMed 19744178). Red line is approximate.
 """
 import os
 import sys

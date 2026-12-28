@@ -1,7 +1,7 @@
 """PARIS Is Further North Than All of Japan. Atlas of Why (Short).
 
 Facts (coordinates and distances calculated from map data 2026-12-28; sources looked up the same day):
-Northernmost Japan on the map 45.5 N; Paris 48.86 N; Sapporo 43.06 N, Marseille 43.30 N (Natural Earth, city coordinates). Sapporo snowfall ~5 m a year (JMA normal 1991-2020: 479 cm); cold Siberian air crosses the Sea of Japan (NASA Earth Observatory).
+Northernmost Japan on the map 45.5 N; Paris 48.86 N; Sapporo 43.06 N, Marseille 43.30 N (Natural Earth, city coordinates). Sapporo snowfall ~5 m a year (1991-2020 average 479 cm: City of Sapporo snow page, The Weather Network; checked 2026-12-28); cold Siberian air crosses the Sea of Japan (NASA Earth Observatory).
 """
 import os
 import sys

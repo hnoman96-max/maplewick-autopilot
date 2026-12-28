@@ -40,10 +40,13 @@ def main():
     if not posts:
         print("nothing to comment"); return
     tok = up.access_token(); h = {"Authorization": f"Bearer {tok}"}
-    ids = ",".join(p["video_id"] for p in posts)
-    st = requests.get(f"{API}/videos", params={"part": "status", "id": ids}, headers=h).json()
-    spend(1, "comment status check")
-    public = {v["id"] for v in st.get("items", []) if v["status"]["privacyStatus"] == "public"}
+    public = set()
+    for i in range(0, len(posts), 50):   # the API takes at most 50 ids per call
+        ids = ",".join(p["video_id"] for p in posts[i:i + 50])
+        r = requests.get(f"{API}/videos", params={"part": "status", "id": ids}, headers=h)
+        spend(1, "comment status check")
+        r.raise_for_status()
+        public |= {v["id"] for v in r.json().get("items", []) if v["status"]["privacyStatus"] == "public"}
     for p in posts:
         if p["video_id"] not in public:
             continue
