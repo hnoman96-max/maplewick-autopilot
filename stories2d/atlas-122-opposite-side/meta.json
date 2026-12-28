@@ -1,0 +1,75 @@
+{
+ "slug": "atlas-122-opposite-side",
+ "title": "What If Every Country Moved to the OPPOSITE Side of Earth? 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Every country goes straight through the Earth and comes out on the exact opposite side. Most of them land in the ocean, but Argentina lands on China and New Zealand on Spain. Calculated from map data; each country comes out mirrored, because every point moves to its exact opposite.\n\nSources: Calculated from Natural Earth map data; satellite image: NASA Blue Marble. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "antipodes",
+  "what if",
+  "opposite side of the earth",
+  "argentina",
+  "china",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "What If Every Country Moved to the OPPOSITE Side of Earth?",
+ "hook": "What if every country moved to the exact opposite side of the Earth?",
+ "twist": "",
+ "ending": "So where does your country land?",
+ "cover": {
+  "line": 4,
+  "off": 2.4,
+  "text": [
+   "OPPOSITE SIDE",
+   "OF THE EARTH"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Y si cada país pasara al lado OPUESTO de la Tierra? 🗺️",
+   "description": "La mayoría cae al océano, pero Argentina cae sobre China y Nueva Zelanda sobre España.\n\n#shorts"
+  },
+  "pt": {
+   "title": "E se cada país fosse para o lado OPOSTO da Terra? 🗺️",
+   "description": "A maioria cai no oceano, mas a Argentina cai na China e a Nova Zelândia na Espanha.\n\n#shorts"
+  },
+  "hi": {
+   "title": "अगर हर देश पृथ्वी के उल्टी तरफ़ चला जाए तो? 🗺️",
+   "description": "ज़्यादातर देश समुद्र में गिरते हैं, लेकिन अर्जेंटीना चीन पर गिरता है।\n\n#shorts"
+  },
+  "id": {
+   "title": "Bagaimana jika tiap negara pindah ke sisi BERLAWANAN Bumi? 🗺️",
+   "description": "Kebanyakan jatuh ke laut, tapi Argentina jatuh di Tiongkok.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Et si chaque pays passait du côté OPPOSÉ de la Terre ? 🗺️",
+   "description": "L'Argentine tombe sur la Chine.\n\n#shorts"
+  },
+  "de": {
+   "title": "Was, wenn jedes Land auf die ANDERE Seite der Erde käme? 🗺️",
+   "description": "Argentinien landet auf China.\n\n#shorts"
+  },
+  "ar": {
+   "title": "ماذا لو انتقلت كل دولة إلى الجهة المقابلة من الأرض؟ 🗺️",
+   "description": "الأرجنتين تقع فوق الصين.\n\n#shorts"
+  },
+  "ja": {
+   "title": "もしすべての国が地球の反対側に移動したら？ 🗺️",
+   "description": "アルゼンチンは中国の上に来ます。\n\n#shorts"
+  }
+ }
+}
