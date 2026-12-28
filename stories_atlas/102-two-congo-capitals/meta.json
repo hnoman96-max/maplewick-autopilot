@@ -17,15 +17,15 @@
  ],
  "category": "maps",
  "premise": "Two CAPITAL Cities, One River, No Bridge",
- "hook": "Two capital cities face each other across one river.",
+ "hook": "These two capital cities have no bridge between them.",
  "twist": "",
- "ending": "Did you know there are two Congos?",
+ "ending": "Should they finally build a bridge?",
  "cover": {
   "line": 1,
   "off": 2.0,
   "text": [
    "2 CAPITALS,",
-   "1 RIVER"
+   "NO BRIDGE"
   ],
   "red": 1,
   "hl_color": "#ffd166",

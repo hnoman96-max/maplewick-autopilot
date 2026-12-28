@@ -17,12 +17,12 @@
  ],
  "category": "maps",
  "premise": "This CANADIAN City Is Closer to Ireland Than to Vancouver",
- "hook": "This Canadian city is closer to Ireland than it is to Vancouver.",
+ "hook": "This Canadian city is closer to Ireland than to Vancouver.",
  "twist": "",
- "ending": "Did you know Canada was this wide?",
+ "ending": "What's the closest foreign country to your city?",
  "cover": {
   "line": 0,
-  "off": 3.0,
+  "off": 2.6,
   "text": [
    "CLOSER TO IRELAND",
    "THAN VANCOUVER"

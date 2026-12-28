@@ -108,17 +108,17 @@ long-form ~2,100). Long-forms only after QA PASS. Command:
 | 2027-01-31 | 22:00 | 091-atlanta-detroit | uploaded (video Eg4vWvOL0GQ), scheduled, verified, captions queued |
 | 2027-02-01 | 13:00 | 089-kaliningrad-warsaw | uploaded (video 8ZeKDhiRUSg), scheduled, verified, captions queued |
 | 2027-02-01 | 22:00 | 090-cuba-length | uploaded (video gWMaUKyQDfo), scheduled, verified, captions queued |
-| 2027-02-02 | 13:00 | 093-doggerland | scripted, previews checked (voice after the Jan 4 credit reset) |
-| 2027-02-02 | 22:00 | 095-brazil-canada | scripted, previews checked (voice after the Jan 4 credit reset) |
-| 2027-02-03 | 13:00 | 104-st-johns-ireland | scripted, previews checked (voice after the Jan 4 credit reset) |
-| 2027-02-03 | 22:00 | 096-zealandia | scripted, previews checked (voice after the Jan 4 credit reset) |
-| 2027-02-04 | 13:00 | 100-mauna-kea | scripted, previews checked (voice after the Jan 4 credit reset) |
-| 2027-02-04 | 22:00 | 102-two-congo-capitals | scripted, previews checked (voice after the Jan 4 credit reset) |
-| 2027-02-05 | 13:00 | 098-bering-land-bridge | scripted, previews checked (voice after the Jan 4 credit reset) |
-| 2027-02-05 | 22:00 | 099-ethiopia-calendar | scripted, previews checked (voice after the Jan 4 credit reset) |
-| 2027-02-06 | 13:00 | 094-lesotho-inside | scripted, previews checked (voice after the Jan 4 credit reset) |
-| 2027-02-06 | 22:00 | 106-florida-ice-age | scripted, previews checked (voice after the Jan 4 credit reset) |
-| 2027-02-07 | 13:00 | 097-paris-reunion | scripted, previews checked (voice after the Jan 4 credit reset) |
-| 2027-02-07 | 22:00 | 103-amazon-backwards | scripted, previews checked (voice after the Jan 4 credit reset) |
-| 2027-02-08 | 13:00 | 101-sundaland | scripted, previews checked (voice after the Jan 4 credit reset) |
-| 2027-02-08 | 22:00 | 105-suez-no-locks | scripted, previews checked (voice after the Jan 4 credit reset) |
+| 2027-02-02 | 13:00 | 093-doggerland | scripted, faster openings 2026-12-28, previews checked (voice after the Jan 4 credit reset) |
+| 2027-02-02 | 22:00 | 095-brazil-canada | scripted, faster openings 2026-12-28, previews checked (voice after the Jan 4 credit reset) |
+| 2027-02-03 | 13:00 | 104-st-johns-ireland | scripted, faster openings 2026-12-28, previews checked (voice after the Jan 4 credit reset) |
+| 2027-02-03 | 22:00 | 096-zealandia | scripted, faster openings 2026-12-28, previews checked (voice after the Jan 4 credit reset) |
+| 2027-02-04 | 13:00 | 100-mauna-kea | scripted, faster openings 2026-12-28, previews checked (voice after the Jan 4 credit reset) |
+| 2027-02-04 | 22:00 | 102-two-congo-capitals | scripted, faster openings 2026-12-28, previews checked (voice after the Jan 4 credit reset) |
+| 2027-02-05 | 13:00 | 098-bering-land-bridge | scripted, faster openings 2026-12-28, previews checked (voice after the Jan 4 credit reset) |
+| 2027-02-05 | 22:00 | 099-ethiopia-calendar | scripted, faster openings 2026-12-28, previews checked (voice after the Jan 4 credit reset) |
+| 2027-02-06 | 13:00 | 094-lesotho-inside | scripted, faster openings 2026-12-28, previews checked (voice after the Jan 4 credit reset) |
+| 2027-02-06 | 22:00 | 106-florida-ice-age | scripted, faster openings 2026-12-28, previews checked (voice after the Jan 4 credit reset) |
+| 2027-02-07 | 13:00 | 097-paris-reunion | scripted, faster openings 2026-12-28, previews checked (voice after the Jan 4 credit reset) |
+| 2027-02-07 | 22:00 | 103-amazon-backwards | scripted, faster openings 2026-12-28, previews checked (voice after the Jan 4 credit reset) |
+| 2027-02-08 | 13:00 | 101-sundaland | scripted, faster openings 2026-12-28, previews checked (voice after the Jan 4 credit reset) |
+| 2027-02-08 | 22:00 | 105-suez-no-locks | scripted, faster openings 2026-12-28, previews checked (voice after the Jan 4 credit reset) |

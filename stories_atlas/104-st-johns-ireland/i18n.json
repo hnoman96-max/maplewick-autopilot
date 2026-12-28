@@ -5,9 +5,9 @@
   "lines": [
    "Esta ciudad canadiense está más cerca de Irlanda que de Vancouver.",
    "Es San Juan de Terranova, en la isla de Terranova, justo en el borde este de Canadá.",
-   "Galway, en la costa oeste de Irlanda, está a unos tres mil cien kilómetros.",
-   "Vancouver está a unos cinco mil kilómetros. Hasta Londres está más cerca.",
-   "¿Sabías que Canadá era tan ancho?"
+   "La costa oeste de Irlanda está a unos tres mil cien kilómetros.",
+   "Vancouver está a unos cinco mil. Hasta Londres está más cerca.",
+   "¿Cuál es el país extranjero más cercano a tu ciudad?"
   ]
  },
  "pt": {
@@ -15,32 +15,32 @@
   "description": "St. John's fica a cerca de 3.100 km da Irlanda e a 5.000 km de Vancouver.",
   "lines": [
    "Esta cidade canadense fica mais perto da Irlanda do que de Vancouver.",
-   "É St. John's, na ilha de Terra Nova, bem na ponta leste do Canadá.",
-   "Galway, na costa oeste da Irlanda, fica a cerca de três mil e cem quilômetros.",
-   "Vancouver fica a cerca de cinco mil quilômetros. Até Londres fica mais perto.",
-   "Você sabia que o Canadá era tão largo?"
+   "É St. John's, na ilha de Terra Nova, bem na borda leste do Canadá.",
+   "A costa oeste da Irlanda fica a cerca de três mil e cem quilômetros.",
+   "Vancouver fica a cerca de cinco mil. Até Londres fica mais perto.",
+   "Qual é o país estrangeiro mais perto da sua cidade?"
   ]
  },
  "hi": {
   "title": "कनाडा का यह शहर वैंकूवर से ज़्यादा आयरलैंड के पास है",
   "description": "सेंट जॉन्स आयरलैंड से लगभग 3,100 किमी और वैंकूवर से 5,000 किमी दूर है।",
   "lines": [
-   "कनाडा का यह शहर वैंकूवर से ज़्यादा आयरलैंड के पास है।",
-   "यह सेंट जॉन्स है, न्यूफ़ाउंडलैंड द्वीप पर, कनाडा के बिल्कुल पूर्वी छोर पर।",
-   "आयरलैंड के पश्चिमी तट पर बसा गॉलवे लगभग इकतीस सौ किलोमीटर दूर है।",
-   "वैंकूवर लगभग पाँच हज़ार किलोमीटर दूर है। लंदन भी उससे पास है।",
-   "क्या आप जानते थे कि कनाडा इतना चौड़ा है?"
+   "कनाडा का यह शहर वैंकूवर से ज़्यादा आयरलैंड के करीब है।",
+   "यह सेंट जॉन्स है, न्यूफ़ाउंडलैंड द्वीप पर, कनाडा के ठीक पूर्वी किनारे पर।",
+   "आयरलैंड का पश्चिमी तट लगभग इकतीस सौ किलोमीटर दूर है।",
+   "वैंकूवर लगभग पाँच हज़ार किलोमीटर दूर है। लंदन भी उससे करीब है।",
+   "आपके शहर के सबसे करीब कौन सा दूसरा देश है?"
   ]
  },
  "id": {
   "title": "Kota KANADA Ini Lebih Dekat ke Irlandia daripada ke Vancouver",
   "description": "St. John's sekitar 3.100 km dari Irlandia dan 5.000 km dari Vancouver.",
   "lines": [
-   "Kota di Kanada ini lebih dekat ke Irlandia daripada ke Vancouver.",
-   "Ini St. John's, di pulau Newfoundland, tepat di ujung timur Kanada.",
-   "Galway, di pantai barat Irlandia, jaraknya sekitar tiga ribu seratus kilometer.",
-   "Vancouver jaraknya sekitar lima ribu kilometer. Bahkan London lebih dekat dari itu.",
-   "Tahukah kamu Kanada selebar ini?"
+   "Kota Kanada ini lebih dekat ke Irlandia daripada ke Vancouver.",
+   "Ini St. John's, di Pulau Newfoundland, tepat di tepi timur Kanada.",
+   "Pantai barat Irlandia berjarak sekitar tiga ribu seratus kilometer.",
+   "Vancouver sekitar lima ribu. London pun lebih dekat.",
+   "Negara asing mana yang paling dekat dengan kotamu?"
   ]
  },
  "fr": {
