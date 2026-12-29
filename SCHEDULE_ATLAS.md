@@ -35,22 +35,22 @@ long-form ~2,100). Long-forms only after QA PASS. Command:
 | 2026-12-28 | 13:00 | 021-china-one-time-zone | uploaded (video 3txbbY2xS7k), scheduled, verified, captions queued |
 | 2026-12-28 | 22:00 | 022-nepal-time-zone | uploaded (video 3HYPHcm5iQg), scheduled, verified, captions queued |
 | 2026-12-29 | 13:00 | 023-point-nemo | uploaded (video PBsDmVrVOIk), scheduled, verified, captions queued |
-| 2026-12-29 | 18:00 | 121-sea-rise-100m | ready (extra test Short, free voice) |
+| 2026-12-29 | 18:00 | 121-sea-rise-100m | uploaded (video Ggr6Tnq6FCI), scheduled, verified, captions queued |
 | 2026-12-29 | 22:00 | 024-chimborazo-everest | uploaded (video MKFkZLxgLhQ), scheduled, verified, captions queued |
 | 2026-12-30 | 13:00 | 025-australia-moon | uploaded (video DFsOlBHj43k), scheduled, verified, captions queued |
 | 2026-12-30 | 16:00 | L005-most-remote-places | uploaded (video FTAQR6vrpA0), scheduled, verified, captions queued |
-| 2026-12-30 | 18:00 | 122-opposite-side | ready (extra test Short, free voice) |
 | 2026-12-30 | 22:00 | 026-amazon-no-bridges | uploaded (video AZEMk2lsc6o), scheduled, verified, captions queued |
 | 2026-12-31 | 13:00 | 027-china-russia-neighbors | uploaded (video Uw7fGYrC80A), scheduled, verified, captions queued |
-| 2026-12-31 | 18:00 | 123-lost-coast | ready (extra test Short, free voice) |
+| 2026-12-31 | 18:00 | 122-opposite-side | uploaded (video nagFej9iPms), scheduled, verified, captions queued |
 | 2026-12-31 | 22:00 | 028-juneau-no-roads | uploaded (video 6ZeZjV9cVXw), scheduled, verified, captions queued |
 | 2027-01-01 | 13:00 | 029-vatican-smallest | uploaded (video cFhiCVv3IGQ), scheduled, verified, captions queued |
 | 2027-01-01 | 16:00 | L006-weird-country-shapes | uploaded (video 3bG39ma8uok), scheduled, verified, captions queued |
-| 2027-01-01 | 18:00 | 124-crowded-bangladesh | ready (extra test Short, free voice) |
 | 2027-01-01 | 22:00 | 030-monaco-density | uploaded (video lZYFOFPQ3bE), scheduled, verified, captions queued |
 | 2027-01-02 | 13:00 | 031-double-landlocked | uploaded (video gmnSDd3Nvck), scheduled, verified, captions queued |
+| 2027-01-02 | 18:00 | 123-lost-coast | uploaded (video S4mxfesQHzU), scheduled, verified, captions queued |
 | 2027-01-02 | 22:00 | 032-istanbul-two-continents | uploaded (video Ywf8zXPzxu0), scheduled, verified, captions queued |
 | 2027-01-03 | 13:00 | 033-sahara-usa | uploaded (video IEQGx72UJAY), scheduled, verified, captions queued |
+| 2027-01-03 | 18:00 | 124-crowded-bangladesh | uploaded (video UQeFyTh5c-U), scheduled, verified, captions queued |
 | 2027-01-03 | 22:00 | 034-antarctica-desert | uploaded (video iCuaYBQk3PU), scheduled, verified, captions queued |
 | 2027-01-04 | 13:00 | 035-brazil-borders | uploaded (video Qlc5Pixv6M0), scheduled, verified, captions queued |
 | 2027-01-04 | 22:00 | 036-canada-coastline | uploaded (video U0z_lwd1Ltg), scheduled, verified, captions queued |
