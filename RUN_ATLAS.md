@@ -110,3 +110,7 @@ Upload scheduled videos 1-2 days ahead, so one missed day never breaks the caden
 ### Swipe rate (from the owner, 2026-12-30)
 
 The owner read 57% "stayed to watch" in Studio (asked about the sea level Short, 121; 43% swiped away). Goal: about 70% (a creator's rule of thumb, not an official YouTube number). So the first second gets the most work: frame 0 shows ONE big subject filling the width (a character's face or a strong before/after), already moving or talking, plus the headline; no busy whole-world map as the first frame; the first visible change within 0.8 s. 133 and 134 use this. Ask the owner for the same number for 133 and 134 around Jan 3 and compare.
+
+### Dynamic thumbnails (owner asked, 2026-12-30)
+
+YouTube Studio feature, long videos only (public or unlisted; not Shorts), set up by hand on a computer, needs advanced features; there is no API. Help: support.google.com/youtube/answer/18997321. For every new long video, add two clearly different options `lNNNb` (characters) and `lNNNc` (one simple picture idea) to `engine_atlas/thumb_options.py`, run it, look at the result, and send the owner A, B and C on the day the video goes public. Let each run for at least 7 days. Next: L006 (Jan 1), L007 (Jan 12), L008 (Jan 15).

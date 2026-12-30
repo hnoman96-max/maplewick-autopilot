@@ -99,7 +99,7 @@ def body(iso, everything=False):
         q = int(cols.min() + w * fx)
         ys = np.nonzero(A[:, q])[0]
         legs.append(u(q, ys.max() if len(ys) else j))
-    _body[key] = dict(path=path, box=path.getBounds(), face=u(i, j), room=float(d[j, i]) / n, arm=(u(lft, jr), u(rgt, jr)), legs=legs,
+    _body[key] = dict(span=s, path=path, box=path.getBounds(), face=u(i, j), room=float(d[j, i]) / n, arm=(u(lft, jr), u(rgt, jr)), legs=legs,
                       top=u(i, np.nonzero(A[:, i])[0].min()))
     return _body[key]
 
