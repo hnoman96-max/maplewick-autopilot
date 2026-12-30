@@ -72,3 +72,10 @@ L005-most-remote-places long-el
 123-lost-coast short-free
 124-crowded-bangladesh short-free
 125-new-year-same-second short-free
+126-last-country-sea short-free
+127-nearest-capital short-free
+128-sea-drops-100m short-free
+129-same-size-countries short-free
+130-true-size-map short-free
+131-empty-as-mongolia short-free
+132-size-by-population short-free

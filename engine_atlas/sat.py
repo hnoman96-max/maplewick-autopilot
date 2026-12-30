@@ -2,11 +2,15 @@
 
 In a flat spec: "sat": {
   "field": (name, from, to, at, dur, color, alpha)   name = "flood" (metres), "coast" (km) or "newyear" (quarter hours after 10:00 UTC on Dec 31, plus 4); area below the moving value is painted
+        also "high" (sea level in metres, 0-8850) and "shelf" (sea floor shallower than the value, metres)
+  "zones": {"at": s, "dur": s, "alpha": 0..255, "only": [iso, ...]}  land goes to the nearest capital; the colour spreads out from each capital
   "move": {"mode": "anti" | "scale", "iso": [..] or None for all, "at": s, "dur": s, "k": {iso: area share}, "color": hex or None}
      "show": s = not drawn before this moment
      anti  = every point goes to the exact opposite side of the Earth; scale = shrink or grow around the country's own middle
   "night": (h0, h1, at, dur[, darkness 0..1])  real day and night: the sun moves from h0 to h1 (UTC hours after 2027-01-01 00:00); night side shows city lights
   "fire": [(lon, lat, first burst at s, radius px, strength 0..1), ...]  fireworks over cities
+     plane = one country drawn in true size over another place: {"mode": "plane", "iso": [one], "to": (lon, lat), "k": (from, to) times its area,
+             "part": (lon0, lon1, lat0, lat1) draws only the pieces inside that box, for example Alaska}
   "dim": 0..255 darkens the photo   "borders": False hides them }
 Build the images with build_sat.py.
 """
@@ -87,6 +91,102 @@ def altitude(lon, lat, h):  # radians in, degrees out
     return np.degrees(np.arcsin(np.sin(lat) * math.sin(d) + np.cos(lat) * math.cos(d) * np.cos(lon - l0)))
 
 
+_zone = {}
+
+
+def _zones(c, cam, t, z):
+    if not _zone:
+        N = _load("near")[0]   # colours: neighbours never share one
+        import json
+        _zone["caps"] = json.load(open(os.path.join(GEO, "sat", "caps.json")))
+        pairs = set()
+        for a, b in ((N[:, :-1], N[:, 1:]), (N[:-1], N[1:]), (N[:, -1], N[:, 0])):
+            m = (a != b) & (a > 0) & (b > 0)
+            pairs |= set(map(tuple, np.unique(np.stack([a[m], b[m]], 1), axis=0).tolist()))
+        nb = {}
+        for a, b in pairs:
+            nb.setdefault(a, set()).add(b)
+            nb.setdefault(b, set()).add(a)
+        col = {}
+        for i in sorted(range(1, 256), key=lambda q: -len(nb.get(q, ()))):
+            used = {col.get(q) for q in nb.get(i, ())}
+            free = [q for q in range(len(TINT)) if q not in used] or [i % len(TINT)]
+            col[i] = free[i % len(free)]
+        _zone["rgb"] = np.array([[0, 0, 0]] + [[int(TINT[col[i]][q:q + 2], 16) for q in (1, 3, 5)] for i in range(1, 256)], np.uint8)
+    u = min(1.0, max(0.0, (t - z["at"]) / max(0.01, z["dur"])))
+    v = 254 * u ** 1.6
+    if "xyz" not in _zone:
+        ll = np.radians(np.array([q[2:] for q in _zone["caps"]]))
+        _zone["xyz"] = np.stack([np.cos(ll[:, 1]) * np.cos(ll[:, 0]), np.cos(ll[:, 1]) * np.sin(ll[:, 0]), np.sin(ll[:, 1])], 0).astype(np.float32)
+    q = 3   # one cell = 3 screen pixels, computed for this view, so borders are sharp at every zoom
+    lon = math.radians(cam.lon) + ((np.arange(W // q) + .5) * q - cam.cx) / cam.scale
+    lat = 2 * np.arctan(np.exp(cam._y(np.array([math.radians(cam.lat)]))[0] - ((np.arange(H // q) + .5) * q - cam.cy) / cam.scale)) - math.pi / 2
+    X, V = _zone["xyz"], np.stack([np.cos(lon), np.sin(lon)], 1).astype(np.float32) @ _zone["xyz"][:2]
+    n, d = np.empty((H // q, W // q), np.int32), np.empty((H // q, W // q), np.float32)
+    for r, la in enumerate(lat):
+        dot = V * math.cos(la) + X[2] * math.sin(la)
+        n[r] = dot.argmax(1)
+        d[r] = dot[np.arange(W // q), n[r]]
+    n += 1
+    d = 6371 * np.arccos(np.clip(d, -1, 1)) / 20
+    alpha = np.full(256, z.get("alpha", 175), np.float32)
+    if z.get("only"):
+        alpha[:] = z.get("rest", 0)
+        for q, (_, iso, _, _) in enumerate(_zone["caps"]):
+            if iso in z["only"]:
+                alpha[q + 1] = z.get("alpha", 175)
+    px = np.zeros(n.shape + (4,), np.uint8)
+    px[..., :3] = _zone["rgb"][n]
+    a = alpha[n] * np.clip((v + 3 - d) / 6, 0, 1)
+    e = np.zeros(n.shape, bool)
+    e[:, 1:] |= n[:, 1:] != n[:, :-1]
+    e[1:] |= n[1:] != n[:-1]
+    e &= a > 20
+    px[e, :3] = 255
+    px[..., 3] = a
+    px[e, 3] = 230
+    im = skia.Image.fromarray(np.ascontiguousarray(px), colorType=skia.kRGBA_8888_ColorType, copy=True)
+    full = skia.Rect(0, 0, W, H)
+    c.saveLayer(full)
+    c.drawImageRect(im, skia.Rect(0, 0, im.width(), im.height()), full, skia.SamplingOptions(skia.FilterMode.kLinear), skia.Paint())
+    c.saveLayer(full, skia.Paint(BlendMode=skia.BlendMode.kDstIn))   # cut to the outlines of the countries
+    for iso, ctry in Geo.get().countries.items():
+        if iso != "ATA":
+            for ring in ctry["rings"]:
+                p = _path(cam, ring)
+                bb = p.getBounds()
+                if not (bb.right() < 0 or bb.left() > W or bb.bottom() < 0 or bb.top() > H):
+                    c.drawPath(p, skia.Paint(AntiAlias=True, Color=0xFFFFFFFF))
+    c.restore()
+    c.restore()
+
+
+def _plane(c, cam, m, u):
+    """a country as a flat shape in true size (square root of k = how many times wider), centred on m["to"]"""
+    iso = m["iso"][0]
+    k = m["k"][0] * (m["k"][1] / m["k"][0]) ** u
+    lon0, lat0 = _middle(iso)
+    part = m.get("part")
+    if part:
+        lon0, lat0 = math.radians((part[0] + part[1]) / 2), math.radians((part[2] + part[3]) / 2)
+    (x, y), _ = cam.point(*m["to"])
+    f = math.sqrt(k) * cam.scale / math.cos(math.radians(m["to"][1]))
+    p = skia.Path()
+    for ring in Geo.get().countries[iso]["rings"]:
+        if part:
+            o, a = np.degrees(ring).mean(0)
+            if not (part[0] < o < part[1] and part[2] < a < part[3]):
+                continue
+        dl = (ring[:, 0] - lon0 + math.pi) % (2 * math.pi) - math.pi
+        kk = np.sin(lat0) * np.sin(ring[:, 1]) + np.cos(lat0) * np.cos(ring[:, 1]) * np.cos(dl)
+        kk = np.sqrt(2 / np.maximum(1e-6, 1 + kk))   # Lambert azimuthal equal-area: true area
+        X = kk * np.cos(ring[:, 1]) * np.sin(dl)
+        Yy = kk * (np.cos(lat0) * np.sin(ring[:, 1]) - np.sin(lat0) * np.cos(ring[:, 1]) * np.cos(dl))
+        p.addPoly([skia.Point(float(x + a * f), float(y - q * f)) for a, q in zip(X, Yy)], True)
+    c.drawPath(p, skia.Paint(AntiAlias=True, Color=C(m.get("color", "#ffd166"), m.get("alpha", 215))))
+    c.drawPath(p, skia.Paint(AntiAlias=True, Color=C("#ffffff"), Style=skia.Paint.kStroke_Style, StrokeWidth=4))
+
+
 def _night(c, cam, h, k=1.0):
     q = 6
     x, y = (np.arange(W // q) + .5) * q, (np.arange(H // q) + .5) * q
@@ -163,9 +263,15 @@ def draw_sat(c, cam, t, highlight, s):
         v = (a + (b - a) * u * u * (3 - 2 * u)) / (0.8 if name == "coast" else 1.0)
         if name == "newyear":
             v = a + (b - a) * u   # the Earth turns at a steady speed
+        if name == "high":
+            v /= 36
         if v > 0.5:
             tab = [int(alpha * min(1.0, max(0.0, (v + 2 - x) / 4))) for x in range(256)]
+            if name == "high":
+                tab[0] = 0
             _field(c, cam, name, tab, colr)
+    if s.get("zones"):
+        _zones(c, cam, t, s["zones"])
     vis = lambda b: not (b.right() < 0 or b.left() > W or b.bottom() < 0 or b.top() > H)  # noqa: E731
     edge = skia.Paint(AntiAlias=True, Color=C("#ffffff", 105), Style=skia.Paint.kStroke_Style, StrokeWidth=1.6)
     for iso, ctry in g.countries.items():
@@ -187,6 +293,9 @@ def draw_sat(c, cam, t, highlight, s):
             continue
         u = min(1.0, max(0.0, (t - m["at"]) / max(0.01, m["dur"])))
         u = u * u * (3 - 2 * u)
+        if m["mode"] == "plane":
+            _plane(c, cam, m, u)
+            continue
         isos = m.get("iso") or list(g.countries)
         for n, iso in enumerate(isos):
             col = m.get("color") or TINT[(n * 5 + len(g.countries[iso]["rings"])) % len(TINT)]
