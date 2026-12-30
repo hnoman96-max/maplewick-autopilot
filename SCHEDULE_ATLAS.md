@@ -43,7 +43,7 @@ long-form ~2,100). Long-forms only after QA PASS. Command:
 | 2026-12-31 | 13:00 | 027-china-russia-neighbors | uploaded (video Uw7fGYrC80A), scheduled, verified, captions queued |
 | 2026-12-31 | 18:00 | 122-opposite-side | uploaded (video nagFej9iPms), scheduled, verified, captions queued |
 | 2026-12-31 | 22:00 | 028-juneau-no-roads | uploaded (video 6ZeZjV9cVXw), scheduled, verified, captions queued |
-| 2027-01-01 | 00:00 | 125-new-year-same-second | rendering (New Year extra, free voice) |
+| 2027-01-01 | 00:00 | 125-new-year-same-second | uploaded (video iFCLbEAD08Y), scheduled, verified, captions queued |
 | 2027-01-01 | 13:00 | 029-vatican-smallest | uploaded (video cFhiCVv3IGQ), scheduled, verified, captions queued |
 | 2027-01-01 | 16:00 | L006-weird-country-shapes | uploaded (video 3bG39ma8uok), scheduled, verified, captions queued |
 | 2027-01-01 | 22:00 | 030-monaco-density | uploaded (video lZYFOFPQ3bE), scheduled, verified, captions queued |
