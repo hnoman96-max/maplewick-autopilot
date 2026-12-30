@@ -58,19 +58,19 @@ long-form ~2,100). Long-forms only after QA PASS. Command:
 | 2027-01-03 | 18:00 | 124-crowded-bangladesh | uploaded (video UQeFyTh5c-U), scheduled, verified, captions queued |
 | 2027-01-03 | 22:00 | 034-antarctica-desert | uploaded (video iCuaYBQk3PU), scheduled, verified, captions queued |
 | 2027-01-04 | 13:00 | 035-brazil-borders | uploaded (video Qlc5Pixv6M0), scheduled, verified, captions queued |
-| 2027-01-04 | 18:00 | 126-last-country-sea | rendered, final check pending |
+| 2027-01-04 | 18:00 | 126-last-country-sea | ready |
 | 2027-01-04 | 22:00 | 036-canada-coastline | uploaded (video U0z_lwd1Ltg), scheduled, verified, captions queued |
 | 2027-01-05 | 13:00 | 037-dead-sea | uploaded (video l0c3NagwN5Y), scheduled, verified, captions queued |
-| 2027-01-05 | 18:00 | 129-same-size-countries | rendering |
+| 2027-01-05 | 18:00 | 129-same-size-countries | ready |
 | 2027-01-05 | 22:00 | 038-everest-border | uploaded (video nmXpoB1tmVY), scheduled, verified, captions queued |
 | 2027-01-06 | 13:00 | 039-caspian-sea | uploaded (video w5hhOQu_32Y), scheduled, verified, captions queued |
-| 2027-01-06 | 18:00 | 128-sea-drops-100m | rendered, final check pending |
+| 2027-01-06 | 18:00 | 128-sea-drops-100m | ready |
 | 2027-01-06 | 22:00 | 040-mariana-trench | uploaded (video OIqOHb9KR3c), scheduled, verified, captions queued |
 | 2027-01-07 | 13:00 | 041-iceland-rift | uploaded (video rPQi98-eAww), scheduled, verified, captions queued |
-| 2027-01-07 | 18:00 | 131-empty-as-mongolia | rendering |
+| 2027-01-07 | 18:00 | 131-empty-as-mongolia | ready |
 | 2027-01-07 | 22:00 | 042-netherlands-below-sea | uploaded (video kJEvb_TDH90), scheduled, verified, captions queued |
 | 2027-01-08 | 13:00 | 043-oymyakon-coldest | uploaded (video rvOyqlCjj8k), scheduled, verified, captions queued |
-| 2027-01-08 | 18:00 | 132-size-by-population | rendering |
+| 2027-01-08 | 18:00 | 132-size-by-population | ready |
 | 2027-01-08 | 22:00 | 044-bolivia-navy | uploaded (video FDUAyhj5RaY), scheduled, verified, captions queued |
 | 2027-01-09 | 13:00 | 045-japan-islands | uploaded (video fu3ob6iultI), scheduled, verified, captions queued |
 | 2027-01-09 | 22:00 | 046-canada-lakes | uploaded (video Q3tjBMd1cl4), scheduled, verified, captions queued |
