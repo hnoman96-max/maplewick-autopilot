@@ -1,0 +1,75 @@
+{
+ "slug": "atlas-126-last-country-sea",
+ "title": "What If the Sea Rose Until ONE Country Was Left? 🗺️ #shorts",
+ "category_id": "27",
+ "description": "The sea rises step by step until almost nothing is left. The United Kingdom goes at about 1,345 meters, the Australian mainland at 2,228, Kilimanjaro at 5,895, and in the end only the top of Everest is dry, on the border of China and Nepal. Land percentages leave out Antarctica and are calculated from elevation data in cells of about 5 km. If all the ice on Earth melted, the sea would rise about 70 meters.\n\nSources: AWS Terrain Tiles (Mapzen, SRTM, GMTED2010, ETOPO1); USGS; satellite image: NASA Blue Marble. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "sea level rise",
+  "what if",
+  "everest",
+  "last country",
+  "flooded map",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "What If the Sea Rose Until ONE Country Was Left?",
+ "hook": "What if the sea kept rising until only one country was left?",
+ "twist": "",
+ "ending": "So how long would your country survive?",
+ "cover": {
+  "line": 4,
+  "off": 4.2,
+  "text": [
+   "THE LAST COUNTRY",
+   "ON EARTH?"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Y si el mar subiera hasta dejar UN solo país? 🗺️",
+   "description": "Al final solo queda la cima del Everest, en la frontera de China y Nepal.\n\n#shorts"
+  },
+  "pt": {
+   "title": "E se o mar subisse até sobrar UM só país? 🗺️",
+   "description": "No fim, só sobra o topo do Everest, na fronteira da China com o Nepal.\n\n#shorts"
+  },
+  "hi": {
+   "title": "अगर समुद्र तब तक बढ़े जब तक सिर्फ़ एक देश बचे? 🗺️",
+   "description": "अंत में सिर्फ़ एवरेस्ट की चोटी बचती है, चीन और नेपाल की सीमा पर।\n\n#shorts"
+  },
+  "id": {
+   "title": "Bagaimana jika laut naik sampai tersisa SATU negara? 🗺️",
+   "description": "Akhirnya hanya puncak Everest yang tersisa, di perbatasan Tiongkok dan Nepal.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Et si la mer montait jusqu'à ne laisser qu'UN pays ? 🗺️",
+   "description": "À la fin, il ne reste que le sommet de l'Everest, entre la Chine et le Népal.\n\n#shorts"
+  },
+  "de": {
+   "title": "Was, wenn das Meer steigt, bis nur EIN Land bleibt? 🗺️",
+   "description": "Am Ende bleibt nur der Gipfel des Everest, auf der Grenze von China und Nepal.\n\n#shorts"
+  },
+  "ar": {
+   "title": "ماذا لو ارتفع البحر حتى تبقى دولة واحدة؟ 🗺️",
+   "description": "في النهاية لا تبقى إلا قمة إيفرست على حدود الصين ونيبال.\n\n#shorts"
+  },
+  "ja": {
+   "title": "海面が上がり続けて最後に残る国は？ 🗺️",
+   "description": "最後に残るのは中国とネパールの国境にあるエベレストの頂上です。\n\n#shorts"
+  }
+ }
+}

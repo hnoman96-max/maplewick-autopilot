@@ -1,0 +1,75 @@
+{
+ "slug": "atlas-129-same-size-countries",
+ "title": "What If Every Country Was the SAME Size? 🗺️ #shorts",
+ "category_id": "27",
+ "description": "All the land outside Antarctica split equally between 195 countries gives each one about 689,000 square kilometers, about the size of Texas. Russia would lose 96% of its land, Jamaica would grow 63 times, and Europe would need three times its land. Each country is resized around its own middle; on this map, places far from the equator look bigger than they are.\n\nSources: Natural Earth map data; satellite image: NASA Blue Marble. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "country size",
+  "what if",
+  "russia",
+  "monaco",
+  "map",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "What If Every Country Was the SAME Size?",
+ "hook": "What if every country on Earth was exactly the same size?",
+ "twist": "",
+ "ending": "Would your country win or lose?",
+ "cover": {
+  "line": 8,
+  "off": 4.0,
+  "text": [
+   "ALL COUNTRIES",
+   "SAME SIZE?"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Y si todos los países midieran LO MISMO? 🗺️",
+   "description": "Cada país tendría un área como Texas. Rusia perdería el 96 % de su tierra.\n\n#shorts"
+  },
+  "pt": {
+   "title": "E se todos os países fossem do MESMO tamanho? 🗺️",
+   "description": "Cada país teria uma área como o Texas. A Rússia perderia 96% da sua terra.\n\n#shorts"
+  },
+  "hi": {
+   "title": "अगर हर देश एक ही आकार का हो तो? 🗺️",
+   "description": "हर देश को लगभग टेक्सास जितनी ज़मीन मिलेगी। रूस 96% ज़मीन खो देगा।\n\n#shorts"
+  },
+  "id": {
+   "title": "Bagaimana jika semua negara SAMA besar? 🗺️",
+   "description": "Setiap negara mendapat area seluas Texas. Rusia kehilangan 96% daratannya.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Et si tous les pays avaient la MÊME taille ? 🗺️",
+   "description": "Chaque pays aurait une surface comme le Texas. La Russie perdrait 96 % de ses terres.\n\n#shorts"
+  },
+  "de": {
+   "title": "Was, wenn alle Länder GLEICH groß wären? 🗺️",
+   "description": "Jedes Land bekäme eine Fläche wie Texas. Russland verlöre 96 % seines Landes.\n\n#shorts"
+  },
+  "ar": {
+   "title": "ماذا لو كانت كل الدول بالحجم نفسه؟ 🗺️",
+   "description": "ستحصل كل دولة على مساحة مثل تكساس وتخسر روسيا 96٪ من أرضها.\n\n#shorts"
+  },
+  "ja": {
+   "title": "すべての国が同じ大きさだったら？ 🗺️",
+   "description": "どの国もテキサスほどの広さになり、ロシアは国土の96％を失います。\n\n#shorts"
+  }
+ }
+}

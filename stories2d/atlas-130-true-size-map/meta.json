@@ -1,0 +1,75 @@
+{
+ "slug": "atlas-130-true-size-map",
+ "title": "This World Map Is LYING to You 🗺️ #shorts",
+ "category_id": "27",
+ "description": "The common world map (Mercator) makes places near the poles look much bigger than they are. Africa is about 14 times bigger than Greenland and almost twice the size of Russia, and five Alaskas fit inside Brazil. The map was made in 1569 for sailors: it keeps directions right, not sizes.\n\nSources: Natural Earth map data; satellite image: NASA Blue Marble. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "true size",
+  "mercator",
+  "world map",
+  "greenland",
+  "africa",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "This World Map Is LYING to You",
+ "hook": "This world map is lying to you. Watch every country shrink to its true size.",
+ "twist": "",
+ "ending": "Which country fooled you the most?",
+ "cover": {
+  "line": 0,
+  "off": 4.6,
+  "text": [
+   "THIS MAP",
+   "IS LYING"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Este mapa del mundo te MIENTE 🗺️",
+   "description": "África es 14 veces más grande que Groenlandia.\n\n#shorts"
+  },
+  "pt": {
+   "title": "Este mapa-múndi está MENTINDO para você 🗺️",
+   "description": "A África é 14 vezes maior que a Groenlândia.\n\n#shorts"
+  },
+  "hi": {
+   "title": "यह दुनिया का नक्शा तुमसे झूठ बोल रहा है 🗺️",
+   "description": "अफ़्रीका ग्रीनलैंड से 14 गुना बड़ा है।\n\n#shorts"
+  },
+  "id": {
+   "title": "Peta dunia ini MEMBOHONGIMU 🗺️",
+   "description": "Afrika 14 kali lebih besar dari Greenland.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Cette carte du monde vous MENT 🗺️",
+   "description": "L'Afrique est 14 fois plus grande que le Groenland.\n\n#shorts"
+  },
+  "de": {
+   "title": "Diese Weltkarte LÜGT dich an 🗺️",
+   "description": "Afrika ist 14-mal so groß wie Grönland.\n\n#shorts"
+  },
+  "ar": {
+   "title": "خريطة العالم هذه تكذب عليك 🗺️",
+   "description": "أفريقيا أكبر من غرينلاند بـ14 مرة.\n\n#shorts"
+  },
+  "ja": {
+   "title": "この世界地図はウソをついている 🗺️",
+   "description": "アフリカはグリーンランドの14倍の広さです。\n\n#shorts"
+  }
+ }
+}

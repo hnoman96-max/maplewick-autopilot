@@ -1,0 +1,78 @@
+{
+ "es": {
+  "title": "Este mapa del mundo te MIENTE",
+  "description": "África es 14 veces más grande que Groenlandia.",
+  "lines": [
+   "Este mapa del mundo te miente. Mira cómo cada país se encoge a su tamaño real.",
+   "Groenlandia parece tan grande como África. Pero si la llevas allí, África es catorce veces más grande.",
+   "Canadá parece gigantesco. Pero este mapa lo dibuja unas cinco veces más grande de lo que es.",
+   "Alaska parece casi tan grande como Brasil. En realidad, dentro cabrían cinco.",
+   "Incluso Rusia, el país más grande de la Tierra, es mucho más pequeña que África.",
+   "Estados Unidos, China e India juntos tienen menos tierra que África.",
+   "¿Por qué? La Tierra es una bola. Para aplanarla, este mapa estira todo lo que está cerca de los polos.",
+   "Se hizo para marineros en mil quinientos sesenta y nueve, porque conserva las direcciones, no los tamaños.",
+   "¿Qué país te engañó más?"
+  ]
+ },
+ "pt": {
+  "title": "Este mapa-múndi está MENTINDO para você",
+  "description": "A África é 14 vezes maior que a Groenlândia.",
+  "lines": [
+   "Este mapa-múndi está mentindo para você. Veja cada país encolher até o tamanho real.",
+   "A Groenlândia parece tão grande quanto a África. Mas, se você a levar até lá, a África é catorze vezes maior.",
+   "O Canadá parece gigantesco. Mas este mapa o desenha umas cinco vezes maior do que é.",
+   "O Alasca parece quase do tamanho do Brasil. Na verdade, cabem cinco dentro.",
+   "Até a Rússia, o maior país da Terra, é bem menor que a África.",
+   "Estados Unidos, China e Índia juntos têm menos terra que a África.",
+   "Por quê? A Terra é uma bola. Para achatá-la, este mapa estica tudo perto dos polos.",
+   "Ele foi feito para marinheiros em mil quinhentos e sessenta e nove, porque mantém as direções, não os tamanhos.",
+   "Qual país mais enganou você?"
+  ]
+ },
+ "hi": {
+  "title": "यह दुनिया का नक्शा तुमसे झूठ बोल रहा है",
+  "description": "अफ़्रीका ग्रीनलैंड से 14 गुना बड़ा है।",
+  "lines": [
+   "यह दुनिया का नक्शा तुमसे झूठ बोल रहा है। देखो हर देश अपने असली आकार तक कैसे सिकुड़ता है।",
+   "ग्रीनलैंड अफ़्रीका जितना बड़ा दिखता है। लेकिन वहाँ ले जाओ तो अफ़्रीका चौदह गुना बड़ा है।",
+   "कनाडा विशाल दिखता है। लेकिन यह नक्शा उसे लगभग पाँच गुना बड़ा दिखाता है।",
+   "अलास्का लगभग ब्राज़ील जितना दिखता है। असल में ब्राज़ील में पाँच अलास्का समा जाएँगे।",
+   "धरती का सबसे बड़ा देश रूस भी अफ़्रीका से बहुत छोटा है।",
+   "अमेरिका, चीन और भारत मिलाकर भी अफ़्रीका से कम ज़मीन रखते हैं।",
+   "क्यों? धरती गोल है। उसे सपाट करने के लिए यह नक्शा ध्रुवों के पास सब कुछ खींच देता है।",
+   "यह पंद्रह सौ उनहत्तर में नाविकों के लिए बना था, क्योंकि यह दिशाएँ सही रखता है, आकार नहीं।",
+   "किस देश ने तुम्हें सबसे ज़्यादा धोखा दिया?"
+  ]
+ },
+ "id": {
+  "title": "Peta dunia ini MEMBOHONGIMU",
+  "description": "Afrika 14 kali lebih besar dari Greenland.",
+  "lines": [
+   "Peta dunia ini membohongimu. Lihat setiap negara menyusut ke ukuran aslinya.",
+   "Greenland tampak sebesar Afrika. Tapi kalau dipindahkan ke sana, Afrika empat belas kali lebih besar.",
+   "Kanada tampak raksasa. Tapi peta ini menggambarnya sekitar lima kali terlalu besar.",
+   "Alaska tampak hampir sebesar Brasil. Kenyataannya, lima Alaska muat di dalamnya.",
+   "Bahkan Rusia, negara terbesar di Bumi, jauh lebih kecil dari Afrika.",
+   "Amerika Serikat, Tiongkok, dan India digabung pun masih lebih kecil dari Afrika.",
+   "Kenapa? Bumi itu bola. Agar datar, peta ini meregangkan semua yang dekat kutub.",
+   "Peta ini dibuat untuk pelaut pada tahun seribu lima ratus enam puluh sembilan, karena menjaga arah, bukan ukuran.",
+   "Negara mana yang paling menipumu?"
+  ]
+ },
+ "fr": {
+  "title": "Cette carte du monde vous MENT",
+  "description": "L'Afrique est 14 fois plus grande que le Groenland."
+ },
+ "de": {
+  "title": "Diese Weltkarte LÜGT dich an",
+  "description": "Afrika ist 14-mal so groß wie Grönland."
+ },
+ "ar": {
+  "title": "خريطة العالم هذه تكذب عليك",
+  "description": "أفريقيا أكبر من غرينلاند بـ14 مرة."
+ },
+ "ja": {
+  "title": "この世界地図はウソをついている",
+  "description": "アフリカはグリーンランドの14倍の広さです。"
+ }
+}
