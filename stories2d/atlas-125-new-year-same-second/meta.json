@@ -1,0 +1,75 @@
+{
+ "slug": "atlas-125-new-year-same-second",
+ "title": "What If the WHOLE WORLD Celebrated New Year at the Same Second? 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Midnight in London is dinner time in New York, breakfast in Japan and a sunny summer morning in Sydney. The map shows the real day and night at that second, January 1, 2027, 00:00 UTC, and this Short was scheduled for that exact second. The real New Year needs 26 hours to cross the planet: it starts in Kiribati's Line Islands, reaches American Samoa and Niue 25 hours later, and ends on Baker and Howland, two islands where nobody lives. Happy New Year!\n\nSources: IANA time zone database; sun position calculated for January 1, 2027; satellite images: NASA Blue Marble and Black Marble. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "new year",
+  "new year 2027",
+  "time zones",
+  "what if",
+  "kiribati",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "What If the WHOLE WORLD Celebrated New Year at the Same Second?",
+ "hook": "What if the whole world celebrated New Year at the exact same second?",
+ "twist": "",
+ "ending": "So when London hits midnight, what time is it for you?",
+ "cover": {
+  "line": 2,
+  "off": 4.4,
+  "text": [
+   "NEW YEAR 2027",
+   "AT 4 PM?"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Y si TODO EL MUNDO celebrara el Año Nuevo en el mismo segundo? 🗺️",
+   "description": "Medianoche en Londres es la hora de cenar en Nueva York y de desayunar en Japón.\n\n#shorts"
+  },
+  "pt": {
+   "title": "E se o MUNDO INTEIRO comemorasse o Ano Novo no mesmo segundo? 🗺️",
+   "description": "Meia-noite em Londres é hora do jantar em Nova York e do café da manhã no Japão.\n\n#shorts"
+  },
+  "hi": {
+   "title": "अगर पूरी दुनिया एक ही सेकंड में नया साल मनाए तो? 🗺️",
+   "description": "लंदन में आधी रात यानी न्यूयॉर्क में शाम के सात और भारत में सुबह के साढ़े पाँच।\n\n#shorts"
+  },
+  "id": {
+   "title": "Bagaimana jika SELURUH DUNIA merayakan Tahun Baru di detik yang sama? 🗺️",
+   "description": "Tengah malam di London adalah jam tujuh malam di New York dan waktu sarapan di Jepang.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Et si le MONDE ENTIER fêtait le Nouvel An à la même seconde ? 🗺️",
+   "description": "Minuit à Londres, c'est l'heure du petit-déjeuner au Japon.\n\n#shorts"
+  },
+  "de": {
+   "title": "Was, wenn die GANZE WELT in derselben Sekunde Neujahr feiert? 🗺️",
+   "description": "Mitternacht in London ist Frühstückszeit in Japan.\n\n#shorts"
+  },
+  "ar": {
+   "title": "ماذا لو احتفل العالم كله بالسنة الجديدة في الثانية نفسها؟ 🗺️",
+   "description": "منتصف الليل في لندن هو وقت الفطور في اليابان.\n\n#shorts"
+  },
+  "ja": {
+   "title": "もし全世界が同じ瞬間に新年を祝ったら？ 🗺️",
+   "description": "ロンドンの真夜中は、日本では朝の9時です。\n\n#shorts"
+  }
+ }
+}
