@@ -24,7 +24,7 @@ S = [
  ("What if every country was as big as its population?", {"flat": {"cam": [(60, 20, 430), (75, 22, 470)], "sat": sc(0.0, 3.0)}}),
  ("India becomes the biggest country on Earth. It grows almost eight times.", {"flat": {"cam": [(80, 21, 1300), (80, 20, 620)], "sat": sc(0.3, 2.6, ["IND"], O)}, "text": [("big", "x7.6", 2.6, Y)]}),
  ("Bangladesh gets twenty-one times bigger. That makes it larger than Russia.", {"flat": {"cam": [(90, 23.7, 2600), (90, 23.7, 1500)], "sat": sc(0.3, 2.4, ["BGD"], G)}, "text": [("big", "x21", 1.8, Y)]}),
- ("Because Russia shrinks by eighty-six percent.", {"flat": {"cam": [(95, 54, 560), (100, 57, 700)], "sat": sc(0.2, 1.8, ["RUS"], R)}, "text": [("big", "-86%", 1.4, R)]}),
+ ("Because Russia shrinks by eighty-six percent.", {"flat": {"cam": [(95, 46, 560), (100, 56, 740)], "sat": sc(0.2, 1.8, ["RUS"], R)}, "text": [("big", "-86%", 1.4, R)]}),
  ("Japan would be three times bigger than Canada.", {"flat": {"cam": [(137, 37, 1500), (137, 37, 1100)], "sat": sc(0.2, 1.8, ["JPN"], Y)}, "text": [("pill", "JAPAN = 3 CANADAS", 1.6, Y)]}),
  ("Canada loses ninety-three percent of its land.", {"flat": {"cam": [(-97, 50, 640), (-97, 56, 900)], "sat": sc(0.2, 1.8, ["CAN"], R)}, "text": [("big", "-93%", 1.4, R)]}),
  ("Nigeria becomes bigger than Brazil.", {"flat": {"cam": [(-15, 2, 560), (-18, -1, 600)], "sat": sc(0.2, 1.8, ["NGA", "BRA"])}, "labels": [(8.5, 24, "Nigeria", 0.6), (-50, 9, "Brazil", 0.9)]}),
