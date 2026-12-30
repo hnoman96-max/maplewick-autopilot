@@ -106,3 +106,7 @@ Upload scheduled videos 1-2 days ahead, so one missed day never breaks the caden
 ## Character Shorts (test, from Dec 31)
 
 `engine_atlas/chars.py`: spec key `chars` draws countries as characters (true outline, flag fill, eyes, arms, legs, speech bubble, hats); `flags` draws a flag on a pole. New flags: `FLAG_SVG=<flag-icons>/flags/4x3 python3 engine_atlas/chars.py <ISO3>`. The owner asked for two tests first: 133 (Dec 31 20:00) and 134 (Jan 1 18:00). Compare their views with the usual Shorts around Jan 3-4 before making more or switching the February batch.
+
+### Swipe rate (from the owner, 2026-12-30)
+
+The owner read 57% "stayed to watch" in Studio (asked about the sea level Short, 121; 43% swiped away). Goal: about 70% (a creator's rule of thumb, not an official YouTube number). So the first second gets the most work: frame 0 shows ONE big subject filling the width (a character's face or a strong before/after), already moving or talking, plus the headline; no busy whole-world map as the first frame; the first visible change within 0.8 s. 133 and 134 use this. Ask the owner for the same number for 133 and 134 around Jan 3 and compare.
