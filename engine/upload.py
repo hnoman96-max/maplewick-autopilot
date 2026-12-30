@@ -34,6 +34,9 @@ def posts():
 
 def limit_for(day_iso):
     """Daily cap, with a slow ramp for the first weeks so the channel never jumps in volume."""
+    one_day = CONFIG.get("max_per_day_on", {})   # single dates the owner asked for by name
+    if day_iso in one_day:
+        return int(one_day[day_iso])
     ramp = CONFIG.get("ramp")
     if ramp:
         start = dt.date.fromisoformat(ramp["start"])

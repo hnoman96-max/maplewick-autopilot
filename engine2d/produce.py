@@ -74,13 +74,18 @@ _KOKORO = None
 KOKORO_VOICE = os.environ.get("KOKORO_VOICE", "af_heart")  # Kokoro's top-rated voice; chosen for the channel
 
 
+# words the free voice gets wrong: caption spelling -> (its own reading, the right one), in phonemes
+SAY = {"Kiribati": ("kˌɪɹɪbˈɑːɾi", "kˈɪɹɪbˌæs")}
+
+
 def kokoro_tts(text, work, voice=None, speed=None):
     """Free local narration (Kokoro-82M ONNX). Returns (mp3, alignment) in the ElevenLabs alignment format;
     character times come from Whisper word timestamps (falls back to proportional timing)."""
     global _KOKORO
     voice = voice or KOKORO_VOICE
     speed = speed or float(os.environ.get("KOKORO_SPEED", "1.0"))
-    key = hashlib.sha1(f"kokoro|{voice}|{speed}|{text}".encode()).hexdigest()[:16]
+    fix = [w for w in SAY if w in text]
+    key = hashlib.sha1(f"kokoro|{voice}|{speed}|{text}{'|say' if fix else ''}".encode()).hexdigest()[:16]
     mp3, js = os.path.join(work, f"tts_{key}.mp3"), os.path.join(work, f"tts_{key}.json")
     if os.path.exists(js):
         return mp3, json.load(open(js))
@@ -90,7 +95,16 @@ def kokoro_tts(text, work, voice=None, speed=None):
     if _KOKORO is None:
         vd = os.path.join(ROOT_DIR, "voices")
         _KOKORO = Kokoro(os.path.join(vd, "kokoro-v1.0.onnx"), os.path.join(vd, "voices-v1.0.bin"))
-    audio, sr = _KOKORO.create(text, voice=voice, speed=speed, lang="en-gb" if voice.startswith("b") else "en-us")
+    lang = "en-gb" if voice.startswith("b") else "en-us"
+    if fix:
+        ph = _KOKORO.tokenizer.phonemize(text, lang)
+        for w in fix:
+            if SAY[w][0] not in ph:
+                sys.exit(f"voice: cannot fix the pronunciation of {w}: {ph}")
+            ph = ph.replace(*SAY[w])
+        audio, sr = _KOKORO.create(ph, voice=voice, speed=speed, lang=lang, is_phonemes=True)
+    else:
+        audio, sr = _KOKORO.create(text, voice=voice, speed=speed, lang=lang)
     audio = np.asarray(audio, np.float32)
     wav = mp3[:-4] + ".wav"
     import wave

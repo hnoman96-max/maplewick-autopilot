@@ -1,10 +1,12 @@
 """Satellite base map (NASA Blue Marble) with data fields and moving countries, for "what if ... every country" Shorts.
 
 In a flat spec: "sat": {
-  "field": (name, from, to, at, dur, color, alpha)   name = "flood" (metres) or "coast" (km); area below the moving value is painted
+  "field": (name, from, to, at, dur, color, alpha)   name = "flood" (metres), "coast" (km) or "newyear" (quarter hours after 10:00 UTC on Dec 31, plus 4); area below the moving value is painted
   "move": {"mode": "anti" | "scale", "iso": [..] or None for all, "at": s, "dur": s, "k": {iso: area share}, "color": hex or None}
      "show": s = not drawn before this moment
      anti  = every point goes to the exact opposite side of the Earth; scale = shrink or grow around the country's own middle
+  "night": (h0, h1, at, dur[, darkness 0..1])  real day and night: the sun moves from h0 to h1 (UTC hours after 2027-01-01 00:00); night side shows city lights
+  "fire": [(lon, lat, first burst at s, radius px, strength 0..1), ...]  fireworks over cities
   "dim": 0..255 darkens the photo   "borders": False hides them }
 Build the images with build_sat.py.
 """
@@ -25,8 +27,8 @@ _img = {}
 
 def _load(name):
     if name not in _img:
-        if name == "earth":
-            im = skia.Image.open(os.path.join(GEO, "sat", "earth.jpg"))
+        if name in ("earth", "lights"):
+            im = skia.Image.open(os.path.join(GEO, "sat", name + ".jpg"))
             _img[name] = im.withDefaultMipmaps() if hasattr(im, "withDefaultMipmaps") else im
         else:
             from PIL import Image
@@ -68,6 +70,42 @@ def _blit(c, cam, im, paint, sampling):
         x0 += per
 
 
+def sun(h):
+    """declination and longitude (radians) of the point under the sun, h hours after 2027-01-01 00:00 UTC (error about 0.01 deg)"""
+    n = 9861.5 + h / 24 + 0.0008   # days since J2000 (2000-01-01 12:00)
+    g = math.radians(357.529 + 0.98560028 * n)
+    q = 280.459 + 0.98564736 * n
+    lam = math.radians(q + 1.915 * math.sin(g) + 0.020 * math.sin(2 * g))
+    e = math.radians(23.439 - 3.6e-7 * n)
+    ra = math.atan2(math.cos(e) * math.sin(lam), math.cos(lam))
+    gmst = math.radians((18.697374558 + 24.06570982441908 * n) % 24 * 15)
+    return math.asin(math.sin(e) * math.sin(lam)), (ra - gmst + math.pi) % (2 * math.pi) - math.pi
+
+
+def altitude(lon, lat, h):  # radians in, degrees out
+    d, l0 = sun(h)
+    return np.degrees(np.arcsin(np.sin(lat) * math.sin(d) + np.cos(lat) * math.cos(d) * np.cos(lon - l0)))
+
+
+def _night(c, cam, h, k=1.0):
+    q = 6
+    x, y = (np.arange(W // q) + .5) * q, (np.arange(H // q) + .5) * q
+    lon = math.radians(cam.lon) + (x - cam.cx) / cam.scale
+    m = cam._y(np.array([math.radians(cam.lat)]))[0] - (y - cam.cy) / cam.scale
+    lat = 2 * np.arctan(np.exp(m)) - math.pi / 2
+    a = np.clip((1.0 - altitude(lon[None, :], lat[:, None], h)) / 10.0, 0, 1)   # full night from 9 degrees below the horizon
+    a = a * a * (3 - 2 * a)
+    px = np.zeros(a.shape + (4,), np.uint8)
+    px[..., 3] = (a * 248 * k).astype(np.uint8)
+    mask = skia.Image.fromarray(px, colorType=skia.kRGBA_8888_ColorType, copy=True)
+    full = skia.Rect(0, 0, W, H)
+    c.saveLayer(full)
+    _blit(c, cam, _load("lights"), skia.Paint(), SMOOTH)
+    c.drawImageRect(mask, skia.Rect(0, 0, mask.width(), mask.height()), full, skia.SamplingOptions(skia.FilterMode.kLinear),
+                    skia.Paint(BlendMode=skia.BlendMode.kDstIn))
+    c.restore()
+
+
 def _middle(iso):
     r = max(Geo.get().countries[iso]["rings"], key=lambda q: np.ptp(q[:, 0]) * np.ptp(q[:, 1]) * math.cos(float(q[:, 1].mean())))
     return (float((r[:, 0].min() + r[:, 0].max()) / 2), float((r[:, 1].min() + r[:, 1].max()) / 2))
@@ -81,16 +119,50 @@ def _moved(ring, mode, u, iso, k):
     return np.stack([m[0] + (ring[:, 0] - m[0]) * f, m[1] + (ring[:, 1] - m[1]) * f], 1)
 
 
+def _fire(c, cam, t, shows):
+    """fireworks: repeated bursts of sparks with short trails, the same on every render"""
+    cols = ["#ffd166", "#ff5c7a", "#7fd4ff", "#ffffff", "#b58bff", "#8dffb0"]
+    for n, (lon, lat, at, r, k) in enumerate(shows):
+        (x, y), _ = cam.point(lon, lat)
+        if t < at or not (-r < x < W + r and -r < y < H + r):
+            continue
+        per = 1.15
+        for b in range(int((t - at) / per) + 1):
+            for lag, dx, dy, f in ((0, 0, 0, 1.0), (0.42, 0.45, -0.35, 0.7), (0.75, -0.5, -0.2, 0.8)):
+                a = (t - at - b * per - lag) / 1.0
+                if not 0 < a < 1:
+                    continue
+                rnd = np.random.RandomState(n * 97 + b * 13 + int(lag * 100))
+                col, R = cols[rnd.randint(len(cols))], r * f
+                ox, oy = x + dx * r, y + dy * r - r * 0.3
+                fade = k * (1 - a) ** 1.2
+                if a < 0.25:
+                    c.drawCircle(ox, oy, R * 0.55 * (1 - a), skia.Paint(AntiAlias=True, Color=C(col, int(150 * k * (1 - a * 4))),
+                                 MaskFilter=skia.MaskFilter.MakeBlur(skia.kNormal_BlurStyle, max(1.0, R * 0.2))))
+                e = lambda q: 1 - (1 - max(0.0, q)) ** 3  # noqa: E731
+                for m in range(22):
+                    th, v = m / 22 * 2 * math.pi + rnd.rand() * 0.2, 0.65 + 0.35 * rnd.rand()
+                    p = [(ox + math.cos(th) * R * v * e(q), oy + math.sin(th) * R * v * e(q) + R * 0.28 * q * q) for q in (max(0.0, a - 0.16), a)]
+                    c.drawLine(*p[0], *p[1], skia.Paint(AntiAlias=True, Color=C(col, int(235 * fade)), StrokeWidth=max(2.0, R * 0.045), StrokeCap=skia.Paint.kRound_Cap))
+                    c.drawCircle(*p[1], max(1.6, R * 0.034), skia.Paint(AntiAlias=True, Color=C("#ffffff", int(255 * fade))))
+
+
 def draw_sat(c, cam, t, highlight, s):
     g = Geo.get()
     c.drawRect(skia.Rect(0, 0, W, H), skia.Paint(Color=C("#0a1c38")))
     _blit(c, cam, _load("earth"), skia.Paint(), SMOOTH)
+    if s.get("night"):
+        h0, h1, at, dur = s["night"][:4]
+        u = min(1.0, max(0.0, (t - at) / max(0.01, dur)))
+        _night(c, cam, h0 + (h1 - h0) * u * u * (3 - 2 * u), *s["night"][4:])
     if s.get("dim"):
         c.drawRect(skia.Rect(0, 0, W, H), skia.Paint(Color=C("#050b1c", s["dim"])))
     if s.get("field"):
         name, a, b, at, dur, colr, alpha = s["field"]
         u = min(1.0, max(0.0, (t - at) / max(0.01, dur)))
         v = (a + (b - a) * u * u * (3 - 2 * u)) / (0.8 if name == "coast" else 1.0)
+        if name == "newyear":
+            v = a + (b - a) * u   # the Earth turns at a steady speed
         if v > 0.5:
             tab = [int(alpha * min(1.0, max(0.0, (v + 2 - x) / 4))) for x in range(256)]
             _field(c, cam, name, tab, colr)
@@ -125,3 +197,5 @@ def draw_sat(c, cam, t, highlight, s):
                     continue
                 c.drawPath(p, skia.Paint(AntiAlias=True, Color=C(col, m.get("alpha", 225))))
                 c.drawPath(p, skia.Paint(AntiAlias=True, Color=C("#ffffff"), Style=skia.Paint.kStroke_Style, StrokeWidth=3 if m.get("iso") else 1.4))
+    if s.get("fire"):
+        _fire(c, cam, t, s["fire"])

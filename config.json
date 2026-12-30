@@ -1,6 +1,7 @@
 {
   "channel": "Atlas of Why",
   "max_per_day": 3,
+  "max_per_day_on": {"2027-01-01": 4},
   "privacy": "public",
   "made_for_kids": false,
   "category_id": "27",
