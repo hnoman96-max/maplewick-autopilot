@@ -1,0 +1,82 @@
+{
+ "es": {
+  "title": "¿Y si un NOMBRE más largo diera más tierra?",
+  "description": "San Vicente y las Granadinas se convierte en el rey del mundo. (Nombres en inglés)",
+  "lines": [
+   "¿Y si cuanto más largo es el nombre de tu país, más tierra recibe?",
+   "Cada letra vale ochenta y tres mil kilómetros cuadrados. Empecemos a contar, en inglés.",
+   "Rusia solo tiene seis letras en inglés. Pierde el noventa y siete por ciento de su tierra.",
+   "Perú, Chad, Cuba e Irán tienen cuatro. Ahora todos miden exactamente lo mismo.",
+   "Estados Unidos exige usar su nombre completo. United States of America. ¡Veintiuna letras!",
+   "Buen intento. Aun así pierde más del ochenta por ciento.",
+   "Bosnia y Herzegovina tiene veinte letras y se vuelve treinta y dos veces más grande.",
+   "Pero el nuevo rey del mundo es San Vicente y las Granadinas. ¡Veintiocho letras y siete mil veces más grande!",
+   "La República Democrática del Congo también tiene veintiocho. Y se queda casi exactamente igual.",
+   "Cuenta tus letras. ¿Tu país ganó o perdió?"
+  ]
+ },
+ "pt": {
+  "title": "E se um NOME mais longo desse mais terra?",
+  "description": "São Vicente e Granadinas vira o rei do mundo. (Nomes em inglês)",
+  "lines": [
+   "E se, quanto mais longo o nome do seu país, mais terra ele ganhasse?",
+   "Cada letra vale oitenta e três mil quilômetros quadrados. Vamos contar, em inglês.",
+   "A Rússia só tem seis letras em inglês. Ela perde noventa e sete por cento da sua terra.",
+   "Peru, Chade, Cuba e Irã têm quatro. Agora todos são exatamente do mesmo tamanho.",
+   "Os Estados Unidos exigem usar o nome completo. United States of America. Vinte e uma letras!",
+   "Boa tentativa. Ainda perdem mais de oitenta por cento.",
+   "A Bósnia e Herzegovina tem vinte letras e fica trinta e duas vezes maior.",
+   "Mas o novo rei do mundo é São Vicente e Granadinas. Vinte e oito letras e sete mil vezes maior!",
+   "A República Democrática do Congo também tem vinte e oito. E fica quase exatamente igual.",
+   "Conte as suas letras. O seu país ganhou ou perdeu?"
+  ]
+ },
+ "hi": {
+  "title": "अगर लंबे नाम से ज़्यादा ज़मीन मिले तो?",
+  "description": "सेंट विंसेंट दुनिया का नया राजा बनता है। (नाम अंग्रेज़ी में)",
+  "lines": [
+   "अगर देश का नाम जितना लंबा हो, उतनी ज़्यादा ज़मीन मिले तो?",
+   "हर अंग्रेज़ी अक्षर के लिए तिरासी हज़ार वर्ग किलोमीटर। चलो गिनना शुरू करें।",
+   "रूस के सिर्फ़ छह अक्षर हैं। वह अपनी सत्तानवे प्रतिशत ज़मीन खो देता है।",
+   "पेरू, चाड, क्यूबा और ईरान के चार अक्षर हैं। अब वे सब बिल्कुल एक जैसे बड़े हैं।",
+   "अमेरिका अपना पूरा नाम चाहता है। United States of America. इक्कीस अक्षर!",
+   "अच्छी कोशिश। फिर भी वह अस्सी प्रतिशत से ज़्यादा खो देता है।",
+   "बोस्निया और हर्ज़ेगोविना के बीस अक्षर हैं, और वह बत्तीस गुना बड़ा हो जाता है।",
+   "लेकिन दुनिया का नया राजा है सेंट विंसेंट एंड द ग्रेनेडाइंस। अट्ठाईस अक्षर, और सात हज़ार गुना बड़ा!",
+   "कांगो लोकतांत्रिक गणराज्य के भी अट्ठाईस अक्षर हैं। और वह लगभग वैसा ही रहता है।",
+   "तो अपने अक्षर गिनो। तुम्हारा देश जीता या हारा?"
+  ]
+ },
+ "id": {
+  "title": "Bagaimana jika NAMA panjang berarti lahan luas?",
+  "description": "Saint Vincent dan Grenadine jadi raja dunia. (Nama dalam bahasa Inggris)",
+  "lines": [
+   "Bagaimana jika makin panjang nama negaramu, makin luas lahannya?",
+   "Setiap huruf bernilai delapan puluh tiga ribu kilometer persegi. Ayo hitung, dalam bahasa Inggris.",
+   "Rusia hanya punya enam huruf. Ia kehilangan sembilan puluh tujuh persen daratannya.",
+   "Peru, Chad, Kuba, dan Iran punya empat. Sekarang semuanya sama besar.",
+   "Amerika menuntut nama lengkapnya. United States of America. Dua puluh satu huruf!",
+   "Usaha bagus. Tetap saja ia kehilangan lebih dari delapan puluh persen.",
+   "Bosnia dan Herzegovina punya dua puluh huruf, dan jadi tiga puluh dua kali lebih besar.",
+   "Tapi raja dunia yang baru adalah Saint Vincent dan Grenadine. Dua puluh delapan huruf, tujuh ribu kali lebih besar!",
+   "Republik Demokratik Kongo juga punya dua puluh delapan. Dan ukurannya hampir tidak berubah.",
+   "Jadi hitung hurufmu. Negaramu menang atau kalah?"
+  ]
+ },
+ "fr": {
+  "title": "Et si un NOM plus long donnait plus de terres ?",
+  "description": "Saint-Vincent-et-les-Grenadines devient le roi du monde. (Noms en anglais)"
+ },
+ "de": {
+  "title": "Was, wenn ein längerer NAME mehr Land bringt?",
+  "description": "St. Vincent und die Grenadinen wird König der Welt. (Englische Namen)"
+ },
+ "ar": {
+  "title": "ماذا لو كان الاسم الأطول يعني أرضًا أكبر؟",
+  "description": "تصبح سانت فنسنت ملكة العالم. (الأسماء بالإنجليزية)"
+ },
+ "ja": {
+  "title": "国名が長いほど国土が広がったら？",
+  "description": "セントビンセントが世界の王者に。（英語の国名）"
+ }
+}

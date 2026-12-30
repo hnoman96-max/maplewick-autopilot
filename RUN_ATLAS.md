@@ -102,3 +102,7 @@ Upload scheduled videos 1-2 days ahead, so one missed day never breaks the caden
 - The owner starts and pays for it in YouTube Studio; never do this for them. Plan: L005 (video FTAQR6vrpA0, public Dec 30 16:00 UTC), goal Audience growth, US/UK/CA/AU, 10 dollars over 5 days, then decide on the other 10.
 - Dec 31 message (with the sign-in link): remind the owner the video is public and can be promoted.
 - Continue only if ad viewers average over 2 minutes and some subscribe. No Shorts promotion Jan 12-18 (voice test). Exclude L005's paid views when judging long-form performance.
+
+## Character Shorts (test, from Dec 31)
+
+`engine_atlas/chars.py`: spec key `chars` draws countries as characters (true outline, flag fill, eyes, arms, legs, speech bubble, hats); `flags` draws a flag on a pole. New flags: `FLAG_SVG=<flag-icons>/flags/4x3 python3 engine_atlas/chars.py <ISO3>`. The owner asked for two tests first: 133 (Dec 31 20:00) and 134 (Jan 1 18:00). Compare their views with the usual Shorts around Jan 3-4 before making more or switching the February batch.

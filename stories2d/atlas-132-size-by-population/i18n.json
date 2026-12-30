@@ -1,0 +1,82 @@
+{
+ "es": {
+  "title": "¿Y si los países fueran tan GRANDES como su población?",
+  "description": "India sería el país más grande y Bangladés superaría a Rusia.",
+  "lines": [
+   "¿Y si cada país fuera tan grande como su población?",
+   "India se convierte en el país más grande de la Tierra. Crece casi ocho veces.",
+   "Bangladés se hace veintiuna veces más grande. Eso lo vuelve mayor que Rusia.",
+   "Porque Rusia se encoge un ochenta y seis por ciento.",
+   "Japón sería tres veces más grande que Canadá.",
+   "Canadá pierde el noventa y tres por ciento de su tierra.",
+   "Nigeria se vuelve más grande que Brasil.",
+   "Australia se encoge al tamaño de Suecia.",
+   "Y Groenlandia casi desaparece. La isla más grande del mundo sería más pequeña que Londres.",
+   "¿Tu país crecería o se encogería?"
+  ]
+ },
+ "pt": {
+  "title": "E se os países fossem tão GRANDES quanto sua população?",
+  "description": "A Índia seria o maior país e Bangladesh passaria a Rússia.",
+  "lines": [
+   "E se cada país fosse tão grande quanto a sua população?",
+   "A Índia vira o maior país da Terra. Ela cresce quase oito vezes.",
+   "Bangladesh fica vinte e uma vezes maior. Isso o torna maior que a Rússia.",
+   "Porque a Rússia encolhe oitenta e seis por cento.",
+   "O Japão seria três vezes maior que o Canadá.",
+   "O Canadá perde noventa e três por cento da sua terra.",
+   "A Nigéria fica maior que o Brasil.",
+   "A Austrália encolhe para o tamanho da Suécia.",
+   "E a Groenlândia quase some. A maior ilha do mundo seria menor que Londres.",
+   "O seu país cresceria ou encolheria?"
+  ]
+ },
+ "hi": {
+  "title": "अगर देश अपनी आबादी जितने बड़े हों तो?",
+  "description": "भारत सबसे बड़ा देश होगा और बांग्लादेश रूस से बड़ा।",
+  "lines": [
+   "अगर हर देश अपनी आबादी जितना बड़ा हो तो?",
+   "भारत धरती का सबसे बड़ा देश बन जाता है। वह लगभग आठ गुना बढ़ता है।",
+   "बांग्लादेश इक्कीस गुना बड़ा हो जाता है। इससे वह रूस से बड़ा हो जाता है।",
+   "क्योंकि रूस छियासी प्रतिशत सिकुड़ जाता है।",
+   "जापान कनाडा से तीन गुना बड़ा होगा।",
+   "कनाडा अपनी तिरानवे प्रतिशत ज़मीन खो देता है।",
+   "नाइजीरिया ब्राज़ील से बड़ा हो जाता है।",
+   "ऑस्ट्रेलिया स्वीडन जितना रह जाता है।",
+   "और ग्रीनलैंड लगभग गायब हो जाता है। दुनिया का सबसे बड़ा द्वीप लंदन से छोटा होगा।",
+   "तुम्हारा देश बढ़ेगा या सिकुड़ेगा?"
+  ]
+ },
+ "id": {
+  "title": "Bagaimana jika negara SEBESAR jumlah penduduknya?",
+  "description": "India jadi negara terbesar dan Bangladesh lebih besar dari Rusia.",
+  "lines": [
+   "Bagaimana jika setiap negara sebesar jumlah penduduknya?",
+   "India jadi negara terbesar di Bumi. Ia tumbuh hampir delapan kali lipat.",
+   "Bangladesh jadi dua puluh satu kali lebih besar. Itu membuatnya lebih besar dari Rusia.",
+   "Karena Rusia menyusut delapan puluh enam persen.",
+   "Jepang akan tiga kali lebih besar dari Kanada.",
+   "Kanada kehilangan sembilan puluh tiga persen daratannya.",
+   "Nigeria jadi lebih besar dari Brasil.",
+   "Australia menyusut jadi seluas Swedia.",
+   "Dan Greenland hampir hilang. Pulau terbesar di dunia akan lebih kecil dari London.",
+   "Negaramu akan membesar atau menyusut?"
+  ]
+ },
+ "fr": {
+  "title": "Et si la taille des pays suivait leur POPULATION ?",
+  "description": "L'Inde serait le plus grand pays et le Bangladesh dépasserait la Russie."
+ },
+ "de": {
+  "title": "Was, wenn Länder so GROSS wären wie ihre Bevölkerung?",
+  "description": "Indien wäre das größte Land und Bangladesch größer als Russland."
+ },
+ "ar": {
+  "title": "ماذا لو كان حجم الدول بحسب عدد سكانها؟",
+  "description": "ستصبح الهند أكبر دولة وتتجاوز بنغلاديش روسيا."
+ },
+ "ja": {
+  "title": "国の大きさが人口で決まったら？",
+  "description": "インドが最大の国になり、バングラデシュはロシアより大きくなります。"
+ }
+}

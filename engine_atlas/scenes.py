@@ -171,6 +171,10 @@ def render_flat(c, spec, t, T, landscape):
         if t >= at:
             (x, y), _ = cam.point(lo, la)
             pill(c, s, x, y - 30, font(48 if landscape else 56, "Black"), bg="#1f2c4c", alpha=ease(min(1.0, (t - at) / 0.3)))
+    if spec.get("chars"):
+        from chars import draw_chars, draw_flags
+        draw_flags(c, spec.get("flags", []), t)
+        draw_chars(c, spec["chars"], t)
     if not os.environ.get("ATLAS_COVER_CLEAN"):
         text_block(c, spec.get("text", []), t, landscape)
 

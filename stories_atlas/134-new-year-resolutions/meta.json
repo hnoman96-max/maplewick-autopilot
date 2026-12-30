@@ -1,0 +1,75 @@
+{
+ "slug": "atlas-134-new-year-resolutions",
+ "title": "Every Country's New Year's RESOLUTION 🗺️ #shorts",
+ "category_id": "27",
+ "description": "If countries made New Year's resolutions: Russia wants to lose weight, Chile wants to gain some, the Netherlands wants to stay dry, and Nepal refuses to get a normal flag. The jokes are made up, the facts are real.\n\nSources: CIA World Factbook; PBL Netherlands Environmental Assessment Agency; HydroLAKES (Messager et al., 2016); Central Park Conservancy; flags: flag-icons (MIT); satellite image: NASA. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "new year",
+  "resolutions",
+  "every country",
+  "countries",
+  "funny geography",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "Every Country's New Year's RESOLUTION",
+ "hook": "Every country just made a New Year's resolution. Some of them have no chance.",
+ "twist": "",
+ "ending": "So what should your country promise this year?",
+ "cover": {
+  "line": 2,
+  "off": 3.4,
+  "text": [
+   "NEW YEAR'S",
+   "RESOLUTIONS"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "El propósito de Año Nuevo de CADA país 🗺️",
+   "description": "Rusia quiere adelgazar y Nepal no quiere una bandera normal.\n\n#shorts"
+  },
+  "pt": {
+   "title": "A promessa de Ano Novo de CADA país 🗺️",
+   "description": "A Rússia quer emagrecer e o Nepal não quer uma bandeira normal.\n\n#shorts"
+  },
+  "hi": {
+   "title": "हर देश का नए साल का संकल्प 🗺️",
+   "description": "रूस वज़न घटाना चाहता है और नेपाल सामान्य झंडा नहीं चाहता।\n\n#shorts"
+  },
+  "id": {
+   "title": "Resolusi Tahun Baru SETIAP Negara 🗺️",
+   "description": "Rusia ingin langsing dan Nepal menolak bendera biasa.\n\n#shorts"
+  },
+  "fr": {
+   "title": "La résolution de CHAQUE pays pour le Nouvel An 🗺️",
+   "description": "La Russie veut maigrir et le Népal refuse un drapeau normal.\n\n#shorts"
+  },
+  "de": {
+   "title": "Der Neujahrsvorsatz JEDES Landes 🗺️",
+   "description": "Russland will abnehmen, und Nepal will keine normale Flagge.\n\n#shorts"
+  },
+  "ar": {
+   "title": "قرار كل دولة للعام الجديد 🗺️",
+   "description": "روسيا تريد إنقاص وزنها ونيبال ترفض علمًا عاديًا.\n\n#shorts"
+  },
+  "ja": {
+   "title": "世界の国々の新年の抱負 🗺️",
+   "description": "ロシアはやせたい、ネパールは普通の旗を拒否。\n\n#shorts"
+  }
+ }
+}

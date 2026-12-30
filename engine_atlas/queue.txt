@@ -79,3 +79,5 @@ L005-most-remote-places long-el
 130-true-size-map short-free
 131-empty-as-mongolia short-free
 132-size-by-population short-free
+133-longer-name-more-land short-free
+134-new-year-resolutions short-free
