@@ -39,6 +39,8 @@ long-form ~2,100). Long-forms only after QA PASS. Command:
 | 2026-12-29 | 22:00 | 024-chimborazo-everest | uploaded (video MKFkZLxgLhQ), scheduled, verified, captions queued |
 | 2026-12-30 | 13:00 | 025-australia-moon | uploaded (video DFsOlBHj43k), scheduled, verified, captions queued |
 | 2026-12-30 | 16:00 | L005-most-remote-places | uploaded (video FTAQR6vrpA0), scheduled, verified, captions queued |
+| 2026-12-30 | 18:00 | 127-nearest-capital | uploaded (video oae0lvH3dsg), scheduled, verified, captions queued |
+| 2026-12-30 | 20:00 | 130-true-size-map | uploaded (video vv9gI7UM4J0), scheduled, verified, captions queued |
 | 2026-12-30 | 22:00 | 026-amazon-no-bridges | uploaded (video AZEMk2lsc6o), scheduled, verified, captions queued |
 | 2026-12-31 | 13:00 | 027-china-russia-neighbors | uploaded (video Uw7fGYrC80A), scheduled, verified, captions queued |
 | 2026-12-31 | 18:00 | 122-opposite-side | uploaded (video nagFej9iPms), scheduled, verified, captions queued |
@@ -54,25 +56,23 @@ long-form ~2,100). Long-forms only after QA PASS. Command:
 | 2027-01-03 | 18:00 | 124-crowded-bangladesh | uploaded (video UQeFyTh5c-U), scheduled, verified, captions queued |
 | 2027-01-03 | 22:00 | 034-antarctica-desert | uploaded (video iCuaYBQk3PU), scheduled, verified, captions queued |
 | 2027-01-04 | 13:00 | 035-brazil-borders | uploaded (video Qlc5Pixv6M0), scheduled, verified, captions queued |
-| 2027-01-04 | 18:00 | 126-last-country-sea | scripted, rendering |
+| 2027-01-04 | 18:00 | 126-last-country-sea | rendered, final check pending |
 | 2027-01-04 | 22:00 | 036-canada-coastline | uploaded (video U0z_lwd1Ltg), scheduled, verified, captions queued |
 | 2027-01-05 | 13:00 | 037-dead-sea | uploaded (video l0c3NagwN5Y), scheduled, verified, captions queued |
-| 2027-01-05 | 18:00 | 127-nearest-capital | scripted, rendering |
+| 2027-01-05 | 18:00 | 129-same-size-countries | rendering |
 | 2027-01-05 | 22:00 | 038-everest-border | uploaded (video nmXpoB1tmVY), scheduled, verified, captions queued |
 | 2027-01-06 | 13:00 | 039-caspian-sea | uploaded (video w5hhOQu_32Y), scheduled, verified, captions queued |
-| 2027-01-06 | 18:00 | 128-sea-drops-100m | scripted, rendering |
+| 2027-01-06 | 18:00 | 128-sea-drops-100m | rendered, final check pending |
 | 2027-01-06 | 22:00 | 040-mariana-trench | uploaded (video OIqOHb9KR3c), scheduled, verified, captions queued |
 | 2027-01-07 | 13:00 | 041-iceland-rift | uploaded (video rPQi98-eAww), scheduled, verified, captions queued |
-| 2027-01-07 | 18:00 | 129-same-size-countries | scripted, rendering |
+| 2027-01-07 | 18:00 | 131-empty-as-mongolia | rendering |
 | 2027-01-07 | 22:00 | 042-netherlands-below-sea | uploaded (video kJEvb_TDH90), scheduled, verified, captions queued |
 | 2027-01-08 | 13:00 | 043-oymyakon-coldest | uploaded (video rvOyqlCjj8k), scheduled, verified, captions queued |
-| 2027-01-08 | 18:00 | 130-true-size-map | scripted, rendering |
+| 2027-01-08 | 18:00 | 132-size-by-population | rendering |
 | 2027-01-08 | 22:00 | 044-bolivia-navy | uploaded (video FDUAyhj5RaY), scheduled, verified, captions queued |
 | 2027-01-09 | 13:00 | 045-japan-islands | uploaded (video fu3ob6iultI), scheduled, verified, captions queued |
-| 2027-01-09 | 18:00 | 131-empty-as-mongolia | scripted, rendering |
 | 2027-01-09 | 22:00 | 046-canada-lakes | uploaded (video Q3tjBMd1cl4), scheduled, verified, captions queued |
 | 2027-01-10 | 13:00 | 047-equator-countries | uploaded (video HhFAd3q_UR8), scheduled, verified, captions queued |
-| 2027-01-10 | 18:00 | 132-size-by-population | scripted, rendering |
 | 2027-01-10 | 22:00 | 048-null-island | uploaded (video KxZnOr0KzbM), scheduled, verified, captions queued |
 | 2027-01-11 | 13:00 | 049-svalbard-visa | uploaded (video mBUYVTdkH_s), scheduled, verified, captions queued |
 | 2027-01-11 | 22:00 | 050-lake-chad | uploaded (video j2dBa4xb7uk), scheduled, verified, captions queued |

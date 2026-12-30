@@ -1,0 +1,75 @@
+{
+ "slug": "atlas-131-empty-as-mongolia",
+ "title": "What If Every Country Was as EMPTY as Mongolia? 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Mongolia has about 2.3 people per square kilometer. To be that empty, the United Kingdom would need as much land as Africa, the United States would need all the land on Earth, and all of us together would need about seven Earths, oceans included. Shapes are drawn at the size they would need.\n\nSources: World Bank population 2024; Natural Earth map data; satellite image: NASA Blue Marble. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "mongolia",
+  "population density",
+  "what if",
+  "map",
+  "empty country",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "What If Every Country Was as EMPTY as Mongolia?",
+ "hook": "What if every country was as empty as Mongolia?",
+ "twist": "",
+ "ending": "Could you live somewhere that empty?",
+ "cover": {
+  "line": 2,
+  "off": 4.6,
+  "text": [
+   "EVERY COUNTRY",
+   "THIS EMPTY"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Y si todos los países estuvieran tan VACÍOS como Mongolia? 🗺️",
+   "description": "El Reino Unido necesitaría tanta tierra como toda África.\n\n#shorts"
+  },
+  "pt": {
+   "title": "E se todo país fosse tão VAZIO quanto a Mongólia? 🗺️",
+   "description": "O Reino Unido precisaria de tanta terra quanto toda a África.\n\n#shorts"
+  },
+  "hi": {
+   "title": "अगर हर देश मंगोलिया जितना खाली हो तो? 🗺️",
+   "description": "ब्रिटेन को पूरे अफ़्रीका जितनी ज़मीन चाहिए होगी।\n\n#shorts"
+  },
+  "id": {
+   "title": "Bagaimana jika semua negara SEKOSONG Mongolia? 🗺️",
+   "description": "Inggris Raya butuh lahan seluas seluruh Afrika.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Et si chaque pays était aussi VIDE que la Mongolie ? 🗺️",
+   "description": "Le Royaume-Uni aurait besoin d'autant de terres que toute l'Afrique.\n\n#shorts"
+  },
+  "de": {
+   "title": "Was, wenn jedes Land so LEER wäre wie die Mongolei? 🗺️",
+   "description": "Großbritannien bräuchte so viel Land wie ganz Afrika.\n\n#shorts"
+  },
+  "ar": {
+   "title": "ماذا لو كانت كل دولة فارغة مثل منغوليا؟ 🗺️",
+   "description": "ستحتاج المملكة المتحدة إلى أرض بحجم أفريقيا كلها.\n\n#shorts"
+  },
+  "ja": {
+   "title": "すべての国がモンゴルほど空いていたら？ 🗺️",
+   "description": "イギリスにはアフリカ全体と同じ広さの土地が必要です。\n\n#shorts"
+  }
+ }
+}
