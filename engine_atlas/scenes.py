@@ -167,8 +167,8 @@ def render_flat(c, spec, t, T, landscape):
             c.drawCircle(x, y, 17, skia.Paint(AntiAlias=True, Color=C("#ffffff")))
             c.drawCircle(x, y, 13, skia.Paint(AntiAlias=True, Color=C(col)))
     for lab in spec.get("labels", []):
-        lo, la, s, at = lab
-        if t >= at:
+        lo, la, s, at = lab[:4]   # optional 5th value: when the label goes away
+        if t >= at and (len(lab) < 5 or t < lab[4]):
             (x, y), _ = cam.point(lo, la)
             pill(c, s, x, y - 30, font(48 if landscape else 56, "Black"), bg="#1f2c4c", alpha=ease(min(1.0, (t - at) / 0.3)))
     if spec.get("chars"):

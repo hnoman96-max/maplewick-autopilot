@@ -22,7 +22,7 @@ for n in sys.argv[1:]:
         top = 0
         for kind, _s, _at, _c in sp.get("text", []):
             top += {"big": 181, "sub": 102, "title": 137, "pill": 129}[kind]
-        for lo, la, s, at in sp.get("labels", []):
+        for lo, la, s, at, *_ in sp.get("labels", []):
             hw, hit = font(56, "Black").measureText(s) / 2 + 34, set()
             for k in range(8):
                 t = at + (T - at) * k / 7

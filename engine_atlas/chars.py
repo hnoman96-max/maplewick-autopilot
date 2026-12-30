@@ -18,6 +18,7 @@ import skia
 from maps import C, GEO, Geo, H, W, font
 
 FLAGS = os.path.join(os.path.dirname(GEO), "flags")
+NEAR = {"USA": 0.45}   # leave out parts whose middle is farther from the main piece than this share of its size
 SOLID = {"NPL": "#dc143c"}
 _body, _a2 = {}, {}
 
@@ -57,7 +58,7 @@ def body(iso, everything=False):
     P = [flat(r) for r in rings]
     m = flat(big)
     c0, span = (m.min(0) + m.max(0)) / 2, float(np.ptp(m, axis=0).max())
-    P = [q for q in P if everything or float(np.abs((q.min(0) + q.max(0)) / 2 - c0).max()) < 0.60 * span]
+    P = [q for q in P if everything or float(np.abs((q.min(0) + q.max(0)) / 2 - c0).max()) < NEAR.get(iso, 0.60) * span]
     lo, hi = np.min([q.min(0) for q in P], 0), np.max([q.max(0) for q in P], 0)
     s, mid = float((hi - lo).max()), (lo + hi) / 2
     P = [(q - mid) / s for q in P]

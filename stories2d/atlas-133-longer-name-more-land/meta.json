@@ -1,0 +1,75 @@
+{
+ "slug": "atlas-133-longer-name-more-land",
+ "title": "What If Longer NAMES Meant More Land? 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Every country gets land for each letter in its name. Russia has six letters and loses 97 percent, the USA uses its full name and still loses 82 percent, and Saint Vincent and the Grenadines becomes the new king of the world. All land outside Antarctica divided by the 1,627 letters in the English names of all countries gives about 83,000 square kilometers per letter. The USA, Bosnia, DR Congo and Saint Vincent count with their full names. Spaces are not counted.\n\nSources: Natural Earth map data; flags: flag-icons (MIT); satellite image: NASA Blue Marble. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "country names",
+  "what if",
+  "every country",
+  "saint vincent",
+  "russia",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "What If Longer NAMES Meant More Land?",
+ "hook": "What if the longer your country's name, the more land you get?",
+ "twist": "",
+ "ending": "So count your letters. Did your country win or lose?",
+ "cover": {
+  "line": 6,
+  "off": 4.6,
+  "text": [
+   "LONGER NAME",
+   "= MORE LAND"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Y si un NOMBRE más largo diera más tierra? 🗺️",
+   "description": "San Vicente y las Granadinas se convierte en el rey del mundo. (Nombres en inglés)\n\n#shorts"
+  },
+  "pt": {
+   "title": "E se um NOME mais longo desse mais terra? 🗺️",
+   "description": "São Vicente e Granadinas vira o rei do mundo. (Nomes em inglês)\n\n#shorts"
+  },
+  "hi": {
+   "title": "अगर लंबे नाम से ज़्यादा ज़मीन मिले तो? 🗺️",
+   "description": "सेंट विंसेंट दुनिया का नया राजा बनता है। (नाम अंग्रेज़ी में)\n\n#shorts"
+  },
+  "id": {
+   "title": "Bagaimana jika NAMA panjang berarti lahan luas? 🗺️",
+   "description": "Saint Vincent dan Grenadine jadi raja dunia. (Nama dalam bahasa Inggris)\n\n#shorts"
+  },
+  "fr": {
+   "title": "Et si un NOM plus long donnait plus de terres ? 🗺️",
+   "description": "Saint-Vincent-et-les-Grenadines devient le roi du monde. (Noms en anglais)\n\n#shorts"
+  },
+  "de": {
+   "title": "Was, wenn ein längerer NAME mehr Land bringt? 🗺️",
+   "description": "St. Vincent und die Grenadinen wird König der Welt. (Englische Namen)\n\n#shorts"
+  },
+  "ar": {
+   "title": "ماذا لو كان الاسم الأطول يعني أرضًا أكبر؟ 🗺️",
+   "description": "تصبح سانت فنسنت ملكة العالم. (الأسماء بالإنجليزية)\n\n#shorts"
+  },
+  "ja": {
+   "title": "国名が長いほど国土が広がったら？ 🗺️",
+   "description": "セントビンセントが世界の王者に。（英語の国名）\n\n#shorts"
+  }
+ }
+}
