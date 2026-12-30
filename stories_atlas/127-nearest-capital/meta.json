@@ -1,0 +1,75 @@
+{
+ "slug": "atlas-127-nearest-capital",
+ "title": "What If Land Belonged to the NEAREST Capital? 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Every place on Earth goes to the closest capital city. Mongolia takes the biggest piece of Russia, Iceland gets all of Greenland, East Timor takes about 40% of Australia, and Canada becomes the largest country. Distances are measured in a straight line over the globe. Countries with several capitals keep all of them. Antarctica is left out.\n\nSources: Natural Earth map data (capitals and borders); satellite image: NASA Blue Marble. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "borders",
+  "what if",
+  "capital cities",
+  "mongolia",
+  "map",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "What If Land Belonged to the NEAREST Capital?",
+ "hook": "What if every place on Earth belonged to the nearest capital city?",
+ "twist": "",
+ "ending": "So which country would you live in?",
+ "cover": {
+  "line": 1,
+  "off": 3.4,
+  "text": [
+   "NEAREST CAPITAL",
+   "TAKES IT ALL"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Y si la tierra fuera de la capital MÁS CERCANA? 🗺️",
+   "description": "Mongolia se queda con el mayor trozo de Rusia e Islandia con toda Groenlandia.\n\n#shorts"
+  },
+  "pt": {
+   "title": "E se a terra fosse da capital MAIS PRÓXIMA? 🗺️",
+   "description": "A Mongólia fica com o maior pedaço da Rússia e a Islândia com toda a Groenlândia.\n\n#shorts"
+  },
+  "hi": {
+   "title": "अगर ज़मीन सबसे नज़दीकी राजधानी की हो तो? 🗺️",
+   "description": "मंगोलिया को रूस का सबसे बड़ा हिस्सा और आइसलैंड को पूरा ग्रीनलैंड मिलता है।\n\n#shorts"
+  },
+  "id": {
+   "title": "Bagaimana jika tanah milik ibu kota TERDEKAT? 🗺️",
+   "description": "Mongolia mendapat bagian terbesar Rusia dan Islandia mendapat seluruh Greenland.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Et si la terre allait à la capitale LA PLUS PROCHE ? 🗺️",
+   "description": "La Mongolie prend le plus grand morceau de la Russie et l'Islande tout le Groenland.\n\n#shorts"
+  },
+  "de": {
+   "title": "Was, wenn Land der NÄCHSTEN Hauptstadt gehört? 🗺️",
+   "description": "Die Mongolei bekommt das größte Stück Russlands, Island ganz Grönland.\n\n#shorts"
+  },
+  "ar": {
+   "title": "ماذا لو كانت الأرض لأقرب عاصمة؟ 🗺️",
+   "description": "تأخذ منغوليا أكبر جزء من روسيا وتأخذ آيسلندا غرينلاند كلها.\n\n#shorts"
+  },
+  "ja": {
+   "title": "土地が一番近い首都のものになったら？ 🗺️",
+   "description": "モンゴルがロシア最大の部分を、アイスランドがグリーンランド全体を得ます。\n\n#shorts"
+  }
+ }
+}

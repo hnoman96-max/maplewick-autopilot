@@ -1,0 +1,75 @@
+{
+ "slug": "atlas-128-sea-drops-100m",
+ "title": "What If the SEA Dropped 100 Meters? 🗺️ #shorts",
+ "category_id": "27",
+ "description": "The sea drops 100 meters and new land appears, together larger than Russia. Britain joins Europe, the Persian Gulf disappears, Borneo, Java and Sumatra join Asia, and Russia touches Alaska. Calculated from sea floor data in cells of about 5 km, so small details are approximate. In the last Ice Age the sea was about 120 meters lower than today.\n\nSources: AWS Terrain Tiles (ETOPO1); USGS (sea level in the last Ice Age); satellite image: NASA Blue Marble. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "sea level",
+  "what if",
+  "ice age",
+  "doggerland",
+  "map",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "What If the SEA Dropped 100 Meters?",
+ "hook": "What if the sea dropped one hundred meters? New land appears all over the world.",
+ "twist": "",
+ "ending": "So where would you walk first?",
+ "cover": {
+  "line": 5,
+  "off": 3.2,
+  "text": [
+   "SEA -100 M",
+   "NEW LAND!"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en",
+  "es",
+  "pt",
+  "hi",
+  "id"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Y si el MAR bajara 100 metros? 🗺️",
+   "description": "Aparece tierra nueva más grande que Rusia y Gran Bretaña se une a Europa.\n\n#shorts"
+  },
+  "pt": {
+   "title": "E se o MAR baixasse 100 metros? 🗺️",
+   "description": "Surge terra nova maior que a Rússia e a Grã-Bretanha se junta à Europa.\n\n#shorts"
+  },
+  "hi": {
+   "title": "अगर समुद्र 100 मीटर नीचे चला जाए तो? 🗺️",
+   "description": "रूस से भी बड़ी नई ज़मीन निकलती है और ब्रिटेन यूरोप से जुड़ जाता है।\n\n#shorts"
+  },
+  "id": {
+   "title": "Bagaimana jika LAUT turun 100 meter? 🗺️",
+   "description": "Muncul daratan baru lebih besar dari Rusia, dan Kalimantan menyatu dengan Asia.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Et si la MER baissait de 100 mètres ? 🗺️",
+   "description": "De nouvelles terres plus grandes que la Russie apparaissent.\n\n#shorts"
+  },
+  "de": {
+   "title": "Was, wenn das MEER um 100 Meter sinkt? 🗺️",
+   "description": "Neues Land, größer als Russland, taucht auf.\n\n#shorts"
+  },
+  "ar": {
+   "title": "ماذا لو انخفض البحر 100 متر؟ 🗺️",
+   "description": "تظهر أراضٍ جديدة أكبر من روسيا وتتصل بريطانيا بأوروبا.\n\n#shorts"
+  },
+  "ja": {
+   "title": "海面が100メートル下がったら？ 🗺️",
+   "description": "ロシアより広い新しい陸地が現れ、イギリスはヨーロッパとつながります。\n\n#shorts"
+  }
+ }
+}

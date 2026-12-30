@@ -1,0 +1,82 @@
+{
+ "es": {
+  "title": "¿Y si todos los países midieran LO MISMO?",
+  "description": "Cada país tendría un área como Texas. Rusia perdería el 96 % de su tierra.",
+  "lines": [
+   "¿Y si todos los países de la Tierra midieran exactamente lo mismo?",
+   "Si repartimos toda la tierra por igual, a cada país le toca un área como la de Texas.",
+   "Rusia pierde el noventa y seis por ciento de su tierra.",
+   "India pierde más de tres cuartas partes.",
+   "Pero solo treinta y ocho países se encogen. Casi todos los demás crecen. Japón se duplica.",
+   "El Reino Unido se vuelve casi tres veces más grande.",
+   "Jamaica crece sesenta y tres veces. Cubriría el mar a su alrededor.",
+   "¿Y Mónaco? Más de trescientas mil veces más grande.",
+   "Solo hay un problema. Europa tiene unos cuarenta y cinco países, así que necesitaría tres veces más tierra de la que tiene.",
+   "¿Tu país ganaría o perdería?"
+  ]
+ },
+ "pt": {
+  "title": "E se todos os países fossem do MESMO tamanho?",
+  "description": "Cada país teria uma área como o Texas. A Rússia perderia 96% da sua terra.",
+  "lines": [
+   "E se todos os países da Terra tivessem exatamente o mesmo tamanho?",
+   "Se dividirmos toda a terra por igual, cada país fica com uma área como a do Texas.",
+   "A Rússia perde noventa e seis por cento da sua terra.",
+   "A Índia perde mais de três quartos.",
+   "Mas só trinta e oito países encolhem. Quase todos os outros crescem. O Japão dobra.",
+   "O Reino Unido fica quase três vezes maior.",
+   "A Jamaica cresce sessenta e três vezes. Ela cobriria o mar ao seu redor.",
+   "E Mônaco? Mais de trezentas mil vezes maior.",
+   "Só há um problema. A Europa tem cerca de quarenta e cinco países, então precisaria de três vezes mais terra do que tem.",
+   "O seu país ganharia ou perderia?"
+  ]
+ },
+ "hi": {
+  "title": "अगर हर देश एक ही आकार का हो तो?",
+  "description": "हर देश को लगभग टेक्सास जितनी ज़मीन मिलेगी। रूस 96% ज़मीन खो देगा।",
+  "lines": [
+   "अगर धरती का हर देश बिल्कुल एक ही आकार का हो तो?",
+   "अगर सारी ज़मीन बराबर बाँटें, तो हर देश को लगभग टेक्सास जितनी जगह मिलती है।",
+   "रूस अपनी छियानवे प्रतिशत ज़मीन खो देता है।",
+   "भारत तीन चौथाई से ज़्यादा खो देता है।",
+   "लेकिन सिर्फ़ अड़तीस देश छोटे होते हैं। बाकी लगभग सब बड़े हो जाते हैं। जापान दोगुना हो जाता है।",
+   "ब्रिटेन लगभग तीन गुना बड़ा हो जाता है।",
+   "जमैका तिरसठ गुना बढ़ता है। वह अपने चारों ओर का समुद्र ढक लेगा।",
+   "और मोनाको? तीन लाख गुना से भी ज़्यादा बड़ा।",
+   "बस एक समस्या है। यूरोप में लगभग पैंतालीस देश हैं, इसलिए उसे अपनी ज़मीन से तीन गुना ज़मीन चाहिए होगी।",
+   "तुम्हारा देश जीतेगा या हारेगा?"
+  ]
+ },
+ "id": {
+  "title": "Bagaimana jika semua negara SAMA besar?",
+  "description": "Setiap negara mendapat area seluas Texas. Rusia kehilangan 96% daratannya.",
+  "lines": [
+   "Bagaimana jika semua negara di Bumi sama besar?",
+   "Jika semua daratan dibagi rata, setiap negara mendapat area kira-kira seluas Texas.",
+   "Rusia kehilangan sembilan puluh enam persen daratannya.",
+   "India kehilangan lebih dari tiga perempat.",
+   "Tapi hanya tiga puluh delapan negara yang mengecil. Hampir semua yang lain membesar. Jepang jadi dua kali lipat.",
+   "Inggris Raya jadi hampir tiga kali lebih besar.",
+   "Jamaika tumbuh enam puluh tiga kali. Ia akan menutupi laut di sekitarnya.",
+   "Dan Monako? Lebih dari tiga ratus ribu kali lebih besar.",
+   "Hanya ada satu masalah. Eropa punya sekitar empat puluh lima negara, jadi butuh tiga kali lebih banyak daratan.",
+   "Negaramu menang atau kalah?"
+  ]
+ },
+ "fr": {
+  "title": "Et si tous les pays avaient la MÊME taille ?",
+  "description": "Chaque pays aurait une surface comme le Texas. La Russie perdrait 96 % de ses terres."
+ },
+ "de": {
+  "title": "Was, wenn alle Länder GLEICH groß wären?",
+  "description": "Jedes Land bekäme eine Fläche wie Texas. Russland verlöre 96 % seines Landes."
+ },
+ "ar": {
+  "title": "ماذا لو كانت كل الدول بالحجم نفسه؟",
+  "description": "ستحصل كل دولة على مساحة مثل تكساس وتخسر روسيا 96٪ من أرضها."
+ },
+ "ja": {
+  "title": "すべての国が同じ大きさだったら？",
+  "description": "どの国もテキサスほどの広さになり、ロシアは国土の96％を失います。"
+ }
+}
