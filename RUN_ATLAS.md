@@ -122,3 +122,5 @@ Write them with `engine_atlas/charkit.py` (see its docstring); free Kokoro voice
 **Stop rule (owner: "if you think the reach is hurting then stop"):** each daily run, compare regular Shorts at about 24 h with the usual 1,000-1,090.
 If the median of the last 6 regular Shorts is under 800, go back to 3 a day (drop the 20:00 one); if it is still under 800 three days later, go back to 2. Tell the owner either way.
 Nothing is lost by stopping: move the dropped Shorts to later dates.
+
+Log: 2026-12-31 08:20 UTC: 133-149 and the other extras uploaded through Jan 12. Last 6 regular Shorts at 19 h or older: 906, 1062, 940, 1088, 1029, 1079 (median ~1045, fine). New-style: 121 1,336 (38 h), 127 1,491 (14 h), 130 1,337 (12 h). L006 default thumbnail is now option B (Chile character). Jan 13-31 still needs 38 new-style Shorts: write after 133-135 have about a day of views.

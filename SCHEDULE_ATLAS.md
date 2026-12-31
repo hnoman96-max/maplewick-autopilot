@@ -44,57 +44,57 @@ long-form ~2,100). Long-forms only after QA PASS. Command:
 | 2026-12-30 | 22:00 | 026-amazon-no-bridges | uploaded (video AZEMk2lsc6o), scheduled, verified, captions queued |
 | 2026-12-31 | 13:00 | 027-china-russia-neighbors | uploaded (video Uw7fGYrC80A), scheduled, verified, captions queued |
 | 2026-12-31 | 18:00 | 122-opposite-side | uploaded (video nagFej9iPms), scheduled, verified, captions queued |
-| 2026-12-31 | 20:00 | 133-longer-name-more-land | ready |
+| 2026-12-31 | 20:00 | 133-longer-name-more-land | uploaded (video nnuxJDSEt9w), scheduled, verified, captions queued |
 | 2026-12-31 | 22:00 | 028-juneau-no-roads | uploaded (video 6ZeZjV9cVXw), scheduled, verified, captions queued |
 | 2027-01-01 | 00:00 | 125-new-year-same-second | uploaded (video iFCLbEAD08Y), scheduled, verified, captions queued |
 | 2027-01-01 | 13:00 | 029-vatican-smallest | uploaded (video cFhiCVv3IGQ), scheduled, verified, captions queued |
 | 2027-01-01 | 16:00 | L006-weird-country-shapes | uploaded (video 3bG39ma8uok), scheduled, verified, captions queued |
-| 2027-01-01 | 18:00 | 134-new-year-resolutions | ready |
+| 2027-01-01 | 18:00 | 134-new-year-resolutions | uploaded (video XkqyjzQwEQ4), scheduled, verified, captions queued |
 | 2027-01-01 | 22:00 | 030-monaco-density | uploaded (video lZYFOFPQ3bE), scheduled, verified, captions queued |
 | 2027-01-02 | 13:00 | 031-double-landlocked | uploaded (video gmnSDd3Nvck), scheduled, verified, captions queued |
 | 2027-01-02 | 18:00 | 123-lost-coast | uploaded (video S4mxfesQHzU), scheduled, verified, captions queued |
-| 2027-01-02 | 20:00 | 135-hide-and-seek | ready |
+| 2027-01-02 | 20:00 | 135-hide-and-seek | uploaded (video p34sHrCvZe4), scheduled, verified, captions queued |
 | 2027-01-02 | 22:00 | 032-istanbul-two-continents | uploaded (video Ywf8zXPzxu0), scheduled, verified, captions queued |
 | 2027-01-03 | 13:00 | 033-sahara-usa | uploaded (video IEQGx72UJAY), scheduled, verified, captions queued |
 | 2027-01-03 | 18:00 | 124-crowded-bangladesh | uploaded (video UQeFyTh5c-U), scheduled, verified, captions queued |
-| 2027-01-03 | 20:00 | 138-everyone-in-luxembourg | ready |
+| 2027-01-03 | 20:00 | 138-everyone-in-luxembourg | uploaded (video -WMWT0wF5rk), scheduled, verified, captions queued |
 | 2027-01-03 | 22:00 | 034-antarctica-desert | uploaded (video iCuaYBQk3PU), scheduled, verified, captions queued |
 | 2027-01-04 | 13:00 | 035-brazil-borders | uploaded (video Qlc5Pixv6M0), scheduled, verified, captions queued |
-| 2027-01-04 | 18:00 | 126-last-country-sea | ready |
-| 2027-01-04 | 20:00 | 136-alphabetical-order | ready |
+| 2027-01-04 | 18:00 | 126-last-country-sea | uploaded (video Zv1RXboQ-cg), scheduled, verified, captions queued |
+| 2027-01-04 | 20:00 | 136-alphabetical-order | uploaded (video LYyl2Kh_KhY), scheduled, verified, captions queued |
 | 2027-01-04 | 22:00 | 036-canada-coastline | uploaded (video U0z_lwd1Ltg), scheduled, verified, captions queued |
 | 2027-01-05 | 13:00 | 037-dead-sea | uploaded (video l0c3NagwN5Y), scheduled, verified, captions queued |
-| 2027-01-05 | 18:00 | 129-same-size-countries | ready |
-| 2027-01-05 | 20:00 | 137-countries-that-broke-up | ready |
+| 2027-01-05 | 18:00 | 129-same-size-countries | uploaded (video X0VbdWmdZw0), scheduled, verified, captions queued |
+| 2027-01-05 | 20:00 | 137-countries-that-broke-up | uploaded (video FcgeSUzvUj4), scheduled, verified, captions queued |
 | 2027-01-05 | 22:00 | 038-everest-border | uploaded (video nmXpoB1tmVY), scheduled, verified, captions queued |
 | 2027-01-06 | 13:00 | 039-caspian-sea | uploaded (video w5hhOQu_32Y), scheduled, verified, captions queued |
-| 2027-01-06 | 18:00 | 128-sea-drops-100m | ready |
-| 2027-01-06 | 20:00 | 139-countries-at-school | ready |
+| 2027-01-06 | 18:00 | 128-sea-drops-100m | uploaded (video 28BCXcwco0o), scheduled, verified, captions queued |
+| 2027-01-06 | 20:00 | 139-countries-at-school | uploaded (video nuy6vszKhtc), scheduled, verified, captions queued |
 | 2027-01-06 | 22:00 | 040-mariana-trench | uploaded (video OIqOHb9KR3c), scheduled, verified, captions queued |
 | 2027-01-07 | 13:00 | 041-iceland-rift | uploaded (video rPQi98-eAww), scheduled, verified, captions queued |
-| 2027-01-07 | 18:00 | 131-empty-as-mongolia | ready |
-| 2027-01-07 | 20:00 | 141-only-one-neighbor | ready |
+| 2027-01-07 | 18:00 | 131-empty-as-mongolia | uploaded (video WeL68kLlVHM), scheduled, verified, captions queued |
+| 2027-01-07 | 20:00 | 141-only-one-neighbor | uploaded (video ZuqDyrbG7tw), scheduled, verified, captions queued |
 | 2027-01-07 | 22:00 | 042-netherlands-below-sea | uploaded (video kJEvb_TDH90), scheduled, verified, captions queued |
 | 2027-01-08 | 13:00 | 043-oymyakon-coldest | uploaded (video rvOyqlCjj8k), scheduled, verified, captions queued |
-| 2027-01-08 | 18:00 | 132-size-by-population | ready |
-| 2027-01-08 | 20:00 | 140-countries-share-an-island | ready |
+| 2027-01-08 | 18:00 | 132-size-by-population | uploaded (video XmsjRRFHMKs), scheduled, verified, captions queued |
+| 2027-01-08 | 20:00 | 140-countries-share-an-island | uploaded (video 0r9FBISlDrk), scheduled, verified, captions queued |
 | 2027-01-08 | 22:00 | 044-bolivia-navy | uploaded (video FDUAyhj5RaY), scheduled, verified, captions queued |
 | 2027-01-09 | 13:00 | 045-japan-islands | uploaded (video fu3ob6iultI), scheduled, verified, captions queued |
-| 2027-01-09 | 18:00 | 142-same-flag | ready |
-| 2027-01-09 | 20:00 | 145-most-islands | ready |
+| 2027-01-09 | 18:00 | 142-same-flag | uploaded (video JmxcoJNcCG8), scheduled, verified, captions queued |
+| 2027-01-09 | 20:00 | 145-most-islands | uploaded (video QNrNcgWHGhs), scheduled, verified, captions queued |
 | 2027-01-09 | 22:00 | 046-canada-lakes | uploaded (video Q3tjBMd1cl4), scheduled, verified, captions queued |
 | 2027-01-10 | 13:00 | 047-equator-countries | uploaded (video HhFAd3q_UR8), scheduled, verified, captions queued |
-| 2027-01-10 | 18:00 | 143-countries-you-mix-up | ready |
-| 2027-01-10 | 20:00 | 149-wrong-side-of-the-road | ready |
+| 2027-01-10 | 18:00 | 143-countries-you-mix-up | uploaded (video VQ7HxguVqKc), scheduled, verified, captions queued |
+| 2027-01-10 | 20:00 | 149-wrong-side-of-the-road | uploaded (video 5sjjYNDdJIg), scheduled, verified, captions queued |
 | 2027-01-10 | 22:00 | 048-null-island | uploaded (video KxZnOr0KzbM), scheduled, verified, captions queued |
 | 2027-01-11 | 13:00 | 049-svalbard-visa | uploaded (video mBUYVTdkH_s), scheduled, verified, captions queued |
-| 2027-01-11 | 18:00 | 144-what-countries-call-themselves | ready |
-| 2027-01-11 | 20:00 | 147-wrong-capital | ready |
+| 2027-01-11 | 18:00 | 144-what-countries-call-themselves | uploaded (video bFxoGPGC6q4), scheduled, verified, captions queued |
+| 2027-01-11 | 20:00 | 147-wrong-capital | uploaded (video hYux2zzemaI), scheduled, verified, captions queued |
 | 2027-01-11 | 22:00 | 050-lake-chad | uploaded (video j2dBa4xb7uk), scheduled, verified, captions queued |
 | 2027-01-12 | 13:00 | 051-france-brazil | uploaded (video fgKlngh7MuI), scheduled, verified, captions queued |
 | 2027-01-12 | 16:00 | L007-why-russia-is-so-big | uploaded (video 1b14oZLn6T0), scheduled, verified, captions queued |
-| 2027-01-12 | 18:00 | 148-world-group-chat | ready |
-| 2027-01-12 | 20:00 | 146-countries-that-changed-names | ready |
+| 2027-01-12 | 18:00 | 148-world-group-chat | uploaded (video EBIbv9UYzKs), scheduled, verified, captions queued |
+| 2027-01-12 | 20:00 | 146-countries-that-changed-names | uploaded (video nAg2fhalzvA), scheduled, verified, captions queued |
 | 2027-01-12 | 22:00 | 052-sudan-pyramids | uploaded (video AK458u3dDvc), scheduled, verified, captions queued |
 | 2027-01-13 | 13:00 | 053-angel-falls | uploaded (video oSs8auFVKLk), scheduled, verified, captions queued |
 | 2027-01-13 | 22:00 | 054-hans-island | uploaded (video ubuynJ6pK5I), scheduled, verified, captions queued |
