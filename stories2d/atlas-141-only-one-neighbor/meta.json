@@ -1,0 +1,64 @@
+{
+ "slug": "atlas-141-only-one-neighbor",
+ "title": "Countries With Only ONE Neighbor 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Portugal has Spain, The Gambia has Senegal everywhere, and Canada got a second neighbor in 2022. How many neighbors does your country have?\n\nSources: CIA World Factbook; Government of Canada (Hans Island agreement, 2022). Flags: flag-icons (MIT). Satellite image: NASA Blue Marble. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "country borders",
+  "neighbors",
+  "portugal spain",
+  "hans island",
+  "gambia senegal",
+  "country characters",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "Countries With Only ONE Neighbor",
+ "hook": "Some countries have fourteen neighbors. This one has exactly one.",
+ "twist": "",
+ "ending": "How many neighbors does your country have? No googling!",
+ "cover": {
+  "line": 1,
+  "off": 2.6,
+  "text": [
+   "ONLY ONE",
+   "NEIGHBOR"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Países con UN solo vecino 🗺️",
+   "description": "Portugal solo tiene a España.\n\n#shorts"
+  },
+  "pt": {
+   "title": "Países com UM só vizinho 🗺️",
+   "description": "Portugal só tem a Espanha.\n\n#shorts"
+  },
+  "hi": {
+   "title": "देश जिनका सिर्फ़ एक पड़ोसी है 🗺️",
+   "description": "पुर्तगाल के पास सिर्फ़ स्पेन है।\n\n#shorts"
+  },
+  "id": {
+   "title": "Negara dengan SATU Tetangga 🗺️",
+   "description": "Portugal hanya punya Spanyol.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Ces pays n'ont qu'UN voisin 🗺️",
+   "description": "Le Portugal n'a que l'Espagne.\n\n#shorts"
+  },
+  "de": {
+   "title": "Länder mit nur EINEM Nachbarn 🗺️",
+   "description": "Portugal hat nur Spanien.\n\n#shorts"
+  }
+ }
+}

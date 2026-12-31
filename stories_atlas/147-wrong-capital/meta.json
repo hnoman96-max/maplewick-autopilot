@@ -1,0 +1,64 @@
+{
+ "slug": "atlas-147-wrong-capital",
+ "title": "That's NOT the Capital! 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Not Sydney, not Istanbul, not Rio, not Toronto. One country has three capitals and one has none. Which one did you get wrong?\n\nSources: CIA World Factbook; Encyclopaedia Britannica. Flags: flag-icons (MIT). Satellite image: NASA Blue Marble. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "capital cities",
+  "capital quiz",
+  "canberra",
+  "brasilia",
+  "ankara",
+  "country characters",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "That's NOT the Capital!",
+ "hook": "Australia's capital is not Sydney. You knew that. Right?",
+ "twist": "",
+ "ending": "Which one did you get wrong? And what's your capital?",
+ "cover": {
+  "line": 0,
+  "off": 1.8,
+  "text": [
+   "NOT THE",
+   "CAPITAL!"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¡Esa NO es la capital! 🗺️",
+   "description": "Ni Sídney, ni Estambul, ni Río, ni Toronto.\n\n#shorts"
+  },
+  "pt": {
+   "title": "Essa NÃO é a capital! 🗺️",
+   "description": "Nem Sydney, nem Istambul, nem Rio, nem Toronto.\n\n#shorts"
+  },
+  "hi": {
+   "title": "यह राजधानी नहीं है! 🗺️",
+   "description": "सिडनी नहीं, इस्तांबुल नहीं, रियो नहीं।\n\n#shorts"
+  },
+  "id": {
+   "title": "Itu BUKAN Ibu Kotanya! 🗺️",
+   "description": "Bukan Sydney, bukan Istanbul, bukan Rio.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Ce n'est PAS la capitale ! 🗺️",
+   "description": "Ni Sydney, ni Istanbul, ni Rio, ni Toronto.\n\n#shorts"
+  },
+  "de": {
+   "title": "Das ist NICHT die Hauptstadt! 🗺️",
+   "description": "Nicht Sydney, nicht Istanbul, nicht Rio.\n\n#shorts"
+  }
+ }
+}

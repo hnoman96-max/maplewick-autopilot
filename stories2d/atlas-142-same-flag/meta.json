@@ -1,0 +1,64 @@
+{
+ "slug": "atlas-142-same-flag",
+ "title": "These Countries Have the SAME Flag 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Romania and Chad, Indonesia and Monaco, Ireland and Ivory Coast. Which two flags do you always mix up?\n\nSources: CIA World Factbook flag descriptions. Flags: flag-icons (MIT). Satellite image: NASA Blue Marble. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "same flag",
+  "chad romania flag",
+  "indonesia monaco flag",
+  "flags",
+  "flag quiz",
+  "country characters",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "These Countries Have the SAME Flag",
+ "hook": "These two countries have the same flag. And neither one is changing it.",
+ "twist": "",
+ "ending": "Which two flags do you always mix up?",
+ "cover": {
+  "line": 0,
+  "off": 1.9,
+  "text": [
+   "SAME",
+   "FLAG?!"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Estos países tienen la MISMA bandera 🗺️",
+   "description": "Rumanía y Chad, Indonesia y Mónaco.\n\n#shorts"
+  },
+  "pt": {
+   "title": "Estes países têm a MESMA bandeira 🗺️",
+   "description": "Romênia e Chade, Indonésia e Mônaco.\n\n#shorts"
+  },
+  "hi": {
+   "title": "इन देशों का झंडा एक जैसा है 🗺️",
+   "description": "रोमानिया और चाड, इंडोनेशिया और मोनाको।\n\n#shorts"
+  },
+  "id": {
+   "title": "Negara dengan Bendera yang SAMA 🗺️",
+   "description": "Indonesia dan Monako, Rumania dan Chad.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Ces pays ont le MÊME drapeau 🗺️",
+   "description": "La Roumanie et le Tchad, l'Indonésie et Monaco.\n\n#shorts"
+  },
+  "de": {
+   "title": "Diese Länder haben DIESELBE Flagge 🗺️",
+   "description": "Rumänien und Tschad, Indonesien und Monaco.\n\n#shorts"
+  }
+ }
+}

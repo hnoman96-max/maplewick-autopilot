@@ -1,0 +1,64 @@
+{
+ "slug": "atlas-138-everyone-in-luxembourg",
+ "title": "What If All 8 Billion People Stood in ONE Country? 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Packed like a concert crowd, all of humanity fits into Luxembourg. Four people per square meter, about 2,070 square kilometers for everyone.\n\nSources: UN World Population Prospects 2024; STATEC Luxembourg; US Census Bureau. Flags: flag-icons (MIT). Satellite image: NASA Blue Marble. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "what if",
+  "8 billion people",
+  "luxembourg",
+  "world population",
+  "every person",
+  "country characters",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "What If All 8 Billion People Stood in ONE Country?",
+ "hook": "What if all eight billion people stood in one country?",
+ "twist": "",
+ "ending": "Send this to the person you'd stand next to. And tell us, who gets stuck at the bathroom?",
+ "cover": {
+  "line": 3,
+  "off": 3.0,
+  "text": [
+   "8 BILLION",
+   "IN HERE?"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Y si 8 MIL MILLONES estuvieran en UN país? 🗺️",
+   "description": "Toda la humanidad cabe en Luxemburgo.\n\n#shorts"
+  },
+  "pt": {
+   "title": "E se 8 BILHÕES ficassem em UM país? 🗺️",
+   "description": "Toda a humanidade cabe em Luxemburgo.\n\n#shorts"
+  },
+  "hi": {
+   "title": "अगर 8 अरब लोग एक ही देश में खड़े हों? 🗺️",
+   "description": "पूरी मानवता लक्ज़मबर्ग में समा जाती है।\n\n#shorts"
+  },
+  "id": {
+   "title": "Bagaimana Jika 8 MILIAR Orang di SATU Negara? 🗺️",
+   "description": "Seluruh manusia muat di Luksemburg.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Et si 8 MILLIARDS de gens étaient dans UN pays ? 🗺️",
+   "description": "Toute l'humanité tient au Luxembourg.\n\n#shorts"
+  },
+  "de": {
+   "title": "Was, wenn 8 MILLIARDEN in EINEM Land stünden? 🗺️",
+   "description": "Die ganze Menschheit passt nach Luxemburg.\n\n#shorts"
+  }
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "slug": "atlas-140-countries-share-an-island",
+ "title": "Countries That Have to SHARE an Island 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Haiti and the Dominican Republic, three countries on Borneo, and France and the Netherlands on one tiny Caribbean beach. Which country would you pick as a roommate?\n\nSources: CIA World Factbook; Encyclopaedia Britannica. Flags: flag-icons (MIT). Satellite image: NASA Blue Marble. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "shared islands",
+  "borneo",
+  "hispaniola",
+  "saint martin",
+  "funny geography",
+  "country characters",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "Countries That Have to SHARE an Island",
+ "hook": "These countries have to share an island. Like roommates who never chose each other.",
+ "twist": "",
+ "ending": "Which country would you pick as a roommate? And which one steals your food?",
+ "cover": {
+  "line": 0,
+  "off": 1.9,
+  "text": [
+   "MY SIDE!",
+   "NO, MINE!"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Países que COMPARTEN una isla 🗺️",
+   "description": "Haití y República Dominicana, y tres países en Borneo.\n\n#shorts"
+  },
+  "pt": {
+   "title": "Países que DIVIDEM uma ilha 🗺️",
+   "description": "Haiti e República Dominicana, e três países em Bornéu.\n\n#shorts"
+  },
+  "hi": {
+   "title": "देश जो एक ही द्वीप साझा करते हैं 🗺️",
+   "description": "बोर्नियो पर तीन देश हैं।\n\n#shorts"
+  },
+  "id": {
+   "title": "Negara yang BERBAGI Pulau 🗺️",
+   "description": "Tiga negara ada di Kalimantan.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Ces pays PARTAGENT une île 🗺️",
+   "description": "Haïti et la République dominicaine, et trois pays à Bornéo.\n\n#shorts"
+  },
+  "de": {
+   "title": "Länder, die sich eine INSEL teilen 🗺️",
+   "description": "Haiti und die Dominikanische Republik, und drei Länder auf Borneo.\n\n#shorts"
+  }
+ }
+}

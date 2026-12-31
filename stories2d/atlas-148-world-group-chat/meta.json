@@ -1,0 +1,64 @@
+{
+ "slug": "atlas-148-world-group-chat",
+ "title": "If Every Country Was in ONE Group Chat 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Kiribati says good morning first, Russia says it eleven times, and Nepal is fifteen minutes off. What would your country text first? The chat is made up, the facts are real.\n\nSources: timeanddate.com; UN World Population Prospects 2024; Freedom House. Flags: flag-icons (MIT). Satellite image: NASA Blue Marble. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "group chat",
+  "countries as people",
+  "time zones",
+  "funny geography",
+  "nepal time",
+  "country characters",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "If Every Country Was in ONE Group Chat",
+ "hook": "What if every country was in one group chat?",
+ "twist": "",
+ "ending": "So what would your country text first?",
+ "cover": {
+  "line": 0,
+  "off": 1.8,
+  "text": [
+   "WHO ADDED",
+   "EVERYONE?"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Si todos los países tuvieran UN chat grupal 🗺️",
+   "description": "¿Qué escribiría primero tu país?\n\n#shorts"
+  },
+  "pt": {
+   "title": "Se todos os países tivessem UM grupo 🗺️",
+   "description": "O que o seu país escreveria primeiro?\n\n#shorts"
+  },
+  "hi": {
+   "title": "अगर सारे देश एक ग्रुप चैट में होते 🗺️",
+   "description": "आपका देश सबसे पहले क्या लिखता?\n\n#shorts"
+  },
+  "id": {
+   "title": "Jika Semua Negara di SATU Grup Chat 🗺️",
+   "description": "Apa pesan pertama negaramu?\n\n#shorts"
+  },
+  "fr": {
+   "title": "Si tous les pays avaient UN groupe de discussion 🗺️",
+   "description": "Quel serait le premier message de ton pays ?\n\n#shorts"
+  },
+  "de": {
+   "title": "Wenn alle Länder in EINEM Gruppenchat wären 🗺️",
+   "description": "Was würde dein Land zuerst schreiben?\n\n#shorts"
+  }
+ }
+}

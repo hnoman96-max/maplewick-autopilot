@@ -1,0 +1,26 @@
+{
+ "es": {
+  "title": "¡Esa NO es la capital!",
+  "description": "Ni Sídney, ni Estambul, ni Río, ni Toronto."
+ },
+ "pt": {
+  "title": "Essa NÃO é a capital!",
+  "description": "Nem Sydney, nem Istambul, nem Rio, nem Toronto."
+ },
+ "hi": {
+  "title": "यह राजधानी नहीं है!",
+  "description": "सिडनी नहीं, इस्तांबुल नहीं, रियो नहीं।"
+ },
+ "id": {
+  "title": "Itu BUKAN Ibu Kotanya!",
+  "description": "Bukan Sydney, bukan Istanbul, bukan Rio."
+ },
+ "fr": {
+  "title": "Ce n'est PAS la capitale !",
+  "description": "Ni Sydney, ni Istanbul, ni Rio, ni Toronto."
+ },
+ "de": {
+  "title": "Das ist NICHT die Hauptstadt!",
+  "description": "Nicht Sydney, nicht Istanbul, nicht Rio."
+ }
+}

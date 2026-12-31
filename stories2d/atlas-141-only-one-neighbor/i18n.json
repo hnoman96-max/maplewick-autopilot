@@ -1,0 +1,26 @@
+{
+ "es": {
+  "title": "Países con UN solo vecino",
+  "description": "Portugal solo tiene a España."
+ },
+ "pt": {
+  "title": "Países com UM só vizinho",
+  "description": "Portugal só tem a Espanha."
+ },
+ "hi": {
+  "title": "देश जिनका सिर्फ़ एक पड़ोसी है",
+  "description": "पुर्तगाल के पास सिर्फ़ स्पेन है।"
+ },
+ "id": {
+  "title": "Negara dengan SATU Tetangga",
+  "description": "Portugal hanya punya Spanyol."
+ },
+ "fr": {
+  "title": "Ces pays n'ont qu'UN voisin",
+  "description": "Le Portugal n'a que l'Espagne."
+ },
+ "de": {
+  "title": "Länder mit nur EINEM Nachbarn",
+  "description": "Portugal hat nur Spanien."
+ }
+}

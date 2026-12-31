@@ -1,0 +1,65 @@
+{
+ "slug": "atlas-144-what-countries-call-themselves",
+ "title": "Germany Isn't Called GERMANY 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Germany is Deutschland, Finland is Suomi and Japan is Nihon. What do you call your country in your own language? Write it in the comments.\n\nSources: UNGEGN list of country names; Constitution of India, article 1. Flags: flag-icons (MIT). Satellite image: NASA Blue Marble. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "country names",
+  "endonyms",
+  "deutschland",
+  "suomi",
+  "nihon",
+  "bharat",
+  "country characters",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "Germany Isn't Called GERMANY",
+ "hook": "Germany doesn't call itself Germany. You've been using the wrong name.",
+ "twist": "",
+ "ending": "What do you call your country in your own language? Write it below.",
+ "cover": {
+  "line": 0,
+  "off": 1.8,
+  "text": [
+   "WHO'S",
+   "GERMANY?"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Alemania no se llama ALEMANIA 🗺️",
+   "description": "¿Cómo se llama tu país en tu idioma?\n\n#shorts"
+  },
+  "pt": {
+   "title": "A Alemanha não se chama ALEMANHA 🗺️",
+   "description": "Como se chama o seu país na sua língua?\n\n#shorts"
+  },
+  "hi": {
+   "title": "जर्मनी का असली नाम जर्मनी नहीं है 🗺️",
+   "description": "आप अपनी भाषा में अपने देश को क्या कहते हैं?\n\n#shorts"
+  },
+  "id": {
+   "title": "Jerman Tidak Menyebut Dirinya JERMAN 🗺️",
+   "description": "Apa nama negaramu dalam bahasamu?\n\n#shorts"
+  },
+  "fr": {
+   "title": "L'Allemagne ne s'appelle pas ALLEMAGNE 🗺️",
+   "description": "Comment s'appelle ton pays dans ta langue ?\n\n#shorts"
+  },
+  "de": {
+   "title": "Deutschland heißt nicht GERMANY 🗺️",
+   "description": "Wie heißt dein Land in deiner Sprache?\n\n#shorts"
+  }
+ }
+}

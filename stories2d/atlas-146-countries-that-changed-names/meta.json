@@ -1,0 +1,64 @@
+{
+ "slug": "atlas-146-countries-that-changed-names",
+ "title": "Countries That CHANGED Their Name 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Turkey became Türkiye, Siam became Thailand, and Swaziland was tired of being mixed up with Switzerland. What would you rename your country?\n\nSources: United Nations; TRT World; BBC News; Encyclopaedia Britannica. Flags: flag-icons (MIT). Satellite image: NASA Blue Marble. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "countries that changed names",
+  "turkiye",
+  "eswatini",
+  "siam",
+  "ceylon",
+  "country characters",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "Countries That CHANGED Their Name",
+ "hook": "This country changed its name, partly because of a bird.",
+ "twist": "",
+ "ending": "If you could rename your country, what would you call it?",
+ "cover": {
+  "line": 0,
+  "off": 1.8,
+  "text": [
+   "NOT A",
+   "TURKEY!"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Países que CAMBIARON de nombre 🗺️",
+   "description": "Turquía, Siam, Ceilán y Suazilandia.\n\n#shorts"
+  },
+  "pt": {
+   "title": "Países que MUDARAM de nome 🗺️",
+   "description": "Turquia, Sião, Ceilão e Suazilândia.\n\n#shorts"
+  },
+  "hi": {
+   "title": "देश जिन्होंने अपना नाम बदला 🗺️",
+   "description": "तुर्की, सियाम, सीलोन और स्वाज़ीलैंड।\n\n#shorts"
+  },
+  "id": {
+   "title": "Negara yang GANTI Nama 🗺️",
+   "description": "Turki, Siam, Ceylon, dan Swaziland.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Ces pays ont CHANGÉ de nom 🗺️",
+   "description": "La Turquie, le Siam, Ceylan et le Swaziland.\n\n#shorts"
+  },
+  "de": {
+   "title": "Länder, die ihren Namen GEÄNDERT haben 🗺️",
+   "description": "Die Türkei, Siam, Ceylon und Swasiland.\n\n#shorts"
+  }
+ }
+}

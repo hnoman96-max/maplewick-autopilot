@@ -1,0 +1,64 @@
+{
+ "slug": "atlas-143-countries-you-mix-up",
+ "title": "Countries You ALWAYS Mix Up 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Slovakia or Slovenia? Niger or Nigeria? Two Congos? Which two do you always mix up?\n\nSources: The New York Times (2004), quoted by Now I Know; UN World Population Prospects 2024; CIA World Factbook. Flags: flag-icons (MIT). Satellite image: NASA Blue Marble. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "countries you mix up",
+  "slovakia slovenia",
+  "niger nigeria",
+  "austria australia",
+  "two congos",
+  "country characters",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "Countries You ALWAYS Mix Up",
+ "hook": "You have definitely mixed up these two.",
+ "twist": "",
+ "ending": "Which two do you always mix up? We won't judge. Much.",
+ "cover": {
+  "line": 0,
+  "off": 1.7,
+  "text": [
+   "WRONG",
+   "COUNTRY!"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Países que SIEMPRE confundes 🗺️",
+   "description": "¿Eslovaquia o Eslovenia? ¿Níger o Nigeria?\n\n#shorts"
+  },
+  "pt": {
+   "title": "Países que você SEMPRE confunde 🗺️",
+   "description": "Eslováquia ou Eslovênia? Níger ou Nigéria?\n\n#shorts"
+  },
+  "hi": {
+   "title": "देश जिनमें आप हमेशा गड़बड़ करते हैं 🗺️",
+   "description": "स्लोवाकिया या स्लोवेनिया?\n\n#shorts"
+  },
+  "id": {
+   "title": "Negara yang SELALU Tertukar 🗺️",
+   "description": "Slovakia atau Slovenia?\n\n#shorts"
+  },
+  "fr": {
+   "title": "Ces pays que tu confonds TOUJOURS 🗺️",
+   "description": "Slovaquie ou Slovénie ? Niger ou Nigeria ?\n\n#shorts"
+  },
+  "de": {
+   "title": "Länder, die du IMMER verwechselst 🗺️",
+   "description": "Slowakei oder Slowenien? Niger oder Nigeria?\n\n#shorts"
+  }
+ }
+}

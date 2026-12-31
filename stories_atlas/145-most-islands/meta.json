@@ -1,0 +1,64 @@
+{
+ "slug": "atlas-145-most-islands",
+ "title": "The Country With the MOST Islands (Not Indonesia) 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Indonesia has about 17,000 islands and it isn't even close. The winner has more than 267,000. Counts depend on what you call an island.\n\nSources: WorldAtlas island counts; Statistics Sweden. Flags: flag-icons (MIT). Satellite image: NASA Blue Marble. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "most islands",
+  "sweden islands",
+  "indonesia islands",
+  "country ranking",
+  "geography quiz",
+  "country characters",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "The Country With the MOST Islands (Not Indonesia)",
+ "hook": "Which country has the most islands? You're about to get it wrong.",
+ "twist": "",
+ "ending": "Who did you guess? And how many islands does your country have?",
+ "cover": {
+  "line": 0,
+  "off": 1.8,
+  "text": [
+   "MOST",
+   "ISLANDS?"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en"
+ ],
+ "localizations": {
+  "es": {
+   "title": "El país con MÁS islas (no es Indonesia) 🗺️",
+   "description": "El ganador tiene más de 267.000 islas.\n\n#shorts"
+  },
+  "pt": {
+   "title": "O país com MAIS ilhas (não é a Indonésia) 🗺️",
+   "description": "O vencedor tem mais de 267 mil ilhas.\n\n#shorts"
+  },
+  "hi": {
+   "title": "सबसे ज़्यादा द्वीप किस देश में हैं? 🗺️",
+   "description": "इंडोनेशिया नहीं! विजेता के पास 2,67,000 से ज़्यादा हैं।\n\n#shorts"
+  },
+  "id": {
+   "title": "Negara dengan Pulau TERBANYAK (Bukan Indonesia) 🗺️",
+   "description": "Pemenangnya punya lebih dari 267.000 pulau.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Le pays avec le PLUS d'îles (pas l'Indonésie) 🗺️",
+   "description": "Le gagnant a plus de 267 000 îles.\n\n#shorts"
+  },
+  "de": {
+   "title": "Das Land mit den MEISTEN Inseln (nicht Indonesien) 🗺️",
+   "description": "Der Gewinner hat über 267.000 Inseln.\n\n#shorts"
+  }
+ }
+}

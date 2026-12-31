@@ -1,0 +1,63 @@
+{
+ "slug": "atlas-139-countries-at-school",
+ "title": "If Countries Were KIDS in Your Class 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Russia needs eleven chairs, Switzerland won't play dodgeball, and Bolivia joined the swimming team without a sea. The class is made up, the facts are real.\n\nSources: CIA World Factbook; UN member states list. Flags: flag-icons (MIT). Satellite image: NASA Blue Marble. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "countries as students",
+  "if countries were people",
+  "funny geography",
+  "bolivia navy",
+  "country characters",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "If Countries Were KIDS in Your Class",
+ "hook": "If countries were kids at school, who would you sit next to?",
+ "twist": "",
+ "ending": "So what kind of kid is your country? Be honest.",
+ "cover": {
+  "line": 1,
+  "off": 2.4,
+  "text": [
+   "COUNTRIES",
+   "AT SCHOOL"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Si los países fueran NIÑOS de tu clase 🗺️",
+   "description": "Rusia necesita once sillas y Suiza no juega.\n\n#shorts"
+  },
+  "pt": {
+   "title": "Se os países fossem ALUNOS da sua sala 🗺️",
+   "description": "A Rússia precisa de onze cadeiras.\n\n#shorts"
+  },
+  "hi": {
+   "title": "अगर देश आपकी क्लास के बच्चे होते 🗺️",
+   "description": "रूस को ग्यारह कुर्सियाँ चाहिए।\n\n#shorts"
+  },
+  "id": {
+   "title": "Jika Negara Jadi ANAK di Kelasmu 🗺️",
+   "description": "Rusia butuh sebelas kursi.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Si les pays étaient des ÉLÈVES de ta classe 🗺️",
+   "description": "La Russie a besoin de onze chaises.\n\n#shorts"
+  },
+  "de": {
+   "title": "Wenn Länder KINDER in deiner Klasse wären 🗺️",
+   "description": "Russland braucht elf Stühle.\n\n#shorts"
+  }
+ }
+}

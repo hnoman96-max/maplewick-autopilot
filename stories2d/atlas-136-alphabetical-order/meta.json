@@ -1,0 +1,64 @@
+{
+ "slug": "atlas-136-alphabetical-order",
+ "title": "What If Countries Lived in ALPHABETICAL Order? 🗺️ #shorts",
+ "category_id": "27",
+ "description": "The USA gets the United Kingdom and Uruguay as neighbors, Australia finally lives next to Austria, and Iceland starts melting. Who would live next to you? Order by common English names.\n\nSources: UN member list, common English names. Flags: flag-icons (MIT). Satellite image: NASA Blue Marble. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "alphabetical order",
+  "what if",
+  "every country",
+  "country names",
+  "funny geography",
+  "country characters",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "What If Countries Lived in ALPHABETICAL Order?",
+ "hook": "What if every country had to live in alphabetical order?",
+ "twist": "",
+ "ending": "So who are your two new neighbors? Check the alphabet, and tell us.",
+ "cover": {
+  "line": 2,
+  "off": 3.2,
+  "text": [
+   "COUNTRIES",
+   "A TO Z"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Y si los países vivieran en orden ALFABÉTICO? 🗺️",
+   "description": "Australia por fin vive al lado de Austria. (Nombres en inglés)\n\n#shorts"
+  },
+  "pt": {
+   "title": "E se os países vivessem em ordem ALFABÉTICA? 🗺️",
+   "description": "A Austrália finalmente mora ao lado da Áustria. (Nomes em inglês)\n\n#shorts"
+  },
+  "hi": {
+   "title": "अगर देश वर्णमाला के क्रम में रहते तो? 🗺️",
+   "description": "ऑस्ट्रेलिया आखिरकार ऑस्ट्रिया के बगल में। (नाम अंग्रेज़ी में)\n\n#shorts"
+  },
+  "id": {
+   "title": "Bagaimana Jika Negara Urut ABJAD? 🗺️",
+   "description": "Australia akhirnya bertetangga dengan Austria. (Nama Inggris)\n\n#shorts"
+  },
+  "fr": {
+   "title": "Et si les pays vivaient par ordre ALPHABÉTIQUE ? 🗺️",
+   "description": "L'Australie habite enfin à côté de l'Autriche. (Noms en anglais)\n\n#shorts"
+  },
+  "de": {
+   "title": "Was, wenn Länder ALPHABETISCH wohnen würden? 🗺️",
+   "description": "Australien wohnt endlich neben Österreich. (Englische Namen)\n\n#shorts"
+  }
+ }
+}

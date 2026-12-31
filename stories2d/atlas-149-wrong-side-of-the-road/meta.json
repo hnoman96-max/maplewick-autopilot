@@ -1,0 +1,64 @@
+{
+ "slug": "atlas-149-wrong-side-of-the-road",
+ "title": "The Day a Whole Country SWITCHED Sides 🗺️ #shorts",
+ "category_id": "27",
+ "description": "In 1967, all of Sweden moved from the left to the right side of the road at 5 in the morning. Which side does your country drive on, and which side is correct?\n\nSources: Swedish Transport Administration (Dagen H); BBC News (Samoa, 2009). Flags: flag-icons (MIT). Satellite image: NASA Blue Marble. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "dagen h",
+  "drive on the left",
+  "left or right",
+  "sweden 1967",
+  "samoa",
+  "country characters",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "The Day a Whole Country SWITCHED Sides",
+ "hook": "One morning, a whole country switched to the other side of the road.",
+ "twist": "",
+ "ending": "Which side does your country use? And which side is correct?",
+ "cover": {
+  "line": 0,
+  "off": 1.8,
+  "text": [
+   "EVERYBODY",
+   "MOVE!"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en"
+ ],
+ "localizations": {
+  "es": {
+   "title": "El día en que un país entero CAMBIÓ de lado 🗺️",
+   "description": "Suecia, 1967, a las cinco de la mañana.\n\n#shorts"
+  },
+  "pt": {
+   "title": "O dia em que um país inteiro TROCOU de lado 🗺️",
+   "description": "Suécia, 1967, às cinco da manhã.\n\n#shorts"
+  },
+  "hi": {
+   "title": "जिस दिन पूरे देश ने सड़क की साइड बदली 🗺️",
+   "description": "स्वीडन, 1967, सुबह पाँच बजे।\n\n#shorts"
+  },
+  "id": {
+   "title": "Hari Ketika Satu Negara PINDAH Jalur 🗺️",
+   "description": "Swedia, 1967, jam lima pagi.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Le jour où tout un pays a CHANGÉ de côté 🗺️",
+   "description": "La Suède, en 1967, à cinq heures du matin.\n\n#shorts"
+  },
+  "de": {
+   "title": "Der Tag, an dem ein ganzes Land die Seite WECHSELTE 🗺️",
+   "description": "Schweden, 1967, um fünf Uhr morgens.\n\n#shorts"
+  }
+ }
+}
