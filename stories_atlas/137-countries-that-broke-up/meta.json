@@ -1,0 +1,64 @@
+{
+ "slug": "atlas-137-countries-that-broke-up",
+ "title": "Countries That BROKE UP 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Czechia and Slovakia had a Velvet Divorce, only 184 Norwegians voted to stay with Sweden, and Iceland's old king sent congratulations. The jokes are made up, the breakups are real.\n\nSources: Statistics Norway (1905 referendum); Encyclopaedia Britannica; United Nations. Flags: flag-icons (MIT). Satellite image: NASA Blue Marble. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "countries that split",
+  "velvet divorce",
+  "czechoslovakia",
+  "south sudan",
+  "norway sweden",
+  "country characters",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "Countries That BROKE UP",
+ "hook": "These countries broke up. And one of them got only a hundred and eighty-four votes to stay.",
+ "twist": "",
+ "ending": "Which countries should get back together? Be careful in the comments.",
+ "cover": {
+  "line": 1,
+  "off": 3.8,
+  "text": [
+   "THEY",
+   "BROKE UP"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Países que ROMPIERON 🗺️",
+   "description": "Solo 184 noruegos votaron por quedarse con Suecia.\n\n#shorts"
+  },
+  "pt": {
+   "title": "Países que TERMINARAM 🗺️",
+   "description": "Só 184 noruegueses votaram para ficar com a Suécia.\n\n#shorts"
+  },
+  "hi": {
+   "title": "देश जिनका ब्रेकअप हुआ 🗺️",
+   "description": "सिर्फ़ 184 लोगों ने स्वीडन के साथ रहने के लिए वोट दिया।\n\n#shorts"
+  },
+  "id": {
+   "title": "Negara yang PUTUS 🗺️",
+   "description": "Hanya 184 orang Norwegia memilih tetap bersama Swedia.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Ces pays ont ROMPU 🗺️",
+   "description": "Seuls 184 Norvégiens ont voté pour rester avec la Suède.\n\n#shorts"
+  },
+  "de": {
+   "title": "Länder, die SCHLUSS gemacht haben 🗺️",
+   "description": "Nur 184 Norweger stimmten für den Verbleib bei Schweden.\n\n#shorts"
+  }
+ }
+}

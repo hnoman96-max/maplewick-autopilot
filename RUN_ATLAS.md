@@ -114,3 +114,11 @@ The owner read 57% "stayed to watch" in Studio (2026-12-30, video not named). On
 ### Dynamic thumbnails (owner asked, 2026-12-30)
 
 YouTube Studio feature, long videos only (public or unlisted; not Shorts), set up by hand on a computer, needs advanced features; there is no API. Help: support.google.com/youtube/answer/18997321. For every new long video, add two clearly different options `lNNNb` (characters) and `lNNNc` (one simple picture idea) to `engine_atlas/thumb_options.py`, run it, look at the result, and send the owner A, B and C on the day the video goes public. Let each run for at least 7 days. Next: L006 (Jan 1), L007 (Jan 12), L008 (Jan 15).
+
+## January 2027: 4 Shorts a day (owner, 2026-12-31)
+Two regular Shorts (13:00, 22:00) plus two new-style ones (18:00, 20:00 UTC) every day until Jan 31. `config.json` max_per_day_on allows it for these dates only.
+New-style Shorts must earn likes, comments and shares: country characters, a joke in every line, one real fact per line, and a last line people want to answer.
+Write them with `engine_atlas/charkit.py` (see its docstring); free Kokoro voice.
+**Stop rule (owner: "if you think the reach is hurting then stop"):** each daily run, compare regular Shorts at about 24 h with the usual 1,000-1,090.
+If the median of the last 6 regular Shorts is under 800, go back to 3 a day (drop the 20:00 one); if it is still under 800 three days later, go back to 2. Tell the owner either way.
+Nothing is lost by stopping: move the dropped Shorts to later dates.

@@ -81,3 +81,10 @@ L005-most-remote-places long-el
 132-size-by-population short-free
 133-longer-name-more-land short-free
 134-new-year-resolutions short-free
+135-hide-and-seek short-free
+138-everyone-in-luxembourg short-free
+136-alphabetical-order short-free
+137-countries-that-broke-up short-free
+139-countries-at-school short-free
+141-only-one-neighbor short-free
+140-countries-share-an-island short-free

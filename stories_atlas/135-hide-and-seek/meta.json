@@ -1,0 +1,64 @@
+{
+ "slug": "atlas-135-hide-and-seek",
+ "title": "If Countries Played HIDE AND SEEK 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Russia is found in one second, Lesotho hides inside South Africa, and New Zealand isn't even on the map. Who wins? The game is made up, the facts are real.\n\nSources: CIA World Factbook; UN Statistics. Flags: flag-icons (MIT). Satellite image: NASA Blue Marble. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "hide and seek",
+  "smallest countries",
+  "nauru",
+  "lesotho",
+  "funny geography",
+  "country characters",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "If Countries Played HIDE AND SEEK",
+ "hook": "If countries played hide and seek, who would win?",
+ "twist": "",
+ "ending": "Where is your country hiding? Type its name, and see who has heard of it.",
+ "cover": {
+  "line": 2,
+  "off": 2.6,
+  "text": [
+   "HIDE",
+   "AND SEEK"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en"
+ ],
+ "localizations": {
+  "es": {
+   "title": "Si los países jugaran al ESCONDITE 🗺️",
+   "description": "Rusia dura un segundo y Lesoto se esconde dentro de Sudáfrica.\n\n#shorts"
+  },
+  "pt": {
+   "title": "Se os países brincassem de ESCONDE-ESCONDE 🗺️",
+   "description": "A Rússia dura um segundo e o Lesoto se esconde dentro da África do Sul.\n\n#shorts"
+  },
+  "hi": {
+   "title": "अगर देश लुका-छिपी खेलते तो? 🗺️",
+   "description": "रूस एक सेकंड में पकड़ा जाता है।\n\n#shorts"
+  },
+  "id": {
+   "title": "Jika Negara Bermain PETAK UMPET 🗺️",
+   "description": "Rusia ketahuan dalam satu detik.\n\n#shorts"
+  },
+  "fr": {
+   "title": "Si les pays jouaient à CACHE-CACHE 🗺️",
+   "description": "La Russie tient une seconde, le Lesotho se cache dans l'Afrique du Sud.\n\n#shorts"
+  },
+  "de": {
+   "title": "Wenn Länder VERSTECKEN spielen würden 🗺️",
+   "description": "Russland hält eine Sekunde durch, Lesotho versteckt sich in Südafrika.\n\n#shorts"
+  }
+ }
+}
