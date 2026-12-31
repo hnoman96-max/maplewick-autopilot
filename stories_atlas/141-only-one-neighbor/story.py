@@ -13,7 +13,7 @@ S = [
  line("South Korea only has North Korea. And that door is closed.", duo(ch("KOR", "HELLO?", say_at=0.5, say_dur=1.7), ch("PRK", "NO.", "angry", at="@north", say_at="@closed")), cam(127.5, 38, 3000)),
  line("The Gambia only has Senegal. On the left. On the right. Everywhere.", duo(ch("SEN", "HI AGAIN!", "happy", say_at="@on the right"), ch("GMB", mood="sad", mood2=("angry", "@everywhere"))), cam(-15, 13.5, 2800)),
  line("San Marino is completely surrounded by Italy. But San Marino says it was there first.", duo(ch("ITA", "SINCE WHEN?", "shock", say_at="@but"), ch("SMR", "THE YEAR 301", "smug", w=330, say_at="@first"))),
- line("Canada only had America. Then in twenty twenty-two, it split a tiny island with Denmark. Now it has two!", trio(ch("USA", mood="sad"), ch("CAN", "TWO FRIENDS!", "happy", say_at="@now"), ch("DNK", at="@denmark")), big("2022", "@twenty"), cam(-66, 60, 620)),
+ line("Canada only had America. Then in twenty twenty-two, it split a tiny island with Denmark. Now it has two!", trio(ch("USA", mood="sad"), ch("CAN", "TWO FRIENDS!", "happy", say_at="@now"), ch("DNK", at="@denmark")), big("2022", "@twenty"), cam(-66, 50, 680)),
  line("Meanwhile, China has fourteen.", one("CHN", "IT'S SO LOUD!", "shock", w=940, say_at="@fourteen"), big("14", "@fourteen", "neighbors")),
  line("How many neighbors does your country have? No googling!", trio(ch("FRA", at=0.1), ch("BRA", at=0.3), ch("IND", at=0.5)), title("NO GOOGLING!"), cam(20, 25, 480)),
 ]
