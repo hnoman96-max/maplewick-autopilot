@@ -109,7 +109,7 @@ Upload scheduled videos 1-2 days ahead, so one missed day never breaks the caden
 
 ### Swipe rate (from the owner, 2026-12-30)
 
-The owner read 57% "stayed to watch" in Studio (asked about the sea level Short, 121; 43% swiped away). Goal: about 70% (a creator's rule of thumb, not an official YouTube number). So the first second gets the most work: frame 0 shows ONE big subject filling the width (a character's face or a strong before/after), already moving or talking, plus the headline; no busy whole-world map as the first frame; the first visible change within 0.8 s. 133 and 134 use this. Ask the owner for the same number for 133 and 134 around Jan 3 and compare.
+The owner read 57% "stayed to watch" in Studio (2026-12-30, video not named). On 2026-12-31 the owner compared: the new-style Shorts 121, 127 and 130 have 70-90%, the old-style 026 (Amazon) only 55%. So the new style clearly holds people at the start; its views (1,130-1,330 after 7-33 h) are only a little higher, so next check average percentage viewed. Goal: about 70% (a creator's rule of thumb, not an official YouTube number). So the first second gets the most work: frame 0 shows ONE big subject filling the width (a character's face or a strong before/after), already moving or talking, plus the headline; no busy whole-world map as the first frame; the first visible change within 0.8 s. 133 and 134 use this. Ask the owner for the same number for 133 and 134 around Jan 3 and compare.
 
 ### Dynamic thumbnails (owner asked, 2026-12-30)
 
