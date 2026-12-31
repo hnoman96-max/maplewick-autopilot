@@ -15,7 +15,7 @@ S = [
  line("India and China are almost three billion people together. Their phones never stop.", duo(ch("IND", "2,000,000\nUNREAD", "shock", say_at="@never"), ch("CHN", "SAME.", "sad", say_at="@stop")), cam(90, 27, 640)),
  line("North Korea never answers. Almost nobody there is allowed on the internet.", one("PRK", "...", "angry", h=760, y=1100, say_at="@never"), pill("LAST SEEN: NEVER", "@almost")),
  line("And Canada says sorry for replying late.", one("CAN", "SORRY!", "sad", w=900, y=1090, say_at="@sorry")),
- line("So what would your country text first?", trio(ch("GBR", "TEA?", at=0.1, say_at=0.9), ch("BRA", "FOOTBALL!", at=0.3, say_at=1.3), ch("ITA", "LUNCH?", at=0.5, say_at=1.7)), title("TYPE IT BELOW"), cam(0, 20, 480)),
+ line("So what would your country text first?", trio(ch("GBR", "TEA?", at=0.1, say_at=0.9), ch("BRA", "GOAL!", at=0.3, say_at=1.3), ch("ITA", "LUNCH?", at=0.5, say_at=1.7)), title("TYPE IT BELOW"), cam(0, 20, 480)),
 ]
 HOOK = ["EVERY COUNTRY IN", "ONE GROUP CHAT"]
 META = meta("If Every Country Was in ONE Group Chat", "Kiribati says good morning first, Russia says it eleven times, and Nepal is fifteen minutes off. What would your country text first? The chat is made up, the facts are real.", "timeanddate.com; UN World Population Prospects 2024; Freedom House.", ["group chat", "countries as people", "time zones", "funny geography", "nepal time", "country characters"], ["WHO ADDED", "EVERYONE?"], (0, 1.8))

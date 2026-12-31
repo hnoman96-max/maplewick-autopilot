@@ -96,7 +96,7 @@ def cam(lon, lat, k, k2=None):
 def _auto(iso):
     r = max(Geo.get().countries[iso]["rings"], key=len)
     lon, lat = math.degrees((r[:, 0].min() + r[:, 0].max()) / 2), math.degrees((r[:, 1].min() + r[:, 1].max()) / 2)
-    k = min(4200, max(520, 420 / max(0.02, float(np.ptp(r, axis=0).max()))))
+    k = min(4200, max(660, 420 / max(0.02, float(np.ptp(r, axis=0).max()))))
     top = 2.64 - 980 / k    # keep the edge of the map out of the picture
     my = max(-top, min(top, math.log(math.tan(math.pi / 4 + math.radians(max(-80, min(80, lat))) / 2))))
     return lon, math.degrees(2 * math.atan(math.exp(my)) - math.pi / 2), k
@@ -156,6 +156,9 @@ def names(**k):
 
 def go(g, d, music=((0, "curious"), (4, "drive")), emphasis=()):
     S = g["S"]
+    for q in S[0][1].get("chars", []):   # the two-line HOOK headline is added later: keep the first bubbles under it
+        if q.get("say") and q["bub"][1] < 0:
+            q["bub"] = (q["bub"][0], max(q["bub"][1], 565 + 55 * q["say"].count("\n") - q["y"]))
     fx = [(0, 0.0, WHOOSH_IN, 0.7), (len(S) - 1, 0.0, WHOOSH_OUT, 0.5)]
     for i, (_t, sp) in enumerate(S):
         T = sorted({round(max(0.05, q[k]), 2) for q in sp.get("chars", []) for k in ("at", "say_at", "hat_at") if q.get(k) and (k != "say_at" or q.get("say"))})

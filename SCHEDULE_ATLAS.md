@@ -80,13 +80,21 @@ long-form ~2,100). Long-forms only after QA PASS. Command:
 | 2027-01-08 | 20:00 | 140-countries-share-an-island | scripted, rendering |
 | 2027-01-08 | 22:00 | 044-bolivia-navy | uploaded (video FDUAyhj5RaY), scheduled, verified, captions queued |
 | 2027-01-09 | 13:00 | 045-japan-islands | uploaded (video fu3ob6iultI), scheduled, verified, captions queued |
+| 2027-01-09 | 18:00 | 142-same-flag | scripted, rendering |
+| 2027-01-09 | 20:00 | 145-most-islands | scripted, rendering |
 | 2027-01-09 | 22:00 | 046-canada-lakes | uploaded (video Q3tjBMd1cl4), scheduled, verified, captions queued |
 | 2027-01-10 | 13:00 | 047-equator-countries | uploaded (video HhFAd3q_UR8), scheduled, verified, captions queued |
+| 2027-01-10 | 18:00 | 143-countries-you-mix-up | scripted, rendering |
+| 2027-01-10 | 20:00 | 149-wrong-side-of-the-road | scripted, rendering |
 | 2027-01-10 | 22:00 | 048-null-island | uploaded (video KxZnOr0KzbM), scheduled, verified, captions queued |
 | 2027-01-11 | 13:00 | 049-svalbard-visa | uploaded (video mBUYVTdkH_s), scheduled, verified, captions queued |
+| 2027-01-11 | 18:00 | 144-what-countries-call-themselves | scripted, rendering |
+| 2027-01-11 | 20:00 | 147-wrong-capital | scripted, rendering |
 | 2027-01-11 | 22:00 | 050-lake-chad | uploaded (video j2dBa4xb7uk), scheduled, verified, captions queued |
 | 2027-01-12 | 13:00 | 051-france-brazil | uploaded (video fgKlngh7MuI), scheduled, verified, captions queued |
 | 2027-01-12 | 16:00 | L007-why-russia-is-so-big | uploaded (video 1b14oZLn6T0), scheduled, verified, captions queued |
+| 2027-01-12 | 18:00 | 148-world-group-chat | scripted, rendering |
+| 2027-01-12 | 20:00 | 146-countries-that-changed-names | scripted, rendering |
 | 2027-01-12 | 22:00 | 052-sudan-pyramids | uploaded (video AK458u3dDvc), scheduled, verified, captions queued |
 | 2027-01-13 | 13:00 | 053-angel-falls | uploaded (video oSs8auFVKLk), scheduled, verified, captions queued |
 | 2027-01-13 | 22:00 | 054-hans-island | uploaded (video ubuynJ6pK5I), scheduled, verified, captions queued |

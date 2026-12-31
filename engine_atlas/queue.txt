@@ -88,3 +88,11 @@ L005-most-remote-places long-el
 139-countries-at-school short-free
 141-only-one-neighbor short-free
 140-countries-share-an-island short-free
+142-same-flag short-free
+145-most-islands short-free
+143-countries-you-mix-up short-free
+149-wrong-side-of-the-road short-free
+144-what-countries-call-themselves short-free
+147-wrong-capital short-free
+148-world-group-chat short-free
+146-countries-that-changed-names short-free
