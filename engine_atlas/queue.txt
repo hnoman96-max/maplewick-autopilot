@@ -114,3 +114,4 @@ L009-strange-rules-world-map long-free
 161-most-people-most-land short-free
 163-babies-are-land short-free
 164-trains-are-land short-free
+151-world-cup-land short-free

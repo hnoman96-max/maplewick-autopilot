@@ -1,0 +1,65 @@
+{
+ "slug": "atlas-151-world-cup-land",
+ "title": "What If World Cup Wins Were LAND? 🗺️ #shorts",
+ "category_id": "27",
+ "description": "All the land on Earth shared out by men's World Cup titles, after 23 tournaments. Only eight countries survive: Uruguay ends up bigger than the United States and Brazil is almost as big as Africa. Does your country still exist?\n\nSources: FIFA World Cup winners 1930-2026; own calculation with Natural Earth map data; World Bank population 2024. Flags: flag-icons (MIT). Satellite image: NASA Blue Marble. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "world cup",
+  "football",
+  "what if",
+  "world map",
+  "brazil",
+  "argentina",
+  "country characters",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "What If World Cup Wins Were LAND?",
+ "hook": "What if you could only own land by winning the World Cup?",
+ "twist": "",
+ "ending": "Does your country still exist? If not, who wins the next one?",
+ "cover": {
+  "line": 0,
+  "off": 2.0,
+  "text": [
+   "WORLD CUP",
+   "= LAND"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Y si ganar el Mundial diera TIERRA? 🗺️",
+   "description": "¿Tu país todavía existe?\n\n#shorts"
+  },
+  "pt": {
+   "title": "E se ganhar a Copa desse TERRA? 🗺️",
+   "description": "O seu país ainda existe?\n\n#shorts"
+  },
+  "hi": {
+   "title": "अगर वर्ल्ड कप जीतने पर ज़मीन मिलती? 🗺️",
+   "description": "क्या आपका देश बचेगा?\n\n#shorts"
+  },
+  "id": {
+   "title": "Bagaimana Jika Juara Piala Dunia Dapat TANAH? 🗺️",
+   "description": "Apakah negaramu masih ada?\n\n#shorts"
+  },
+  "fr": {
+   "title": "Et si gagner la Coupe du monde donnait des TERRES ? 🗺️",
+   "description": "Ton pays existe-t-il encore ?\n\n#shorts"
+  },
+  "de": {
+   "title": "Was, wenn WM-Titel LAND wären? 🗺️",
+   "description": "Gibt es dein Land noch?\n\n#shorts"
+  }
+ }
+}
