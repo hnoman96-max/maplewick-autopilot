@@ -9,6 +9,7 @@ Times can be seconds or "@word": the moment that word is spoken (estimated from 
 one / duo / trio place and size the characters so that they stay under the headline and above the captions (y 1560).
 """
 import math
+import os
 
 import numpy as np
 
@@ -25,7 +26,11 @@ def _fit(iso, w, h):
     return min(w / b.width(), h / b.height()), b
 
 
-def who(iso, say=None, mood="happy", x=540, y=1050, w=900, h=720, at=0, say_at=0.4, scale=1.0, **k):
+WIDE = bool(os.environ.get("ATLAS_LANDSCAPE"))   # 16:9 long videos: characters beside each other, bubbles may go higher
+MID = (960, 590) if WIDE else (540, 1050)
+
+
+def who(iso, say=None, mood="happy", x=MID[0], y=MID[1], w=900, h=620 if WIDE else 720, at=0, say_at=0.4, scale=1.0, **k):
     """one character fitted into a w x h box; to=(share, at, dur) shrinks or grows it to that share of its size"""
     s, b = _fit(iso, w, h)
     s *= scale
@@ -38,7 +43,7 @@ def who(iso, say=None, mood="happy", x=540, y=1050, w=900, h=720, at=0, say_at=0
     if say:
         q.update(say=say, say_at=say_at)
         top = b.height() * s * grown / 2
-        q.setdefault("bub", (0, max(-top - 125 - 36 * say.count("\n"), 560 - y)))
+        q.setdefault("bub", (0, max(-top - 125 - 36 * say.count("\n"), (110 if WIDE else 560) - y)))
     return {"chars": [q]}
 
 
@@ -67,10 +72,14 @@ def _best(items, layouts, row):
 
 
 def duo(a, b, y=0, row=False):
+    if WIDE:
+        return _place((a, b), [(560, 620 + y, 700, 560), (1360, 620 + y, 700, 560)])
     return _best((a, b), [[(285, 1080 + y, 500, 640), (795, 1110 + y, 500, 640)], [(350, 870 + y, 660, 370), (730, 1310 + y, 660, 370)]], row)
 
 
 def trio(a, b, c, y=0, row=False):
+    if WIDE:
+        return _place((a, b, c), [(360, 640 + y, 480, 500), (960, 640 + y, 480, 500), (1560, 640 + y, 480, 500)])
     return _best((a, b, c), [[(190, 1090 + y, 345, 560), (540, 1120 + y, 345, 560), (888, 1090 + y, 345, 560)],
                              [(275, 860 + y, 500, 340), (805, 880 + y, 500, 340), (540, 1310 + y, 620, 350)]], row)
 
@@ -133,7 +142,7 @@ def line(text, *parts):
             q["size"] = (q["size"][0], q["size"][1], tm(q["size"][2]), q["size"][3])
         if "slide" in q:
             q["slide"] = (*q["slide"][:2], tm(q["slide"][2]), q["slide"][3])
-    if any(x[0] in ("big", "title") for x in sp["text"]):   # bubbles stay clear of the headline
+    if any(x[0] in ("big", "title") for x in sp["text"]) and not WIDE:   # bubbles stay clear of the headline
         low_y = 575 if any(x[0] == "sub" for x in sp["text"]) else 530
         for q in sp["chars"]:
             if q.get("say") and q["bub"][1] < 0:

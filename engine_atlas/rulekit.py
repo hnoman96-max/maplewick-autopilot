@@ -74,6 +74,6 @@ def sized(spots, km2, px=60, grow=None, **k):
         if q.get("say"):
             from chars import body
             q.setdefault("say_at", 0.4)
-            q.setdefault("bub", (0, max(-body(iso)["box"].height() * s / 2 - 125 - 36 * q["say"].count("\n"), 560 - y)))
+            q.setdefault("bub", (0, max(-body(iso)["box"].height() * s / 2 - 125 - 36 * q["say"].count("\n"), (110 if WIDE else 560) - y)))
         out.append(q)
     return {"chars": out}

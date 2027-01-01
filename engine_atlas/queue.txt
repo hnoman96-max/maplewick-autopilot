@@ -108,3 +108,5 @@ L005-most-remote-places long-el
 158-landlocked-revenge short-free
 159-coast-is-land short-free
 160-airports-are-land short-free
+152-five-countries-rule short-free
+L009-strange-rules-world-map long-free

@@ -132,3 +132,8 @@ If the median of the last 6 regular Shorts is under 800, go back to 3 a day (dro
 Nothing is lost by stopping: move the dropped Shorts to later dates.
 
 Log: 2026-12-31 08:20 UTC: 133-149 and the other extras uploaded through Jan 12. Last 6 regular Shorts at 19 h or older: 906, 1062, 940, 1088, 1029, 1079 (median ~1045, fine). New-style: 121 1,336 (38 h), 127 1,491 (14 h), 130 1,337 (12 h). L006 default thumbnail is now option B (Chile character). 2027-01-01 07:46 UTC: 133 (first character Short) 1,693 views, 7 comments at 12 h; 127 2,202; 130 1,608; 125 1,065 (8 h); 122 1,023 (14 h); regular 027 1,082 (19 h), 028 484 (10 h, watch it). Viewers argued about OFFICIAL names (UK = 45 letters): idea for a part 2. Jan 13-31 still needs 38 new-style Shorts: write after 133-135 have about a day of views.
+
+## MAP-RULE SERIES (from 2027-01-01)
+The best performers are Shorts where ONE strange rule redraws the whole world map. Kit: `engine_atlas/rulekit.py` (`rule(shares(scores))` = countries grow and shrink, `rulers(set)` = nearest capital of a set in `assets/geo/sat/points.json`, `sea()` = nearest country owns the sea, `sized()` = characters in true relative size).
+Data: `assets/geo/scores.json` (neighbors, gdp, coast, oil, births, airports), new ruler sets with `engine_atlas/build_rulers.py`, sea map with `engine_atlas/build_sea.py`. Previews: `engine_atlas/preview.py <out.png> <id>...` and `engine_atlas/preview_wide.py L009 <out prefix>`.
+Hook: the colours must already be spreading in frame 0 (`rulers(Z, -0.75, 2.8)`). Keep the top of the map out of the picture. Made: 150-160 and long video L009. Left out on purpose: nuclear states, Taiwan, top-3 by area (war and politics).

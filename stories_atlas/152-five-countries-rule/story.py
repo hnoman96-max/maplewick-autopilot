@@ -8,7 +8,7 @@ from rulekit import *  # noqa: E402,F401,F403
 
 Z = "pop5"
 S = [
- line("What if the five countries with the most people ruled the whole world?", rulers(Z, 0.0, 2.6), one("IND", "FINALLY!", "smug", w=760, h=760, y=1070, hat="crown", say_at=-0.35), cam(40, 20, 430, 460)),
+ line("What if the five countries with the most people ruled the whole world?", rulers(Z, -0.75, 2.8), one("IND", "FINALLY!", "smug", w=760, h=760, y=1070, hat="crown", say_at=-0.35), cam(40, 20, 430, 460)),
  line("Every place goes to the nearest capital. India has the most people. So India wins, right?", rulers(Z), cam(60, 20, 430, 500), pill("INDIA WINS?", "@so india")),
  line("America takes Canada, Greenland, and all of South America.", rulers(Z, only=["USA"]), cam(-75, 15, 440, 470), who("USA", "THANKS!", "smug", x=740, y=1240, w=540, h=400, at=0.1, say_at="@south")),
  line("And Britain. London is now ruled from Washington. Awkward.", duo(ch("USA", "MISS ME?", "smug", say_at="@awkward"), ch("GBR", "NOT AGAIN...", "shock", at="@britain", say_at="@washington")), rulers(Z, only=["USA"]), cam(-35, 46, 700)),

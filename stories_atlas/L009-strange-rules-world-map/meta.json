@@ -1,0 +1,63 @@
+{
+ "slug": "atlas-L009-strange-rules-world-map",
+ "title": "8 Strange Rules That Would Redraw the World Map",
+ "category_id": "27",
+ "description": "What if the ten smallest countries ruled the world? What if money bought land, or you had to obey the nearest king? Eight strange rules, eight completely new world maps, all calculated with real numbers. What happens to your country?\n\n@@CHAPTERS@@\n\nSources: World Bank (population and GDP 2024); CIA World Factbook (oil reserves, coastline, land borders); own calculations with Natural Earth map data (public domain). Satellite image: NASA Blue Marble. Flags: flag-icons (MIT). The sea map is a what-if, not the legal sea borders.\n\nAtlas of Why: the world, explained. New Shorts every day, deep dives every week.\n#geography #maps #whatif",
+ "tags": [
+  "world map",
+  "what if",
+  "strange maps",
+  "smallest countries",
+  "map rules",
+  "geography",
+  "maps",
+  "countries",
+  "alternate world map",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "Eight rules that redraw the world map",
+ "hook": "The ten smallest countries rule the world",
+ "twist": "",
+ "ending": "Which rule is best for your country, and which one is a disaster?",
+ "cover": {
+  "line": 3,
+  "off": 2.0,
+  "text": [
+   "WHO RULES",
+   "THE WORLD?"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en"
+ ],
+ "localizations": {
+  "es": {
+   "title": "8 reglas extrañas que cambiarían el mapa del mundo",
+   "description": "¿Y si los diez países más pequeños gobernaran el mundo? ¿Y si el dinero comprara tierra? Ocho reglas extrañas y ocho mapas nuevos, calculados con datos reales.\n\n@@CHAPTERS@@"
+  },
+  "pt": {
+   "title": "8 regras estranhas que mudariam o mapa-múndi",
+   "description": "E se os dez menores países governassem o mundo? E se o dinheiro comprasse terra? Oito regras estranhas e oito mapas novos, calculados com dados reais.\n\n@@CHAPTERS@@"
+  },
+  "hi": {
+   "title": "8 अजीब नियम जो दुनिया का नक्शा बदल देंगे",
+   "description": "अगर दस सबसे छोटे देश दुनिया पर राज करें? अगर पैसे से ज़मीन मिले? आठ अजीब नियम, आठ नए नक्शे, असली आंकड़ों के साथ।\n\n@@CHAPTERS@@"
+  },
+  "id": {
+   "title": "8 Aturan Aneh yang Mengubah Peta Dunia",
+   "description": "Bagaimana jika sepuluh negara terkecil menguasai dunia? Bagaimana jika uang bisa membeli tanah? Delapan aturan aneh, delapan peta baru, dihitung dengan data nyata.\n\n@@CHAPTERS@@"
+  },
+  "fr": {
+   "title": "8 règles étranges qui changeraient la carte du monde",
+   "description": "Et si les dix plus petits pays dirigeaient le monde ? Et si l'argent achetait des terres ? Huit règles étranges, huit nouvelles cartes, calculées avec de vraies données.\n\n@@CHAPTERS@@"
+  },
+  "de": {
+   "title": "8 seltsame Regeln, die die Weltkarte verändern",
+   "description": "Was, wenn die zehn kleinsten Länder die Welt regieren? Was, wenn Geld Land kauft? Acht seltsame Regeln, acht neue Karten, berechnet mit echten Zahlen.\n\n@@CHAPTERS@@"
+  }
+ }
+}
