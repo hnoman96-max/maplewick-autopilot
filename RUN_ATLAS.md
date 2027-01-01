@@ -139,3 +139,5 @@ Data: `assets/geo/scores.json` (neighbors, gdp, coast, oil, births, airports), n
 Hook: the colours must already be spreading in frame 0 (`rulers(Z, -0.75, 2.8)`). Keep the top of the map out of the picture. Made: 150-160 and long video L009. Left out on purpose: nuclear states, Taiwan, top-3 by area (war and politics).
 
 Log: 2027-01-01 08:16 UTC: daily run done (captions, channel questions, views, comments read with `python3 engine_atlas/read_comments.py 40`). Nothing was `ready` to upload. Shorts 150-164 and L009 are in the render queue (151 re-rendering: captions were covered). 150 is due 2027-01-02 00:00 UTC: check, QA, cover and upload it by 23:30 UTC today. Next new-style ids: 165+ for 2027-01-14 20:00 onward (151 facts include Spain's 2026 title).
+
+Log: 2027-01-01 09:20 UTC: 150-160 uploaded through Jan 12. In the render queue: L009 (Jan 5), 162, 161, 163-168 (Jan 13-15), L010 (Jan 8). Regions can be painted with `paint(("WA", R, "@word"))` in `rulekit.py`; outlines come from `engine_atlas/build_areas.py`; `med` is the seabed field for the Mediterranean only. Next new-style ids: 169+ for 2027-01-16 00:00 onward; look at the views of 150-152 first.
