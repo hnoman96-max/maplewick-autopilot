@@ -131,7 +131,7 @@ def line(text, *parts):
             elif k in ("cam", "move"):
                 sp["flat"][k] = v
             elif k == "sat":
-                sp["flat"]["sat"] = v
+                sp["flat"]["sat"] = {**v, "areas": [(a, b, tm(q)) for a, b, q in v["areas"]]} if "areas" in v else v
     for q in sp["chars"]:
         for k in ("at", "say_at", "hat_at", "say_dur"):
             if k in q:

@@ -1,0 +1,65 @@
+{
+ "slug": "atlas-160-airports-are-land",
+ "title": "What If AIRPORTS Decided How Big Your Country Is? 🗺️ #shorts",
+ "category_id": "27",
+ "description": "All the land on Earth shared out by number of airports and airfields. Monaco is gone, Russia shrinks by 85 percent, and number one ends up bigger than all of Asia. Did your country take off or crash?\n\nSources: CIA World Factbook (airports, including small airfields); own calculation with Natural Earth map data. Flags: flag-icons (MIT). Satellite image: NASA Blue Marble. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "what if",
+  "airports",
+  "planes",
+  "world map",
+  "usa",
+  "brazil",
+  "country characters",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "What If AIRPORTS Decided How Big Your Country Is?",
+ "hook": "What if your country was only as big as its airports?",
+ "twist": "",
+ "ending": "So did your country take off, or crash?",
+ "cover": {
+  "line": 0,
+  "off": 2.2,
+  "text": [
+   "AIRPORTS",
+   "= LAND"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Y si los AEROPUERTOS decidieran el tamaño de tu país? 🗺️",
+   "description": "¿Tu país despega o se estrella?\n\n#shorts"
+  },
+  "pt": {
+   "title": "E se os AEROPORTOS decidissem o tamanho do seu país? 🗺️",
+   "description": "O seu país decola ou cai?\n\n#shorts"
+  },
+  "hi": {
+   "title": "अगर एयरपोर्ट से तय हो कि देश कितना बड़ा है? 🗺️",
+   "description": "आपका देश उड़ेगा या गिरेगा?\n\n#shorts"
+  },
+  "id": {
+   "title": "Bagaimana Jika BANDARA Menentukan Luas Negaramu? 🗺️",
+   "description": "Negaramu lepas landas atau jatuh?\n\n#shorts"
+  },
+  "fr": {
+   "title": "Et si les AÉROPORTS décidaient de la taille de ton pays ? 🗺️",
+   "description": "Ton pays décolle ou s'écrase ?\n\n#shorts"
+  },
+  "de": {
+   "title": "Was, wenn FLUGHÄFEN bestimmen, wie groß dein Land ist? 🗺️",
+   "description": "Hebt dein Land ab oder stürzt es ab?\n\n#shorts"
+  }
+ }
+}

@@ -119,3 +119,4 @@ L009-strange-rules-world-map long-free
 168-grandparents-land short-free
 166-alphabet-land short-free
 167-trees-are-land short-free
+L010-map-almost-changed long-free

@@ -16,6 +16,7 @@ In a flat spec: "sat": {
   "dim": 0..255 darkens the photo   "borders": False hides them }
 Build the images with build_sat.py.
 """
+import json
 import math
 import os
 
@@ -322,6 +323,23 @@ def _fire(c, cam, t, shows):
                     c.drawCircle(*p[1], max(1.6, R * 0.034), skia.Paint(AntiAlias=True, Color=C("#ffffff", int(255 * fade))))
 
 
+AREAS = {}
+
+
+def _areas(c, cam, t, items):
+    """countries (ISO code) or regions (assets/geo/areas.json) painted in colour from a moment on: (key, colour, at)"""
+    if not AREAS:
+        AREAS.update({k: [np.radians(np.array(r)) for r in v] for k, v in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "assets", "geo", "areas.json"))).items()})
+    for key, col, at in items:
+        u = min(1.0, max(0.0, (t - at) / 0.5))
+        if u <= 0:
+            continue
+        for ring in AREAS[key] if key in AREAS else Geo.get().countries[key]["rings"]:
+            p = _path(cam, ring)
+            c.drawPath(p, skia.Paint(AntiAlias=True, Color=C(col, int(205 * u))))
+            c.drawPath(p, skia.Paint(AntiAlias=True, Color=C("#ffffff", int(255 * u)), Style=skia.Paint.kStroke_Style, StrokeWidth=3))
+
+
 def draw_sat(c, cam, t, highlight, s):
     g = Geo.get()
     c.drawRect(skia.Rect(0, 0, W, H), skia.Paint(Color=C("#0a1c38")))
@@ -383,5 +401,7 @@ def draw_sat(c, cam, t, highlight, s):
                     continue
                 c.drawPath(p, skia.Paint(AntiAlias=True, Color=C(col, m.get("alpha", 225))))
                 c.drawPath(p, skia.Paint(AntiAlias=True, Color=C("#ffffff"), Style=skia.Paint.kStroke_Style, StrokeWidth=3 if m.get("iso") else 1.4))
+    if s.get("areas"):
+        _areas(c, cam, t, s["areas"])
     if s.get("fire"):
         _fire(c, cam, t, s["fire"])

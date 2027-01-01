@@ -34,6 +34,11 @@ def sea(at=-9, dur=1.0, only=None, rest=25, alpha=185, dim=30):
     return {"sat": {"dim": dim, "sea": {"at": at, "dur": dur, "alpha": alpha, **({"only": only, "rest": rest} if only else {})}}}
 
 
+def paint(*areas, dim=95, **more):
+    """countries or regions (assets/geo/areas.json) coloured on a word: paint(("GRL", B, "@greenland"), ("WA", R, 0.1)); more = other map parts (field=...)"""
+    return {"sat": {"dim": dim, "areas": [(a, b, q) for a, b, q in areas], **more}}
+
+
 def go_to(a, b, move=3.0):
     """camera from a=(lon, lat, scale) to b in `move` seconds"""
     return {"cam": [a, b], "move": move}

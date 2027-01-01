@@ -84,6 +84,7 @@ long-form ~2,100). Long-forms only after QA PASS. Command:
 | 2027-01-07 | 22:00 | 042-netherlands-below-sea | uploaded (video kJEvb_TDH90), scheduled, verified, captions queued |
 | 2027-01-08 | 00:00 | 156-nearest-king | uploaded (video nKu5hKUAKAk), scheduled, verified, captions queued |
 | 2027-01-08 | 13:00 | 043-oymyakon-coldest | uploaded (video rvOyqlCjj8k), scheduled, verified, captions queued |
+| 2027-01-08 | 16:00 | L010-map-almost-changed | rendering (free voice, long video) |
 | 2027-01-08 | 18:00 | 132-size-by-population | uploaded (video XmsjRRFHMKs), scheduled, verified, captions queued |
 | 2027-01-08 | 20:00 | 140-countries-share-an-island | uploaded (video 0r9FBISlDrk), scheduled, verified, captions queued |
 | 2027-01-08 | 22:00 | 044-bolivia-navy | uploaded (video FDUAyhj5RaY), scheduled, verified, captions queued |
@@ -97,12 +98,12 @@ long-form ~2,100). Long-forms only after QA PASS. Command:
 | 2027-01-10 | 18:00 | 143-countries-you-mix-up | uploaded (video VQ7HxguVqKc), scheduled, verified, captions queued |
 | 2027-01-10 | 20:00 | 149-wrong-side-of-the-road | uploaded (video 5sjjYNDdJIg), scheduled, verified, captions queued |
 | 2027-01-10 | 22:00 | 048-null-island | uploaded (video KxZnOr0KzbM), scheduled, verified, captions queued |
-| 2027-01-11 | 00:00 | 159-coast-is-land | rendering (free voice, map-rule series) |
+| 2027-01-11 | 00:00 | 159-coast-is-land | uploaded (video EpebMqP1tnM), scheduled, verified, captions queued |
 | 2027-01-11 | 13:00 | 049-svalbard-visa | uploaded (video mBUYVTdkH_s), scheduled, verified, captions queued |
 | 2027-01-11 | 18:00 | 144-what-countries-call-themselves | uploaded (video bFxoGPGC6q4), scheduled, verified, captions queued |
 | 2027-01-11 | 20:00 | 147-wrong-capital | uploaded (video hYux2zzemaI), scheduled, verified, captions queued |
 | 2027-01-11 | 22:00 | 050-lake-chad | uploaded (video j2dBa4xb7uk), scheduled, verified, captions queued |
-| 2027-01-12 | 00:00 | 160-airports-are-land | rendering (free voice, map-rule series) |
+| 2027-01-12 | 00:00 | 160-airports-are-land | uploaded (video STkIUR3Gp0w), scheduled, verified, captions queued |
 | 2027-01-12 | 13:00 | 051-france-brazil | uploaded (video fgKlngh7MuI), scheduled, verified, captions queued |
 | 2027-01-12 | 16:00 | L007-why-russia-is-so-big | uploaded (video 1b14oZLn6T0), scheduled, verified, captions queued |
 | 2027-01-12 | 18:00 | 148-world-group-chat | uploaded (video EBIbv9UYzKs), scheduled, verified, captions queued |
