@@ -20,7 +20,7 @@ from maps import C, GEO, Geo, H, W, font
 FLAGS = os.path.join(os.path.dirname(GEO), "flags")
 NEAR = {"USA": 0.45}   # leave out parts whose middle is farther from the main piece than this share of its size
 SOLID = {"NPL": "#dc143c"}
-_body, _a2 = {}, {}
+_body, _a2, _only = {}, {}, {}
 
 
 def iso2(iso):
@@ -28,7 +28,15 @@ def iso2(iso):
         for f in json.load(open(os.path.join(GEO, "ne_50m_admin_0_countries.geojson")))["features"]:
             p = f["properties"]
             _a2[p["ADM0_A3"]] = (p.get("ISO_A2_EH") or p["ISO_A2"]).lower()
-    return _a2[iso]
+    return {"ENG": "gb-eng"}.get(iso) or _a2[iso]
+
+
+def outline(iso):
+    """detailed outline for England and tiny islands (build_char_only.py), otherwise the map's own"""
+    if not _only:
+        for k, rs in json.load(open(os.path.join(GEO, "char_only.json"))).items():
+            _only[k] = [np.radians(np.array(r, dtype=np.float64)) for r in rs]
+    return _only.get(iso) or Geo.get().countries[iso]["rings"]
 
 
 def _out(u):   # overshoot, for things that pop in
@@ -46,7 +54,7 @@ def body(iso, everything=False):
     key = (iso, everything)
     if key in _body:
         return _body[key]
-    rings = Geo.get().countries[iso]["rings"]
+    rings = outline(iso)
     big = max(rings, key=lambda q: np.ptp(q[:, 0]) * np.ptp(q[:, 1]) * math.cos(float(q[:, 1].mean())))
     lon0, lat0 = (big[:, 0].min() + big[:, 0].max()) / 2, (big[:, 1].min() + big[:, 1].max()) / 2
 

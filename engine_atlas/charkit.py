@@ -13,7 +13,7 @@ import math
 import numpy as np
 
 from chars import body
-from maps import Geo
+from maps import GEO as GEO_DIR, Geo
 from short_kit import WHOOSH_IN, WHOOSH_OUT, setup
 
 Y, R, B, G, O, W = "#ffd166", "#ff4d5e", "#4fb3ff", "#7bd88f", "#ff8a3d", "#ffffff"
@@ -117,8 +117,8 @@ def line(text, *parts):
         for k, v in p.items():
             if k in ("chars", "text", "labels", "flags"):
                 sp.setdefault(k, []).extend(v)
-            elif k == "cam":
-                sp["flat"]["cam"] = v
+            elif k in ("cam", "move"):
+                sp["flat"][k] = v
             elif k == "sat":
                 sp["flat"]["sat"] = v
     for q in sp["chars"]:
@@ -137,6 +137,8 @@ def line(text, *parts):
             if q.get("say") and q["bub"][1] < 0:
                 q["bub"] = (q["bub"][0], max(q["bub"][1], low_y + 36 * q["say"].count("\n") - q["y"]))
     sp["text"] = [(a, b, tm(c), *d) for a, b, c, *d in sp["text"]]
+    if "labels" in sp:
+        sp["labels"] = [(a, b, c, tm(d), *e) for a, b, c, d, *e in sp["labels"]]
     if "cam" not in sp["flat"]:
         lo, la, k = _auto(sp["chars"][0]["iso"]) if sp["chars"] else (20, 20, 440)
         sp["flat"]["cam"] = [(lo, la, k), (lo, la, k * 1.12)]

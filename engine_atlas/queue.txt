@@ -96,3 +96,9 @@ L005-most-remote-places long-el
 147-wrong-capital short-free
 148-world-group-chat short-free
 146-countries-that-changed-names short-free
+150-ten-smallest-rule short-free
+152-five-countries-rule short-free
+151-world-cup-land short-free
+153-neighbors-are-land short-free
+154-money-buys-land short-free
+155-who-owns-the-sea short-free

@@ -3,7 +3,9 @@
 In a flat spec: "sat": {
   "field": (name, from, to, at, dur, color, alpha)   name = "flood" (metres), "coast" (km) or "newyear" (quarter hours after 10:00 UTC on Dec 31, plus 4); area below the moving value is painted
         also "high" (sea level in metres, 0-8850) and "shelf" (sea floor shallower than the value, metres)
-  "zones": {"at": s, "dur": s, "alpha": 0..255, "only": [iso, ...]}  land goes to the nearest capital; the colour spreads out from each capital
+  "zones": {"at": s, "dur": s, "alpha": 0..255, "only": [iso, ...], "set": name}  land goes to the nearest capital; the colour spreads out from each capital
+        set = another list of rulers from assets/geo/sat/points.json ("tiny10", "pop5")
+  "sea": see _seazones(): the sea shared out to the nearest country
   "move": {"mode": "anti" | "scale", "iso": [..] or None for all, "at": s, "dur": s, "k": {iso: area share}, "color": hex or None}
      "show": s = not drawn before this moment
      anti  = every point goes to the exact opposite side of the Earth; scale = shrink or grow around the country's own middle
@@ -91,10 +93,83 @@ def altitude(lon, lat, h):  # radians in, degrees out
     return np.degrees(np.arcsin(np.sin(lat) * math.sin(d) + np.cos(lat) * math.cos(d) * np.cos(lon - l0)))
 
 
-_zone = {}
+_zone_sets = {}
+
+
+_sea = {}
+
+
+def _seazones(c, cam, t, z):
+    """"sea": {"at", "dur", "alpha", "only": [sovereign names], "rest"}: every piece of sea in the colour of the nearest country (build_sea.py); "col": {name: hex}"""
+    import json
+    if not _sea:
+        from PIL import Image
+        Image.MAX_IMAGE_PIXELS = None
+        for k in ("seaown", "seadist"):
+            _sea[k] = np.asarray(Image.open(os.path.join(GEO, "sat", k + ".png")))
+        _sea["names"] = json.load(open(os.path.join(GEO, "sat", "seaown.json")))
+        N, nb = _sea["seaown"], {}
+        for a, b in ((N[:, :-1], N[:, 1:]), (N[:-1], N[1:]), (N[:, -1], N[:, 0])):
+            m = a != b
+            for x, y in np.unique(np.stack([a[m], b[m]], 1), axis=0).tolist():
+                nb.setdefault(x, set()).add(y)
+                nb.setdefault(y, set()).add(x)
+        fixed = {"France": 3, "United States of America": 0, "United Kingdom": 4, "Australia": 1, "Chile": 5, "New Zealand": 6, "Antarctica": 7}
+        pal = TINT + ["#e8eef7"]
+        col = {_sea["names"].index(k) + 1: v for k, v in fixed.items()}
+        for i in sorted(nb, key=lambda q: -len(nb[q])):
+            if i not in col:
+                used = {col.get(q) for q in nb[i]}
+                free = [q for q in range(len(TINT)) if q not in used] or [i % len(TINT)]
+                col[i] = free[i % len(free)]
+        _sea["rgb"] = np.array([[int(pal[col.get(i, 0)][q:q + 2], 16) for q in (1, 3, 5)] for i in range(len(_sea["names"]) + 1)], np.uint8)
+    N, D = _sea["seaown"], _sea["seadist"]
+    u = min(1.0, max(0.0, (t - z["at"]) / max(0.01, z["dur"])))
+    v = 110 * u ** 1.5
+    q = 3
+    lon = math.radians(cam.lon) + ((np.arange(W // q) + .5) * q - cam.cx) / cam.scale
+    my = cam._y(np.array([math.radians(cam.lat)]))[0] - ((np.arange(H // q) + .5) * q - cam.cy) / cam.scale
+    i = (((lon + math.pi) / (2 * math.pi)) % 1 * N.shape[1]).astype(int)
+    j = np.clip((YMAX - my) / (2 * YMAX) * N.shape[0], 0, N.shape[0] - 1).astype(int)
+    n, d = N[j][:, i], D[j][:, i].astype(np.float32)
+    alpha = np.full(len(_sea["names"]) + 1, z.get("alpha", 185), np.float32)
+    if z.get("only"):
+        alpha[:] = z.get("rest", 25)
+        for k in z["only"]:
+            alpha[_sea["names"].index(k) + 1] = z.get("alpha", 185)
+    a = alpha[n] * np.clip((v + 2 - d) / 3, 0, 1)
+    e = np.zeros(n.shape, bool)
+    e[:, 1:] |= n[:, 1:] != n[:, :-1]
+    e[1:] |= n[1:] != n[:-1]
+    e &= a > 20
+    px = np.zeros(n.shape + (4,), np.uint8)
+    px[..., :3] = _sea["rgb"][n]
+    px[e, :3] = 255
+    px[..., 3] = a
+    px[e, 3] = 220
+    px[np.abs(my) > YMAX] = 0
+    im = skia.Image.fromarray(np.ascontiguousarray(px), colorType=skia.kRGBA_8888_ColorType, copy=True)
+    full = skia.Rect(0, 0, W, H)
+    c.saveLayer(full)
+    c.drawImageRect(im, skia.Rect(0, 0, im.width(), im.height()), full, skia.SamplingOptions(skia.FilterMode.kLinear), skia.Paint())
+    c.saveLayer(full, skia.Paint(BlendMode=skia.BlendMode.kDstOut))   # not on land
+    for ctry in Geo.get().countries.values():
+        for ring in ctry["rings"]:
+            p = _path(cam, ring)
+            bb = p.getBounds()
+            if not (bb.right() < 0 or bb.left() > W or bb.bottom() < 0 or bb.top() > H):
+                c.drawPath(p, skia.Paint(AntiAlias=True, Color=0xFFFFFFFF))
+    c.restore()
+    c.restore()
 
 
 def _zones(c, cam, t, z):
+    _zone = _zone_sets.setdefault(z.get("set", ""), {})
+    if not _zone and z.get("set"):    # a custom list of rulers from points.json, with fixed colours
+        import json
+        q = json.load(open(os.path.join(GEO, "sat", "points.json")))[z["set"]]
+        _zone["caps"] = q["pts"]
+        _zone["rgb"] = np.array([[0, 0, 0]] + [[int(h[k:k + 2], 16) for k in (1, 3, 5)] for h in q["col"]], np.uint8)
     if not _zone:
         N = _load("near")[0]   # colours: neighbours never share one
         import json
@@ -128,8 +203,8 @@ def _zones(c, cam, t, z):
         n[r] = dot.argmax(1)
         d[r] = dot[np.arange(W // q), n[r]]
     n += 1
-    d = 6371 * np.arccos(np.clip(d, -1, 1)) / 20
-    alpha = np.full(256, z.get("alpha", 175), np.float32)
+    d = 6371 * np.arccos(np.clip(d, -1, 1)) / (56 if z.get("set") else 20)   # few rulers: the colour must reach 14,000 km
+    alpha = np.full(len(_zone["caps"]) + 1, z.get("alpha", 175), np.float32)
     if z.get("only"):
         alpha[:] = z.get("rest", 0)
         for q, (_, iso, _, _) in enumerate(_zone["caps"]):
@@ -270,6 +345,8 @@ def draw_sat(c, cam, t, highlight, s):
             if name == "high":
                 tab[0] = 0
             _field(c, cam, name, tab, colr)
+    if s.get("sea"):
+        _seazones(c, cam, t, s["sea"])
     if s.get("zones"):
         _zones(c, cam, t, s["zones"])
     vis = lambda b: not (b.right() < 0 or b.left() > W or b.bottom() < 0 or b.top() > H)  # noqa: E731
