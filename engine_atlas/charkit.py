@@ -29,13 +29,15 @@ def who(iso, say=None, mood="happy", x=540, y=1050, w=900, h=720, at=0, say_at=0
     """one character fitted into a w x h box; to=(share, at, dur) shrinks or grows it to that share of its size"""
     s, b = _fit(iso, w, h)
     s *= scale
+    grown = 1.0
     q = {"iso": iso, "x": x, "y": y, "size": s, "at": at, "mood": mood, **k}
     if "to" in q:
         f, a, d = q.pop("to")
         q["size"] = (s, s * f, a, d)
+        grown = max(1.0, f)   # the bubble sits above the grown body
     if say:
         q.update(say=say, say_at=say_at)
-        top = b.height() * s / 2
+        top = b.height() * s * grown / 2
         q.setdefault("bub", (0, max(-top - 125 - 36 * say.count("\n"), 560 - y)))
     return {"chars": [q]}
 

@@ -102,3 +102,7 @@ L005-most-remote-places long-el
 153-neighbors-are-land short-free
 154-money-buys-land short-free
 155-who-owns-the-sea short-free
+150-ten-smallest-rule short-free
+156-nearest-king short-free
+157-oil-is-land short-free
+158-landlocked-revenge short-free

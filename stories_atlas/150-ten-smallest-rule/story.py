@@ -8,7 +8,7 @@ from rulekit import *  # noqa: E402,F401,F403
 
 Z = "tiny10"
 S = [
- line("What if the ten smallest countries took over the whole world?", rulers(Z, 0.0, 2.6), one("LIE", "MINE!", "smug", w=620, h=800, y=1080, hat="crown", say_at=-0.35), cam(15, 25, 430, 470)),
+ line("What if the ten smallest countries took over the whole world?", rulers(Z, -0.75, 2.8), one("LIE", "MINE!", "smug", w=620, h=800, y=1080, hat="crown", say_at=-0.35), cam(15, 25, 430, 470)),
  line("Every place goes to the closest one. And the winner is a country most people can't find on a map.", rulers(Z), cam(-10, 20, 430, 520), pill("WHO WINS?", "@winner")),
  line("Liechtenstein doesn't even have an army. Now it owns most of Russia.", rulers(Z, only=["LIE"]), go_to((20, 50, 1100), (85, 52, 640), 3.2), who("LIE", "PRIVET!", "smug", x=300, y=1180, w=420, h=480, at=0.1, say_at="@owns"), big("66%", "@owns", "of Russia")),
  line("You can drive around all of Nauru in half an hour. Now it rules Australia.", rulers(Z, only=["NRU"]), go_to((166, -4, 1000), (150, -20, 760), 2.6), who("NRU", "G'DAY!", "happy", x=760, y=1210, w=430, h=430, at=0.1, say_at="@rules")),

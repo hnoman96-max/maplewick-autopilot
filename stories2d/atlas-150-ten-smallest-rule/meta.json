@@ -1,0 +1,64 @@
+{
+ "slug": "atlas-150-ten-smallest-rule",
+ "title": "What If the 10 SMALLEST Countries Ruled the World? 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Every place on Earth goes to the nearest of the ten smallest countries. Liechtenstein gets most of Russia, Nauru gets Australia, and the winner is a country most people can't find. Who would be your new boss?\n\nSources: Own calculation: great-circle distance to ten capitals, Natural Earth map data; World Bank population 2024. Flags: flag-icons (MIT). Satellite image: NASA Blue Marble. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "what if",
+  "smallest countries",
+  "world map",
+  "saint kitts and nevis",
+  "liechtenstein",
+  "country characters",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "What If the 10 SMALLEST Countries Ruled the World?",
+ "hook": "What if the ten smallest countries took over the whole world?",
+ "twist": "",
+ "ending": "So who's your new boss?",
+ "cover": {
+  "line": 0,
+  "off": 2.4,
+  "text": [
+   "10 TINY",
+   "BOSSES"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Y si los 10 países MÁS PEQUEÑOS gobernaran el mundo? 🗺️",
+   "description": "¿Quién sería tu nuevo jefe?\n\n#shorts"
+  },
+  "pt": {
+   "title": "E se os 10 MENORES países governassem o mundo? 🗺️",
+   "description": "Quem seria o seu novo chefe?\n\n#shorts"
+  },
+  "hi": {
+   "title": "अगर 10 सबसे छोटे देश दुनिया पर राज करें? 🗺️",
+   "description": "आपका नया बॉस कौन होगा?\n\n#shorts"
+  },
+  "id": {
+   "title": "Bagaimana Jika 10 Negara TERKECIL Menguasai Dunia? 🗺️",
+   "description": "Siapa bos barumu?\n\n#shorts"
+  },
+  "fr": {
+   "title": "Et si les 10 PLUS PETITS pays dirigeaient le monde ? 🗺️",
+   "description": "Qui serait ton nouveau chef ?\n\n#shorts"
+  },
+  "de": {
+   "title": "Was, wenn die 10 KLEINSTEN Länder die Welt regieren? 🗺️",
+   "description": "Wer wäre dein neuer Chef?\n\n#shorts"
+  }
+ }
+}

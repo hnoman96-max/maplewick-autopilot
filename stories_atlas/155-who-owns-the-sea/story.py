@@ -10,7 +10,7 @@ from rulekit import *  # noqa: E402,F401,F403
 D = json.load(open(os.path.join(GEO_DIR, "scores.json")))
 US, FR, UK = "United States of America", "France", "United Kingdom"
 S = [
- line("What if every country owned the ocean closest to it?", sea(0.0, 2.6), one("FRA", "THE SEA?", "smug", w=700, h=700, y=1080, say_at=-0.35), cam(-20, 10, 430, 460)),
+ line("What if every country owned the ocean closest to it?", sea(-0.9, 2.8), one("FRA", "THE SEA?", "smug", w=700, h=700, y=1080, say_at=-0.35), cam(-20, 10, 430, 460)),
  line("You'd think Russia or China wins. Not even close.", duo(ch("RUS", mood="sad", say="COLD."), ch("CHN", "ONLY THIS?", "angry", at=0.2, say_at="@not")), sea(only=["China", "Russia"]), cam(150, 35, 560)),
  line("China gets so little, Portugal has five times more.", duo(ch("PRT", "OLÁ!", "smug", say_at="@portugal"), ch("CHN", "HOW?!", "shock", say_at="@five")), sea(only=["Portugal"]), cam(-20, 36, 640), big("x5", "@five")),
  line("Chile is thin. But it gets twenty-five times more water than land.", sea(only=["Chile"]), cam(-98, -32, 560, 620), who("CHL", "SPLASH!", "happy", x=860, y=1120, w=300, h=760, at=0.1, say_at="@twenty"), big("x25", "@twenty")),

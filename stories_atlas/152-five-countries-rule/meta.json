@@ -1,0 +1,65 @@
+{
+ "slug": "atlas-152-five-countries-rule",
+ "title": "What If Only 5 Countries RULED the World? 🗺️ #shorts",
+ "category_id": "27",
+ "description": "The five countries with the most people split the planet: every place goes to the nearest of their capitals. America gets Britain back, Pakistan gets Paris, and India gets a surprise. Who rules your city?\n\nSources: World Bank population 2024; own calculation: great-circle distance to five capitals, Natural Earth map data. Flags: flag-icons (MIT). Satellite image: NASA Blue Marble. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "what if",
+  "world map",
+  "india",
+  "pakistan",
+  "china",
+  "population",
+  "country characters",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "What If Only 5 Countries RULED the World?",
+ "hook": "What if the five countries with the most people ruled the whole world?",
+ "twist": "",
+ "ending": "So who rules your city now?",
+ "cover": {
+  "line": 0,
+  "off": 2.4,
+  "text": [
+   "ONLY 5",
+   "RULERS"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Y si solo 5 países GOBERNARAN el mundo? 🗺️",
+   "description": "¿Quién manda en tu ciudad?\n\n#shorts"
+  },
+  "pt": {
+   "title": "E se só 5 países GOVERNASSEM o mundo? 🗺️",
+   "description": "Quem manda na sua cidade?\n\n#shorts"
+  },
+  "hi": {
+   "title": "अगर सिर्फ़ 5 देश दुनिया पर राज करें? 🗺️",
+   "description": "आपके शहर पर किसका राज होगा?\n\n#shorts"
+  },
+  "id": {
+   "title": "Bagaimana Jika Hanya 5 Negara MENGUASAI Dunia? 🗺️",
+   "description": "Siapa penguasa kotamu?\n\n#shorts"
+  },
+  "fr": {
+   "title": "Et si seulement 5 pays DIRIGEAIENT le monde ? 🗺️",
+   "description": "Qui dirige ta ville ?\n\n#shorts"
+  },
+  "de": {
+   "title": "Was, wenn nur 5 Länder die Welt REGIEREN? 🗺️",
+   "description": "Wer regiert deine Stadt?\n\n#shorts"
+  }
+ }
+}
