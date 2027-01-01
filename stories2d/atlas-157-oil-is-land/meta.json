@@ -1,0 +1,65 @@
+{
+ "slug": "atlas-157-oil-is-land",
+ "title": "What If OIL Decided How Big Your Country Is? 🗺️ #shorts",
+ "category_id": "27",
+ "description": "All the land on Earth shared out by oil reserves. America shrinks, Morocco fits inside Manhattan, Kuwait gets bigger than Australia, and number one is not in the Middle East. Would your country grow or disappear?\n\nSources: CIA World Factbook (crude oil reserves); own calculation with Natural Earth map data. Flags: flag-icons (MIT). Satellite image: NASA Blue Marble. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "what if",
+  "oil",
+  "world map",
+  "kuwait",
+  "venezuela",
+  "biggest countries",
+  "country characters",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "What If OIL Decided How Big Your Country Is?",
+ "hook": "What if your country was only as big as its oil?",
+ "twist": "",
+ "ending": "So would your country grow, or disappear?",
+ "cover": {
+  "line": 0,
+  "off": 2.2,
+  "text": [
+   "OIL",
+   "= LAND"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Y si el PETRÓLEO decidiera el tamaño de tu país? 🗺️",
+   "description": "¿Tu país crecería o desaparecería?\n\n#shorts"
+  },
+  "pt": {
+   "title": "E se o PETRÓLEO decidisse o tamanho do seu país? 🗺️",
+   "description": "O seu país cresceria ou sumiria?\n\n#shorts"
+  },
+  "hi": {
+   "title": "अगर तेल से तय हो कि देश कितना बड़ा है? 🗺️",
+   "description": "आपका देश बढ़ेगा या गायब होगा?\n\n#shorts"
+  },
+  "id": {
+   "title": "Bagaimana Jika MINYAK Menentukan Luas Negaramu? 🗺️",
+   "description": "Negaramu membesar atau hilang?\n\n#shorts"
+  },
+  "fr": {
+   "title": "Et si le PÉTROLE décidait de la taille de ton pays ? 🗺️",
+   "description": "Ton pays grandirait ou disparaîtrait ?\n\n#shorts"
+  },
+  "de": {
+   "title": "Was, wenn ÖL bestimmt, wie groß dein Land ist? 🗺️",
+   "description": "Würde dein Land wachsen oder verschwinden?\n\n#shorts"
+  }
+ }
+}

@@ -56,17 +56,17 @@ long-form ~2,100). Long-forms only after QA PASS. Command:
 | 2027-01-02 | 18:00 | 123-lost-coast | uploaded (video S4mxfesQHzU), scheduled, verified, captions queued |
 | 2027-01-02 | 20:00 | 135-hide-and-seek | uploaded (video p34sHrCvZe4), scheduled, verified, captions queued |
 | 2027-01-02 | 22:00 | 032-istanbul-two-continents | uploaded (video Ywf8zXPzxu0), scheduled, verified, captions queued |
-| 2027-01-03 | 00:00 | 151-world-cup-land | rendering (free voice, map-rule series) |
+| 2027-01-03 | 00:00 | 151-world-cup-land | uploaded (video D5dB6DIN6Gs), scheduled, verified, captions queued |
 | 2027-01-03 | 13:00 | 033-sahara-usa | uploaded (video IEQGx72UJAY), scheduled, verified, captions queued |
 | 2027-01-03 | 18:00 | 124-crowded-bangladesh | uploaded (video UQeFyTh5c-U), scheduled, verified, captions queued |
 | 2027-01-03 | 20:00 | 138-everyone-in-luxembourg | uploaded (video -WMWT0wF5rk), scheduled, verified, captions queued |
 | 2027-01-03 | 22:00 | 034-antarctica-desert | uploaded (video iCuaYBQk3PU), scheduled, verified, captions queued |
-| 2027-01-04 | 00:00 | 152-five-countries-rule | rendering (free voice, map-rule series) |
+| 2027-01-04 | 00:00 | 152-five-countries-rule | uploaded (video 2sA_7bERB0Y), scheduled, verified, captions queued |
 | 2027-01-04 | 13:00 | 035-brazil-borders | uploaded (video Qlc5Pixv6M0), scheduled, verified, captions queued |
 | 2027-01-04 | 18:00 | 126-last-country-sea | uploaded (video Zv1RXboQ-cg), scheduled, verified, captions queued |
 | 2027-01-04 | 20:00 | 136-alphabetical-order | uploaded (video LYyl2Kh_KhY), scheduled, verified, captions queued |
 | 2027-01-04 | 22:00 | 036-canada-coastline | uploaded (video U0z_lwd1Ltg), scheduled, verified, captions queued |
-| 2027-01-05 | 00:00 | 155-who-owns-the-sea | rendering (free voice, map-rule series) |
+| 2027-01-05 | 00:00 | 155-who-owns-the-sea | uploaded (video uPiRdPGP1KU), scheduled, verified, captions queued |
 | 2027-01-05 | 13:00 | 037-dead-sea | uploaded (video l0c3NagwN5Y), scheduled, verified, captions queued |
 | 2027-01-05 | 16:00 | L009-strange-rules-world-map | rendering (free voice, long video) |
 | 2027-01-05 | 18:00 | 129-same-size-countries | uploaded (video X0VbdWmdZw0), scheduled, verified, captions queued |
@@ -82,17 +82,17 @@ long-form ~2,100). Long-forms only after QA PASS. Command:
 | 2027-01-07 | 18:00 | 131-empty-as-mongolia | uploaded (video WeL68kLlVHM), scheduled, verified, captions queued |
 | 2027-01-07 | 20:00 | 141-only-one-neighbor | uploaded (video ZuqDyrbG7tw), scheduled, verified, captions queued |
 | 2027-01-07 | 22:00 | 042-netherlands-below-sea | uploaded (video kJEvb_TDH90), scheduled, verified, captions queued |
-| 2027-01-08 | 00:00 | 156-nearest-king | rendering (free voice, map-rule series) |
+| 2027-01-08 | 00:00 | 156-nearest-king | uploaded (video nKu5hKUAKAk), scheduled, verified, captions queued |
 | 2027-01-08 | 13:00 | 043-oymyakon-coldest | uploaded (video rvOyqlCjj8k), scheduled, verified, captions queued |
 | 2027-01-08 | 18:00 | 132-size-by-population | uploaded (video XmsjRRFHMKs), scheduled, verified, captions queued |
 | 2027-01-08 | 20:00 | 140-countries-share-an-island | uploaded (video 0r9FBISlDrk), scheduled, verified, captions queued |
 | 2027-01-08 | 22:00 | 044-bolivia-navy | uploaded (video FDUAyhj5RaY), scheduled, verified, captions queued |
-| 2027-01-09 | 00:00 | 157-oil-is-land | rendering (free voice, map-rule series) |
+| 2027-01-09 | 00:00 | 157-oil-is-land | uploaded (video wh19reHBlbo), scheduled, verified, captions queued |
 | 2027-01-09 | 13:00 | 045-japan-islands | uploaded (video fu3ob6iultI), scheduled, verified, captions queued |
 | 2027-01-09 | 18:00 | 142-same-flag | uploaded (video JmxcoJNcCG8), scheduled, verified, captions queued |
 | 2027-01-09 | 20:00 | 145-most-islands | uploaded (video QNrNcgWHGhs), scheduled, verified, captions queued |
 | 2027-01-09 | 22:00 | 046-canada-lakes | uploaded (video Q3tjBMd1cl4), scheduled, verified, captions queued |
-| 2027-01-10 | 00:00 | 158-landlocked-revenge | rendering (free voice, map-rule series) |
+| 2027-01-10 | 00:00 | 158-landlocked-revenge | uploaded (video oLtnlqRaG2Y), scheduled, verified, captions queued |
 | 2027-01-10 | 13:00 | 047-equator-countries | uploaded (video HhFAd3q_UR8), scheduled, verified, captions queued |
 | 2027-01-10 | 18:00 | 143-countries-you-mix-up | uploaded (video VQ7HxguVqKc), scheduled, verified, captions queued |
 | 2027-01-10 | 20:00 | 149-wrong-side-of-the-road | uploaded (video 5sjjYNDdJIg), scheduled, verified, captions queued |

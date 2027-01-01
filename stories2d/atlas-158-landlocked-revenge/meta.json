@@ -1,0 +1,65 @@
+{
+ "slug": "atlas-158-landlocked-revenge",
+ "title": "What If Landlocked Countries Took REVENGE? 🗺️ #shorts",
+ "category_id": "27",
+ "description": "44 countries have no coast. If every place on Earth went to the nearest of them, Luxembourg gets New York, Laos gets Australia, and Bolivia gets Hollywood. Who just stole your country?\n\nSources: Own calculation: great-circle distance to the capitals of 44 landlocked countries, Natural Earth map data. Flags: flag-icons (MIT). Satellite image: NASA Blue Marble. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "what if",
+  "landlocked",
+  "world map",
+  "mongolia",
+  "bolivia",
+  "luxembourg",
+  "country characters",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "What If Landlocked Countries Took REVENGE?",
+ "hook": "What if the countries with no ocean took over everything?",
+ "twist": "",
+ "ending": "So who just stole your country?",
+ "cover": {
+  "line": 0,
+  "off": 2.4,
+  "text": [
+   "NO BEACH?",
+   "REVENGE!"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Y si los países SIN MAR se vengaran? 🗺️",
+   "description": "¿Quién se quedó con tu país?\n\n#shorts"
+  },
+  "pt": {
+   "title": "E se os países SEM MAR se vingassem? 🗺️",
+   "description": "Quem ficou com o seu país?\n\n#shorts"
+  },
+  "hi": {
+   "title": "अगर बिना समुद्र वाले देश बदला लें? 🗺️",
+   "description": "आपका देश किसने ले लिया?\n\n#shorts"
+  },
+  "id": {
+   "title": "Bagaimana Jika Negara TANPA LAUT Balas Dendam? 🗺️",
+   "description": "Siapa yang mengambil negaramu?\n\n#shorts"
+  },
+  "fr": {
+   "title": "Et si les pays SANS MER se vengeaient ? 🗺️",
+   "description": "Qui a pris ton pays ?\n\n#shorts"
+  },
+  "de": {
+   "title": "Was, wenn Länder OHNE MEER sich rächen? 🗺️",
+   "description": "Wer hat dein Land bekommen?\n\n#shorts"
+  }
+ }
+}

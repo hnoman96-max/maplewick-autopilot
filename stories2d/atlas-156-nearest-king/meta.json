@@ -1,0 +1,65 @@
+{
+ "slug": "atlas-156-nearest-king",
+ "title": "What If You Had to Obey the NEAREST KING? 🗺️ #shorts",
+ "category_id": "27",
+ "description": "27 countries still have a king, a queen or an emperor. If every place had to obey the closest one, Hollywood goes to Norway, Paris gets a king from Belgium, and the biggest winner is a surprise. Who is your new king?\n\nSources: Own calculation: great-circle distance to the capitals of 27 monarchies, Natural Earth map data. Flags: flag-icons (MIT). Satellite image: NASA Blue Marble. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "what if",
+  "kings",
+  "monarchy",
+  "world map",
+  "morocco",
+  "norway",
+  "country characters",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "What If You Had to Obey the NEAREST KING?",
+ "hook": "What if you had to obey the closest king on Earth?",
+ "twist": "",
+ "ending": "So which king do you have to obey now?",
+ "cover": {
+  "line": 0,
+  "off": 2.4,
+  "text": [
+   "OBEY THE",
+   "NEAREST KING"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Y si tuvieras que obedecer al REY más cercano? 🗺️",
+   "description": "¿Quién sería tu nuevo rey?\n\n#shorts"
+  },
+  "pt": {
+   "title": "E se você tivesse que obedecer ao REI mais próximo? 🗺️",
+   "description": "Quem seria o seu novo rei?\n\n#shorts"
+  },
+  "hi": {
+   "title": "अगर आपको सबसे पास के राजा की बात माननी पड़े? 🗺️",
+   "description": "आपका नया राजा कौन होगा?\n\n#shorts"
+  },
+  "id": {
+   "title": "Bagaimana Jika Kamu Harus Patuh pada RAJA Terdekat? 🗺️",
+   "description": "Siapa raja barumu?\n\n#shorts"
+  },
+  "fr": {
+   "title": "Et si tu devais obéir au ROI le plus proche ? 🗺️",
+   "description": "Qui serait ton nouveau roi ?\n\n#shorts"
+  },
+  "de": {
+   "title": "Was, wenn du dem nächsten KÖNIG gehorchen müsstest? 🗺️",
+   "description": "Wer wäre dein neuer König?\n\n#shorts"
+  }
+ }
+}

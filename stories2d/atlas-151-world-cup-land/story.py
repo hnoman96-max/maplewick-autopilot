@@ -9,7 +9,7 @@ from rulekit import *  # noqa: E402,F401,F403
 K = shares({"BRA": 5, "DEU": 4, "ITA": 4, "ARG": 3, "URY": 2, "FRA": 2, "ESP": 2, "GBR": 1})
 T = {"BRA": 29.4, "DEU": 23.5, "ITA": 23.5, "ARG": 17.6, "URY": 11.8, "FRA": 11.8, "ESP": 11.8, "ENG": 5.9}
 LEFT = {k: (1.0 if k in ("BRA", "DEU", "ITA", "ARG", "URY", "FRA", "ESP", "GBR") else 1e-6) for k in K}
-EIGHT = {"ENG": (130, 660), "ESP": (390, 640), "FRA": (690, 650), "URY": (950, 680), "BRA": (230, 1030), "DEU": (610, 1000), "ITA": (900, 1060), "ARG": (400, 1335)}
+EIGHT = {"ENG": (130, 642), "ESP": (390, 630), "FRA": (690, 640), "URY": (950, 665), "BRA": (230, 965), "DEU": (610, 930), "ITA": (900, 990), "ARG": (420, 1245)}
 OCEAN = cam(-28, 10, 1100)
 S = [
  line("What if you could only own land by winning the World Cup?", rule(LEFT, 0.1, 2.0), one("BRA", "FIVE TIMES!", "smug", w=860, h=760, y=1080, hat="crown", say_at=-0.35), cam(0, 20, 430, 450)),
