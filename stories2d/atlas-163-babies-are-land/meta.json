@@ -1,0 +1,65 @@
+{
+ "slug": "atlas-163-babies-are-land",
+ "title": "What If Every BABY Made Your Country Bigger? 🗺️ #shorts",
+ "category_id": "27",
+ "description": "All the land on Earth shared out by babies born each year. Russia and Canada nearly vanish, Nigeria beats all of Europe, one giant doesn't change at all, and the winner is seven times bigger. Is your country growing or shrinking?\n\nSources: World Bank (birth rate and population, latest year); own calculation with Natural Earth map data. Flags: flag-icons (MIT). Satellite image: NASA Blue Marble. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "what if",
+  "population",
+  "babies",
+  "world map",
+  "india",
+  "nigeria",
+  "country characters",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "What If Every BABY Made Your Country Bigger?",
+ "hook": "What if every new baby made your country bigger?",
+ "twist": "",
+ "ending": "So is your country growing up, or shrinking?",
+ "cover": {
+  "line": 0,
+  "off": 2.0,
+  "text": [
+   "BABIES",
+   "= LAND"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Y si cada BEBÉ hiciera más grande a tu país? 🗺️",
+   "description": "¿Tu país crece o se encoge?\n\n#shorts"
+  },
+  "pt": {
+   "title": "E se cada BEBÊ deixasse o seu país maior? 🗺️",
+   "description": "O seu país cresce ou encolhe?\n\n#shorts"
+  },
+  "hi": {
+   "title": "अगर हर बच्चा आपके देश को बड़ा कर दे? 🗺️",
+   "description": "आपका देश बढ़ेगा या सिकुड़ेगा?\n\n#shorts"
+  },
+  "id": {
+   "title": "Bagaimana Jika Setiap BAYI Memperluas Negaramu? 🗺️",
+   "description": "Negaramu membesar atau mengecil?\n\n#shorts"
+  },
+  "fr": {
+   "title": "Et si chaque BÉBÉ agrandissait ton pays ? 🗺️",
+   "description": "Ton pays grandit ou rétrécit ?\n\n#shorts"
+  },
+  "de": {
+   "title": "Was, wenn jedes BABY dein Land größer macht? 🗺️",
+   "description": "Wächst oder schrumpft dein Land?\n\n#shorts"
+  }
+ }
+}

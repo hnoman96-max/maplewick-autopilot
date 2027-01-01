@@ -68,7 +68,7 @@ long-form ~2,100). Long-forms only after QA PASS. Command:
 | 2027-01-04 | 22:00 | 036-canada-coastline | uploaded (video U0z_lwd1Ltg), scheduled, verified, captions queued |
 | 2027-01-05 | 00:00 | 155-who-owns-the-sea | uploaded (video uPiRdPGP1KU), scheduled, verified, captions queued |
 | 2027-01-05 | 13:00 | 037-dead-sea | uploaded (video l0c3NagwN5Y), scheduled, verified, captions queued |
-| 2027-01-05 | 16:00 | L009-strange-rules-world-map | rendering (free voice, long video) |
+| 2027-01-05 | 16:00 | L009-strange-rules-world-map | uploaded (video 66dOzEXkQcw), scheduled, verified, captions queued |
 | 2027-01-05 | 18:00 | 129-same-size-countries | uploaded (video X0VbdWmdZw0), scheduled, verified, captions queued |
 | 2027-01-05 | 20:00 | 137-countries-that-broke-up | uploaded (video FcgeSUzvUj4), scheduled, verified, captions queued |
 | 2027-01-05 | 22:00 | 038-everest-border | uploaded (video nmXpoB1tmVY), scheduled, verified, captions queued |
@@ -113,7 +113,7 @@ long-form ~2,100). Long-forms only after QA PASS. Command:
 | 2027-01-13 | 18:00 | 162-official-names-land | uploaded (video Y0CQDiDQM_c), scheduled, verified, captions queued |
 | 2027-01-13 | 20:00 | 161-most-people-most-land | uploaded (video yeCPX_XShX4), scheduled, verified, captions queued |
 | 2027-01-13 | 22:00 | 054-hans-island | uploaded (video ubuynJ6pK5I), scheduled, verified, captions queued |
-| 2027-01-14 | 00:00 | 163-babies-are-land | rendering (free voice, map-rule series) |
+| 2027-01-14 | 00:00 | 163-babies-are-land | uploaded (video BkLdP-i7C7o), scheduled, verified, captions queued |
 | 2027-01-14 | 13:00 | 055-danube-countries | uploaded (video S4Wsx4mVryM), scheduled, verified, captions queued |
 | 2027-01-14 | 18:00 | 164-trains-are-land | rendering (free voice, map-rule series) |
 | 2027-01-14 | 20:00 | 165-smallest-becomes-biggest | rendering (free voice, map-rule series) |
