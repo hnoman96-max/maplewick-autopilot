@@ -11,7 +11,7 @@ D = json.load(open(os.path.join(GEO_DIR, "scores2.json")))
 K = shares(D["old"])
 S = [
  line("What if grandmas and grandpas owned all the land?", rule(K, 0.1, 2.2), one("ITA", "NONNA WINS!", "happy", h=880, y=1080, say_at=-0.35), cam(50, 22, 430, 460)),
- line("In Japan, almost three in ten people are over sixty-five. So Japan must win! Not even close. It comes fourth.", one("JPN", "I'M NOT TIRED.", "shock", h=900, y=1060, scale=0.26, to=(3.85, 0.3, 1.6), say_at="@not even"), cam(138, 36, 1500), big("4th", "@fourth", col=R)),
+ line("In Japan, almost three in ten people are over sixty-five. So Japan must win! Not even close. It comes fourth.", one("JPN", "I'M NOT TIRED.", "shock", h=800, y=1030, scale=0.26, to=(3.85, 0.3, 1.6), say_at="@not even"), cam(138, 36, 1500), big("4th", "@fourth", col=R)),
  line("Canada loses eighty-seven percent.", one("CAN", "MY KNEES!", "sad", w=940, h=720, to=(0.36, "@loses", 1.3), say_at="@eighty"), cam(-96, 46, 620), big("-87%", "@eighty", col=R)),
  line("Mongolia is too young. It loses ninety-eight.", one("MNG", "I FEEL GREAT!", "shock", w=940, h=620, to=(0.14, "@loses", 1.0), say_at="@ninety"), cam(103, 42, 760), big("-98%", "@ninety", col=R)),
  line("Italy is full of nonnas. Now it's bigger than Saudi Arabia.", duo(ch("ITA", "EAT SOMETHING!", "happy", say_at="@nonnas"), ch("SAU", "YES, NONNA.", "shock", at="@bigger", say_at="@arabia")), cam(25, 30, 900), big("x7", "@bigger")),
