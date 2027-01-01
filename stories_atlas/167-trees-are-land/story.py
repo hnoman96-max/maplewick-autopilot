@@ -13,7 +13,7 @@ S = [
  line("What if every country got land for its trees?", rule(K, 0.1, 2.2), one("EGY", "TREES? UH-OH.", "shock", w=800, h=740, y=1080, say_at=-0.35), cam(50, 22, 430, 460)),
  line("Egypt has pyramids, a river, and almost no forest. It's gone.", one("EGY", "I HAVE PALM TREES!", "sad", w=760, h=760, y=1080, to=(0.05, "@gone", 0.9), say_at="@almost"), cam(30, 27, 1300)),
  line("Iceland loses ninety-eight percent. Lost in a forest there? Just stand up.", one("ISL", "VERY FUNNY.", "angry", w=860, h=640, y=1080, say_at="@just"), cam(-19, 64, 1900), big("-98%", "@ninety", col=R)),
- line("Australia loses almost half. The koalas are not happy.", rule(K, 0.4, 1.6, ["AUS"], R), cam(134, -44, 700, 760), who("AUS", "SORRY, KOALAS!", "sad", x=540, y=1290, w=460, h=360, at=0.1, say_at="@koalas"), big("-44%", "@half", col=R)),
+ line("Australia loses almost half. The koalas are not happy.", rule(K, 0.4, 1.6, ["AUS"], R), cam(134, -34, 700, 760), who("AUS", "SORRY, KOALAS!", "sad", x=540, y=1290, w=460, h=360, at=0.1, say_at="@koalas"), big("-44%", "@half", col=R)),
  line("Finland doubles. Now it's bigger than France.", duo(ch("FIN", "SAUNA FOR ALL!", "happy", say_at="@bigger"), ch("FRA", "HOW?!", "shock", at="@bigger", say_at="@france")), cam(15, 52, 1200), big("x2", "@doubles")),
  line("Little Suriname is ninety-four percent forest. No country grows more.", one("SUR", "WHO'S LITTLE?", "smug", h=840, y=1060, scale=0.35, to=(1.84, "@no country", 1.2), say_at="@grows"), cam(-56, 4, 1300), big("x3", "@grows")),
  line("Brazil nearly doubles too. But it only comes second.", rule(K, 0.2, 1.8, ["BRA"], G), cam(-50, 2, 560, 520), who("BRA", "SECOND?!", "angry", x=800, y=1240, w=420, h=380, at=0.1, say_at="@second"), big("2nd", "@second")),

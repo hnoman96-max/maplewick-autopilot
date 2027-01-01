@@ -51,7 +51,7 @@ long-form ~2,100). Long-forms only after QA PASS. Command:
 | 2027-01-01 | 16:00 | L006-weird-country-shapes | uploaded (video 3bG39ma8uok), scheduled, verified, captions queued |
 | 2027-01-01 | 18:00 | 134-new-year-resolutions | uploaded (video XkqyjzQwEQ4), scheduled, verified, captions queued |
 | 2027-01-01 | 22:00 | 030-monaco-density | uploaded (video lZYFOFPQ3bE), scheduled, verified, captions queued |
-| 2027-01-02 | 00:00 | 150-ten-smallest-rule | rendering (free voice, map-rule series) |
+| 2027-01-02 | 00:00 | 150-ten-smallest-rule | uploaded (video qTjk7KNmudw), scheduled, verified, captions queued |
 | 2027-01-02 | 13:00 | 031-double-landlocked | uploaded (video gmnSDd3Nvck), scheduled, verified, captions queued |
 | 2027-01-02 | 18:00 | 123-lost-coast | uploaded (video S4mxfesQHzU), scheduled, verified, captions queued |
 | 2027-01-02 | 20:00 | 135-hide-and-seek | uploaded (video p34sHrCvZe4), scheduled, verified, captions queued |
