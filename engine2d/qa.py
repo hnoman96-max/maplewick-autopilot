@@ -54,7 +54,7 @@ def main(slug):
     spans = shot_spans(story, tl, tl["total"])
     measured = {}
 
-    tech = validate(mp4)
+    tech = validate(mp4, getattr(story, "MIN_SECONDS", 480))
     measured["technical"] = (10 if tech["pass"] else 3, "all ffprobe/decode/loudness checks pass" if tech["pass"]
                              else "failed: " + ", ".join(k for k, v in tech["checks"].items() if not v))
 

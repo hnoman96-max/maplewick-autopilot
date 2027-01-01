@@ -110,8 +110,8 @@ long-form ~2,100). Long-forms only after QA PASS. Command:
 | 2027-01-12 | 20:00 | 146-countries-that-changed-names | uploaded (video nAg2fhalzvA), scheduled, verified, captions queued |
 | 2027-01-12 | 22:00 | 052-sudan-pyramids | uploaded (video AK458u3dDvc), scheduled, verified, captions queued |
 | 2027-01-13 | 13:00 | 053-angel-falls | uploaded (video oSs8auFVKLk), scheduled, verified, captions queued |
-| 2027-01-13 | 18:00 | 162-official-names-land | rendering (free voice, map-rule series) |
-| 2027-01-13 | 20:00 | 161-most-people-most-land | rendering (free voice, map-rule series) |
+| 2027-01-13 | 18:00 | 162-official-names-land | uploaded (video Y0CQDiDQM_c), scheduled, verified, captions queued |
+| 2027-01-13 | 20:00 | 161-most-people-most-land | uploaded (video yeCPX_XShX4), scheduled, verified, captions queued |
 | 2027-01-13 | 22:00 | 054-hans-island | uploaded (video ubuynJ6pK5I), scheduled, verified, captions queued |
 | 2027-01-14 | 00:00 | 163-babies-are-land | rendering (free voice, map-rule series) |
 | 2027-01-14 | 13:00 | 055-danube-countries | uploaded (video S4Wsx4mVryM), scheduled, verified, captions queued |

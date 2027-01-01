@@ -563,10 +563,20 @@ def final_stage(story, work, out):
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", os.path.join(work, "video.mp4"), "-i",
                     os.path.join(work, "mix.wav"), "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac",
                     "-b:a", "192k", "-ar", "48000", "-shortest", "-movflags", "+faststart", out], check=True)
-    return validate(out)
+    least = getattr(story, "MIN_SECONDS", 480)
+    rep = validate(out, least)
+    if not rep["checks"]["no_clipping"]:   # the AAC encoder can overshoot: limit the peaks and encode the sound again
+        tmp = out + ".tmp.mp4"
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", os.path.join(work, "video.mp4"), "-i", os.path.join(work, "mix.wav"), "-map", "0:v", "-map", "1:a",
+                        "-c:v", "copy", "-af", "alimiter=limit=0.7:attack=2:release=60:level=false", "-c:a", "aac", "-b:a", "256k", "-ar", "48000",
+                        "-shortest", "-movflags", "+faststart", tmp], check=True)
+        os.replace(tmp, out)
+        rep = validate(out, least)
+    return rep
 
 
-def validate(path):
+def validate(path, least=480):
+    """least = shortest allowed long video in seconds (480 = 8 minutes, needed for ads in the middle; a story can set MIN_SECONDS)"""
     pr = json.loads(subprocess.run(["ffprobe", "-v", "error", "-show_streams", "-show_format", "-of", "json", path],
                                    capture_output=True, text=True, check=True).stdout)
     v = next(s for s in pr["streams"] if s["codec_type"] == "video")
@@ -580,7 +590,7 @@ def validate(path):
         "h264": v["codec_name"] == "h264",
         "yuv420p": v.get("pix_fmt") == "yuv420p",
         "aac_48k": bool(a) and a["codec_name"] == "aac" and a["sample_rate"] == "48000",
-        "duration_ok": (15 <= dur <= 60) if v["height"] > v["width"] else (dur >= 480),
+        "duration_ok": (15 <= dur <= 60) if v["height"] > v["width"] else (dur >= least),
         "faststart": head.find(b"moov") != -1 and (head.find(b"mdat") == -1 or head.find(b"moov") < head.find(b"mdat")),
     }
     dec = subprocess.run(["ffmpeg", "-v", "error", "-i", path, "-f", "null", "-"], capture_output=True, text=True)

@@ -1,0 +1,65 @@
+{
+ "slug": "atlas-161-most-people-most-land",
+ "title": "What If the Most People Got the Most Land? 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Every country moves: number one in people gets the biggest country, number two gets the second biggest, and so on. India moves to Russia, Brazil to India, Russia to Kazakhstan, and only seven countries stay home. Where does your country move?\n\nSources: World Bank population 2024; CIA World Factbook and Natural Earth (area); own ranking of 193 countries. Flags: flag-icons (MIT). Satellite image: NASA Blue Marble. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "what if",
+  "population",
+  "biggest countries",
+  "world map",
+  "india",
+  "russia",
+  "country characters",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "What If the Most People Got the Most Land?",
+ "hook": "What if the country with the most people got the most land?",
+ "twist": "",
+ "ending": "So where does your country move? Ask me in the comments.",
+ "cover": {
+  "line": 1,
+  "off": 1.5,
+  "text": [
+   "EVERY COUNTRY",
+   "HAS TO MOVE"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Y si el país con más gente tuviera más tierra? 🗺️",
+   "description": "¿A dónde se muda tu país?\n\n#shorts"
+  },
+  "pt": {
+   "title": "E se o país com mais gente tivesse mais terra? 🗺️",
+   "description": "Para onde o seu país se muda?\n\n#shorts"
+  },
+  "hi": {
+   "title": "अगर सबसे ज़्यादा लोगों वाले देश को सबसे ज़्यादा ज़मीन मिले? 🗺️",
+   "description": "आपका देश कहाँ जाएगा?\n\n#shorts"
+  },
+  "id": {
+   "title": "Bagaimana Jika Negara Terpadat Mendapat Tanah Terluas? 🗺️",
+   "description": "Negaramu pindah ke mana?\n\n#shorts"
+  },
+  "fr": {
+   "title": "Et si le pays le plus peuplé avait le plus de terres ? 🗺️",
+   "description": "Où déménage ton pays ?\n\n#shorts"
+  },
+  "de": {
+   "title": "Was, wenn die meisten Menschen das meiste Land bekämen? 🗺️",
+   "description": "Wohin zieht dein Land?\n\n#shorts"
+  }
+ }
+}

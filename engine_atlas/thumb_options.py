@@ -288,6 +288,35 @@ def l008c(c):
     text(c, "HAD LAKES", 60, 680, 180, Y, maxw=800)
 
 
+def l009b(c):
+    """the ten smallest countries rule"""
+    from rulekit import rulers
+    sat(c, 30, 32, 560, **rulers("tiny10", -9, 1, dim=30, alpha=210)["sat"])
+    chars(c, 1.8, dict(iso="LIE", x=1500, y=730, size=680, mood="smug", say="ALL MINE!", bub=(-20, -560), hat="crown"))
+    text(c, "WHO RULES", 70, 300, 220, WH, maxw=1000)
+    text(c, "THE WORLD?", 70, 530, 220, Y, maxw=1000)
+
+
+def l009a(c):
+    """money buys land: a giant Singapore (the uploaded one)"""
+    import json
+    from rulekit import GEO_DIR, rule, shares
+    K = shares(json.load(open(os.path.join(GEO_DIR, "scores.json")))["gdp"])
+    sat(c, 62, 30, 560, **rule(K, -9, 1)["sat"])
+    chars(c, 1.8, dict(iso="SGP", x=1330, y=700, size=950, mood="smug", say="MINE NOW!", bub=(130, -440)))
+    text(c, "MONEY", 70, 300, 240, WH, maxw=820)
+    text(c, "= LAND", 70, 540, 240, Y, maxw=820)
+
+
+def l009c(c):
+    """the nearest king"""
+    from rulekit import rulers
+    sat(c, -98, 42, 900, **rulers("kings", -9, 1, dim=40)["sat"])
+    chars(c, 1.8, dict(iso="NOR", x=1500, y=620, size=900, mood="smug", say="HELLO, L.A.!", bub=(-260, -330), hat="crown"))
+    text(c, "NORWAY OWNS", 70, 620, 190, WH, maxw=1020)
+    text(c, "HOLLYWOOD?!", 70, 830, 190, Y, maxw=1020)
+
+
 def main(ids):
     os.makedirs(os.path.join(ROOT, "thumbs"), exist_ok=True)
     for f in sorted(glob.glob(os.path.join(ROOT, "stories_atlas", "L0*"))):
@@ -298,7 +327,7 @@ def main(ids):
         a = os.path.join(ROOT, "output", f"atlas-{slug}_thumb.png")
         if os.path.exists(a):
             Image.open(a).convert("RGB").save(os.path.join(ROOT, "thumbs", f"{slug}_A.jpg"), quality=93)
-        for o in "bc":
+        for o in "abc":   # an "a" function replaces the cover made by cover.py
             fn = globals().get(k.lower() + o)
             if not fn:
                 continue
@@ -307,6 +336,8 @@ def main(ids):
             c.scale(1280 / W, 720 / H)
             fn(c)
             s.makeImageSnapshot().save(os.path.join(ROOT, "thumbs", f"{slug}_{o.upper()}.jpg"), skia.kJPEG, 93)
+            if o == "a":
+                s.makeImageSnapshot().save(a, skia.kPNG)
         print(slug)
 
 

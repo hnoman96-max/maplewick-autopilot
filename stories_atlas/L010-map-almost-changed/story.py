@@ -26,6 +26,7 @@ VOICES = {"nar": "cjVigY5qzO86Huf0OWal"}
 CAPTION_STYLE = {"y": 1010, "hl": (255, 209, 102)}
 EMPHASIS = set()
 TAIL = 4.5
+MIN_SECONDS = 270   # dense 5-6 minute format; under 8 minutes there are no ads in the middle
 SAND = "#c2a565"
 
 
