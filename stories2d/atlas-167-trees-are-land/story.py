@@ -11,7 +11,7 @@ D = json.load(open(os.path.join(GEO_DIR, "scores2.json")))
 K = shares(D["forest"])
 S = [
  line("What if trees decided how big your country is?", rule(K, 0.1, 2.2), one("EGY", "TREES? UH-OH.", "shock", w=800, h=740, y=1080, say_at=-0.35), cam(50, 22, 430, 460)),
- line("Brazil has the Amazon. Nobody can beat that. Except, somebody does. Brazil only comes second.", rule(K, 0.3, 1.8, ["BRA"], G), cam(-50, 2, 560, 520), who("BRA", "SECOND?!", "angry", x=800, y=1240, w=420, h=380, at=0.1, say_at="@second"), big("2nd", "@second")),
+ line("Brazil has the Amazon. Nobody can beat that. Except, somebody does. Brazil only comes second.", rule(K, 0.3, 1.8, ["BRA"], G), cam(-50, 2, 560, 520), who("BRA", "TOO EASY.", "smug", mood2=("shock", "@except"), say2=("SECOND?!", "@second"), x=800, y=1240, w=420, h=380, at=0.1, say_at="@nobody"), big("2nd", "@second")),
  line("Egypt has pyramids, a river, and almost no forest. It's gone.", one("EGY", "I HAVE PALM TREES!", "sad", w=760, h=760, y=1080, to=(0.05, "@gone", 0.9), say_at="@almost"), cam(30, 27, 1300)),
  line("Iceland loses ninety-eight percent. Lost in a forest there? Just stand up.", one("ISL", "VERY FUNNY.", "angry", w=860, h=640, y=1080, say_at="@just"), cam(-19, 64, 1900), big("-98%", "@ninety", col=R)),
  line("Australia loses almost half. The koalas are not happy.", rule(K, 0.4, 1.6, ["AUS"], R), cam(134, -34, 700, 760), who("AUS", "SORRY, KOALAS!", "sad", x=540, y=1290, w=460, h=360, at=0.1, say_at="@koalas"), big("-44%", "@half", col=R)),

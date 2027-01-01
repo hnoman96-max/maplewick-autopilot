@@ -11,7 +11,7 @@ D = json.load(open(os.path.join(GEO_DIR, "scores.json")))
 K = shares(D["rail"])
 S = [
  line("What if railways decided how big your country is?", rule(K, 0.1, 2.4), one("JPN", "CHOO CHOO!", "happy", w=860, h=740, y=1080, say_at=-0.35), cam(60, 22, 430, 460)),
- line("Russia has the longest railway line on Earth. So it gets the most land, right? Nope. It loses almost half.", rule(K, "@loses", 1.4, ["RUS"], R), cam(95, 32, 470, 490), big("-47%", "@half", col=R), who("RUS", "BUT... SEVEN DAYS!", "shock", x=540, y=1290, w=680, h=360, at=0.1, say_at="@nope")),
+ line("Russia has the longest railway line on Earth. So it gets the most land, right? Nope. It loses almost half.", rule(K, "@loses", 1.4, ["RUS"], R), cam(95, 32, 470, 490), big("-47%", "@half", col=R), who("RUS", "EASY WIN!", "smug", mood2=("shock", "@nope"), say2=("WAIT, WHAT?!", "@nope"), x=540, y=1290, w=680, h=360, at=0.1, say_at="@so it gets")),
  line("No trains? No land. Goodbye Iceland, Bhutan, and Malta.", trio(ch("ISL", "WE HAVE HORSES!", "sad", say_at="@iceland"), ch("BTN", mood="shock", at=0.15), ch("MLT", "WE'RE TINY!", "angry", at=0.3, say_at="@malta")), cam(20, 40, 620)),
  line("Switzerland grows fourteen times. Now it's bigger than France. And it's on time.", duo(ch("CHE", "09:00.", "smug", say_at="@on time"), ch("FRA", "STRIKE!", "angry", at="@france", say_at="@france")), cam(5, 47, 2000), big("x14", "@fourteen")),
  line("Germany gets bigger than India. But it arrives forty minutes late.", one("DEU", "SORRY FOR THE DELAY.", "sad", w=860, h=820, scale=0.3, to=(3.2, 0.2, 1.4), say_at="@late"), cam(10, 50, 1700), big("x11", "@bigger")),

@@ -160,3 +160,5 @@ Already close to this: 150, 152, 155, 156, 161. Missing the guess-then-break: 16
 - Stop rule order is now 6 -> 5 -> 4 -> 3 -> 2 and the FIRST one to drop is this 02:00 Short, unless it clearly beats the others.
 - Judge it against the other map-rule Shorts at the same age: views, and the stay rate when the owner shares it.
 - Show the break on the character too: confident face and bubble first, then `mood2=("shock", "@word")` and `say2=("WAIT, WHAT?!", "@word")` exactly on the breaking word (both new in charkit/chars.py).
+
+- 2027-01-01 17:12 UTC: 164-168 (hook-method versions) all pass at 89.2 and are `ready` with L010; upload_all.py after 08:00 UTC Jan 2.
