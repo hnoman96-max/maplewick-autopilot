@@ -11,6 +11,8 @@ while read -r d mode <&3; do
   [ -z "$d" ] && continue; case "$d" in \#*) continue;; esac
   out="output/atlas-$d.mp4"; st="stories_atlas/$d/story.py"
   if [ -f "$out" ] && [ "$out" -nt "$st" ]; then echo "skip $d (done)"; continue; fi
+  # a new container has no mp4 files: never re-render what is already on YouTube
+  if grep -qF "| $d | uploaded" SCHEDULE_ATLAS.md; then echo "skip $d (uploaded)"; continue; fi
   echo "=== $d ($mode) $(date -u +%FT%TZ)"
   case "$mode" in
     short) env="NO_KOKORO_FALLBACK=1"; python3 engine_atlas/short_kit.py "stories_atlas/$d" >/dev/null;;
