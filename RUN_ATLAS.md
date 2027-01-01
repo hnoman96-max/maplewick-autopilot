@@ -143,3 +143,5 @@ Log: 2027-01-01 08:16 UTC: daily run done (captions, channel questions, views, c
 Log: 2027-01-01 09:20 UTC: 150-160 uploaded through Jan 12. In the render queue: L009 (Jan 5), 162, 161, 163-168 (Jan 13-15), L010 (Jan 8). Regions can be painted with `paint(("WA", R, "@word"))` in `rulekit.py`; outlines come from `engine_atlas/build_areas.py`; `med` is the seabed field for the Mediterranean only. Next new-style ids: 169+ for 2027-01-16 00:00 onward; look at the views of 150-152 first.
 
 - 2027-01-01 12:00 UTC: L010 (QA 86.2) and Shorts 164-168 (88.5-90.8) passed and are `ready`; not uploaded, allowance used up. Run upload_all.py after 08:00 UTC Jan 2. L010 A/B/C thumbnails in thumbs/. New-style Shorts still needed from Jan 16 00:00 UTC (id 169+).
+
+- 2027-01-01 14:40 UTC: owner asked for a 5th Short tonight: moved 163 to Jan 1 20:00 UTC; 167 takes Jan 14 00:00. Jan 15 20:00 UTC is now empty (fill with id 169+).

@@ -50,6 +50,7 @@ long-form ~2,100). Long-forms only after QA PASS. Command:
 | 2027-01-01 | 13:00 | 029-vatican-smallest | uploaded (video cFhiCVv3IGQ), scheduled, verified, captions queued |
 | 2027-01-01 | 16:00 | L006-weird-country-shapes | uploaded (video 3bG39ma8uok), scheduled, verified, captions queued |
 | 2027-01-01 | 18:00 | 134-new-year-resolutions | uploaded (video XkqyjzQwEQ4), scheduled, verified, captions queued |
+| 2027-01-01 | 20:00 | 163-babies-are-land | uploaded (video BkLdP-i7C7o), scheduled, verified, captions queued |
 | 2027-01-01 | 22:00 | 030-monaco-density | uploaded (video lZYFOFPQ3bE), scheduled, verified, captions queued |
 | 2027-01-02 | 00:00 | 150-ten-smallest-rule | uploaded (video qTjk7KNmudw), scheduled, verified, captions queued |
 | 2027-01-02 | 13:00 | 031-double-landlocked | uploaded (video gmnSDd3Nvck), scheduled, verified, captions queued |
@@ -113,7 +114,7 @@ long-form ~2,100). Long-forms only after QA PASS. Command:
 | 2027-01-13 | 18:00 | 162-official-names-land | uploaded (video Y0CQDiDQM_c), scheduled, verified, captions queued |
 | 2027-01-13 | 20:00 | 161-most-people-most-land | uploaded (video yeCPX_XShX4), scheduled, verified, captions queued |
 | 2027-01-13 | 22:00 | 054-hans-island | uploaded (video ubuynJ6pK5I), scheduled, verified, captions queued |
-| 2027-01-14 | 00:00 | 163-babies-are-land | uploaded (video BkLdP-i7C7o), scheduled, verified, captions queued |
+| 2027-01-14 | 00:00 | 167-trees-are-land | ready |
 | 2027-01-14 | 13:00 | 055-danube-countries | uploaded (video S4Wsx4mVryM), scheduled, verified, captions queued |
 | 2027-01-14 | 18:00 | 164-trains-are-land | ready |
 | 2027-01-14 | 20:00 | 165-smallest-becomes-biggest | ready |
@@ -122,7 +123,6 @@ long-form ~2,100). Long-forms only after QA PASS. Command:
 | 2027-01-15 | 13:00 | 057-gibraltar-strait | uploaded (video wc0rufwo0GI), scheduled, verified, captions queued |
 | 2027-01-15 | 16:00 | L008-why-sahara-is-a-desert | uploaded (video PooxjEMs6nM), scheduled, verified, captions queued |
 | 2027-01-15 | 18:00 | 166-alphabet-land | ready |
-| 2027-01-15 | 20:00 | 167-trees-are-land | ready |
 | 2027-01-15 | 22:00 | 058-la-paz-altitude | uploaded (video YddzDHW1vJI), scheduled, verified, captions queued |
 | 2027-01-16 | 13:00 | 059-andorra-princes | uploaded (video Rlt7OZgLFFA), scheduled, verified, captions queued |
 | 2027-01-16 | 22:00 | 060-swiss-languages | uploaded (video cWPDOtZSqfs), scheduled, verified, captions queued |

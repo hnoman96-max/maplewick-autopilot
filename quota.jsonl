@@ -458,3 +458,5 @@
 {"day": "2027-01-01", "units": 102, "what": "upload atlas-161-most-people-most-land", "ts": "2027-01-01T10:22:05+00:00"}
 {"day": "2027-01-01", "units": 102, "what": "upload atlas-L009-strange-rules-world-map", "ts": "2027-01-01T10:32:08+00:00"}
 {"day": "2027-01-01", "units": 102, "what": "upload atlas-163-babies-are-land", "ts": "2027-01-01T10:33:29+00:00"}
+{"day": "2027-01-01", "units": 50, "what": "reschedule atlas-163", "ts": "2027-01-01T14:35:32+00:00"}
+{"day": "2027-01-01", "units": 1, "what": "verify 163", "ts": "2027-01-01T14:35:32+00:00"}
