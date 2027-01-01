@@ -1,0 +1,26 @@
+{
+ "es": {
+  "title": "¿Y si los TRENES decidieran el tamaño de tu país?",
+  "description": "¿Tu país toma el tren o lo pierde?"
+ },
+ "pt": {
+  "title": "E se os TRENS decidissem o tamanho do seu país?",
+  "description": "O seu país pega o trem ou perde?"
+ },
+ "hi": {
+  "title": "अगर रेलवे से तय हो कि देश कितना बड़ा है?",
+  "description": "आपके देश की ट्रेन छूटी या मिली?"
+ },
+ "id": {
+  "title": "Bagaimana Jika KERETA Menentukan Luas Negaramu?",
+  "description": "Negaramu naik kereta atau ketinggalan?"
+ },
+ "fr": {
+  "title": "Et si les TRAINS décidaient de la taille de ton pays ?",
+  "description": "Ton pays prend le train ou le rate ?"
+ },
+ "de": {
+  "title": "Was, wenn ZÜGE bestimmen, wie groß dein Land ist?",
+  "description": "Erwischt dein Land den Zug oder verpasst es ihn?"
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "slug": "atlas-168-grandparents-land",
+ "title": "What If GRANDMAS Owned All the Land? 🗺️ #shorts",
+ "category_id": "27",
+ "description": "All the land on Earth shared out by people over 65. Canada almost vanishes, Italy's nonnas beat Saudi Arabia, Japan grows fifteen times, and the winner gets more than all of Africa. Did your grandma win you some land?\n\nSources: World Bank (population aged 65 and above, latest year); own calculation with Natural Earth map data. Flags: flag-icons (MIT). Satellite image: NASA Blue Marble. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "what if",
+  "population",
+  "grandparents",
+  "world map",
+  "japan",
+  "italy",
+  "country characters",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "What If GRANDMAS Owned All the Land?",
+ "hook": "What if grandmas and grandpas owned all the land?",
+ "twist": "",
+ "ending": "So did your grandma win you some land? Go ask her.",
+ "cover": {
+  "line": 0,
+  "off": 2.0,
+  "text": [
+   "GRANDMAS",
+   "= LAND"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Y si las ABUELAS fueran dueñas de toda la tierra? 🗺️",
+   "description": "¿Tu abuela ganó tierra para ti?\n\n#shorts"
+  },
+  "pt": {
+   "title": "E se as VOVÓS fossem donas de toda a terra? 🗺️",
+   "description": "A sua avó ganhou terra para você?\n\n#shorts"
+  },
+  "hi": {
+   "title": "अगर सारी ज़मीन दादी-नानी की हो? 🗺️",
+   "description": "क्या आपकी दादी ने ज़मीन जीती?\n\n#shorts"
+  },
+  "id": {
+   "title": "Bagaimana Jika NENEK Memiliki Semua Tanah? 🗺️",
+   "description": "Apakah nenekmu menang?\n\n#shorts"
+  },
+  "fr": {
+   "title": "Et si les MAMIES possédaient toutes les terres ? 🗺️",
+   "description": "Ta mamie t'a gagné des terres ?\n\n#shorts"
+  },
+  "de": {
+   "title": "Was, wenn OMAS das ganze Land gehören würde? 🗺️",
+   "description": "Hat deine Oma Land gewonnen?\n\n#shorts"
+  }
+ }
+}

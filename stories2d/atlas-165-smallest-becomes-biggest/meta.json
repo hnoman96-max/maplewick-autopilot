@@ -1,0 +1,65 @@
+{
+ "slug": "atlas-165-smallest-becomes-biggest",
+ "title": "What If the SMALLEST Country Became the BIGGEST? 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Every country on Earth is flipped: the smallest gets the biggest area, the biggest gets the smallest. Vatican City becomes Russia, Monaco becomes Canada, and America has to fit into eight square miles. Is your country a giant now, or a dot?\n\nSources: CIA World Factbook and Natural Earth (area); World Bank (population); own ranking of 194 countries. Flags: flag-icons (MIT). Satellite image: NASA Blue Marble. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "what if",
+  "smallest country",
+  "biggest country",
+  "world map",
+  "vatican city",
+  "russia",
+  "country characters",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "What If the SMALLEST Country Became the BIGGEST?",
+ "hook": "What if the smallest country became the biggest?",
+ "twist": "",
+ "ending": "So flip your country. Is it a giant now, or a dot?",
+ "cover": {
+  "line": 0,
+  "off": 2.0,
+  "text": [
+   "SMALLEST",
+   "= BIGGEST"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Y si el país más PEQUEÑO fuera el más GRANDE? 🗺️",
+   "description": "¿Tu país es un gigante o un punto?\n\n#shorts"
+  },
+  "pt": {
+   "title": "E se o MENOR país virasse o MAIOR? 🗺️",
+   "description": "O seu país vira um gigante ou um ponto?\n\n#shorts"
+  },
+  "hi": {
+   "title": "अगर सबसे छोटा देश सबसे बड़ा बन जाए? 🗺️",
+   "description": "आपका देश विशाल होगा या एक बिंदु?\n\n#shorts"
+  },
+  "id": {
+   "title": "Bagaimana Jika Negara TERKECIL Jadi TERBESAR? 🗺️",
+   "description": "Negaramu jadi raksasa atau titik?\n\n#shorts"
+  },
+  "fr": {
+   "title": "Et si le plus PETIT pays devenait le plus GRAND ? 🗺️",
+   "description": "Ton pays devient un géant ou un point ?\n\n#shorts"
+  },
+  "de": {
+   "title": "Was, wenn das KLEINSTE Land das GRÖSSTE wäre? 🗺️",
+   "description": "Ist dein Land jetzt ein Riese oder ein Punkt?\n\n#shorts"
+  }
+ }
+}

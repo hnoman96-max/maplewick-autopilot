@@ -1,0 +1,65 @@
+{
+ "slug": "atlas-L010-map-almost-changed",
+ "title": "8 Times the World Map Almost Changed",
+ "category_id": "27",
+ "description": "America offered $100 million in gold for Greenland. Britain and France almost became one country. And one man spent decades planning to drain the Mediterranean. Eight real plans that almost changed the world map, and why none of them happened.\n\n@@CHAPTERS@@\n\nSources: Parliament of Australia and UK Hansard (Western Australia 1933); Heritage Newfoundland & Labrador (1948 referendums); The American Presidency Project (Polk's message on Yucatán, 1848); UK National Archives (Franco-British Union 1940) and BBC Radio 4 reporting from 2007 (Mollet 1956); AP and NPR (Greenland 1946); IAEA and The Christian Science Monitor (Qattara); Environment & Society Portal (Atlantropa). Maps: Natural Earth (public domain), NASA Blue Marble, seabed from AWS Terrain Tiles. Dry seabed is an approximation from today's sea depth, and the dam and the Qattara outline are sketches. Flags: flag-icons (MIT).\n\nAtlas of Why: the world, explained. New Shorts every day, deep dives every week.\n#geography #history #maps",
+ "tags": [
+  "world map",
+  "history",
+  "greenland",
+  "atlantropa",
+  "franco-british union",
+  "qattara depression",
+  "western australia",
+  "newfoundland",
+  "geography",
+  "maps",
+  "alternate history",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "Eight real plans that almost changed the world map",
+ "hook": "America offered 100 million dollars in gold for Greenland",
+ "twist": "",
+ "ending": "Which of the eight would you have said yes to?",
+ "cover": {
+  "line": 0,
+  "off": 4.0,
+  "text": [
+   "THIS ALMOST",
+   "HAPPENED"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en"
+ ],
+ "localizations": {
+  "es": {
+   "title": "8 veces que el mapa del mundo casi cambió",
+   "description": "Estados Unidos ofreció 100 millones de dólares en oro por Groenlandia. Gran Bretaña y Francia casi fueron un solo país. Ocho planes reales que casi cambiaron el mapa del mundo.\n\n@@CHAPTERS@@"
+  },
+  "pt": {
+   "title": "8 vezes em que o mapa-múndi quase mudou",
+   "description": "Os Estados Unidos ofereceram 100 milhões de dólares em ouro pela Groenlândia. Reino Unido e França quase viraram um só país. Oito planos reais que quase mudaram o mapa do mundo.\n\n@@CHAPTERS@@"
+  },
+  "hi": {
+   "title": "8 बार जब दुनिया का नक्शा लगभग बदल गया",
+   "description": "अमेरिका ने ग्रीनलैंड के लिए 10 करोड़ डॉलर का सोना देने की पेशकश की। ब्रिटेन और फ्रांस लगभग एक देश बन गए थे। आठ असली योजनाएं जो दुनिया का नक्शा बदल सकती थीं।\n\n@@CHAPTERS@@"
+  },
+  "id": {
+   "title": "8 Kali Peta Dunia Hampir Berubah",
+   "description": "Amerika menawarkan emas senilai 100 juta dolar untuk Greenland. Inggris dan Prancis hampir menjadi satu negara. Delapan rencana nyata yang hampir mengubah peta dunia.\n\n@@CHAPTERS@@"
+  },
+  "fr": {
+   "title": "8 fois où la carte du monde a failli changer",
+   "description": "Les États-Unis ont proposé 100 millions de dollars en or pour le Groenland. La France et le Royaume-Uni ont failli ne faire qu'un seul pays. Huit projets réels qui ont failli changer la carte du monde.\n\n@@CHAPTERS@@"
+  },
+  "de": {
+   "title": "8 Mal, als sich die Weltkarte fast geändert hätte",
+   "description": "Die USA boten 100 Millionen Dollar in Gold für Grönland. Großbritannien und Frankreich wären fast ein Land geworden. Acht echte Pläne, die die Weltkarte fast verändert hätten.\n\n@@CHAPTERS@@"
+  }
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "slug": "atlas-164-trains-are-land",
+ "title": "What If TRAINS Decided How Big Your Country Is? 🗺️ #shorts",
+ "category_id": "27",
+ "description": "All the land on Earth shared out by length of railway. Iceland is gone, Switzerland beats France, Germany is late, and number one is a country where almost everybody drives. Did your country catch the train or miss it?\n\nSources: CIA World Factbook (railways, route length); own calculation with Natural Earth map data. Flags: flag-icons (MIT). Satellite image: NASA Blue Marble. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "what if",
+  "trains",
+  "railway",
+  "world map",
+  "switzerland",
+  "germany",
+  "country characters",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "What If TRAINS Decided How Big Your Country Is?",
+ "hook": "What if your country was only as big as its railways?",
+ "twist": "",
+ "ending": "So did your country catch the train, or miss it?",
+ "cover": {
+  "line": 0,
+  "off": 2.0,
+  "text": [
+   "TRAINS",
+   "= LAND"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Y si los TRENES decidieran el tamaño de tu país? 🗺️",
+   "description": "¿Tu país toma el tren o lo pierde?\n\n#shorts"
+  },
+  "pt": {
+   "title": "E se os TRENS decidissem o tamanho do seu país? 🗺️",
+   "description": "O seu país pega o trem ou perde?\n\n#shorts"
+  },
+  "hi": {
+   "title": "अगर रेलवे से तय हो कि देश कितना बड़ा है? 🗺️",
+   "description": "आपके देश की ट्रेन छूटी या मिली?\n\n#shorts"
+  },
+  "id": {
+   "title": "Bagaimana Jika KERETA Menentukan Luas Negaramu? 🗺️",
+   "description": "Negaramu naik kereta atau ketinggalan?\n\n#shorts"
+  },
+  "fr": {
+   "title": "Et si les TRAINS décidaient de la taille de ton pays ? 🗺️",
+   "description": "Ton pays prend le train ou le rate ?\n\n#shorts"
+  },
+  "de": {
+   "title": "Was, wenn ZÜGE bestimmen, wie groß dein Land ist? 🗺️",
+   "description": "Erwischt dein Land den Zug oder verpasst es ihn?\n\n#shorts"
+  }
+ }
+}

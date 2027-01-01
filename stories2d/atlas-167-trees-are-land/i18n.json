@@ -1,0 +1,26 @@
+{
+ "es": {
+  "title": "¿Y si los ÁRBOLES decidieran el tamaño de tu país?",
+  "description": "¿Tu país tiene suficientes árboles?"
+ },
+ "pt": {
+  "title": "E se as ÁRVORES decidissem o tamanho do seu país?",
+  "description": "O seu país tem árvores suficientes?"
+ },
+ "hi": {
+  "title": "अगर पेड़ तय करें कि आपका देश कितना बड़ा है?",
+  "description": "क्या आपके देश में काफ़ी पेड़ हैं?"
+ },
+ "id": {
+  "title": "Bagaimana Jika POHON Menentukan Luas Negaramu?",
+  "description": "Apakah pohon di negaramu cukup?"
+ },
+ "fr": {
+  "title": "Et si les ARBRES décidaient de la taille de ton pays ?",
+  "description": "Ton pays a-t-il assez d'arbres ?"
+ },
+ "de": {
+  "title": "Was, wenn BÄUME bestimmen, wie groß dein Land ist?",
+  "description": "Hat dein Land genug Bäume?"
+ }
+}
