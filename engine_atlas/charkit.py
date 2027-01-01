@@ -139,6 +139,8 @@ def line(text, *parts):
         for k in ("at", "say_at", "hat_at", "say_dur"):
             if k in q:
                 q[k] = tm(q[k])
+        if "say2" in q:
+            q["say2"] = (q["say2"][0], tm(q["say2"][1]))
         if "mood2" in q:
             q["mood2"] = (q["mood2"][0], tm(q["mood2"][1]))
         if isinstance(q["size"], tuple):

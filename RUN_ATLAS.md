@@ -159,3 +159,4 @@ Already close to this: 150, 152, 155, 156, 161. Missing the guess-then-break: 16
 - Filled: Jan 3-7 with reworked 164, 166, 167, 165, 168. Still to make (ids 169+): 02:00 from Jan 8 on; and the emptied slots Jan 14 00:00, 18:00, 20:00, Jan 15 00:00, 18:00, 20:00.
 - Stop rule order is now 6 -> 5 -> 4 -> 3 -> 2 and the FIRST one to drop is this 02:00 Short, unless it clearly beats the others.
 - Judge it against the other map-rule Shorts at the same age: views, and the stay rate when the owner shares it.
+- Show the break on the character too: confident face and bubble first, then `mood2=("shock", "@word")` and `say2=("WAIT, WHAT?!", "@word")` exactly on the breaking word (both new in charkit/chars.py).

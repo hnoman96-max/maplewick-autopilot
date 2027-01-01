@@ -58,7 +58,7 @@ long-form ~2,100). Long-forms only after QA PASS. Command:
 | 2027-01-02 | 20:00 | 135-hide-and-seek | uploaded (video p34sHrCvZe4), scheduled, verified, captions queued |
 | 2027-01-02 | 22:00 | 032-istanbul-two-continents | uploaded (video Ywf8zXPzxu0), scheduled, verified, captions queued |
 | 2027-01-03 | 00:00 | 151-world-cup-land | uploaded (video D5dB6DIN6Gs), scheduled, verified, captions queued |
-| 2027-01-03 | 02:00 | 164-trains-are-land | ready |
+| 2027-01-03 | 02:00 | 164-trains-are-land | rendering (hook-method Short, reworked opening) |
 | 2027-01-03 | 13:00 | 033-sahara-usa | uploaded (video IEQGx72UJAY), scheduled, verified, captions queued |
 | 2027-01-03 | 18:00 | 124-crowded-bangladesh | uploaded (video UQeFyTh5c-U), scheduled, verified, captions queued |
 | 2027-01-03 | 20:00 | 138-everyone-in-luxembourg | uploaded (video -WMWT0wF5rk), scheduled, verified, captions queued |
@@ -77,7 +77,7 @@ long-form ~2,100). Long-forms only after QA PASS. Command:
 | 2027-01-05 | 20:00 | 137-countries-that-broke-up | uploaded (video FcgeSUzvUj4), scheduled, verified, captions queued |
 | 2027-01-05 | 22:00 | 038-everest-border | uploaded (video nmXpoB1tmVY), scheduled, verified, captions queued |
 | 2027-01-06 | 00:00 | 153-neighbors-are-land | uploaded (video IUXp_Vl0KLU), scheduled, verified, captions queued |
-| 2027-01-06 | 02:00 | 165-smallest-becomes-biggest | ready |
+| 2027-01-06 | 02:00 | 165-smallest-becomes-biggest | rendering (hook-method Short, reworked opening) |
 | 2027-01-06 | 13:00 | 039-caspian-sea | uploaded (video w5hhOQu_32Y), scheduled, verified, captions queued |
 | 2027-01-06 | 18:00 | 128-sea-drops-100m | uploaded (video 28BCXcwco0o), scheduled, verified, captions queued |
 | 2027-01-06 | 20:00 | 139-countries-at-school | uploaded (video nuy6vszKhtc), scheduled, verified, captions queued |

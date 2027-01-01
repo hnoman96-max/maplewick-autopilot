@@ -2,7 +2,7 @@
 
 In a flat spec:  "chars": [{
    "iso": "RUS", "x": px, "y": px (middle of the body), "size": px or (from, to, at, dur) (longest side),
-   "at": s (pops in),  "say": "TEXT\\nTEXT", "say_at": s, "say_dur": s or None, "bub": (dx, dy) of the bubble's middle from the body's middle,
+   "at": s (pops in),  "say": "TEXT\\nTEXT", "say_at": s, "say_dur": s or None, "say2": (TEXT, at) replaces the bubble, "bub": (dx, dy) of the bubble's middle from the body's middle,
    "mood": "happy" | "sad" | "shock" | "smug" | "angry", "mood2": (mood, at), "hat": "crown" | "party", "hat_at": s,
    "limbs": True, "all": False (True = also far-away parts), "eye": 1.0 (eye size), "face": (fx, fy) 0..1 of the body box, "hop": 1.0, "slide": (dx, dy, at, dur)}]
 Flags: flag-icons (MIT licence), rasterised to assets/flags/<iso2>.png by `python3 engine_atlas/chars.py <ISO3> ...`.
@@ -255,6 +255,8 @@ def draw_chars(c, chars, t):
         b = abs(math.sin(t * 3.1 + n * 1.1))
         y -= b * 13 * hop
         sq = 1 + 0.022 * hop * math.cos(t * 6.2 + n * 2.2) + 0.03 * grow * math.sin(t * 22)
+        if q.get("say2") and t >= q["say2"][1]:   # second bubble replaces the first
+            q = {**q, "say": q["say2"][0], "say_at": q["say2"][1], "say_dur": None}
         say_at = q.get("say_at", at + 0.3)
         talk = bool(q.get("say")) and say_at <= t < say_at + min(1.6, 0.35 + 0.055 * len(q["say"]))
         mood = q.get("mood", "happy")

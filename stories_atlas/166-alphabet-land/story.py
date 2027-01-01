@@ -11,7 +11,7 @@ G_TO = json.load(open(os.path.join(GEO_DIR, "swaps.json")))
 K = {k: AREA.get(G_TO["alpha"][k], 2) / v if k in G_TO["alpha"] else 1e-6 for k, v in AREA.items() if k != "ATA"}
 S = [
  line("What if the alphabet decided who gets the most land?", rule(K, 0.1, 2.2), one("ALB", "A! A! A!", "happy", h=820, y=1080, say_at=-0.35), cam(55, 22, 430, 460)),
- line("The letter A gets the most. Easy win for America! Except, it's the United States. With a U. So it gets Malta.", one("USA", "CALL ME 'AMERICA'!", "shock", w=960, h=640, to=(0.16, "@malta", 1.0), say_at="@malta"), cam(14, 36, 2400)),
+ line("The letter A gets the most. Easy win for America! Except, it's the United States. With a U. So it gets Malta.", one("USA", "A! THAT'S ME!", "happy", w=960, h=640, to=(0.16, "@malta", 1.0), say_at="@easy", mood2=("shock", "@except"), say2=("CALL ME 'AMERICA'!", "@with a")), big("U", "@with a", col=R), cam(14, 36, 2400)),
  line("Afghanistan goes first. So it gets Russia. And Algeria gets America's land.", duo(ch("AFG", "FIRST!", "happy", say_at=0.8), ch("DZA", "HOWDY!", "smug", at="@algeria", say_at="@america")), cam(50, 30, 480)),
  line("Little Albania is second. It gets Canada. That's over three hundred times bigger!", one("ALB", "THANKS, MOM!", "happy", h=900, y=1060, scale=0.14, to=(7, "@canada", 1.5), say_at="@three"), cam(-80, 40, 620), big("x300+", "@three")),
  line("Andorra gets China. It only has eighty thousand people. Everyone gets a mountain.", one("AND", "ECHO... ECHO...", "shock", w=820, h=760, say_at="@everyone"), cam(104, 36, 760)),
