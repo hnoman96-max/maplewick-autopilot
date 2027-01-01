@@ -1,0 +1,65 @@
+{
+ "slug": "atlas-155-who-owns-the-sea",
+ "title": "What If Every Country Owned the OCEAN Next to It? 🗺️ #shorts",
+ "category_id": "27",
+ "description": "Every piece of sea goes to the nearest country, and the winner is not who you think. Portugal beats China, Kiribati beats India, and tiny islands decide everything. This is a what-if, not the legal sea borders. How much ocean would you get?\n\nSources: Own calculation: great-circle distance to the nearest coast, Natural Earth 1:10m map data. Flags: flag-icons (MIT). Satellite image: NASA Blue Marble. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "what if",
+  "ocean",
+  "world map",
+  "france",
+  "kiribati",
+  "islands",
+  "country characters",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "What If Every Country Owned the OCEAN Next to It?",
+ "hook": "What if every country owned the ocean closest to it?",
+ "twist": "",
+ "ending": "So how much ocean does your country get?",
+ "cover": {
+  "line": 0,
+  "off": 2.4,
+  "text": [
+   "WHO OWNS",
+   "THE OCEAN?"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Y si cada país fuera dueño del MAR más cercano? 🗺️",
+   "description": "¿Cuánto mar tendría tu país?\n\n#shorts"
+  },
+  "pt": {
+   "title": "E se cada país fosse dono do MAR mais próximo? 🗺️",
+   "description": "Quanto mar o seu país teria?\n\n#shorts"
+  },
+  "hi": {
+   "title": "अगर हर देश को पास का समुद्र मिल जाए? 🗺️",
+   "description": "आपके देश को कितना समुद्र मिलेगा?\n\n#shorts"
+  },
+  "id": {
+   "title": "Bagaimana Jika Setiap Negara Memiliki LAUT Terdekat? 🗺️",
+   "description": "Berapa luas laut negaramu?\n\n#shorts"
+  },
+  "fr": {
+   "title": "Et si chaque pays possédait l'OCÉAN le plus proche ? 🗺️",
+   "description": "Combien de mer aurait ton pays ?\n\n#shorts"
+  },
+  "de": {
+   "title": "Was, wenn jedem Land das nächste MEER gehört? 🗺️",
+   "description": "Wie viel Meer bekommt dein Land?\n\n#shorts"
+  }
+ }
+}

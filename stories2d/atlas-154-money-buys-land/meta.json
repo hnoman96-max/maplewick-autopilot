@@ -1,0 +1,65 @@
+{
+ "slug": "atlas-154-money-buys-land",
+ "title": "What If MONEY Bought Land? 🗺️ #shorts",
+ "category_id": "27",
+ "description": "All the land on Earth shared out by money: the bigger the economy, the bigger the country. Russia ends up smaller than Italy, Germany gets more than all of Africa, and Singapore becomes as big as Texas. Does your country grow or shrink?\n\nSources: World Bank GDP 2024 (current US dollars); own calculation with Natural Earth map data. Flags: flag-icons (MIT). Satellite image: NASA Blue Marble. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "what if",
+  "money",
+  "gdp",
+  "world map",
+  "singapore",
+  "richest countries",
+  "country characters",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "What If MONEY Bought Land?",
+ "hook": "What if land belonged to whoever had the most money?",
+ "twist": "",
+ "ending": "So is your country rich enough to grow?",
+ "cover": {
+  "line": 0,
+  "off": 2.0,
+  "text": [
+   "MONEY",
+   "= LAND"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Y si el DINERO comprara tierra? 🗺️",
+   "description": "¿Tu país crecería o se encogería?\n\n#shorts"
+  },
+  "pt": {
+   "title": "E se o DINHEIRO comprasse terra? 🗺️",
+   "description": "O seu país cresceria ou encolheria?\n\n#shorts"
+  },
+  "hi": {
+   "title": "अगर पैसे से ज़मीन मिलती? 🗺️",
+   "description": "आपका देश बढ़ता या सिकुड़ता?\n\n#shorts"
+  },
+  "id": {
+   "title": "Bagaimana Jika UANG Bisa Membeli Tanah? 🗺️",
+   "description": "Negaramu membesar atau mengecil?\n\n#shorts"
+  },
+  "fr": {
+   "title": "Et si l'ARGENT achetait des terres ? 🗺️",
+   "description": "Ton pays grandirait-il ou rétrécirait-il ?\n\n#shorts"
+  },
+  "de": {
+   "title": "Was, wenn GELD Land kaufen könnte? 🗺️",
+   "description": "Würde dein Land wachsen oder schrumpfen?\n\n#shorts"
+  }
+ }
+}

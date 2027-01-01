@@ -1,0 +1,64 @@
+{
+ "slug": "atlas-153-neighbors-are-land",
+ "title": "What If Every NEIGHBOR Gave You More Land? 🗺️ #shorts",
+ "category_id": "27",
+ "description": "All the land on Earth shared out by how many neighbors each country has. Islands vanish, Luxembourg beats America, and first place is a tie. How many neighbors do you have, and would you survive?\n\nSources: CIA World Factbook (land boundaries); own calculation with Natural Earth map data. Flags: flag-icons (MIT). Satellite image: NASA Blue Marble. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "what if",
+  "borders",
+  "neighbors",
+  "world map",
+  "luxembourg",
+  "country characters",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "What If Every NEIGHBOR Gave You More Land?",
+ "hook": "What if countries only got land for having neighbors?",
+ "twist": "",
+ "ending": "So how many neighbors do you have? Count them, and see if you survive.",
+ "cover": {
+  "line": 0,
+  "off": 0.9,
+  "text": [
+   "NO NEIGHBORS",
+   "= NO LAND"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Y si cada VECINO te diera más tierra? 🗺️",
+   "description": "¿Cuántos vecinos tiene tu país?\n\n#shorts"
+  },
+  "pt": {
+   "title": "E se cada VIZINHO desse mais terra? 🗺️",
+   "description": "Quantos vizinhos o seu país tem?\n\n#shorts"
+  },
+  "hi": {
+   "title": "अगर हर पड़ोसी से ज़मीन मिलती? 🗺️",
+   "description": "आपके देश के कितने पड़ोसी हैं?\n\n#shorts"
+  },
+  "id": {
+   "title": "Bagaimana Jika Setiap TETANGGA Memberi Tanah? 🗺️",
+   "description": "Berapa tetangga negaramu?\n\n#shorts"
+  },
+  "fr": {
+   "title": "Et si chaque VOISIN donnait plus de terres ? 🗺️",
+   "description": "Combien de voisins a ton pays ?\n\n#shorts"
+  },
+  "de": {
+   "title": "Was, wenn jeder NACHBAR mehr Land bringt? 🗺️",
+   "description": "Wie viele Nachbarn hat dein Land?\n\n#shorts"
+  }
+ }
+}

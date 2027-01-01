@@ -72,12 +72,12 @@ long-form ~2,100). Long-forms only after QA PASS. Command:
 | 2027-01-05 | 18:00 | 129-same-size-countries | uploaded (video X0VbdWmdZw0), scheduled, verified, captions queued |
 | 2027-01-05 | 20:00 | 137-countries-that-broke-up | uploaded (video FcgeSUzvUj4), scheduled, verified, captions queued |
 | 2027-01-05 | 22:00 | 038-everest-border | uploaded (video nmXpoB1tmVY), scheduled, verified, captions queued |
-| 2027-01-06 | 00:00 | 153-neighbors-are-land | rendering (free voice, map-rule series) |
+| 2027-01-06 | 00:00 | 153-neighbors-are-land | uploaded (video IUXp_Vl0KLU), scheduled, verified, captions queued |
 | 2027-01-06 | 13:00 | 039-caspian-sea | uploaded (video w5hhOQu_32Y), scheduled, verified, captions queued |
 | 2027-01-06 | 18:00 | 128-sea-drops-100m | uploaded (video 28BCXcwco0o), scheduled, verified, captions queued |
 | 2027-01-06 | 20:00 | 139-countries-at-school | uploaded (video nuy6vszKhtc), scheduled, verified, captions queued |
 | 2027-01-06 | 22:00 | 040-mariana-trench | uploaded (video OIqOHb9KR3c), scheduled, verified, captions queued |
-| 2027-01-07 | 00:00 | 154-money-buys-land | rendering (free voice, map-rule series) |
+| 2027-01-07 | 00:00 | 154-money-buys-land | uploaded (video WHB45VtsISQ), scheduled, verified, captions queued |
 | 2027-01-07 | 13:00 | 041-iceland-rift | uploaded (video rPQi98-eAww), scheduled, verified, captions queued |
 | 2027-01-07 | 18:00 | 131-empty-as-mongolia | uploaded (video WeL68kLlVHM), scheduled, verified, captions queued |
 | 2027-01-07 | 20:00 | 141-only-one-neighbor | uploaded (video ZuqDyrbG7tw), scheduled, verified, captions queued |
