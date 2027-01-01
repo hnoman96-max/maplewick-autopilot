@@ -110,3 +110,7 @@ L005-most-remote-places long-el
 160-airports-are-land short-free
 152-five-countries-rule short-free
 L009-strange-rules-world-map long-free
+162-official-names-land short-free
+161-most-people-most-land short-free
+163-babies-are-land short-free
+164-trains-are-land short-free
