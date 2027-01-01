@@ -106,3 +106,5 @@ L005-most-remote-places long-el
 156-nearest-king short-free
 157-oil-is-land short-free
 158-landlocked-revenge short-free
+159-coast-is-land short-free
+160-airports-are-land short-free
