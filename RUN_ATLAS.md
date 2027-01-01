@@ -145,3 +145,10 @@ Log: 2027-01-01 09:20 UTC: 150-160 uploaded through Jan 12. In the render queue:
 - 2027-01-01 12:00 UTC: L010 (QA 86.2) and Shorts 164-168 (88.5-90.8) passed and are `ready`; not uploaded, allowance used up. Run upload_all.py after 08:00 UTC Jan 2. L010 A/B/C thumbnails in thumbs/. New-style Shorts still needed from Jan 16 00:00 UTC (id 169+).
 
 - 2027-01-01 14:40 UTC: owner asked for a 5th Short tonight: moved 163 to Jan 1 20:00 UTC; 167 takes Jan 14 00:00. Jan 15 20:00 UTC is now empty (fill with id 169+).
+
+## Opening formula for new Shorts (owner sent a hook lesson, 2027-01-01) - use from id 169
+Own words and ideas only; the lesson is about structure, so nothing is copied.
+1. **Topic at once**: the rule is in the first half of line 1, spoken, drawn on the map and in the headline together.
+2. **Lean in**: line 2 makes the viewer guess an obvious winner ("X has the most ... so X wins, right?").
+3. **Snap back**: the next sentence, before about 8 s, breaks that guess with a true, calculated result ("No. X loses half its land.").
+Already close to this: 150, 152, 155, 156, 161. Missing the guess-then-break: 164-168. Compare the stay rate of 169+ with those.
