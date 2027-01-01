@@ -283,7 +283,7 @@ def l008b(c):
 
 def l008c(c):
     sat(c, 12, 22, 1500, 60)
-    chars(c, 1.8, dict(iso="DZA", x=1330, y=610, size=800, mood="sad", say="I HAD HIPPOS!", bub=(0, -480)))
+    chars(c, 1.8, dict(iso="DZA", x=1330, y=610, size=800, mood="sad", say="I HAD HIPPOS!", bub=(-90, -480)))
     text(c, "THE SAHARA", 60, 480, 170, maxw=800)
     text(c, "HAD LAKES", 60, 680, 180, Y, maxw=800)
 
@@ -315,6 +315,36 @@ def l009c(c):
     chars(c, 1.8, dict(iso="NOR", x=1500, y=620, size=900, mood="smug", say="HELLO, L.A.!", bub=(-260, -330), hat="crown"))
     text(c, "NORWAY OWNS", 70, 620, 190, WH, maxw=1020)
     text(c, "HOLLYWOOD?!", 70, 830, 190, Y, maxw=1020)
+
+
+def l010a(c):
+    """America and its gold offer for Greenland (the uploaded one)"""
+    from rulekit import paint
+    sat(c, -30, 60, 620, **paint(("GRL", "#4da8e8", -9), dim=30)["sat"])
+    chars(c, 1.8, dict(iso="USA", x=1450, y=740, size=780, mood="smug", say="I'LL TAKE IT!", bub=(0, -440)))
+    text(c, "$100 MILLION", 60, 560, 200, Y, maxw=960)
+    text(c, "IN GOLD?!", 60, 790, 230, WH, maxw=960)
+
+
+def l010b(c):
+    """France and Britain as one country"""
+    from rulekit import paint
+    sat(c, 0, 50, 1900, **paint(("GBR", "#ffd166", -9), ("FRA", "#ffd166", -9), dim=40)["sat"])
+    chars(c, 1.8, dict(iso="GBR", x=420, y=560, size=640, mood="happy", say="MARRY ME?", bub=(60, -430)),
+          dict(iso="FRA", x=1530, y=580, size=600, mood="shock", say="NON!", bub=(0, -430)))
+    text(c, "ONE COUNTRY?", 360, 1000, 190, Y, maxw=1300)
+
+
+def l010c(c):
+    """the Mediterranean without water"""
+    from rulekit import paint
+    from importlib import import_module
+    sys.path.insert(0, os.path.join(ROOT, "stories_atlas", "L010-map-almost-changed"))
+    dry = import_module("story").dry
+    sat(c, 14, 40, 2100, **paint(dim=20, **dry(-9, 1))["sat"])
+    chars(c, 1.8, dict(iso="ITA", x=1540, y=690, size=700, mood="shock", say="MY BEACH!", bub=(-90, -480)))
+    text(c, "NO MORE", 70, 760, 200, WH, maxw=1000)
+    text(c, "MEDITERRANEAN", 70, 970, 200, Y, maxw=1100)
 
 
 def main(ids):
