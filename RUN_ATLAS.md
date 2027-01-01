@@ -117,6 +117,12 @@ The owner read 57% "stayed to watch" in Studio (2026-12-30, video not named). On
 
 YouTube Studio feature, long videos only (public or unlisted; not Shorts), set up by hand on a computer, needs advanced features; there is no API. Help: support.google.com/youtube/answer/18997321. For every new long video, add two clearly different options `lNNNb` (characters) and `lNNNc` (one simple picture idea) to `engine_atlas/thumb_options.py`, run it, look at the result, and send the owner A, B and C on the day the video goes public. Let each run for at least 7 days. Next: L006 (Jan 1), L007 (Jan 12), L008 (Jan 15).
 
+## PLAN FROM 2027-01-01 (owner: "5 shorts a day from now on, 3 in new format and two old, with 2 long videos a week") - replaces 4 a day
+- Every day: 2 regular Shorts (13:00, 22:00 UTC) + 3 new-style ones (18:00, 20:00 and 00:00 UTC; the 00:00 slot starts Jan 2). `max_per_day_on` is 6 per UTC day through Feb 28 (5 Shorts + a long video), never more.
+- 2 long videos a week at 16:00 UTC: L007 Jan 12, L008 Jan 15; still to make: one or two for Jan 4-10, two for Jan 18-24, two for Jan 25-31.
+- New-style topics: follow the winners (owner: "follow the trend for most views one"). Best so far: the whole world map redrawn by ONE strange rule (127 nearest capital 2,202; 133 name length 1,693; 130 true size 1,608), with country characters reacting.
+- The stop rule below still applies: its steps are now 5 -> 4 -> 3 -> 2 (drop the 00:00 one first, then 20:00).
+
 ## January 2027: 4 Shorts a day (owner, 2026-12-31)
 Two regular Shorts (13:00, 22:00) plus two new-style ones (18:00, 20:00 UTC) every day until Jan 31. `config.json` max_per_day_on allows it for these dates only.
 New-style Shorts must earn likes, comments and shares: country characters, a joke in every line, one real fact per line, and a last line people want to answer.
