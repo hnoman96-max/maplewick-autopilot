@@ -84,7 +84,7 @@ long-form ~2,100). Long-forms only after QA PASS. Command:
 | 2027-01-07 | 22:00 | 042-netherlands-below-sea | uploaded (video kJEvb_TDH90), scheduled, verified, captions queued |
 | 2027-01-08 | 00:00 | 156-nearest-king | uploaded (video nKu5hKUAKAk), scheduled, verified, captions queued |
 | 2027-01-08 | 13:00 | 043-oymyakon-coldest | uploaded (video rvOyqlCjj8k), scheduled, verified, captions queued |
-| 2027-01-08 | 16:00 | L010-map-almost-changed | rendering (free voice, long video) |
+| 2027-01-08 | 16:00 | L010-map-almost-changed | ready |
 | 2027-01-08 | 18:00 | 132-size-by-population | uploaded (video XmsjRRFHMKs), scheduled, verified, captions queued |
 | 2027-01-08 | 20:00 | 140-countries-share-an-island | uploaded (video 0r9FBISlDrk), scheduled, verified, captions queued |
 | 2027-01-08 | 22:00 | 044-bolivia-navy | uploaded (video FDUAyhj5RaY), scheduled, verified, captions queued |
