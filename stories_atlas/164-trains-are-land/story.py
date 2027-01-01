@@ -10,9 +10,9 @@ from rulekit import *  # noqa: E402,F401,F403
 D = json.load(open(os.path.join(GEO_DIR, "scores.json")))
 K = shares(D["rail"])
 S = [
- line("What if your country was only as big as its railways?", rule(K, 0.1, 2.4), one("JPN", "CHOO CHOO!", "happy", w=860, h=740, y=1080, say_at=-0.35), cam(60, 22, 430, 460)),
+ line("What if railways decided how big your country is?", rule(K, 0.1, 2.4), one("JPN", "CHOO CHOO!", "happy", w=860, h=740, y=1080, say_at=-0.35), cam(60, 22, 430, 460)),
+ line("Russia has the longest railway line on Earth. So it gets the most land, right? Nope. It loses almost half.", rule(K, "@loses", 1.4, ["RUS"], R), cam(95, 32, 470, 490), big("-47%", "@half", col=R), who("RUS", "BUT... SEVEN DAYS!", "shock", x=540, y=1290, w=680, h=360, at=0.1, say_at="@nope")),
  line("No trains? No land. Goodbye Iceland, Bhutan, and Malta.", trio(ch("ISL", "WE HAVE HORSES!", "sad", say_at="@iceland"), ch("BTN", mood="shock", at=0.15), ch("MLT", "WE'RE TINY!", "angry", at=0.3, say_at="@malta")), cam(20, 40, 620)),
- line("Russia has the longest railway line on Earth. It still loses half of its land.", rule(K, 2.2, 1.6, ["RUS"], R), cam(95, 32, 470, 490), big("-47%", "@half", col=R), who("RUS", "STILL SEVEN DAYS!", "angry", x=540, y=1290, w=680, h=360, at=0.1, say_at="@still")),
  line("Switzerland grows fourteen times. Now it's bigger than France. And it's on time.", duo(ch("CHE", "09:00.", "smug", say_at="@on time"), ch("FRA", "STRIKE!", "angry", at="@france", say_at="@france")), cam(5, 47, 2000), big("x14", "@fourteen")),
  line("Germany gets bigger than India. But it arrives forty minutes late.", one("DEU", "SORRY FOR THE DELAY.", "sad", w=860, h=820, scale=0.3, to=(3.2, 0.2, 1.4), say_at="@late"), cam(10, 50, 1700), big("x11", "@bigger")),
  line("China comes second. And it has more fast trains than everyone else together.", rule(K, 0.2, 1.8, ["CHN"], R), cam(104, 30, 620, 560), big("2nd", "@second"), who("CHN", "WATCH ME.", "smug", x=540, y=1290, w=460, h=360, at=0.1, say_at="@together")),

@@ -58,27 +58,32 @@ long-form ~2,100). Long-forms only after QA PASS. Command:
 | 2027-01-02 | 20:00 | 135-hide-and-seek | uploaded (video p34sHrCvZe4), scheduled, verified, captions queued |
 | 2027-01-02 | 22:00 | 032-istanbul-two-continents | uploaded (video Ywf8zXPzxu0), scheduled, verified, captions queued |
 | 2027-01-03 | 00:00 | 151-world-cup-land | uploaded (video D5dB6DIN6Gs), scheduled, verified, captions queued |
+| 2027-01-03 | 02:00 | 164-trains-are-land | rendering (hook-method Short, reworked opening) |
 | 2027-01-03 | 13:00 | 033-sahara-usa | uploaded (video IEQGx72UJAY), scheduled, verified, captions queued |
 | 2027-01-03 | 18:00 | 124-crowded-bangladesh | uploaded (video UQeFyTh5c-U), scheduled, verified, captions queued |
 | 2027-01-03 | 20:00 | 138-everyone-in-luxembourg | uploaded (video -WMWT0wF5rk), scheduled, verified, captions queued |
 | 2027-01-03 | 22:00 | 034-antarctica-desert | uploaded (video iCuaYBQk3PU), scheduled, verified, captions queued |
 | 2027-01-04 | 00:00 | 152-five-countries-rule | uploaded (video 2sA_7bERB0Y), scheduled, verified, captions queued |
+| 2027-01-04 | 02:00 | 166-alphabet-land | rendering (hook-method Short, reworked opening) |
 | 2027-01-04 | 13:00 | 035-brazil-borders | uploaded (video Qlc5Pixv6M0), scheduled, verified, captions queued |
 | 2027-01-04 | 18:00 | 126-last-country-sea | uploaded (video Zv1RXboQ-cg), scheduled, verified, captions queued |
 | 2027-01-04 | 20:00 | 136-alphabetical-order | uploaded (video LYyl2Kh_KhY), scheduled, verified, captions queued |
 | 2027-01-04 | 22:00 | 036-canada-coastline | uploaded (video U0z_lwd1Ltg), scheduled, verified, captions queued |
 | 2027-01-05 | 00:00 | 155-who-owns-the-sea | uploaded (video uPiRdPGP1KU), scheduled, verified, captions queued |
+| 2027-01-05 | 02:00 | 167-trees-are-land | rendering (hook-method Short, reworked opening) |
 | 2027-01-05 | 13:00 | 037-dead-sea | uploaded (video l0c3NagwN5Y), scheduled, verified, captions queued |
 | 2027-01-05 | 16:00 | L009-strange-rules-world-map | uploaded (video 66dOzEXkQcw), scheduled, verified, captions queued |
 | 2027-01-05 | 18:00 | 129-same-size-countries | uploaded (video X0VbdWmdZw0), scheduled, verified, captions queued |
 | 2027-01-05 | 20:00 | 137-countries-that-broke-up | uploaded (video FcgeSUzvUj4), scheduled, verified, captions queued |
 | 2027-01-05 | 22:00 | 038-everest-border | uploaded (video nmXpoB1tmVY), scheduled, verified, captions queued |
 | 2027-01-06 | 00:00 | 153-neighbors-are-land | uploaded (video IUXp_Vl0KLU), scheduled, verified, captions queued |
+| 2027-01-06 | 02:00 | 165-smallest-becomes-biggest | rendering (hook-method Short, reworked opening) |
 | 2027-01-06 | 13:00 | 039-caspian-sea | uploaded (video w5hhOQu_32Y), scheduled, verified, captions queued |
 | 2027-01-06 | 18:00 | 128-sea-drops-100m | uploaded (video 28BCXcwco0o), scheduled, verified, captions queued |
 | 2027-01-06 | 20:00 | 139-countries-at-school | uploaded (video nuy6vszKhtc), scheduled, verified, captions queued |
 | 2027-01-06 | 22:00 | 040-mariana-trench | uploaded (video OIqOHb9KR3c), scheduled, verified, captions queued |
 | 2027-01-07 | 00:00 | 154-money-buys-land | uploaded (video WHB45VtsISQ), scheduled, verified, captions queued |
+| 2027-01-07 | 02:00 | 168-grandparents-land | rendering (hook-method Short, reworked opening) |
 | 2027-01-07 | 13:00 | 041-iceland-rift | uploaded (video rPQi98-eAww), scheduled, verified, captions queued |
 | 2027-01-07 | 18:00 | 131-empty-as-mongolia | uploaded (video WeL68kLlVHM), scheduled, verified, captions queued |
 | 2027-01-07 | 20:00 | 141-only-one-neighbor | uploaded (video ZuqDyrbG7tw), scheduled, verified, captions queued |
@@ -114,15 +119,10 @@ long-form ~2,100). Long-forms only after QA PASS. Command:
 | 2027-01-13 | 18:00 | 162-official-names-land | uploaded (video Y0CQDiDQM_c), scheduled, verified, captions queued |
 | 2027-01-13 | 20:00 | 161-most-people-most-land | uploaded (video yeCPX_XShX4), scheduled, verified, captions queued |
 | 2027-01-13 | 22:00 | 054-hans-island | uploaded (video ubuynJ6pK5I), scheduled, verified, captions queued |
-| 2027-01-14 | 00:00 | 167-trees-are-land | ready |
 | 2027-01-14 | 13:00 | 055-danube-countries | uploaded (video S4Wsx4mVryM), scheduled, verified, captions queued |
-| 2027-01-14 | 18:00 | 164-trains-are-land | ready |
-| 2027-01-14 | 20:00 | 165-smallest-becomes-biggest | ready |
 | 2027-01-14 | 22:00 | 056-pacific-vs-land | uploaded (video tcPjQXUXS-0), scheduled, verified, captions queued |
-| 2027-01-15 | 00:00 | 168-grandparents-land | ready |
 | 2027-01-15 | 13:00 | 057-gibraltar-strait | uploaded (video wc0rufwo0GI), scheduled, verified, captions queued |
 | 2027-01-15 | 16:00 | L008-why-sahara-is-a-desert | uploaded (video PooxjEMs6nM), scheduled, verified, captions queued |
-| 2027-01-15 | 18:00 | 166-alphabet-land | ready |
 | 2027-01-15 | 22:00 | 058-la-paz-altitude | uploaded (video YddzDHW1vJI), scheduled, verified, captions queued |
 | 2027-01-16 | 13:00 | 059-andorra-princes | uploaded (video Rlt7OZgLFFA), scheduled, verified, captions queued |
 | 2027-01-16 | 22:00 | 060-swiss-languages | uploaded (video cWPDOtZSqfs), scheduled, verified, captions queued |

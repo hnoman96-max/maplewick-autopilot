@@ -11,11 +11,11 @@ D = json.load(open(os.path.join(GEO_DIR, "scores2.json")))
 K = shares(D["old"])
 S = [
  line("What if grandmas and grandpas owned all the land?", rule(K, 0.1, 2.2), one("ITA", "NONNA WINS!", "happy", h=880, y=1080, say_at=-0.35), cam(50, 22, 430, 460)),
- line("Count everyone over sixty-five. Canada loses eighty-seven percent.", one("CAN", "MY KNEES!", "sad", w=940, h=720, to=(0.36, "@loses", 1.3), say_at="@eighty"), cam(-96, 46, 620), big("-87%", "@eighty", col=R)),
+ line("In Japan, almost three in ten people are over sixty-five. So Japan must win! Not even close. It comes fourth.", one("JPN", "I'M NOT TIRED.", "shock", h=900, y=1060, scale=0.26, to=(3.85, 0.3, 1.6), say_at="@not even"), cam(138, 36, 1500), big("4th", "@fourth", col=R)),
+ line("Canada loses eighty-seven percent.", one("CAN", "MY KNEES!", "sad", w=940, h=720, to=(0.36, "@loses", 1.3), say_at="@eighty"), cam(-96, 46, 620), big("-87%", "@eighty", col=R)),
  line("Mongolia is too young. It loses ninety-eight.", one("MNG", "I FEEL GREAT!", "shock", w=940, h=620, to=(0.14, "@loses", 1.0), say_at="@ninety"), cam(103, 42, 760), big("-98%", "@ninety", col=R)),
  line("Italy is full of nonnas. Now it's bigger than Saudi Arabia.", duo(ch("ITA", "EAT SOMETHING!", "happy", say_at="@nonnas"), ch("SAU", "YES, NONNA.", "shock", at="@bigger", say_at="@arabia")), cam(25, 30, 900), big("x7", "@bigger")),
  line("Nigeria has four times as many people as Italy. But it gets only half the land.", duo(ch("NGA", "WE'RE KIDS!", "angry", say_at="@only"), ch("ITA", "TOO SKINNY.", "smug", at=0.15, say_at="@land")), cam(10, 25, 900)),
- line("In Japan, almost three in ten people are over sixty-five. It grows fifteen times!", one("JPN", "I'M NOT TIRED.", "smug", h=900, y=1060, scale=0.26, to=(3.85, "@grows", 1.4), say_at="@fifteen"), cam(138, 36, 1500), big("x15", "@fifteen")),
  line("India becomes as big as Russia. And it's still not first.", rule(K, 0.1, 1.6, ["IND"], O), cam(79, 26, 620, 520), who("IND", "WHO THEN?", "angry", x=800, y=1290, w=420, h=380, at=0.1, say_at="@still"), big("2nd", "@still")),
  line("First is China. Two hundred ten million grandmas and grandpas. Bigger than all of Africa.", rule(K, 0.1, 2.0, ["CHN"], R), cam(104, 28, 520, 430), who("CHN", "RESPECT.", "smug", x=540, y=1330, w=440, h=340, at=0.1, hat="crown", hat_at=0.6, say_at="@bigger"), big("210 MILLION", "@two hundred", "people over 65")),
  line("So did your grandma win you some land? Go ask her.", rule(K), cam(30, 20, 470, 430), title("DID GRANDMA WIN?")),

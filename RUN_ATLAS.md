@@ -152,3 +152,10 @@ Own words and ideas only; the lesson is about structure, so nothing is copied.
 2. **Lean in**: line 2 makes the viewer guess an obvious winner ("X has the most ... so X wins, right?").
 3. **Snap back**: the next sentence, before about 8 s, breaks that guess with a true, calculated result ("No. X loses half its land.").
 Already close to this: 150, 152, 155, 156, 161. Missing the guess-then-break: 164-168. Compare the stay rate of 169+ with those.
+
+### DAILY HOOK-METHOD SHORT (owner, 2027-01-01: "add one video each day using this method but niche is ours")
+- One EXTRA Short every day at **02:00 UTC** (7 AM PKT, 9 PM New York) from Jan 3: 6 Shorts a day in total. It always follows the three-step opening above; vary the wording of the break ("Nope", "Wrong", "Not even close", "Except...").
+- `max_per_day_on` is 7 only on long-video days (Jan 5, 8, 12, 15; set the same for each later long-video date), otherwise 6.
+- Filled: Jan 3-7 with reworked 164, 166, 167, 165, 168. Still to make (ids 169+): 02:00 from Jan 8 on; and the emptied slots Jan 14 00:00, 18:00, 20:00, Jan 15 00:00, 18:00, 20:00.
+- Stop rule order is now 6 -> 5 -> 4 -> 3 -> 2 and the FIRST one to drop is this 02:00 Short, unless it clearly beats the others.
+- Judge it against the other map-rule Shorts at the same age: views, and the stay rate when the owner shares it.

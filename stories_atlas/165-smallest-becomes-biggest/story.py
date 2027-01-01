@@ -12,11 +12,11 @@ K = {k: AREA.get(G_TO["flip"][k], 2) / v if k in G_TO["flip"] else 1e-6 for k, v
 K["RUS"] = K["CAN"] = K["USA"] = K["CHN"] = 1e-6
 S = [
  line("What if the smallest country became the biggest?", rule(K, 0.1, 2.2), one("VAT", "FINALLY!", "happy", w=800, h=740, y=1080, say_at=-0.35, hat="crown", hat_at=-0.3), cam(60, 22, 430, 460)),
+ line("America is huge. So it's safe, right? Wrong. It gets eight square miles. For everybody.", one("USA", "STOP PUSHING!", "shock", w=940, h=620, to=(0.14, "@eight", 1.0), say_at="@everybody"), cam(-97, 38, 620), big("8", "@eight", "square miles", R)),
  line("Vatican City gets the size of Russia. It has fewer than a thousand people. Who's cutting the grass?", duo(ch("VAT", "NOT ME.", "smug", say_at="@grass"), ch("RUS", "MY LAND!", "shock", at=0.15, say_at="@russia")), cam(80, 30, 480)),
  line("Monaco gets the size of Canada. And it still can't find parking.", one("MCO", "VROOM!", "happy", w=900, h=640, scale=0.16, to=(5.5, "@canada", 1.3), say_at="@parking"), cam(-60, 40, 620)),
  line("Tuvalu gets the size of China. Before, you could cycle around it. Now you need a plane.", one("TUV", "WE'RE HUGE!", "shock", w=760, h=820, y=1060, scale=0.2, to=(4.2, "@china", 1.3), say_at="@now"), cam(150, 0, 620)),
- line("Now the losers. Russia is so small, you can walk across it in ten minutes.", one("RUS", "I'M OVER HERE!", "angry", w=940, h=620, to=(0.14, "@small", 1.2), say_at="@walk"), cam(95, 40, 620), big("10 MIN", "@ten", "on foot", R)),
- line("America gets eight square miles. For three hundred forty million people.", one("USA", "STOP PUSHING!", "shock", w=940, h=620, to=(0.14, "@eight", 1.2), say_at="@million"), cam(-97, 38, 620), big("8", "@eight", "square miles", R)),
+ line("And Russia? It's so small, you can walk across it in ten minutes.", one("RUS", "I'M OVER HERE!", "angry", w=940, h=620, to=(0.14, "@small", 1.2), say_at="@walk"), cam(95, 40, 620), big("10 MIN", "@ten", "on foot", R)),
  line("And right in the middle, Eritrea and Malawi just swap. Nobody notices.", duo(ch("ERI", "SAME?", "smug", say_at="@swap"), ch("MWI", "SAME.", "smug", at=0.15, say_at="@nobody")), cam(36, 4, 900)),
  line("So flip your country. Is it a giant now, or a dot?", rule(K), cam(30, 20, 470, 430), title("GIANT OR DOT?")),
 ]

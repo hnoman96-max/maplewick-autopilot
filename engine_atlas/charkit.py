@@ -132,6 +132,9 @@ def line(text, *parts):
                 sp["flat"][k] = v
             elif k == "sat":
                 sp["flat"]["sat"] = {**v, "areas": [(a, b, tm(q)) for a, b, q in v["areas"]]} if "areas" in v else v
+                for m in ("move", "zones", "sea"):   # rule(K, "@word"): the map changes on a spoken word
+                    if isinstance(v.get(m), dict) and isinstance(v[m].get("at"), str):
+                        sp["flat"]["sat"] = {**sp["flat"]["sat"], m: {**v[m], "at": tm(v[m]["at"])}}
     for q in sp["chars"]:
         for k in ("at", "say_at", "hat_at", "say_dur"):
             if k in q:
