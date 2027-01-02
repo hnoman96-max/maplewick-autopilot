@@ -96,7 +96,7 @@ long-form ~2,100). Long-forms only after QA PASS. Command:
 | 2027-01-08 | 20:00 | 140-countries-share-an-island | uploaded (video 0r9FBISlDrk), scheduled, verified, captions queued |
 | 2027-01-08 | 22:00 | 044-bolivia-navy | uploaded (video FDUAyhj5RaY), scheduled, verified, captions queued |
 | 2027-01-09 | 00:00 | 157-oil-is-land | uploaded (video wh19reHBlbo), scheduled, verified, captions queued |
-| 2027-01-09 | 02:00 | 170-time-zones-are-land | rendering (hook-method Short) |
+| 2027-01-09 | 02:00 | 170-time-zones-are-land | uploaded (video JfZlw_GfAUI), scheduled, verified, captions queued |
 | 2027-01-09 | 13:00 | 045-japan-islands | uploaded (video fu3ob6iultI), scheduled, verified, captions queued |
 | 2027-01-09 | 18:00 | 142-same-flag | uploaded (video JmxcoJNcCG8), scheduled, verified, captions queued |
 | 2027-01-09 | 20:00 | 145-most-islands | uploaded (video QNrNcgWHGhs), scheduled, verified, captions queued |
@@ -108,7 +108,7 @@ long-form ~2,100). Long-forms only after QA PASS. Command:
 | 2027-01-10 | 20:00 | 149-wrong-side-of-the-road | uploaded (video 5sjjYNDdJIg), scheduled, verified, captions queued |
 | 2027-01-10 | 22:00 | 048-null-island | uploaded (video KxZnOr0KzbM), scheduled, verified, captions queued |
 | 2027-01-11 | 00:00 | 159-coast-is-land | uploaded (video EpebMqP1tnM), scheduled, verified, captions queued |
-| 2027-01-11 | 02:00 | 172-languages-are-land | rendering (hook-method Short) |
+| 2027-01-11 | 02:00 | 172-languages-are-land | uploaded (video yxiARiBk020), scheduled, verified, captions queued |
 | 2027-01-11 | 13:00 | 049-svalbard-visa | uploaded (video mBUYVTdkH_s), scheduled, verified, captions queued |
 | 2027-01-11 | 18:00 | 144-what-countries-call-themselves | uploaded (video bFxoGPGC6q4), scheduled, verified, captions queued |
 | 2027-01-11 | 20:00 | 147-wrong-capital | uploaded (video hYux2zzemaI), scheduled, verified, captions queued |
