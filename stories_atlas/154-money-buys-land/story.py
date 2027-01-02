@@ -14,9 +14,9 @@ S = [
  line("Dubai is full of gold and supercars. So the Emirates win, right? Not even close. They come twenty-sixth.", one("ARE", "KEEP THE CHANGE.", "smug", w=900, h=740, y=1080, say_at="@so the", mood2=("shock", "@not even"), say2=("26TH?!", "@twenty")), cam(54, 24, 1100), big("26th", "@twenty", col=R)),
  line("Russia shrinks so much, it's smaller than Italy.", sized({"RUS": (290, 1130), "ITA": (790, 1100)}, {"RUS": 2.67, "ITA": 2.92}, 180, RUS=dict(say="NO WAY!", say_at="@smaller", mood="angry"), ITA=dict(mood="happy")), cam(40, 42, 560), big("-84%", "@shrinks", "Russia", R)),
  line("Mongolia loses ninety-eight percent. Now it's about as big as Belgium.", one("MNG", "MY HORSES!", "sad", w=960, h=600, to=(0.16, "@loses", 1.4), say_at="@now"), cam(103, 46, 1300), big("-98%", "@ninety", col=R)),
- line("America gets more than a quarter of the planet. That's bigger than all of Africa.", rule(K, 0.1, 2.0, ["USA"], B), go_to((-98, 38, 620), (-60, 20, 430), 2.6), big("26%", "@quarter", "of all land")),
+ line("America gets more than a quarter of the planet. That's bigger than all of Africa.", rule(K, 0.1, 2.0, ["USA"], B), go_to((-98, 38, 620), (-86, 26, 430), 2.6), big("26%", "@quarter", "of all land")),
  line("And all of Africa together gets less land than Germany.", sized({"DEU": (540, 1080)}, {"DEU": 5.8}, 240, DEU=dict(say="UM... SORRY?", say_at="@less", mood="shock")), cam(15, 10, 560), pill("GERMANY > AFRICA", "@less")),
- line("But the craziest one is Singapore. It's smaller than New York City. Now it grows twelve hundred times, and it's as big as Texas.", one("SGP", "YEEHAW!", "happy", w=940, h=640, scale=0.12, to=(8.2, "@grows", 1.4), say_at="@texas"), cam(104, 2, 1500), big("x1,200", "@twelve")),
+ line("But the craziest one is Singapore. It's smaller than New York City. Now it grows twelve hundred times, and it's as big as Texas.", one("SGP", "YEEHAW!", "happy", w=940, h=640, scale=0.24, to=(4.1, "@grows", 1.3), say_at="@texas"), cam(104, 2, 1500), big("x1,200", "@twelve")),
  line("So is your country rich enough to grow?", rule(K), cam(30, 20, 470, 430), title("GROW OR SHRINK?")),
 ]
 HOOK = ["MONEY", "BUYS LAND"]

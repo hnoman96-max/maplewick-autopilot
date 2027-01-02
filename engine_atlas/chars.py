@@ -18,6 +18,32 @@ import skia
 from maps import C, GEO, Geo, H, W, font
 
 FLAGS = os.path.join(os.path.dirname(GEO), "flags")
+# Flags that carry scripture or God's name: a cartoon face must never sit on those words, so characters wear only the plain colours.
+# iso3: (stripes side by side?, colours)
+PLAIN = {"SAU": (False, ["#006c35"]), "IRN": (False, ["#239f40", "#ffffff", "#da0000"]), "IRQ": (False, ["#ce1126", "#ffffff", "#000000"]),
+         "AFG": (True, ["#000000", "#d32011", "#007a36"]), "BRN": (False, ["#f7e017"])}
+
+
+def _hex(col):
+    return skia.Color(*bytes.fromhex(col[1:]))
+
+
+def plain_flag(iso):
+    """960x720 flag without its text or emblem"""
+    sf = skia.Surface(960, 720)
+    c = sf.getCanvas()
+    side, cols = PLAIN[iso]
+    w, h = (960 / len(cols), 720) if side else (960, 720 / len(cols))
+    for k, col in enumerate(cols):
+        c.drawRect(skia.Rect.MakeXYWH(k * w * side, k * h * (not side), w + 1, h + 1), skia.Paint(Color=_hex(col)))
+    if iso == "BRN":   # white and black diagonals
+        for dy, col in ((0, "#ffffff"), (165, "#000000")):
+            p = skia.Path()
+            p.addPoly([skia.Point(0, 30 + dy), skia.Point(960, 360 + dy), skia.Point(960, 525 + dy), skia.Point(0, 195 + dy)], True)
+            c.drawPath(p, skia.Paint(Color=_hex(col), AntiAlias=True))
+    sf.makeImageSnapshot().save(os.path.join(FLAGS, iso2(iso) + ".png"), skia.kPNG)
+
+
 NEAR = {"USA": 0.45}   # leave out parts whose middle is farther from the main piece than this share of its size
 SOLID = {"NPL": "#dc143c"}
 _body, _a2, _only = {}, {}, {}
@@ -333,6 +359,9 @@ if __name__ == "__main__":
     src = os.environ["FLAG_SVG"]   # folder flags/4x3 of the npm package flag-icons
     os.makedirs(FLAGS, exist_ok=True)
     for iso in sys.argv[1:]:
+        if iso in PLAIN:
+            plain_flag(iso)
+            continue
         d = skia.SVGDOM.MakeFromStream(skia.FILEStream(os.path.join(src, iso2(iso) + ".svg")))
         d.setContainerSize(skia.Size(960, 720))
         s = skia.Surface(960, 720)

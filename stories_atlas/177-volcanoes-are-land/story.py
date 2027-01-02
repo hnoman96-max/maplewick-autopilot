@@ -11,10 +11,10 @@ D = json.load(open(os.path.join(GEO_DIR, "scores.json")))
 K = shares(D["volcano"])
 S = [
  line("What if volcanoes decided how big your country is?", rule(K, 0.1, 2.4), one("ISL", "IT'S GETTING HOT!", "shock", w=900, h=660, y=1090, say_at=-0.35), cam(60, 20, 430, 460)),
- line("Japan has more than a hundred. That has to be the record. Wrong! Somebody has a hundred and sixty-five.", one("JPN", "I'M ON FIRE!", "smug", w=780, h=800, y=1070, say_at="@that", mood2=("shock", "@wrong"), say2=("WHO?!", "@somebody")), cam(138, 37, 1000), big("165", "@sixty", "volcanoes", R)),
+ line("Japan has more than a hundred. That has to be the record. Wrong! Somebody has a hundred and sixty-five.", one("JPN", "I'M ON FIRE!", "smug", w=780, h=800, y=1070, say_at="@that", mood2=("shock", "@wrong"), say2=("WHO?!", "@somebody")), cam(138, 37, 1000), big("165", "@sixty", "someone else has", R)),
  line("Brazil has zero. Goodbye, giant of South America.", one("BRA", "NOT EVEN ONE?", "sad", w=860, h=780, y=1070, to=(0.13, "@goodbye", 1.0), say_at="@zero"), cam(-54, -12, 620), big("0", "@zero", "volcanoes", R)),
  line("Britain has fourteen. And not one of them is in Britain. They're all on faraway islands.", one("GBR", "I OWN ISLANDS!", "smug", h=780, y=1050, scale=0.5, to=(2.0, "@fourteen", 1.1), say_at="@faraway"), cam(-2, 53, 1100), big("14", "@fourteen", "volcanoes")),
- line("Iceland grows thirty-seven times. Now it's bigger than India.", duo(ch("ISL", "LAVA YOU!", "happy", at=0.1, say_at="@bigger"), ch("IND", "HOW?!", "shock", w=390, h=400, at="@now", say_at="@india")), cam(20, 44, 480), big("x37", "@thirty")),
+ line("Iceland grows thirty-seven times. Now it's bigger than India.", duo(ch("ISL", "LAVA YOU!", "happy", at=0.1, say_at="@bigger"), ch("IND", "HOW?!", "shock", w=390, h=400, at="@now", say_at="@india")), cam(20, 34, 480), big("x37", "@thirty")),
  line("And tiny Tonga? Twenty-five hundred times. Now it's bigger than Greenland.", one("TON", "KABOOM!", "happy", w=920, h=680, scale=0.13, to=(7.5, "@twenty", 1.3), say_at="@now"), cam(-175, -20, 1300), big("x2,500", "@twenty")),
  line("So who has the most? About half of them are hiding in the snow.", rule(K), cam(60, 20, 430, 460), pill("GUESS WHO", "@hiding")),
  line("America! Half of its volcanoes are in Alaska. Now it's bigger than Russia was.", rule(K, 0.0, 2.0, ["USA"], B), cam(-105, 40, 540, 470), who("USA", "HOT STUFF!", "happy", x=540, y=1290, w=620, h=380, at=0.1, hat="crown", hat_at=0.5, say_at="@now"), big("165", "@half", "volcanoes")),

@@ -14,7 +14,7 @@ S = [
  line("Saudi Arabia is basically floating on oil. So it wins, right? Almost! It comes second.", one("SAU", "I'M NUMBER ONE!", "smug", w=880, h=760, y=1080, say_at="@so it", mood2=("shock", "@almost"), say2=("WHO BEAT ME?!", "@second")), cam(45, 24, 800), big("2nd", "@second", col=R)),
  line("America thinks it's rich in oil. It loses two thirds of its land.", rule(K, 0.6, 1.8, ["USA"], B), cam(-98, 39, 880, 940), big("-68%", "@loses", col=R), who("USA", "HEY!", "angry", x=540, y=1290, w=560, h=360, at=0.1, say_at="@thirds")),
  line("Japan loses ninety-nine percent. And Morocco gets so small, it fits inside Manhattan.", duo(ch("JPN", "...", "sad", say_at="@ninety"), ch("MAR", "WHERE AM I?", "shock", at="@morocco", say_at="@fits")), cam(0, 30, 520)),
- line("Kuwait is smaller than New Jersey. Now it's bigger than Australia.", one("KWT", "G'DAY!", "happy", w=900, h=760, scale=0.1, to=(10, "@now", 1.4), say_at="@australia"), cam(47.5, 29, 1500), big("x450", "@bigger")),
+ line("Kuwait is smaller than New Jersey. Now it's bigger than Australia.", one("KWT", "G'DAY!", "happy", w=900, h=760, scale=0.2, to=(5, "@now", 1.4), say_at="@australia"), cam(47.5, 29, 1500), big("x450", "@bigger")),
  line("But number one is not in the Middle East.", rule(K), cam(45, 25, 560, 600), pill("WHO IS IT?", 0.4)),
  line("It's Venezuela! Now it's bigger than all of South America.", rule(K, 0.1, 1.8, ["VEN"], "#ffd166"), cam(-62, 2, 620, 500), who("VEN", "SURPRISE!", "happy", x=800, y=1230, w=460, h=460, at=0.1, hat="crown", hat_at=0.5, say_at="@now"), big("x27", "@bigger")),
  line("So would your country grow, or disappear?", rule(K), cam(30, 20, 470, 430), title("GROW OR VANISH?")),

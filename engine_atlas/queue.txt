@@ -126,3 +126,8 @@ L010-map-almost-changed long-free
 172-languages-are-land short-free
 173-bananas-are-land short-free
 174-famous-places-land short-free
+179-chocolate-is-land short-free
+177-volcanoes-are-land short-free
+175-cows-are-land short-free
+176-rain-is-land short-free
+178-mountains-are-land short-free

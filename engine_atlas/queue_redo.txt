@@ -1,0 +1,9 @@
+166-alphabet-land short-free
+136-alphabetical-order short-free
+153-neighbors-are-land short-free
+154-money-buys-land short-free
+157-oil-is-land short-free
+159-coast-is-land short-free
+160-airports-are-land short-free
+168-grandparents-land short-free
+140-countries-share-an-island short-free

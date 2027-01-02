@@ -11,7 +11,7 @@ D = json.load(open(os.path.join(GEO_DIR, "scores.json")))
 K = shares(D["cattle"])
 S = [
  line("What if cows decided how big your country is?", rule(K, 0.1, 2.4), one("CHE", "MOOO!", "happy", w=900, h=640, y=1090, say_at=-0.35), cam(60, 20, 430, 460)),
- line("India has almost two hundred million. Nobody can beat that, right? Well, somebody does. India comes second.", one("IND", "HOLY COW!", "smug", w=800, h=800, y=1070, say_at="@nobody", mood2=("shock", "@well"), say2=("SECOND?!", "@second")), cam(80, 22, 900), big("2nd", "@second", col=R)),
+ line("India has almost two hundred million. Nobody can beat that, right? Well, somebody does. India comes second.", one("IND", "TOO EASY!", "smug", w=800, h=800, y=1070, say_at="@nobody", mood2=("shock", "@well"), say2=("SECOND?!", "@second")), cam(80, 22, 900), big("2nd", "@second", col=R)),
  line("America runs on burgers. It still loses a fifth of its land.", one("USA", "MY BURGER!", "shock", w=940, h=640, to=(0.79, "@loses", 1.0), say_at="@still"), cam(-98, 38, 700), big("-21%", "@fifth", col=R)),
  line("Russia has plenty of room. But not plenty of cows. It loses ninety-one percent.", one("RUS", "TOO COLD TO MOO.", "sad", w=960, h=600, to=(0.3, "@loses", 1.1), say_at="@but"), cam(95, 34, 560), big("-91%", "@ninety", col=R)),
  line("Ireland has more cows than people. It grows seven times bigger.", one("IRL", "THEY RUN THE PLACE.", "happy", h=800, y=1060, scale=0.4, to=(2.5, "@grows", 1.1), say_at="@more"), cam(-8, 50, 1300), big("x7", "@seven")),
