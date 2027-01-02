@@ -1,5 +1,5 @@
 """Scores for the map-rule Shorts 169+ -> assets/geo/scores.json. usage: python3 engine_atlas/build_scores2.py <folder with the downloads>
-banana, potato, coffee, cattle: FAO 2024 via Our World in Data (<name>.csv: grapher/banana-production, potato-production, coffee-bean-production, cattle-livestock-count-heads)
+banana, potato, coffee, cattle, cocoa: FAO 2024 via Our World in Data (cocoa-bean-production, <name>.csv: grapher/banana-production, potato-production, coffee-bean-production, cattle-livestock-count-heads)
 lang: established living languages, Ethnologue 22nd edition (lang2.txt: raw wikitext of Wikipedia "List of countries by number of languages")
 unesco: World Heritage sites per country (whl.xml: whc.unesco.org/en/list/xml, January 2027)
 zones: time zones per country with its overseas territories (IANA time zone database, January 2027)"""
@@ -122,7 +122,7 @@ if __name__ == "__main__":
     d = sys.argv[1]
     p = os.path.join(GEO, "scores.json")
     S = json.load(open(p))
-    for k in ("banana", "potato", "coffee", "cattle"):
+    for k in ("banana", "potato", "coffee", "cattle", "cocoa"):
         S[k] = owid(os.path.join(d, k + ".csv"))
     S["lang"] = languages(os.path.join(d, "lang2.txt"))
     S["zones"] = zones()

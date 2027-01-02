@@ -121,6 +121,11 @@ long-form ~2,100). Long-forms only after QA PASS. Command:
 | 2027-01-12 | 20:00 | 146-countries-that-changed-names | uploaded (video nAg2fhalzvA), scheduled, verified, captions queued |
 | 2027-01-12 | 22:00 | 052-sudan-pyramids | uploaded (video AK458u3dDvc), scheduled, verified, captions queued |
 | 2027-01-13 | 02:00 | 174-famous-places-land | uploaded (video 46XZN_rDxGQ), scheduled, verified, captions queued |
+| 2027-01-13 | 00:00 | 179-chocolate-is-land | rendering (hook-method Short) |
+| 2027-01-14 | 00:00 | 177-volcanoes-are-land | rendering (hook-method Short) |
+| 2027-01-14 | 02:00 | 175-cows-are-land | rendering (hook-method Short) |
+| 2027-01-14 | 18:00 | 176-rain-is-land | rendering (hook-method Short) |
+| 2027-01-14 | 20:00 | 178-mountains-are-land | rendering (hook-method Short) |
 | 2027-01-13 | 13:00 | 053-angel-falls | uploaded (video oSs8auFVKLk), scheduled, verified, captions queued |
 | 2027-01-13 | 18:00 | 162-official-names-land | uploaded (video Y0CQDiDQM_c), scheduled, verified, captions queued |
 | 2027-01-13 | 20:00 | 161-most-people-most-land | uploaded (video yeCPX_XShX4), scheduled, verified, captions queued |
