@@ -1,0 +1,65 @@
+{
+ "slug": "atlas-169-coffee-is-land",
+ "title": "What If COFFEE Decided How Big Your Country Is? 🗺️ #shorts",
+ "category_id": "27",
+ "description": "All the land on Earth shared out by who grows the coffee. Italy gets nothing, Finland can't wake up, Vietnam beats Russia, and number one could swallow Africa. Is your country awake or gone?\n\nSources: FAO coffee production 2024 (via Our World in Data); International Coffee Organization; own calculation with Natural Earth map data. Flags: flag-icons (MIT). Satellite image: NASA Blue Marble. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "what if",
+  "coffee",
+  "world map",
+  "italy",
+  "vietnam",
+  "brazil",
+  "country characters",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "What If COFFEE Decided How Big Your Country Is?",
+ "hook": "What if coffee decided how big your country is?",
+ "twist": "",
+ "ending": "So is your country wide awake, or gone?",
+ "cover": {
+  "line": 0,
+  "off": 2.0,
+  "text": [
+   "COFFEE",
+   "= LAND"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Y si el CAFÉ decidiera el tamaño de tu país? 🗺️",
+   "description": "¿Tu país está despierto o desapareció?\n\n#shorts"
+  },
+  "pt": {
+   "title": "E se o CAFÉ decidisse o tamanho do seu país? 🗺️",
+   "description": "O seu país está acordado ou sumiu?\n\n#shorts"
+  },
+  "hi": {
+   "title": "अगर कॉफ़ी से तय हो कि देश कितना बड़ा है? 🗺️",
+   "description": "आपका देश जागा है या गायब?\n\n#shorts"
+  },
+  "id": {
+   "title": "Bagaimana Jika KOPI Menentukan Luas Negaramu? 🗺️",
+   "description": "Negaramu melek atau hilang?\n\n#shorts"
+  },
+  "fr": {
+   "title": "Et si le CAFÉ décidait de la taille de ton pays ? 🗺️",
+   "description": "Ton pays est réveillé ou disparu ?\n\n#shorts"
+  },
+  "de": {
+   "title": "Was, wenn KAFFEE bestimmt, wie groß dein Land ist? 🗺️",
+   "description": "Ist dein Land hellwach oder weg?\n\n#shorts"
+  }
+ }
+}

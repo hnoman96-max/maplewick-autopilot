@@ -120,3 +120,9 @@ L009-strange-rules-world-map long-free
 166-alphabet-land short-free
 167-trees-are-land short-free
 L010-map-almost-changed long-free
+169-coffee-is-land short-free
+170-time-zones-are-land short-free
+171-potatoes-are-land short-free
+172-languages-are-land short-free
+173-bananas-are-land short-free
+174-famous-places-land short-free

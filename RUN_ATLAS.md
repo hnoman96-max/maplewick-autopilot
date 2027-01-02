@@ -162,3 +162,5 @@ Already close to this: 150, 152, 155, 156, 161. Missing the guess-then-break: 16
 - Show the break on the character too: confident face and bubble first, then `mood2=("shock", "@word")` and `say2=("WAIT, WHAT?!", "@word")` exactly on the breaking word (both new in charkit/chars.py).
 
 - 2027-01-01 17:12 UTC: 164-168 (hook-method versions) all pass at 89.2 and are `ready` with L010; upload_all.py after 08:00 UTC Jan 2.
+- 2027-01-02 08:45 UTC: 164-168 and L010 uploaded. New hook-method Shorts 169-174 (coffee, time zones, potatoes, languages, bananas, UNESCO sites) for 02:00 UTC Jan 8-13 are rendering. Scores come from `engine_atlas/build_scores2.py` (also has `cattle`, unused: Brazil first, India only second, Ireland x7.5, Bangladesh x15). The GUESS WHO line must not show the winner on the map.
+- Still to fill: Jan 14 and 15 at 00:00, 02:00, 18:00, 20:00; then all new-style slots from Jan 16.
