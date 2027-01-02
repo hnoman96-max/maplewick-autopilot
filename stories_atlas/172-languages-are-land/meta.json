@@ -1,0 +1,65 @@
+{
+ "slug": "atlas-172-languages-are-land",
+ "title": "What If LANGUAGES Decided How Big Your Country Is? 🗺️ #shorts",
+ "category_id": "27",
+ "description": "All the land on Earth shared out by number of languages. India only comes fourth, Russia loses ninety percent, little Vanuatu gets a hundred times bigger, and number one speaks more than eight hundred languages. How many do you speak?\n\nSources: Ethnologue 22nd edition (established languages); World Bank (population); own calculation with Natural Earth map data. Flags: flag-icons (MIT). Satellite image: NASA Blue Marble. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "what if",
+  "languages",
+  "world map",
+  "papua new guinea",
+  "india",
+  "vanuatu",
+  "country characters",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "What If LANGUAGES Decided How Big Your Country Is?",
+ "hook": "What if languages decided how big your country is?",
+ "twist": "",
+ "ending": "So how many languages do you speak?",
+ "cover": {
+  "line": 0,
+  "off": 2.0,
+  "text": [
+   "LANGUAGES",
+   "= LAND"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Y si los IDIOMAS decidieran el tamaño de tu país? 🗺️",
+   "description": "¿Cuántos idiomas hablas?\n\n#shorts"
+  },
+  "pt": {
+   "title": "E se os IDIOMAS decidissem o tamanho do seu país? 🗺️",
+   "description": "Quantos idiomas você fala?\n\n#shorts"
+  },
+  "hi": {
+   "title": "अगर भाषाओं से तय हो कि देश कितना बड़ा है? 🗺️",
+   "description": "आप कितनी भाषाएँ बोलते हैं?\n\n#shorts"
+  },
+  "id": {
+   "title": "Bagaimana Jika BAHASA Menentukan Luas Negaramu? 🗺️",
+   "description": "Kamu bisa berapa bahasa?\n\n#shorts"
+  },
+  "fr": {
+   "title": "Et si les LANGUES décidaient de la taille de ton pays ? 🗺️",
+   "description": "Combien de langues parles-tu ?\n\n#shorts"
+  },
+  "de": {
+   "title": "Was, wenn SPRACHEN bestimmen, wie groß dein Land ist? 🗺️",
+   "description": "Wie viele Sprachen sprichst du?\n\n#shorts"
+  }
+ }
+}

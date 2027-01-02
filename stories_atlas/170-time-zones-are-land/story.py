@@ -15,7 +15,7 @@ S = [
  line("China is huge. But it only uses one. So it shrinks ninety-five percent.", one("CHN", "I LIKE IT SIMPLE.", "sad", w=880, h=740, to=(0.23, "@shrinks", 1.1), say_at="@only"), cam(104, 30, 720), big("-95%", "@ninety", col=R)),
  line("Vatican City has one, too. Now they're exactly the same size.", duo(ch("VAT", "TWINS!", "happy", w=390, h=390, at=0.1, say_at="@exactly"), ch("CHN", "NO.", "angry", at=0.25, say_at="@same")), cam(60, 30, 480)),
  line("Nepal's clocks are fifteen minutes ahead of India's. And now it's just as big.", duo(ch("NPL", "YOU'RE LATE.", "smug", at=0.1, say_at="@fifteen"), ch("IND", "ONLY A BIT!", "shock", w=390, h=400, at=0.25, say_at="@and now")), cam(82, 24, 900), big("15 MIN", "@fifteen")),
- line("Britain has nine, mostly thanks to tiny islands. It grows eighteen times.", one("GBR", "TEA TIME. NINE TIMES.", "happy", h=860, y=1070, scale=0.3, to=(3.2, "@grows", 1.2), say_at="@eighteen"), cam(-10, 46, 900), big("x18", "@eighteen")),
+ line("Britain has nine, mostly thanks to tiny islands. It grows eighteen times.", one("GBR", "TEA TIME. NINE TIMES.", "happy", h=780, y=1040, scale=0.5, to=(2.0, "@grows", 1.0), say_at="@nine"), cam(-10, 46, 900), big("x18", "@eighteen")),
  line("So who has twelve? A country you can drive across in one day.", rule(K), cam(20, 20, 430, 460), pill("GUESS WHO", "@drive")),
  line("France! It has islands in almost every ocean. Good morning, and good night.", rule(K, 0.0, 2.0, ["FRA"], B), cam(4, 30, 620, 560), who("FRA", "BONJOUR! BONSOIR!", "smug", x=540, y=1290, w=440, h=360, at=0.1, hat="crown", hat_at=0.5, say_at="@good"), big("x9", "@islands", "bigger")),
  line("So how many time zones does your country have?", rule(K), cam(30, 16, 470, 430), title("HOW MANY ZONES?")),

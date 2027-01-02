@@ -1,0 +1,65 @@
+{
+ "slug": "atlas-174-famous-places-land",
+ "title": "What If FAMOUS PLACES Decided How Big Your Country Is? 🗺️ #shorts",
+ "category_id": "27",
+ "description": "All the land on Earth shared out by UNESCO World Heritage Sites. Egypt shrinks, Vatican City gets four thousand times bigger, China misses first place by one, and the winner looks like a boot. What is the most famous place in your country?\n\nSources: UNESCO World Heritage List (January 2027); Guinness World Records; own calculation with Natural Earth map data. Flags: flag-icons (MIT). Satellite image: NASA Blue Marble. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "what if",
+  "world heritage",
+  "world map",
+  "italy",
+  "egypt",
+  "china",
+  "country characters",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "What If FAMOUS PLACES Decided How Big Your Country Is?",
+ "hook": "What if famous places decided how big your country is?",
+ "twist": "",
+ "ending": "So what's the most famous place in your country?",
+ "cover": {
+  "line": 0,
+  "off": 2.0,
+  "text": [
+   "FAMOUS PLACES",
+   "= LAND"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Y si los LUGARES FAMOSOS decidieran el tamaño de tu país? 🗺️",
+   "description": "¿Cuál es el lugar más famoso de tu país?\n\n#shorts"
+  },
+  "pt": {
+   "title": "E se os LUGARES FAMOSOS decidissem o tamanho do seu país? 🗺️",
+   "description": "Qual é o lugar mais famoso do seu país?\n\n#shorts"
+  },
+  "hi": {
+   "title": "अगर मशहूर जगहों से तय हो कि देश कितना बड़ा है? 🗺️",
+   "description": "आपके देश की सबसे मशहूर जगह कौन सी है?\n\n#shorts"
+  },
+  "id": {
+   "title": "Bagaimana Jika TEMPAT TERKENAL Menentukan Luas Negaramu? 🗺️",
+   "description": "Apa tempat paling terkenal di negaramu?\n\n#shorts"
+  },
+  "fr": {
+   "title": "Et si les LIEUX CÉLÈBRES décidaient de la taille de ton pays ? 🗺️",
+   "description": "Quel est le lieu le plus célèbre de ton pays ?\n\n#shorts"
+  },
+  "de": {
+   "title": "Was, wenn BERÜHMTE ORTE bestimmen, wie groß dein Land ist? 🗺️",
+   "description": "Was ist der berühmteste Ort in deinem Land?\n\n#shorts"
+  }
+ }
+}

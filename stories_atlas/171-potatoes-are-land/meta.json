@@ -1,0 +1,65 @@
+{
+ "slug": "atlas-171-potatoes-are-land",
+ "title": "What If POTATOES Decided How Big Your Country Is? 🗺️ #shorts",
+ "category_id": "27",
+ "description": "All the land on Earth shared out by who grows the potatoes. Ireland is not even close, the Netherlands beats Mexico, Canada loses three quarters, and number one is famous for rice. Did your country grow or get mashed?\n\nSources: FAO potato production 2024 (via Our World in Data); own calculation with Natural Earth map data. Flags: flag-icons (MIT). Satellite image: NASA Blue Marble. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "what if",
+  "potatoes",
+  "world map",
+  "ireland",
+  "belgium",
+  "china",
+  "country characters",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "What If POTATOES Decided How Big Your Country Is?",
+ "hook": "What if potatoes decided how big your country is?",
+ "twist": "",
+ "ending": "So did your country grow, or get mashed?",
+ "cover": {
+  "line": 0,
+  "off": 2.0,
+  "text": [
+   "POTATOES",
+   "= LAND"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Y si las PATATAS decidieran el tamaño de tu país? 🗺️",
+   "description": "¿Tu país creció o quedó hecho puré?\n\n#shorts"
+  },
+  "pt": {
+   "title": "E se as BATATAS decidissem o tamanho do seu país? 🗺️",
+   "description": "O seu país cresceu ou virou purê?\n\n#shorts"
+  },
+  "hi": {
+   "title": "अगर आलू से तय हो कि देश कितना बड़ा है? 🗺️",
+   "description": "आपका देश बढ़ा या भर्ता बन गया?\n\n#shorts"
+  },
+  "id": {
+   "title": "Bagaimana Jika KENTANG Menentukan Luas Negaramu? 🗺️",
+   "description": "Negaramu membesar atau jadi kentang tumbuk?\n\n#shorts"
+  },
+  "fr": {
+   "title": "Et si les PATATES décidaient de la taille de ton pays ? 🗺️",
+   "description": "Ton pays a grandi ou fini en purée ?\n\n#shorts"
+  },
+  "de": {
+   "title": "Was, wenn KARTOFFELN bestimmen, wie groß dein Land ist? 🗺️",
+   "description": "Ist dein Land gewachsen oder Püree?\n\n#shorts"
+  }
+ }
+}

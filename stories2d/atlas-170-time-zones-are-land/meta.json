@@ -1,0 +1,65 @@
+{
+ "slug": "atlas-170-time-zones-are-land",
+ "title": "What If TIME ZONES Decided How Big Your Country Is? 🗺️ #shorts",
+ "category_id": "27",
+ "description": "All the land on Earth shared out by number of time zones. Russia has eleven and still loses, China is suddenly as small as Vatican City, and the winner is a country you can drive across in a day. How many time zones does your country have?\n\nSources: IANA time zone database; Guinness World Records; timeanddate.com; own calculation with Natural Earth map data. Flags: flag-icons (MIT). Satellite image: NASA Blue Marble. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "what if",
+  "time zones",
+  "world map",
+  "france",
+  "russia",
+  "china",
+  "country characters",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "What If TIME ZONES Decided How Big Your Country Is?",
+ "hook": "What if time zones decided how big your country is?",
+ "twist": "",
+ "ending": "So how many time zones does your country have?",
+ "cover": {
+  "line": 0,
+  "off": 2.0,
+  "text": [
+   "TIME ZONES",
+   "= LAND"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Y si los HUSOS HORARIOS decidieran el tamaño de tu país? 🗺️",
+   "description": "¿Cuántos husos horarios tiene tu país?\n\n#shorts"
+  },
+  "pt": {
+   "title": "E se os FUSOS HORÁRIOS decidissem o tamanho do seu país? 🗺️",
+   "description": "Quantos fusos horários tem o seu país?\n\n#shorts"
+  },
+  "hi": {
+   "title": "अगर टाइम ज़ोन से तय हो कि देश कितना बड़ा है? 🗺️",
+   "description": "आपके देश में कितने टाइम ज़ोन हैं?\n\n#shorts"
+  },
+  "id": {
+   "title": "Bagaimana Jika ZONA WAKTU Menentukan Luas Negaramu? 🗺️",
+   "description": "Negaramu punya berapa zona waktu?\n\n#shorts"
+  },
+  "fr": {
+   "title": "Et si les FUSEAUX HORAIRES décidaient de la taille de ton pays ? 🗺️",
+   "description": "Combien de fuseaux horaires a ton pays ?\n\n#shorts"
+  },
+  "de": {
+   "title": "Was, wenn ZEITZONEN bestimmen, wie groß dein Land ist? 🗺️",
+   "description": "Wie viele Zeitzonen hat dein Land?\n\n#shorts"
+  }
+ }
+}

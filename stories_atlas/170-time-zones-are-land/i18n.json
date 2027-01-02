@@ -1,0 +1,26 @@
+{
+ "es": {
+  "title": "¿Y si los HUSOS HORARIOS decidieran el tamaño de tu país?",
+  "description": "¿Cuántos husos horarios tiene tu país?"
+ },
+ "pt": {
+  "title": "E se os FUSOS HORÁRIOS decidissem o tamanho do seu país?",
+  "description": "Quantos fusos horários tem o seu país?"
+ },
+ "hi": {
+  "title": "अगर टाइम ज़ोन से तय हो कि देश कितना बड़ा है?",
+  "description": "आपके देश में कितने टाइम ज़ोन हैं?"
+ },
+ "id": {
+  "title": "Bagaimana Jika ZONA WAKTU Menentukan Luas Negaramu?",
+  "description": "Negaramu punya berapa zona waktu?"
+ },
+ "fr": {
+  "title": "Et si les FUSEAUX HORAIRES décidaient de la taille de ton pays ?",
+  "description": "Combien de fuseaux horaires a ton pays ?"
+ },
+ "de": {
+  "title": "Was, wenn ZEITZONEN bestimmen, wie groß dein Land ist?",
+  "description": "Wie viele Zeitzonen hat dein Land?"
+ }
+}

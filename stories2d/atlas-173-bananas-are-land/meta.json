@@ -1,0 +1,65 @@
+{
+ "slug": "atlas-173-bananas-are-land",
+ "title": "What If BANANAS Decided How Big Your Country Is? 🗺️ #shorts",
+ "category_id": "27",
+ "description": "All the land on Earth shared out by who grows the bananas. Ecuador only comes fourth, Russia is gone, Rwanda gets ninety-four times bigger, and number one eats almost all of its own. Is your country the king or the peel?\n\nSources: FAO banana production 2024 (via Our World in Data); FAOSTAT exports; own calculation with Natural Earth map data. Flags: flag-icons (MIT). Satellite image: NASA Blue Marble. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "what if",
+  "bananas",
+  "world map",
+  "ecuador",
+  "india",
+  "rwanda",
+  "country characters",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "What If BANANAS Decided How Big Your Country Is?",
+ "hook": "What if bananas decided how big your country is?",
+ "twist": "",
+ "ending": "So is your country the banana king, or just the peel?",
+ "cover": {
+  "line": 0,
+  "off": 2.0,
+  "text": [
+   "BANANAS",
+   "= LAND"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Y si los PLÁTANOS decidieran el tamaño de tu país? 🗺️",
+   "description": "¿Tu país es el rey o la cáscara?\n\n#shorts"
+  },
+  "pt": {
+   "title": "E se as BANANAS decidissem o tamanho do seu país? 🗺️",
+   "description": "O seu país é o rei ou a casca?\n\n#shorts"
+  },
+  "hi": {
+   "title": "अगर केलों से तय हो कि देश कितना बड़ा है? 🗺️",
+   "description": "आपका देश केलों का राजा है या छिलका?\n\n#shorts"
+  },
+  "id": {
+   "title": "Bagaimana Jika PISANG Menentukan Luas Negaramu? 🗺️",
+   "description": "Negaramu raja pisang atau cuma kulitnya?\n\n#shorts"
+  },
+  "fr": {
+   "title": "Et si les BANANES décidaient de la taille de ton pays ? 🗺️",
+   "description": "Ton pays est le roi ou juste la peau ?\n\n#shorts"
+  },
+  "de": {
+   "title": "Was, wenn BANANEN bestimmen, wie groß dein Land ist? 🗺️",
+   "description": "Ist dein Land der König oder nur die Schale?\n\n#shorts"
+  }
+ }
+}
