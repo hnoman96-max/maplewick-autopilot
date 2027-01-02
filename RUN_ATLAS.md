@@ -164,3 +164,8 @@ Already close to this: 150, 152, 155, 156, 161. Missing the guess-then-break: 16
 - 2027-01-01 17:12 UTC: 164-168 (hook-method versions) all pass at 89.2 and are `ready` with L010; upload_all.py after 08:00 UTC Jan 2.
 - 2027-01-02 08:45 UTC: 164-168 and L010 uploaded. New hook-method Shorts 169-174 (coffee, time zones, potatoes, languages, bananas, UNESCO sites) for 02:00 UTC Jan 8-13 are rendering. Scores come from `engine_atlas/build_scores2.py` (also has `cattle`, unused: Brazil first, India only second, Ireland x7.5, Bangladesh x15). The GUESS WHO line must not show the winner on the map.
 - Still to fill: Jan 14 and 15 at 00:00, 02:00, 18:00, 20:00; then all new-style slots from Jan 16.
+
+### BEST HOOKS IN EVERY NEW-STYLE SHORT (owner, 2027-01-02: "With the new style I want more best hooks")
+- From id 175 on EVERY new-style Short (18:00, 20:00, 00:00 and 02:00 UTC), not only the 02:00 one, uses the three-step opening. Write three different openings per Short and keep the strongest: the guess must be one most people would really make, the break must come before about 7 s, and the character must turn from confident to shocked on that word.
+- Already uploaded map-rule Shorts whose second line has no guess: 153 (Jan 6), 154 (Jan 7), 157 (Jan 9), 159 (Jan 11), 160 (Jan 12). Re-making them means deleting the scheduled upload: only if the owner says yes.
+- Jan 14 batch: 175 cows, 176 rain, 177 volcanoes, 178 mountains (scores `cattle`, `rain`, `volcano`, `peak`). Volcanoes: Smithsonian's own table also says USA 165 first. Also empty: Jan 13 00:00.

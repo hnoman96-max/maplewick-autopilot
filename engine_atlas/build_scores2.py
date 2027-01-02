@@ -77,6 +77,47 @@ def heritage(path):
     return to3(n)
 
 
+def volcanoes(path):
+    """active in the last ~12,000 years (Smithsonian GVP); a shared volcano counts for each country; the Kuril volcanoes count for Russia, which administers them"""
+    alias = {"United States": "USA", "Turkiye": "TUR", "DR Congo": "COD", "Union of the Comoros": "COM", "Cabo Verde": "CPV", "Burma (Myanmar)": "MMR", "Taiwan": "TWN", "Japan - administered by Russia": "RUS", "France - claimed by Vanuatu": "FRA"}
+    n, lost = {}, set()
+    for r in csv.DictReader(open(path, encoding="utf-8", errors="replace")):
+        c = r["Country"]
+        for x in ([c] if c in alias or c in NAMES else c.split("-")):
+            k = alias.get(x) or NAMES.get(x)
+            if k:
+                n[k] = n.get(k, 0) + 1
+            else:
+                lost.add(x)
+    print("volcanoes without a code:", lost)
+    return n
+
+
+def peaks(path):
+    """highest point in metres (Wikipedia, List of elevation extremes by country); the Netherlands without the Caribbean"""
+    h = {}
+    for m in re.finditer(r"\n\|\s*(?:style=[^|]*\|)?\{\{([A-Z]{3})\}\}(.*?)(?=\n\|-)", open(path, encoding="utf-8").read(), re.S):
+        q = re.search(r"epi/moft\|(-?[\d.,]+)", m[2])
+        if q:
+            h[FIX.get(m[1], m[1])] = float(q[1].replace(",", ""))
+    if "MYA" in h:
+        h["MMR"] = h.pop("MYA")
+    h["NLD"] = 322.4
+    own = json.load(open(os.path.join(GEO, "swaps.json")))["alpha"]
+    print("peaks missing:", [k for k in own if k not in h])
+    return {k: v for k, v in h.items() if k in own}
+
+
+def rain(path):
+    """average rain in mm a year, FAO via World Bank AG.LND.PRCP.MM"""
+    out = {}
+    for d in json.load(open(path))[1]:
+        k = FIX.get(d["countryiso3code"], d["countryiso3code"])
+        if d["value"] and k in AREA:
+            out[k] = d["value"]
+    return out
+
+
 if __name__ == "__main__":
     d = sys.argv[1]
     p = os.path.join(GEO, "scores.json")
@@ -86,5 +127,8 @@ if __name__ == "__main__":
     S["lang"] = languages(os.path.join(d, "lang2.txt"))
     S["zones"] = zones()
     S["unesco"] = heritage(os.path.join(d, "whl.xml"))
+    S["volcano"] = volcanoes(os.path.join(d, "volc.csv"))
+    S["peak"] = peaks(os.path.join(d, "high.txt"))
+    S["rain"] = rain(os.path.join(d, "rain.json"))
     print({k: len(S[k]) for k in S})
     json.dump(S, open(p, "w"))
