@@ -82,7 +82,7 @@ long-form ~2,100). Long-forms only after QA PASS. Command:
 | 2027-01-06 | 18:00 | 128-sea-drops-100m | uploaded (video 28BCXcwco0o), scheduled, verified, captions queued |
 | 2027-01-06 | 20:00 | 139-countries-at-school | uploaded (video nuy6vszKhtc), scheduled, verified, captions queued |
 | 2027-01-06 | 22:00 | 040-mariana-trench | uploaded (video OIqOHb9KR3c), scheduled, verified, captions queued |
-| 2027-01-07 | 00:00 | 154-money-buys-land | uploaded (video WHB45VtsISQ), scheduled, verified, captions queued |
+| 2027-01-07 | 00:00 | 154-money-buys-land | uploaded (video iajTJoDc7HI), scheduled, verified, captions queued |
 | 2027-01-07 | 02:00 | 168-grandparents-land | uploaded (video v7OVO7N9Vjs), scheduled, verified, captions queued |
 | 2027-01-07 | 13:00 | 041-iceland-rift | uploaded (video rPQi98-eAww), scheduled, verified, captions queued |
 | 2027-01-07 | 18:00 | 131-empty-as-mongolia | uploaded (video WeL68kLlVHM), scheduled, verified, captions queued |
@@ -95,7 +95,7 @@ long-form ~2,100). Long-forms only after QA PASS. Command:
 | 2027-01-08 | 18:00 | 132-size-by-population | uploaded (video XmsjRRFHMKs), scheduled, verified, captions queued |
 | 2027-01-08 | 20:00 | 140-countries-share-an-island | uploaded (video 0r9FBISlDrk), scheduled, verified, captions queued |
 | 2027-01-08 | 22:00 | 044-bolivia-navy | uploaded (video FDUAyhj5RaY), scheduled, verified, captions queued |
-| 2027-01-09 | 00:00 | 157-oil-is-land | uploaded (video wh19reHBlbo), scheduled, verified, captions queued |
+| 2027-01-09 | 00:00 | 157-oil-is-land | uploaded (video yJKx4TmY25E), scheduled, verified, captions queued |
 | 2027-01-09 | 02:00 | 170-time-zones-are-land | uploaded (video JfZlw_GfAUI), scheduled, verified, captions queued |
 | 2027-01-09 | 13:00 | 045-japan-islands | uploaded (video fu3ob6iultI), scheduled, verified, captions queued |
 | 2027-01-09 | 18:00 | 142-same-flag | uploaded (video JmxcoJNcCG8), scheduled, verified, captions queued |
@@ -107,13 +107,13 @@ long-form ~2,100). Long-forms only after QA PASS. Command:
 | 2027-01-10 | 18:00 | 143-countries-you-mix-up | uploaded (video VQ7HxguVqKc), scheduled, verified, captions queued |
 | 2027-01-10 | 20:00 | 149-wrong-side-of-the-road | uploaded (video 5sjjYNDdJIg), scheduled, verified, captions queued |
 | 2027-01-10 | 22:00 | 048-null-island | uploaded (video KxZnOr0KzbM), scheduled, verified, captions queued |
-| 2027-01-11 | 00:00 | 159-coast-is-land | uploaded (video EpebMqP1tnM), scheduled, verified, captions queued |
+| 2027-01-11 | 00:00 | 159-coast-is-land | uploaded (video C4BqfJeq4bo), scheduled, verified, captions queued |
 | 2027-01-11 | 02:00 | 172-languages-are-land | uploaded (video yxiARiBk020), scheduled, verified, captions queued |
 | 2027-01-11 | 13:00 | 049-svalbard-visa | uploaded (video mBUYVTdkH_s), scheduled, verified, captions queued |
 | 2027-01-11 | 18:00 | 144-what-countries-call-themselves | uploaded (video bFxoGPGC6q4), scheduled, verified, captions queued |
 | 2027-01-11 | 20:00 | 147-wrong-capital | uploaded (video hYux2zzemaI), scheduled, verified, captions queued |
 | 2027-01-11 | 22:00 | 050-lake-chad | uploaded (video j2dBa4xb7uk), scheduled, verified, captions queued |
-| 2027-01-12 | 00:00 | 160-airports-are-land | uploaded (video STkIUR3Gp0w), scheduled, verified, captions queued |
+| 2027-01-12 | 00:00 | 160-airports-are-land | uploaded (video wxgDaDljQxo), scheduled, verified, captions queued |
 | 2027-01-12 | 02:00 | 173-bananas-are-land | uploaded (video gD4-kyCgy60), scheduled, verified, captions queued |
 | 2027-01-12 | 13:00 | 051-france-brazil | uploaded (video fgKlngh7MuI), scheduled, verified, captions queued |
 | 2027-01-12 | 16:00 | L007-why-russia-is-so-big | uploaded (video 1b14oZLn6T0), scheduled, verified, captions queued |
@@ -121,11 +121,11 @@ long-form ~2,100). Long-forms only after QA PASS. Command:
 | 2027-01-12 | 20:00 | 146-countries-that-changed-names | uploaded (video nAg2fhalzvA), scheduled, verified, captions queued |
 | 2027-01-12 | 22:00 | 052-sudan-pyramids | uploaded (video AK458u3dDvc), scheduled, verified, captions queued |
 | 2027-01-13 | 02:00 | 174-famous-places-land | uploaded (video 46XZN_rDxGQ), scheduled, verified, captions queued |
-| 2027-01-13 | 00:00 | 179-chocolate-is-land | rendering (hook-method Short) |
-| 2027-01-14 | 00:00 | 177-volcanoes-are-land | rendering (hook-method Short) |
-| 2027-01-14 | 02:00 | 175-cows-are-land | rendering (hook-method Short) |
-| 2027-01-14 | 18:00 | 176-rain-is-land | rendering (hook-method Short) |
-| 2027-01-14 | 20:00 | 178-mountains-are-land | rendering (hook-method Short) |
+| 2027-01-13 | 00:00 | 179-chocolate-is-land | ready |
+| 2027-01-14 | 00:00 | 177-volcanoes-are-land | ready |
+| 2027-01-14 | 02:00 | 175-cows-are-land | ready |
+| 2027-01-14 | 18:00 | 176-rain-is-land | ready |
+| 2027-01-14 | 20:00 | 178-mountains-are-land | ready |
 | 2027-01-13 | 13:00 | 053-angel-falls | uploaded (video oSs8auFVKLk), scheduled, verified, captions queued |
 | 2027-01-13 | 18:00 | 162-official-names-land | uploaded (video Y0CQDiDQM_c), scheduled, verified, captions queued |
 | 2027-01-13 | 20:00 | 161-most-people-most-land | uploaded (video yeCPX_XShX4), scheduled, verified, captions queued |

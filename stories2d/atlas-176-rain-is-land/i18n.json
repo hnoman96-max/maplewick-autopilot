@@ -1,0 +1,26 @@
+{
+ "es": {
+  "title": "¿Y si la LLUVIA decidiera el tamaño de tu país?",
+  "description": "¿Tu país está empapado o seco?"
+ },
+ "pt": {
+  "title": "E se a CHUVA decidisse o tamanho do seu país?",
+  "description": "O seu país está encharcado ou seco?"
+ },
+ "hi": {
+  "title": "अगर बारिश से तय हो कि देश कितना बड़ा है?",
+  "description": "आपका देश भीगा है या सूखा?"
+ },
+ "id": {
+  "title": "Bagaimana Jika HUJAN Menentukan Luas Negaramu?",
+  "description": "Negaramu basah kuyup atau kering?"
+ },
+ "fr": {
+  "title": "Et si la PLUIE décidait de la taille de ton pays ?",
+  "description": "Ton pays est trempé ou tout sec ?"
+ },
+ "de": {
+  "title": "Was, wenn REGEN bestimmt, wie groß dein Land ist?",
+  "description": "Ist dein Land klatschnass oder staubtrocken?"
+ }
+}

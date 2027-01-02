@@ -1,0 +1,65 @@
+{
+ "slug": "atlas-177-volcanoes-are-land",
+ "title": "What If VOLCANOES Decided How Big Your Country Is? 🗺️ #shorts",
+ "category_id": "27",
+ "description": "All the land on Earth shared out by who has the most volcanoes. Japan does not win, Brazil is gone, tiny Tonga is bigger than Greenland, and half of the winner's volcanoes are hiding in the snow. Would your country erupt or disappear?\n\nSources: Smithsonian Global Volcanism Program; own calculation with Natural Earth map data. Flags: flag-icons (MIT). Satellite image: NASA Blue Marble. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "what if",
+  "volcanoes",
+  "world map",
+  "japan",
+  "iceland",
+  "tonga",
+  "country characters",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "What If VOLCANOES Decided How Big Your Country Is?",
+ "hook": "What if volcanoes decided how big your country is?",
+ "twist": "",
+ "ending": "So would your country erupt, or just disappear?",
+ "cover": {
+  "line": 0,
+  "off": 2.0,
+  "text": [
+   "VOLCANOES",
+   "= LAND"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Y si los VOLCANES decidieran el tamaño de tu país? 🗺️",
+   "description": "¿Tu país entraría en erupción o desaparecería?\n\n#shorts"
+  },
+  "pt": {
+   "title": "E se os VULCÕES decidissem o tamanho do seu país? 🗺️",
+   "description": "O seu país entraria em erupção ou sumiria?\n\n#shorts"
+  },
+  "hi": {
+   "title": "अगर ज्वालामुखियों से तय हो कि देश कितना बड़ा है? 🗺️",
+   "description": "आपका देश फटेगा या गायब हो जाएगा?\n\n#shorts"
+  },
+  "id": {
+   "title": "Bagaimana Jika GUNUNG BERAPI Menentukan Luas Negaramu? 🗺️",
+   "description": "Negaramu meletus atau hilang?\n\n#shorts"
+  },
+  "fr": {
+   "title": "Et si les VOLCANS décidaient de la taille de ton pays ? 🗺️",
+   "description": "Ton pays entre en éruption ou disparaît ?\n\n#shorts"
+  },
+  "de": {
+   "title": "Was, wenn VULKANE bestimmen, wie groß dein Land ist? 🗺️",
+   "description": "Bricht dein Land aus oder verschwindet es?\n\n#shorts"
+  }
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "slug": "atlas-179-chocolate-is-land",
+ "title": "What If CHOCOLATE Decided How Big Your Country Is? 🗺️ #shorts",
+ "category_id": "27",
+ "description": "All the land on Earth shared out by who grows the cocoa. Switzerland gets nothing, Belgium is gone, Ecuador beats Canada, and number one is bigger than Asia. Does your country grow chocolate or just eat it?\n\nSources: FAO cocoa bean production 2024 (via Our World in Data); Antiquity; own calculation with Natural Earth map data. Flags: flag-icons (MIT). Satellite image: NASA Blue Marble. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "what if",
+  "chocolate",
+  "world map",
+  "switzerland",
+  "ivory coast",
+  "ghana",
+  "country characters",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "What If CHOCOLATE Decided How Big Your Country Is?",
+ "hook": "What if chocolate decided how big your country is?",
+ "twist": "",
+ "ending": "So does your country grow chocolate, or just eat it?",
+ "cover": {
+  "line": 0,
+  "off": 2.0,
+  "text": [
+   "CHOCOLATE",
+   "= LAND"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Y si el CHOCOLATE decidiera el tamaño de tu país? 🗺️",
+   "description": "¿Tu país cultiva chocolate o solo se lo come?\n\n#shorts"
+  },
+  "pt": {
+   "title": "E se o CHOCOLATE decidisse o tamanho do seu país? 🗺️",
+   "description": "O seu país planta cacau ou só come chocolate?\n\n#shorts"
+  },
+  "hi": {
+   "title": "अगर चॉकलेट से तय हो कि देश कितना बड़ा है? 🗺️",
+   "description": "आपका देश कोको उगाता है या बस चॉकलेट खाता है?\n\n#shorts"
+  },
+  "id": {
+   "title": "Bagaimana Jika COKELAT Menentukan Luas Negaramu? 🗺️",
+   "description": "Negaramu menanam kakao atau cuma makan cokelat?\n\n#shorts"
+  },
+  "fr": {
+   "title": "Et si le CHOCOLAT décidait de la taille de ton pays ? 🗺️",
+   "description": "Ton pays cultive le cacao ou il mange juste le chocolat ?\n\n#shorts"
+  },
+  "de": {
+   "title": "Was, wenn SCHOKOLADE bestimmt, wie groß dein Land ist? 🗺️",
+   "description": "Baut dein Land Kakao an oder isst es nur Schokolade?\n\n#shorts"
+  }
+ }
+}

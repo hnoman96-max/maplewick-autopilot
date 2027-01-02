@@ -1,0 +1,65 @@
+{
+ "slug": "atlas-176-rain-is-land",
+ "title": "What If RAIN Decided How Big Your Country Is? 🗺️ #shorts",
+ "category_id": "27",
+ "description": "All the land on Earth shared out by who gets the most rain. Britain only comes seventy-fourth, Egypt dries out, Singapore is as big as Mongolia, and number one is famous for its coffee. Is your country wet or dry?\n\nSources: FAO average precipitation (via World Bank); PUB Singapore; own calculation with Natural Earth map data. Flags: flag-icons (MIT). Satellite image: NASA Blue Marble. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "what if",
+  "rain",
+  "world map",
+  "britain",
+  "colombia",
+  "singapore",
+  "country characters",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "What If RAIN Decided How Big Your Country Is?",
+ "hook": "What if rain decided how big your country is?",
+ "twist": "",
+ "ending": "So is your country soaking wet, or bone dry?",
+ "cover": {
+  "line": 0,
+  "off": 2.0,
+  "text": [
+   "RAIN",
+   "= LAND"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Y si la LLUVIA decidiera el tamaño de tu país? 🗺️",
+   "description": "¿Tu país está empapado o seco?\n\n#shorts"
+  },
+  "pt": {
+   "title": "E se a CHUVA decidisse o tamanho do seu país? 🗺️",
+   "description": "O seu país está encharcado ou seco?\n\n#shorts"
+  },
+  "hi": {
+   "title": "अगर बारिश से तय हो कि देश कितना बड़ा है? 🗺️",
+   "description": "आपका देश भीगा है या सूखा?\n\n#shorts"
+  },
+  "id": {
+   "title": "Bagaimana Jika HUJAN Menentukan Luas Negaramu? 🗺️",
+   "description": "Negaramu basah kuyup atau kering?\n\n#shorts"
+  },
+  "fr": {
+   "title": "Et si la PLUIE décidait de la taille de ton pays ? 🗺️",
+   "description": "Ton pays est trempé ou tout sec ?\n\n#shorts"
+  },
+  "de": {
+   "title": "Was, wenn REGEN bestimmt, wie groß dein Land ist? 🗺️",
+   "description": "Ist dein Land klatschnass oder staubtrocken?\n\n#shorts"
+  }
+ }
+}

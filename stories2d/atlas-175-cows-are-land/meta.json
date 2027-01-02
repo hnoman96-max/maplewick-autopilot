@@ -1,0 +1,65 @@
+{
+ "slug": "atlas-175-cows-are-land",
+ "title": "What If COWS Decided How Big Your Country Is? 🗺️ #shorts",
+ "category_id": "27",
+ "description": "All the land on Earth shared out by who has the most cows. India only comes second, Ireland has more cows than people, Bangladesh beats Mexico, and number one is famous for its barbecue. Are there more cows or people in your country?\n\nSources: FAO cattle numbers 2024 (via Our World in Data); IBGE; own calculation with Natural Earth map data. Flags: flag-icons (MIT). Satellite image: NASA Blue Marble. Maps: Natural Earth (public domain).\n\nAtlas of Why: the world, explained. New videos every day.\n#geography #maps #shorts",
+ "tags": [
+  "what if",
+  "cows",
+  "world map",
+  "india",
+  "brazil",
+  "ireland",
+  "country characters",
+  "geography",
+  "maps",
+  "map explained",
+  "geography facts",
+  "atlas of why"
+ ],
+ "category": "maps",
+ "premise": "What If COWS Decided How Big Your Country Is?",
+ "hook": "What if cows decided how big your country is?",
+ "twist": "",
+ "ending": "So does your country have more cows, or more people?",
+ "cover": {
+  "line": 0,
+  "off": 2.0,
+  "text": [
+   "COWS",
+   "= LAND"
+  ],
+  "red": 1,
+  "hl_color": "#ffd166",
+  "clean": true
+ },
+ "caption_langs": [
+  "en"
+ ],
+ "localizations": {
+  "es": {
+   "title": "¿Y si las VACAS decidieran el tamaño de tu país? 🗺️",
+   "description": "¿En tu país hay más vacas o más personas?\n\n#shorts"
+  },
+  "pt": {
+   "title": "E se as VACAS decidissem o tamanho do seu país? 🗺️",
+   "description": "No seu país há mais vacas ou mais pessoas?\n\n#shorts"
+  },
+  "hi": {
+   "title": "अगर गायों से तय हो कि देश कितना बड़ा है? 🗺️",
+   "description": "आपके देश में गायें ज़्यादा हैं या लोग?\n\n#shorts"
+  },
+  "id": {
+   "title": "Bagaimana Jika SAPI Menentukan Luas Negaramu? 🗺️",
+   "description": "Di negaramu lebih banyak sapi atau orang?\n\n#shorts"
+  },
+  "fr": {
+   "title": "Et si les VACHES décidaient de la taille de ton pays ? 🗺️",
+   "description": "Plus de vaches ou plus d'habitants dans ton pays ?\n\n#shorts"
+  },
+  "de": {
+   "title": "Was, wenn KÜHE bestimmen, wie groß dein Land ist? 🗺️",
+   "description": "Mehr Kühe oder mehr Menschen in deinem Land?\n\n#shorts"
+  }
+ }
+}

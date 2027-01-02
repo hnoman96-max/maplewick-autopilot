@@ -17,7 +17,7 @@ S = [
  line("Luxembourg has three. So now it's bigger than America.", sized({"LUX": (290, 1060), "USA": (775, 1120)}, {"LUX": 0.645, "USA": 0.43}, 500, LUX=dict(say="HI, TINY!", say_at="@bigger", mood="smug", at=0), USA=dict(mood="shock", at=0.2)), cam(-30, 45, 900)),
  line("Austria has eight. It grows twenty times bigger. And still no beach.", one("AUT", "ALMOST!", "shock", w=940, h=700, scale=0.24, to=(4.1, "@grows", 1.2), say_at="@still"), cam(14, 47.5, 1500), big("x20", "@twenty")),
  line("But the biggest winner has just one neighbor.", rule(K), cam(40, 20, 430, 460), pill("GUESS WHO", "@just")),
- line("Vatican City! It grows more than four thousand times. Now it's half as big as America.", sized({"VAT": (270, 1120), "USA": (740, 1110)}, {"VAT": 0.215, "USA": 0.43}, 560, VAT=dict(say="AMEN.", say_at="@now", mood="smug", hat="crown", hat_at=0.5), USA=dict(mood="shock", at=0.15)), cam(12, 42, 900), big("x4,676", "@four")),
+ line("Vatican City! It grows more than four thousand times. Now it's half as big as America.", sized({"VAT": (270, 1120), "USA": (740, 1110)}, {"VAT": 0.215, "USA": 0.43}, 560, VAT=dict(say="SO SPACIOUS!", say_at="@now", mood="smug", hat="crown", hat_at=0.5), USA=dict(mood="shock", at=0.15)), cam(12, 42, 900), big("x4,676", "@four")),
  line("So how many neighbors do you have? Count them, and see if you survive.", rule(K), cam(20, 15, 470, 430), title("DO YOU SURVIVE?")),
 ]
 HOOK = ["NO NEIGHBORS?", "NO LAND!"]
